@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxShape3D" id="Floor_shape"]
+size = Vector3(10, 1, 10)
+
+[node name="NoSpawnWorld" type="Node3D"]
+editor_description = "Negative fixture for G17: a world with no PlayerSpawn marker."
+
+[node name="Floor" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("Floor_shape")

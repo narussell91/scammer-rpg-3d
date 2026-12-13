@@ -1,0 +1,159 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="Script" path="res://player/player.gd" id="1_player"]
+[ext_resource type="Script" path="res://player/camera_controller.gd" id="2_camera"]
+[ext_resource type="Script" path="res://player/interaction_controller.gd" id="3_interact"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_body"]
+radius = 0.32
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="Mat_shell"]
+albedo_color = Color(0.58, 0.6, 0.63, 1)
+roughness = 0.6
+
+[sub_resource type="StandardMaterial3D" id="Mat_joint"]
+albedo_color = Color(0.32, 0.34, 0.38, 1)
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="Mat_visor"]
+albedo_color = Color(0.05, 0.55, 0.65, 1)
+emission_enabled = true
+emission = Color(0.1, 0.8, 0.9, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="StandardMaterial3D" id="Mat_front"]
+albedo_color = Color(1, 0.55, 0.1, 1)
+emission_enabled = true
+emission = Color(1, 0.5, 0.05, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxMesh" id="Mesh_leg"]
+material = SubResource("Mat_joint")
+size = Vector3(0.17, 0.72, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_torso"]
+material = SubResource("Mat_shell")
+size = Vector3(0.5, 0.56, 0.32)
+
+[sub_resource type="BoxMesh" id="Mesh_arm"]
+material = SubResource("Mat_joint")
+size = Vector3(0.12, 0.56, 0.12)
+
+[sub_resource type="SphereMesh" id="Mesh_head"]
+material = SubResource("Mat_shell")
+radius = 0.26
+height = 0.48
+
+[sub_resource type="BoxMesh" id="Mesh_visor"]
+material = SubResource("Mat_visor")
+size = Vector3(0.34, 0.1, 0.08)
+
+[sub_resource type="BoxMesh" id="Mesh_chest_light"]
+material = SubResource("Mat_front")
+size = Vector3(0.14, 0.08, 0.04)
+
+[sub_resource type="CylinderMesh" id="Mesh_antenna"]
+material = SubResource("Mat_joint")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.1
+
+[sub_resource type="SphereShape3D" id="Shape_camera_probe"]
+radius = 0.2
+
+[sub_resource type="SphereShape3D" id="Shape_interaction"]
+radius = 1.5
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+floor_snap_length = 0.25
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("Capsule_body")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="PlaceholderAndroid" type="Node3D" parent="VisualRoot"]
+editor_description = "Temporary placeholder made from primitives. Replace this subtree with the final rigged model; keep forward = -Z and feet at y = 0."
+
+[node name="LegL" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.36, 0)
+mesh = SubResource("Mesh_leg")
+
+[node name="LegR" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.36, 0)
+mesh = SubResource("Mesh_leg")
+
+[node name="Torso" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("Mesh_torso")
+
+[node name="ChestLight" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08, -0.17)
+mesh = SubResource("Mesh_chest_light")
+
+[node name="ArmL" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.33, 0.98, 0)
+mesh = SubResource("Mesh_arm")
+
+[node name="ArmR" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.33, 0.98, 0)
+mesh = SubResource("Mesh_arm")
+
+[node name="Head" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+mesh = SubResource("Mesh_head")
+
+[node name="Visor" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.53, -0.21)
+mesh = SubResource("Mesh_visor")
+
+[node name="Antenna" type="MeshInstance3D" parent="VisualRoot/PlaceholderAndroid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.78, 0)
+mesh = SubResource("Mesh_antenna")
+
+[node name="Attachments" type="Node3D" parent="VisualRoot"]
+editor_description = "Reserved wardrobe/accessory attachment points (headwear, top, pants, shoes). Not used in M01. A future skeleton should replace these with BoneAttachment3D nodes using the same names."
+
+[node name="Headwear" type="Marker3D" parent="VisualRoot/Attachments"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.74, 0)
+
+[node name="Top" type="Marker3D" parent="VisualRoot/Attachments"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
+
+[node name="Pants" type="Marker3D" parent="VisualRoot/Attachments"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="Shoes" type="Marker3D" parent="VisualRoot/Attachments"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+
+[node name="CameraPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+script = ExtResource("2_camera")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot"]
+collision_mask = 1
+shape = SubResource("Shape_camera_probe")
+spring_length = 4.5
+margin = 0.05
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D"]
+current = true
+fov = 65.0
+near = 0.05
+far = 500.0
+
+[node name="InteractionArea" type="Area3D" parent="." node_paths=PackedStringArray("facing_reference")]
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+script = ExtResource("3_interact")
+facing_reference = NodePath("../VisualRoot")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("Shape_interaction")
