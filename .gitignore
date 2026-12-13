@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+# Godot
+.godot/
+/export/
+
+# Blender
+*.blend1
+*.blend2
+
+# macOS
+.DS_Store
