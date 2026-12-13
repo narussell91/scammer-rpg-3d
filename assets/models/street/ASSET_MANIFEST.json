@@ -1,0 +1,114 @@
+[
+  {
+    "asset_id": "hydrant",
+    "path": "assets/models/street/hydrant.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.46,
+      0.815,
+      0.41
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 356,
+    "triangle_budget": 800,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  },
+  {
+    "asset_id": "streetlight",
+    "path": "assets/models/street/streetlight.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.31,
+      5.705,
+      1.95
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 188,
+    "triangle_budget": 500,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  },
+  {
+    "asset_id": "traffic_signal",
+    "path": "assets/models/street/traffic_signal.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.34,
+      5.55,
+      2.76
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 308,
+    "triangle_budget": 700,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  },
+  {
+    "asset_id": "trash_can",
+    "path": "assets/models/street/trash_can.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.51,
+      0.8825,
+      0.51
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 320,
+    "triangle_budget": 500,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  },
+  {
+    "asset_id": "dumpster",
+    "path": "assets/models/street/dumpster.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      1.93,
+      1.31,
+      1.07
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 196,
+    "triangle_budget": 500,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  },
+  {
+    "asset_id": "bollard",
+    "path": "assets/models/street/bollard.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.2853,
+      1.03,
+      0.3
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 108,
+    "triangle_budget": 250,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  },
+  {
+    "asset_id": "planter",
+    "path": "assets/models/street/planter.glb",
+    "source": "Original procedural geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.76,
+      1.0613,
+      0.76
+    ],
+    "axes": "GLB X width, Y up, Z depth; front +Z",
+    "triangle_count": 244,
+    "triangle_budget": 500,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending"
+  }
+]

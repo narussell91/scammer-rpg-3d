@@ -5,9 +5,9 @@
   "renderer": "gl_compatibility",
   "results": [
     {
-      "actual_result": "startup_error='', player=true, world=res://tests/game/test_environment.tscn, res://world exists=false",
+      "actual_result": "startup_error='', player=true, world=res://tests/game/test_environment.tscn, res://world exists=true",
       "evidence": {
-        "world_dir_present": false
+        "world_dir_present": true
       },
       "expected_result": "Main starts and spawns the player with no world/ directory present",
       "limitations": "",

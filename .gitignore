@@ -11,3 +11,11 @@
 
 # macOS
 .DS_Store
+
+# Local environments and bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# Intermediate facade export. The runtime file is facades.glb beside this folder.
+world/buildings/generated/m02/staging/

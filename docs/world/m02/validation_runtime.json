@@ -1,0 +1,60 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "actual_result": "path res://tests/game/test_environment.tscn y 0.000 error ",
+      "expected_result": "Main.tscn without --world still loads the fixture and the player rests",
+      "status": "PASS",
+      "test_id": "default_fixture"
+    },
+    {
+      "actual_result": "path res://world/lower_east_side/broome_orchard.tscn y 0.119 error ",
+      "expected_result": "Main with world_scene set before add_child loads Broome/Orchard and rests the player",
+      "status": "PASS",
+      "test_id": "world_launch"
+    },
+    {
+      "actual_result": "bodies 354 leaked 0 proxies 87 expected 87 bad_layer 0 greybox_hidden true",
+      "expected_result": "Survey meshes trimesh; facades do not; every pole and trunk is one box on layer 1 mask 0",
+      "status": "PASS",
+      "test_id": "collision_split"
+    },
+    {
+      "actual_result": "{\"bar_valentina\":1,\"dudleys\":1,\"kallmeyer\":1,\"lukes\":1,\"sunday_to_sunday\":1} extra 0",
+      "expected_result": "Five business ids, each bound once",
+      "status": "PASS",
+      "test_id": "entrance_bind_once"
+    },
+    {
+      "actual_result": "yaw0 ok yaw-90 (1.0, 0.0, 0.0)",
+      "expected_result": "yaw 0 faces -Z and yaw -90 faces +X",
+      "status": "PASS",
+      "test_id": "camera_yaw_frame"
+    },
+    {
+      "actual_result": "orchard_north_8 remaining 1.13 travelled 21.57 y 0.00 | orchard_south_8 remaining 1.15 travelled 16.53 y 0.00 | broome_east_8 remaining 1.12 travelled 25.24 y 0.00 | broome_west_8 remaining 1.16 travelled 10.39 y 0.00 | top_speed 5.50 lowest 0.00",
+      "expected_result": "Sprint from spawn along each street arm without falling",
+      "status": "PASS",
+      "test_id": "four_street_arms"
+    },
+    {
+      "actual_result": "remain 12.33 travelled 1.04 min_y 0.06 from (-18.704, 0.1524, -0.438)",
+      "expected_result": "Walking toward a point inside Luke's footprint is stopped by the shell",
+      "status": "PASS",
+      "test_id": "building_collision"
+    },
+    {
+      "actual_result": "lukes accepted true dist 1.18 y 0.02 | bar_valentina accepted true dist 1.18 y 0.15 | sunday_to_sunday accepted true dist 1.18 y 0.15 | dudleys accepted true dist 1.18 y 0.15 | kallmeyer accepted true dist 1.18 y 0.15",
+      "expected_result": "Walk to each marker and emit that business_id once through Main",
+      "status": "PASS",
+      "test_id": "business_emit"
+    },
+    {
+      "actual_result": "travel 400.0 distance 4.50 -> 5.00 event_zoom true",
+      "expected_result": "Keyboard yaw travels a full turn and zoom increases distance",
+      "status": "PASS",
+      "test_id": "camera_orbit_zoom"
+    }
+  ],
+  "suite": "validate_m02"
+}
