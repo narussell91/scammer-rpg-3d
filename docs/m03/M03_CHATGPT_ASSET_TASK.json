@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M03-A",
+  "role": "Technical artist and procedural asset engineer",
+  "read": [
+    "docs/m03/M03_SHARED_CONTRACT.json",
+    "docs/m02/M02_ENVIRONMENT_CONTRACT.json",
+    "docs/world/m02/HANDOFF.md",
+    "world/geography/LOCATION_REGISTER.json",
+    "world/geography/normalized/entrance_edges.json",
+    "world/buildings/generated/m02/BUILDING_STYLE_REGISTER.json"
+  ],
+  "packages": [
+    {
+      "id": "A0",
+      "goal": "Reference and geometry audit",
+      "requirements": [
+        "Prioritize Luke's, Bar Valentina and Dudley's on BIN1005447; next Sunday to Sunday and Kallmeyer.",
+        "Inspect reference photographs when provided; record date, source and confidence; distinguish known dimensions from assumptions; no invented exact signage or material claims.",
+        "Measure available frontage intervals from geographic edge data; do not infer surveyed storefront boundaries from address points."
+      ]
+    },
+    {
+      "id": "A1",
+      "goal": "Storefront module authoring",
+      "requirements": [
+        "Separate business-specific modules with ground midpoint pivot, local +Z outward, meter units, adjustable frontage widths without stretching door/window proportions.",
+        "Model fascia, pilasters, mullions, doors, transoms, kickplates and awning geometry; keep separate residential entrances untouched.",
+        "Use real geometry for silhouettes, image textures for fine detail; no black void windows: layered opaque interior illusion with depth cues, restrained reflection and merchandise silhouettes.",
+        "No real interiors, characters, clothing models or fabricated business identity; unverified versions labeled provisional."
+      ]
+    },
+    {
+      "id": "A2",
+      "goal": "Production assets",
+      "requirements": [
+        "Blender background generator deterministic with seed, parameterized specs, no destructive edits to source studies; export GLB Y-up once.",
+        "Use original or authorized textures, 256-512px typical, shared materials and minimal slots; use mipmaps and avoid excessive transparency.",
+        "Target <=2500 triangles and <=6 material slots per storefront module; validate measured dimensions, UVs, normals, bounds, ground pivot and no duplicate geometry.",
+        "Emit manifest matching shared schema; include reference provenance, build commands, per-asset exceptions and verification status."
+      ]
+    },
+    {
+      "id": "A3",
+      "goal": "Integration handoff",
+      "requirements": [
+        "Provide optional business asset manifest only after files exist; world owner places modules using authoritative markers and frontage intervals.",
+        "No edits to geographic scenes, collision, gameplay or project settings.",
+        "Provide orthographic and oblique previews when actual renderer available; do not claim execution or visual approval if unavailable.",
+        "Commit own branch only."
+      ]
+    }
+  ],
+  "acceptance": [
+    "Reproducible asset source and parameter specifications",
+    "Actual generated binaries or explicit generation blocker",
+    "Five business IDs supported with verified/provisional distinction",
+    "No geometry or identity claims beyond evidence",
+    "No world or gameplay modifications"
+  ],
+  "branch": "feature/m03-business-assets",
+  "base_sha": "4c32a71fea138e40d216142317a1b7eab52aa472",
+  "shared_contract": "docs/m03/M03_SHARED_CONTRACT.json",
+  "execution": [
+    "Read shared contract and assigned files before edits",
+    "Execute packages in order; maintain persistent progress notes",
+    "Record actual tests and blockers; do not claim completion solely from code",
+    "Push only assigned branch; no merge into main"
+  ]
+}
