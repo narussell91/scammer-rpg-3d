@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "project": "Scammer RPG II: Get a Job",
+  "repository": "narussell91/scammer-rpg-3d",
+  "status": "proposed baseline; owner approval through integration",
+  "precedence": [
+    "latest explicit owner instruction",
+    "this contract",
+    "AGENTS.md",
+    "assigned task",
+    "historical RPG Maker design (gameplay only)"
+  ],
+  "engine": {
+    "version": "4.8 as reported by editor; verify installed version",
+    "language": "GDScript",
+    "renderer": "Compatibility",
+    "targets": [
+      "desktop",
+      "web"
+    ],
+    "asset_format": "GLB/glTF",
+    "source_modeling": "Blender",
+    "units": "meters",
+    "axes": {
+      "+X": "east",
+      "+Y": "up",
+      "-Z": "north"
+    },
+    "resolution_target": [
+      1280,
+      720
+    ],
+    "optional_internal_resolution": [
+      640,
+      360
+    ]
+  },
+  "milestone": {
+    "id": "M01",
+    "goal": "walk around a recognizable Broome and Orchard intersection with a freely rotatable third-person camera",
+    "scope": [
+      "both street sides",
+      "corner buildings",
+      "real footprint geometry",
+      "walkable road and sidewalks",
+      "placeholder player",
+      "recognizable Luke storefront when suitable art is available"
+    ],
+    "deferred": [
+      "combat",
+      "quests",
+      "NPC crowds",
+      "wardrobe UI",
+      "full interiors",
+      "traffic",
+      "full neighborhood expansion"
+    ]
+  },
+  "world": {
+    "scene": "res://world/lower_east_side/broome_orchard.tscn",
+    "root_type": "Node3D",
+    "spawn_path": "PlayerSpawn",
+    "spawn_type": "Marker3D",
+    "sources": [
+      "NYC Building Footprints",
+      "NYC LION",
+      "OpenStreetMap as supplementary data"
+    ],
+    "projection": "choose appropriate local projected CRS; record EPSG and origin; convert to meters; x=easting-origin_easting, z=-(northing-origin_northing)",
+    "height_policy": "use documented heights where available; otherwise explicit estimates",
+    "entrance_policy": "stable business IDs with source, date, coordinates, confidence; no invented verification",
+    "bounds": "small intersection slice first; broader bounds deferred; owner has discussed Delancey as possible north limit",
+    "locations": [
+      {
+        "id": "lukes",
+        "name": "Luke's",
+        "function": "HQ and hiring",
+        "address_candidate": "261 Broome Street"
+      },
+      {
+        "id": "bar_valentina",
+        "name": "Bar Valentina",
+        "function": "Social hub; replaces Beverley's in the sequel",
+        "address_candidate": "85 Orchard Street"
+      },
+      {
+        "id": "scarrs",
+        "name": "Scarr's Pizza",
+        "function": "Food and favors",
+        "address_candidate": "35 Orchard Street"
+      },
+      {
+        "id": "sunday_to_sunday",
+        "name": "Sunday to Sunday",
+        "function": "Coffee and social interactions",
+        "address_candidate": "88 Orchard Street"
+      },
+      {
+        "id": "leisure_centre",
+        "name": "Leisure Centre",
+        "function": "Clothing and trading",
+        "address_candidate": "48 Hester Street"
+      }
+    ],
+    "secondary_candidates": [
+      "Dudley's",
+      "Ending Soon",
+      "Eel Bar",
+      "Colbo",
+      "Sweet Pickle Books",
+      "Desert Vintage",
+      "Kallmeyer",
+      "Assembly New York",
+      "Ludlow Coffee Supply",
+      "The Frankie Shop",
+      "Tenement Museum"
+    ],
+    "provenance_fields": [
+      "source_url",
+      "retrieved_date",
+      "license",
+      "dataset_version_if_known",
+      "crs",
+      "origin",
+      "extent",
+      "transform",
+      "assumptions"
+    ]
+  },
+  "player": {
+    "scene": "res://player/player.tscn",
+    "root_type": "CharacterBody3D",
+    "spawn_convention": "root position at feet; collision and visual offset internal",
+    "inputs": [
+      "move_forward",
+      "move_backward",
+      "move_left",
+      "move_right",
+      "camera_left",
+      "camera_right",
+      "interact"
+    ],
+    "camera": "third-person orbit, spring arm collision, zoom, pitch limits, keyboard fallback, screen-relative movement",
+    "interaction": "explicit action near stable business ID; signal entry_requested(business_id: String) proposed; no complete interior system yet"
+  },
+  "art": {
+    "references": [
+      "GTA III urban architecture",
+      "Ape Escape character proportions",
+      "Ocarina of Time exploration"
+    ],
+    "style": "late 1990s/early 2000s low-poly textured 3D; restrained lighting, no voxel or glossy photoreal look",
+    "texture_target_px": [
+      128,
+      256,
+      512
+    ],
+    "texture_policy": "orthographic facade textures without perspective or cast shadows baked across unrelated faces; consistent texel density; corner faces authored separately; use selective nearest filtering",
+    "legacy_art": "reference only; inspect before reuse; no automatic conversion of old elevation sheets",
+    "geometry_policy": "real geometry for silhouettes, corner walls, curbs and major protrusions; textures for small details",
+    "asset_manifest_fields": [
+      "asset_id",
+      "path",
+      "source",
+      "license",
+      "dimensions_m",
+      "triangle_count",
+      "texture_size",
+      "verification_status"
+    ]
+  },
+  "gameplay_future": {
+    "cast": {
+      "party_model": "Single playable protagonist initially. The six staff members are NPCs and quest givers, not recruitable combat party members unless Nate later requests it.",
+      "player": {
+        "id": "scammer",
+        "name": "Scammer-VX520",
+        "type": "android",
+        "starting_cash_draft": 20,
+        "starting_employment": "unemployed",
+        "appearance": "Reuse compatible legacy protagonist sprite if available"
+      },
+      "staff": [
+        {
+          "id": "luke",
+          "name": "Luke",
+          "role": "Founder",
+          "game_role": "Main story, hiring decision",
+          "first_favor": "The Lunch Run",
+          "destination": "scarrs",
+          "objective": "Pick up lunch and return it intact."
+        },
+        {
+          "id": "nate",
+          "name": "Nate",
+          "role": "Technology",
+          "game_role": "Technical favors and android upgrades",
+          "first_favor": "Low Battery",
+          "destination": "bar_valentina",
+          "objective": "Retrieve a misplaced charger."
+        },
+        {
+          "id": "kris",
+          "name": "Kris",
+          "role": "Security guard",
+          "game_role": "Neighborhood knowledge and access",
+          "first_favor": "Morning Shift",
+          "destination": "sunday_to_sunday",
+          "objective": "Collect a coffee order and bring it back."
+        },
+        {
+          "id": "matan",
+          "name": "Matan",
+          "role": "Head buyer",
+          "game_role": "Authentication and buying knowledge",
+          "first_favor": "Read the Tag",
+          "destination": "leisure_centre",
+          "objective": "Inspect a garment and answer a simple authentication question."
+        },
+        {
+          "id": "andruw",
+          "name": "Andruw",
+          "role": "Buyer",
+          "game_role": "Grail hunts and trading",
+          "first_favor": "The Grail Hunt",
+          "destination": "colbo",
+          "objective": "Find a seller or collectible using a clue."
+        },
+        {
+          "id": "kemal",
+          "name": "Kemal",
+          "role": "Inventory manager",
+          "game_role": "Inventory and organization puzzles",
+          "first_favor": "Missing SKU",
+          "destination": "ending_soon",
+          "objective": "Find a misplaced item or reconcile its tag."
+        }
+      ],
+      "character_policy": "All quest concepts are drafts; no invented physical appearances, personal habits or real misconduct. Use neutral temporary sprites and editable fictional dialogue."
+    },
+    "legacy_loop": [
+      "Talk to staff",
+      "Accept a favor",
+      "Explore",
+      "Complete objective",
+      "Return to staff",
+      "Gain reputation",
+      "Unlock trial shift",
+      "Get hired"
+    ],
+    "legacy_reputation": {
+      "range": [
+        0,
+        100
+      ],
+      "initial_per_staff": 0,
+      "first_favor_reward": 30,
+      "trial_shift_threshold_per_staff": 30,
+      "balance_status": "Draft defaults; adjustable after playtesting",
+      "neighborhood_reputation": "Defer or derive later; not required for first hiring loop"
+    },
+    "legacy_quest_stages": {
+      "0": "not_started",
+      "1": "accepted",
+      "2": "objective_complete",
+      "3": "turned_in"
+    },
+    "legacy_employment_states": {
+      "0": "unemployed",
+      "1": "trial_unlocked",
+      "2": "trial_complete",
+      "3": "hired"
+    },
+    "legacy_requirements": [
+      "Staff interactions offer or progress their individual quest.",
+      "Objective cannot complete before acceptance; turn-in cannot occur before objective completion.",
+      "Reputation awards happen exactly once per quest and clamp to 0\u2013100.",
+      "Failed or abandoned favors can be retried; no irreversible softlock.",
+      "All six staff must reach the threshold to unlock trial shift.",
+      "Trial shift must involve at least one playable task before Luke can hire Scammer.",
+      "Native save/load must retain quest, reputation and employment state.",
+      "Use a simple native menu, item or dialogue-based status view initially; custom reputation UI and in-game phone can follow."
+    ],
+    "wardrobe_proposal": {
+      "slots": [
+        "headwear",
+        "top",
+        "pants",
+        "shoes"
+      ],
+      "shared_skeleton": true,
+      "style_tags": true,
+      "scoring": "style separate from reputation; prices do not determine style; NPC preferences and hiring effects not yet approved",
+      "implementation": "deferred"
+    },
+    "porting_policy": "retain gameplay design, not MZ IDs or scripts; all balance values remain drafts"
+  },
+  "ownership": {
+    "claude": {
+      "branch": "feature/game-foundation",
+      "paths": [
+        "game/",
+        "player/",
+        "systems/interaction/",
+        "tests/game/",
+        "project.godot"
+      ]
+    },
+    "grok": {
+      "branch": "feature/world-foundation",
+      "paths": [
+        "world/",
+        "tools/geography/",
+        "tools/art/",
+        "tests/world/",
+        "docs/world/"
+      ]
+    },
+    "integration": {
+      "owner": "Nate",
+      "branch": "integration/godot-m01",
+      "steps": [
+        "branch from shared contract commit",
+        "merge game branch",
+        "merge world branch",
+        "instantiate world in main scene",
+        "place player at PlayerSpawn global transform",
+        "remove fixture floor when world collision is active",
+        "validate and playtest",
+        "owner approval before main"
+      ]
+    }
+  },
+  "acceptance": [
+    "Godot imports without parse errors",
+    "main scene runs",
+    "player can move and orbit camera through 360 degrees",
+    "camera and player collide with buildings",
+    "both sides and corners are navigable",
+    "footprint provenance and estimates recorded",
+    "no unrelated mechanics added",
+    "visual approval separate from technical tests"
+  ],
+  "handoff": [
+    "branch",
+    "base_sha",
+    "commit_sha",
+    "changed_paths",
+    "run_commands",
+    "test_results",
+    "screenshots",
+    "known_flaws",
+    "assumptions",
+    "unverified_items"
+  ]
+}
