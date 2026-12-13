@@ -1,0 +1,36 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "actual_result": "batches 255 storefronts 5",
+      "expected_result": "Spatial batches replace per-building draws; five storefront intervals stay separate",
+      "status": "PASS",
+      "test_id": "facade_batches"
+    },
+    {
+      "actual_result": "visible 5",
+      "expected_result": "Missing production manifest leaves every generic storefront visible",
+      "status": "PASS",
+      "test_id": "generic_kept"
+    },
+    {
+      "actual_result": "bodies 2 bad 0",
+      "expected_result": "Fill and boundary wall trimesh on layer 1 mask 0",
+      "status": "PASS",
+      "test_id": "boundary_collision"
+    },
+    {
+      "actual_result": "hits 4/4",
+      "expected_result": "Downward rays over the intersection and two former sky holes hit collision",
+      "status": "PASS",
+      "test_id": "ground_rays"
+    },
+    {
+      "actual_result": "lukes_visible false dudleys_visible true valentina_visible true asset (-18.0865, 0.0, 1.2515) anchor (-18.0865, 0.0, 1.2515)",
+      "expected_result": "Valid fixture replaces only Luke's interval; missing file and bad anchor keep the generic mesh",
+      "status": "PASS",
+      "test_id": "storefront_fixture"
+    }
+  ],
+  "suite": "validate_m03"
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "milestone": "M03",
+  "project": "Scammer RPG II: Get a Job",
+  "base_sha": "4c32a71fea138e40d216142317a1b7eab52aa472",
+  "authority": [
+    "Latest explicit owner instruction",
+    "This M03 contract",
+    "Agent-specific M03 task",
+    "Existing engineering contract and M02 accepted baseline"
+  ],
+  "objective": "Deliver an independently testable neighborhood identity pass, world refinement and first playable favor loop, then integrate only after owner review.",
+  "branches": {
+    "grok": {
+      "branch": "feature/m03-world-refinement",
+      "owns": [
+        "world/",
+        "tools/geography/",
+        "tools/art/m02/",
+        "tests/world/",
+        "docs/world/m03/",
+        "export_presets.cfg"
+      ],
+      "forbidden": [
+        "player/",
+        "game/",
+        "systems/",
+        "assets/models/businesses/",
+        "assets/textures/businesses/",
+        "tools/art/businesses/",
+        "project.godot"
+      ]
+    },
+    "claude": {
+      "branch": "feature/m03-gameplay",
+      "owns": [
+        "game/",
+        "player/",
+        "systems/",
+        "tests/game/",
+        "docs/game/m03/"
+      ],
+      "forbidden": [
+        "world/",
+        "tools/art/",
+        "tools/geography/",
+        "assets/models/businesses/",
+        "project.godot",
+        "export_presets.cfg"
+      ]
+    },
+    "chatgpt": {
+      "branch": "feature/m03-business-assets",
+      "owns": [
+        "assets/models/businesses/",
+        "assets/textures/businesses/",
+        "tools/art/businesses/",
+        "docs/art/m03/"
+      ],
+      "forbidden": [
+        "world/",
+        "game/",
+        "player/",
+        "systems/",
+        "project.godot"
+      ]
+    }
+  },
+  "shared_interfaces": {
+    "world": {
+      "path": "res://world/lower_east_side/broome_orchard.tscn",
+      "root": "Node3D",
+      "spawn": "PlayerSpawn",
+      "entrances": "Entrances",
+      "ids": [
+        "lukes",
+        "bar_valentina",
+        "dudleys",
+        "sunday_to_sunday",
+        "kallmeyer"
+      ],
+      "signal": "entry_requested(business_id: String)",
+      "preserve_marker_transforms": true,
+      "axis": "+X east,+Y up,+Z south",
+      "meters": true,
+      "crs": "EPSG:32118",
+      "origin_easting": 300825.093,
+      "origin_northing": 61237.991,
+      "collision": {
+        "world_layer": 1,
+        "player_layer": 2,
+        "player_mask": 1,
+        "decorative_trimeshes": false
+      }
+    },
+    "business_assets": {
+      "manifest": "res://assets/models/businesses/MANIFEST.json",
+      "optional_until_integration": true,
+      "axis": "GLB X right,Y up,+Z outward/front; local origin at facade baseline midpoint",
+      "schema": {
+        "schema_version": "1.0",
+        "assets": [
+          {
+            "business_id": "stable existing ID",
+            "path": "res://...glb",
+            "width_m": "number",
+            "height_m": "number",
+            "depth_m": "number",
+            "anchor": "frontage_midpoint_ground",
+            "front": "+Z",
+            "source_status": "reference_verified|provisional",
+            "source_refs": [],
+            "triangle_count": "measured integer or null",
+            "verification_status": "generated|runtime_validated|owner_approved"
+          }
+        ]
+      },
+      "placement": "World owner resolves exact footprint edge and entrance projection; asset owner does not invent global position. Missing assets must leave existing facade intact. Remove/replace conflicting storefront geometry rather than overlaying a second coplanar facade."
+    },
+    "gameplay": {
+      "business_entry": "Existing Main.entry_requested signal remains intact; do not assume real interior scenes exist.",
+      "quest_ids": "Stable snake_case strings; content stored separately from state",
+      "save": "user:// versioned JSON; no absolute filesystem paths",
+      "npc": "Neutral fictional dialogue and placeholder geometry, no actual likenesses or invented personal habits.",
+      "fixture": "Retain explicit fixture launch via --world= and automated tests."
+    }
+  },
+  "integration": {
+    "order": [
+      "Review independent branch handoffs",
+      "Create integration/godot-m03 from main",
+      "Merge world refinement",
+      "Merge business assets",
+      "Merge gameplay",
+      "Resolve only explicit shared interface changes",
+      "Place custom storefronts and validate combined build",
+      "Owner approval before main"
+    ],
+    "rules": [
+      "No agent merges main or another active agent branch.",
+      "No force pushes.",
+      "Do not modify project.godot independently; record required changes in handoff.",
+      "Each agent commits own task and reports actual tests, evidence and known issues.",
+      "Do not claim browser, visual, or runtime approval without evidence.",
+      "Do not block on another agent's unfinished deliverables; use optional adapters or fixtures."
+    ],
+    "handoff_fields": [
+      "base_sha",
+      "head_sha_or_git_rev_parse_instruction",
+      "changed_paths",
+      "run_commands",
+      "tests_executed",
+      "tests_not_run",
+      "screenshots",
+      "metrics",
+      "assumptions",
+      "known_flaws",
+      "integration_requirements",
+      "owner_visual_approval"
+    ]
+  },
+  "scope_limits": [
+    "No geographic expansion",
+    "No combat",
+    "No full real interiors this milestone",
+    "No final character likenesses or clothing art",
+    "No production deployment"
+  ],
+  "baseline": {
+    "buildings": 71,
+    "props": 207,
+    "facade_triangles": 191085,
+    "desktop_median_fps": 60.1,
+    "p95_frame_ms": 17.2,
+    "median_draw_calls": 730,
+    "web_validated": false
+  }
+}

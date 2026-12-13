@@ -131,7 +131,9 @@ class SourceTests(unittest.TestCase):
                 self.assertAlmostEqual(got, want, places=4, msg=name)
         visual = text.split('name="BuildingVisual"', 1)[1][:400]
         self.assertIn("visible = false", visual)
-        self.assertEqual(text.count("authoritative_collision"), 2)
+        # Buildings, Streets, and the M03 ground/boundary fill.
+        self.assertEqual(text.count("authoritative_collision"), 3)
+        self.assertIn('groups=["authoritative_collision"]', text)
 
     def test_seventy_one_ids_and_registered_heights(self):
         geo = json.loads((ROOT / "world/geography/normalized/buildings.geojson").read_text())

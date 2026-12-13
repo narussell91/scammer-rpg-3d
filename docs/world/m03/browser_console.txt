@@ -1,0 +1,22 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+ERROR: Cannot open file 'res://tests/game/test_environment.tscn'.
+   at: load (scene/resources/resource_format_text.cpp:1386)
+ERROR: Failed loading resource: res://tests/game/test_environment.tscn.
+   at: _load (core/io/resource_loader.cpp:317)
+WARNING: [M03] business manifest missing at res://assets/models/businesses/MANIFEST.json; generic storefronts kept
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+[Main] World 'res://world/lower_east_side/broome_orchard.tscn' loaded; player spawned at (-18.704, 0.1524, -0.438).
+[Main] entry_requested("lukes") — interiors are not implemented in M01.
+[M03-PROBE] interact lukes accepted true
+[Main] entry_requested("bar_valentina") — interiors are not implemented in M01.
+[M03-PROBE] interact bar_valentina accepted true
+[Main] entry_requested("sunday_to_sunday") — interiors are not implemented in M01.
+[M03-PROBE] interact sunday_to_sunday accepted true
+[Main] entry_requested("dudleys") — interiors are not implemented in M01.
+[M03-PROBE] interact dudleys accepted true
+[Main] entry_requested("kallmeyer") — interiors are not implemented in M01.
+[M03-PROBE] interact kallmeyer accepted true
+[M03-PROBE] signals lukes,bar_valentina,sunday_to_sunday,dudleys,kallmeyer
+[M03-PROBE] fps_median 59.8802395209581 frames 182 p95_ms 16.8
