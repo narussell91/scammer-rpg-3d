@@ -1,0 +1,5 @@
+engine: 4.8.stable.official.6b1d9928d
+G01 PASS: import and 120-frame main run have no script/parse errors
+G17-cli PASS: --world= override spawned player at alt PlayerSpawn
+G18 PASS: 49 changed paths, all within allowed paths
+G20 PASS (static scan): no deferred-system keywords in game/player/systems scripts

@@ -1,0 +1,49 @@
+{
+	"results": [
+		{
+			"actual_result": "root Node3D direct_spawn true entrances 5",
+			"evidence": "world/lower_east_side/broome_orchard.tscn",
+			"expected_result": "Root is Node3D, PlayerSpawn is a direct Marker3D, entrances exist.",
+			"limitations": "Does not judge visual quality.",
+			"method": "Instantiate broome_orchard.tscn and inspect the node tree",
+			"status": "PASS",
+			"test_id": "scene_contract"
+		},
+		{
+			"actual_result": "origin_y 0.000 spawn_y 0.082",
+			"evidence": "docs/world/runtime_validation.json",
+			"expected_result": "Both rays hit walkable collision near y=0 or the sidewalk.",
+			"limitations": "Rays do not prove every sidewalk polygon is closed.",
+			"method": "Physics ray down at the intersection origin and at PlayerSpawn",
+			"status": "PASS",
+			"test_id": "ground_rays"
+		},
+		{
+			"actual_result": "position (-18.704, 0.1524, -0.438) ground_hit true",
+			"evidence": "docs/world/runtime_validation.json",
+			"expected_result": "Probe rests on walkable ground near the spawn height.",
+			"limitations": "Headless physics. Not an interactive playtest.",
+			"method": "CharacterBody3D capsule, radius 0.3 m, height 1.8 m, origin at the feet, gravity 2 s",
+			"status": "PASS",
+			"test_id": "spawn_rest"
+		},
+		{
+			"actual_result": "orchard_north_8 travelled 22.2 remaining 0.5 y 0.04 arrived true | orchard_south_8 travelled 17.2 remaining 0.5 y 0.04 arrived true | broome_east_8 travelled 25.9 remaining 0.5 y 0.04 arrived true | broome_west_8 travelled 11.1 remaining 0.5 y 0.04 arrived true",
+			"evidence": "docs/world/runtime_validation.json",
+			"expected_result": "The probe can leave the sidewalk and travel along each street.",
+			"limitations": "Fixed 2.4 m/s for up to 14 s. Does not visit every sidewalk.",
+			"method": "Walk the probe from PlayerSpawn toward a point on each street arm",
+			"status": "PASS",
+			"test_id": "street_crossing"
+		},
+		{
+			"actual_result": "remaining 12.15 m, ray_hit true",
+			"evidence": "docs/world/runtime_validation.json",
+			"expected_result": "The probe is stopped by the wall and a chest-height ray hits collision.",
+			"limitations": "One building, the corner footprint that contains Luke's.",
+			"method": "Walk from the Luke's entrance marker toward a point inside that footprint",
+			"status": "PASS",
+			"test_id": "building_collision"
+		}
+	]
+}

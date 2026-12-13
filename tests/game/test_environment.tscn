@@ -1,0 +1,60 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://tests/game/test_environment.gd" id="1_env"]
+[ext_resource type="Script" path="res://systems/interaction/business_entrance.gd" id="2_entrance"]
+
+[sub_resource type="ProceduralSkyMaterial" id="Sky_mat"]
+sky_top_color = Color(0.45, 0.6, 0.78, 1)
+sky_horizon_color = Color(0.72, 0.76, 0.8, 1)
+ground_horizon_color = Color(0.72, 0.76, 0.8, 1)
+
+[sub_resource type="Sky" id="Sky_res"]
+sky_material = SubResource("Sky_mat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 2
+sky = SubResource("Sky_res")
+ambient_light_source = 3
+ambient_light_energy = 0.5
+
+[sub_resource type="BoxShape3D" id="Shape_door"]
+size = Vector3(1.6, 2.2, 1.4)
+
+[node name="TestEnvironment" type="Node3D"]
+script = ExtResource("1_env")
+editor_description = "Engineering fixture for gameplay tests only. Not the Lower East Side."
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.25, 0.433013, 0, 0.866025, 0.5, -0.5, -0.433013, 0.75, 0, 20, 0)
+shadow_enabled = true
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="LukesEntrance" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0, -4)
+script = ExtResource("2_entrance")
+business_id = "lukes"
+display_name = "Luke's (test door)"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LukesEntrance"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+shape = SubResource("Shape_door")
+
+[node name="EntranceMarkers" type="Node3D" parent="."]
+editor_description = "Plain Marker3D entrance markers, bound at runtime by EntranceBinder (simulates world-branch markers without game scripts)."
+
+[node name="TestShop" type="Marker3D" parent="EntranceMarkers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4, 0.15, 4)
+metadata/business_id = "test_shop"
+metadata/display_name = "Test Shop"
+
+[node name="FixtureSign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, -13.4)
+text = "ENGINEERING TEST FIXTURE
+not the Lower East Side"
+font_size = 64
+outline_size = 12

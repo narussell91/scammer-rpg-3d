@@ -1,0 +1,113 @@
+{
+  "assets": [
+    {
+      "asset_id": "broome_orchard_buildings",
+      "building_id": null,
+      "runtime_path": "world/buildings/generated/buildings.glb",
+      "source_path": "world/buildings/generated/mesh_spec.json",
+      "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "license": "NYC Open Data, City of New York / OTI. Geometry only; greybox materials are original and untextured.",
+      "dimensions_m": [
+        256.537,
+        48.788,
+        231.752
+      ],
+      "triangle_count": 2390,
+      "material_count": 8,
+      "texture_sizes_px": [],
+      "local_transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "note": "Vertices are already in Godot world meters."
+      },
+      "verification_status": "glb_vertices_match_blender_to_godot",
+      "assumptions": [
+        "Neutral greybox colors. No storefront texture.",
+        "Luke's Broome-facing wall uses material lukes_storefront_placeholder and can be replaced."
+      ],
+      "bytes": 384668
+    },
+    {
+      "asset_id": "broome_orchard_streets",
+      "building_id": null,
+      "runtime_path": "world/streets/generated/streets.glb",
+      "source_path": "world/buildings/generated/mesh_spec.json",
+      "source_url": "https://data.cityofnewyork.us/Transportation/NYC-Planimetric-Database-Roadbed/i36f-5ih7",
+      "license": "NYC Open Data, City of New York / OTI. Geometry only; greybox materials are original and untextured.",
+      "dimensions_m": [
+        262.657,
+        0.152,
+        237.872
+      ],
+      "triangle_count": 14234,
+      "material_count": 8,
+      "texture_sizes_px": [],
+      "local_transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "note": "Vertices are already in Godot world meters."
+      },
+      "verification_status": "glb_vertices_match_blender_to_godot",
+      "assumptions": [
+        "Neutral greybox colors. No storefront texture.",
+        "Luke's Broome-facing wall uses material lukes_storefront_placeholder and can be replaced."
+      ],
+      "bytes": 1495780
+    }
+  ],
+  "totals": {
+    "building_count": 71,
+    "mesh_object_count": 267,
+    "triangle_count": 16624,
+    "material_count": 8,
+    "materials": [
+      "building_floor",
+      "building_roof",
+      "building_wall",
+      "courtyard_provisional",
+      "curb_ramp",
+      "lukes_storefront_placeholder",
+      "road",
+      "sidewalk"
+    ],
+    "texture_memory_bytes": 0,
+    "exported_bytes": 1880448,
+    "collision_body_count": 269,
+    "collision_note": "StaticBody3D trimesh bodies are created at scene ready from the GLB meshes by world/lower_east_side/world_collision.gd. Layer 1, mask 0. Count is runtime nodes, measured headless in Godot 4.8 with Jolt."
+  },
+  "blender": {
+    "blender_version": "5.3.1",
+    "building_objects": 214,
+    "street_objects": 53,
+    "coordinate_space_in": "blender_z_up_y_north_x_east_meters",
+    "export_yup": true,
+    "buildings_glb": "/Users/admin/Dev/scammer-world/world/buildings/generated/buildings.glb",
+    "streets_glb": "/Users/admin/Dev/scammer-world/world/streets/generated/streets.glb"
+  },
+  "axis_check": {
+    "checked_vertices": 12,
+    "max_miss_m": 0.01,
+    "bounds_min": [
+      -119.342,
+      -0.02,
+      -96.068
+    ],
+    "bounds_max": [
+      143.316,
+      48.768,
+      141.804
+    ],
+    "span_m": [
+      262.657,
+      48.788,
+      237.872
+    ]
+  },
+  "visual_approval": false
+}
