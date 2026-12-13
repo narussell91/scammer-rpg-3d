@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M03-C",
+  "role": "Senior Godot gameplay and systems engineer",
+  "read": [
+    "docs/m03/M03_SHARED_CONTRACT.json",
+    "docs/ENGINEERING_CONTRACT.json",
+    "game/main.gd",
+    "game/main.tscn",
+    "player/player.gd",
+    "player/player.tscn",
+    "systems/interaction/entrance_binder.gd",
+    "tests/game/README.md"
+  ],
+  "packages": [
+    {
+      "id": "G0",
+      "goal": "Preserve baseline",
+      "requirements": [
+        "Run current tests and fixture; inspect actual signals, movement and marker adapter; do not rewrite working controller or require world changes."
+      ]
+    },
+    {
+      "id": "G1",
+      "goal": "Data-driven dialogue and NPC interactions",
+      "requirements": [
+        "Use stable NPC IDs luke,nate,kris,matan,andruw,kemal; neutral placeholder visual only, no real likenesses.",
+        "Reuse existing interactable contract; resolve explicit F interaction and prevent duplicate input while dialogue open; restore movement and camera after cancel/close.",
+        "Keyboard navigable dialogue panel with speaker, text and selectable options; data separate from runtime state; no AI-generated runtime dialogue dependency.",
+        "Use a standalone gameplay fixture and optional spawn adapter keyed by existing business markers; no changes in world directory."
+      ]
+    },
+    {
+      "id": "G2",
+      "goal": "Quest engine",
+      "requirements": [
+        "Quest stages not_started=0,accepted=1,objective_complete=2,turned_in=3; reject illegal transitions; emit state change exactly once.",
+        "Implement Luke introductory favor vertical slice using an in-scope destination (e.g. collect a coffee token at Sunday to Sunday), explicitly mark as draft replacement for out-of-scope Scarr's lunch run.",
+        "Accept, travel, interact with objective, return, reward and dialogue feedback; no full interior required; use clear exterior proxy interactions.",
+        "No objective before acceptance; no turn-in before completion; retries and cancellation cannot softlock; repeated interaction cannot duplicate reward.",
+        "Define remaining five staff quest entries as inactive drafts until destinations and content approved; do not claim full hiring loop playable."
+      ]
+    },
+    {
+      "id": "G3",
+      "goal": "Inventory and progression",
+      "requirements": [
+        "Stable item IDs and nonnegative integer quantities, add/remove transaction API, reject insufficient stock.",
+        "Integer cash draft starting 20; rewards explicit data; no real financial transactions.",
+        "Per-staff reputation integer 0..100, draft reward 30, trial threshold 30 each; no price-to-style coupling.",
+        "Employment states unemployed,trial_unlocked,trial_complete,hired; enforce requirements, test with fixtures; do not unlock trial merely by completing one favor.",
+        "Simple status UI displaying active objective, inventory, cash, reputation; keyboard usable and responsive at 1280x720 and smaller browser viewport."
+      ]
+    },
+    {
+      "id": "G4",
+      "goal": "Persistence",
+      "requirements": [
+        "Versioned JSON at user://, validate types/ranges and known IDs; atomic temp write then replace; safe fallback for malformed/unsupported saves.",
+        "Persist quest state, objective item, cash, reputation and employment; prevent duplicate rewards after reload; tests use isolated save paths.",
+        "No cloud auth, no remote service, no actual user personal information."
+      ]
+    },
+    {
+      "id": "G5",
+      "goal": "Character and wardrobe interfaces",
+      "requirements": [
+        "Preserve placeholder avatar and attachment points; define slot contract headwear,top,pants,shoes; shared skeleton attachment design documented.",
+        "Do not produce final models, real staff likenesses or substantive clothing art; optional animation adapter must degrade gracefully without clips.",
+        "Do not require project.godot changes; use existing inputs or local event routing."
+      ]
+    },
+    {
+      "id": "G6",
+      "goal": "Test and handoff",
+      "requirements": [
+        "Headless tests for illegal transitions, repeat rewards, save/load, inventory, reputation clamps, trial gating, corrupt saves and fixture flow.",
+        "Actual graphical playtest if available; capture accept/objective/return/reward/status/save-reload; headless mouse capture not counted as pass.",
+        "Verify existing five business IDs and existing movement/camera tests unchanged; document any environment limitations.",
+        "Commit and push own branch only."
+      ]
+    }
+  ],
+  "acceptance": [
+    "A complete first favor is playable end-to-end in fixture",
+    "Optional real world adapter uses existing entrance contract without editing world",
+    "No duplicate rewards or invalid state transitions",
+    "Save and reload preserves progression",
+    "No existing movement or interaction regressions",
+    "No final characters or clothing"
+  ],
+  "branch": "feature/m03-gameplay",
+  "base_sha": "4c32a71fea138e40d216142317a1b7eab52aa472",
+  "shared_contract": "docs/m03/M03_SHARED_CONTRACT.json",
+  "execution": [
+    "Read shared contract and assigned files before edits",
+    "Execute packages in order; maintain persistent progress notes",
+    "Record actual tests and blockers; do not claim completion solely from code",
+    "Push only assigned branch; no merge into main"
+  ]
+}
