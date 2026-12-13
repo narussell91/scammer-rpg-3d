@@ -1,0 +1,710 @@
+{
+  "schema_version": "2.0",
+  "task_id": "SCM-M02-ENVIRONMENT",
+  "project": "Scammer RPG II: Get a Job",
+  "repository": "narussell91/scammer-rpg-3d",
+  "branch": "feature/m02-environment",
+  "base_ref": "origin/feature/m02-architecture",
+  "authority": {
+    "precedence": [
+      "latest explicit owner direction",
+      "this M02 contract for environment work",
+      "docs/ENGINEERING_CONTRACT.json",
+      "AGENTS.md",
+      "existing code and documented source data"
+    ],
+    "normative_terms": {
+      "MUST": "required; failure blocks acceptance",
+      "SHOULD": "default; deviations require written rationale",
+      "MAY": "optional within scope"
+    },
+    "execution": "Autonomous implementation; execute and test, not merely propose. Never merge main. Do not mark owner visual approval true."
+  },
+  "objective": "Produce a recognizable, continuous, geographically grounded, playable 3D Broome/Orchard streetscape in a restrained GTA III-era textured low-poly style. Preserve the actual city geometry and gameplay interfaces. Deliver original environment assets and reproducible production tools, not character assets.",
+  "scope": {
+    "included": [
+      "All existing 71 building footprints, with detail prioritized by public visibility",
+      "Both sides of all four street arms and corners",
+      "Mixed-use tenements, narrow and residential variants, corner buildings, commercial lofts and evidence-supported exceptions",
+      "Generic retail modules and evidence-supported named storefronts",
+      "Roads, sidewalks, curbs, markings, public street furniture, roof silhouettes, lighting, materials",
+      "Asset generation, integration, tests, evidence, desktop and browser-oriented performance validation"
+    ],
+    "excluded": [
+      "Characters, clothing, rigs, NPCs, quests, dialogue, combat, inventory, traffic simulation, interiors, new map extent, real-world branding without evidence",
+      "Unrequested redesign of input, controller, camera or interaction systems",
+      "Photorealistic rendering, voxel architecture, fake 2D street elevations or camera-facing building billboards"
+    ]
+  },
+  "preflight": {
+    "must_read": [
+      "AGENTS.md",
+      "docs/ENGINEERING_CONTRACT.json",
+      "docs/world/WORLD_HANDOFF.md",
+      "docs/world/HANDOFF.json",
+      "docs/world/ASSET_MANIFEST.json",
+      "docs/world/runtime_validation.json",
+      "world/geography/BUILDING_REGISTER.json",
+      "world/geography/LOCATION_REGISTER.json",
+      "world/geography/WORLD_ORIGIN.json",
+      "world/geography/SOURCE_MANIFEST.json",
+      "world/geography/normalized/buildings.geojson",
+      "world/geography/normalized/entrance_edges.json",
+      "world/geography/normalized/mesh_metrics.json",
+      "world/buildings/generated/mesh_spec.json",
+      "world/lower_east_side/broome_orchard.tscn",
+      "world/lower_east_side/world_collision.gd",
+      "game/main.gd",
+      "game/main.tscn",
+      "systems/interaction/entrance_binder.gd",
+      "project.godot",
+      "tests/game/README.md",
+      "tools/art/m02/README.md",
+      "tools/art/m02/generate_street_props.py",
+      "tools/art/m02/generate_environment.py",
+      "tools/art/experiments/tenement_v3.py",
+      "tools/art/experiments/tenement_block_study.py",
+      "tools/art/experiments/corner_building_study.py",
+      "tools/art/build_environment.py",
+      "tools/art/export_environment.py"
+    ],
+    "must_inspect": [
+      "All three approved .blend studies in art_source/blender; inspect collections and actual material preview renders, not just code",
+      "Existing Godot runtime views v02-v09 under docs/world/screenshots",
+      "Git status, branch ancestry, tool versions and existing import configuration"
+    ],
+    "baseline": [
+      "Capture exact HEAD and main SHA; verify M01 ancestry and architecture commits 193b5b6 and 5d851b2 are reachable or document superseding changes",
+      "Record original normalized geographic data hashes and world marker transforms",
+      "Run baseline tests and capture fixed-camera views and performance before modifying assets",
+      "Check .gdignore policy; do not import .blend sources or documentation images as runtime resources",
+      "Do not refetch or regenerate geographic input data unless explicitly necessary and justified; cached inputs are authoritative for this milestone"
+    ]
+  },
+  "coordinate_contract": {
+    "crs": "EPSG:32118, NAD83 / New York Long Island meters",
+    "origin": {
+      "easting_m": 300825.093,
+      "northing_m": 61237.991,
+      "longitude": -73.9902347,
+      "latitude": 40.7181323
+    },
+    "godot_axes": {
+      "X": "east",
+      "Y": "up",
+      "Z": "south"
+    },
+    "blender_axes": {
+      "X": "east",
+      "Y": "north",
+      "Z": "up"
+    },
+    "transform": "Godot (x,y,z) = Blender (x,z,-y). Apply once; glTF Y-up exporter already performs this basis conversion. Validate with asymmetric test fixture.",
+    "local_asset_convention": "Meters; ground anchor at (0,0,0); Blender front -Y becomes glTF/Godot +Z; local facade width along +X. Do not confuse with Godot camera forward -Z.",
+    "extent": "Existing approximately 256.5 x 231.8 m slice; keep complete footprints; 71 registered buildings baseline; no expansion.",
+    "surface_heights": {
+      "building_base_y": 0,
+      "road_y": 0,
+      "sidewalk_nominal_y": 0.1524,
+      "note": "Use actual existing sampled ramp heights for prop placement; do not flatten sidewalk to a constant plane."
+    },
+    "tolerances_proposed": {
+      "footprint_boundary_m": 0.02,
+      "roof_height_m": 0.05,
+      "marker_position_m": 0.0001,
+      "marker_rotation_deg": 0.01,
+      "asset_mount_gap_m": 0.02,
+      "ground_contact_m": 0.02
+    },
+    "requirements": [
+      "Preserve holes, multipart geometry, concavity and shared party edges. No bounding-box substitutions.",
+      "Read actual geometry schema and coordinate order before transformation. Compare at least three known points and round-trip origin.",
+      "Use float coordinates; do not snap street geometry to world axes or grid.",
+      "Roof elevation derives from register height_m/roof_y_m. Floor count is an architectural inference unless sourced; fit floor heights to envelope, never the reverse.",
+      "Keep source data and attribution intact; record any geometry repair separately."
+    ]
+  },
+  "architecture": {
+    "reference": "Owner visually approved V3, block study and corner study as architectural language, not measured replicas. Preserve recognizable proportions and full 3D geometry.",
+    "facade_edge_algorithm": [
+      "Join normalized polygons and register by stable building_id; validate missing/duplicate IDs.",
+      "Enumerate outer rings and holes; determine outward normals from winding or point-in-polygon tests; do not assume ring orientation.",
+      "Classify each segment as street-facing, party wall, courtyard/rear, exposed side or unresolved using adjacency, sidewalk/road proximity, intersection tests and entrance edge evidence. Split segments where adjacency or exposure changes.",
+      "Merge nearly collinear consecutive segments only if footprint deviation stays within tolerance; retain corners, setbacks and chamfers.",
+      "Use a per-edge frame: tangent along edge, up, outward normal; verify determinant/winding and outward offset with point tests. Face geometry should conform to edge width; never rotate entire rectangular building onto an irregular lot.",
+      "Keep footprint shell from existing authoritative geometry; add facade modules outward or inset visually with no duplicate coplanar shell; cap roof using original outline.",
+      "Do not put facade windows/awnings/fire escapes through adjacent buildings, holes, intersecting corner modules or street furniture. Trim against lot context.",
+      "Use height differences to expose upper party walls only where physically visible; no windows automatically on shared walls."
+    ],
+    "archetypes": [
+      {
+        "id": "midblock_mixed_use",
+        "rule": "One public frontage; retail base plus separate tenant entry left or right; 3-6 upper bays based on width, usually two paired apartment windows per four-bay facade; rear windows when visible; party walls plain."
+      },
+      {
+        "id": "corner_mixed_use",
+        "rule": "Two or more independent street frontages on one shell; each has local storefront/entry layout; corner cornice continuous; no duplicate corner piers; wrap only where evidence or generic design supports it; corner setbacks/chamfers follow actual polygon."
+      },
+      {
+        "id": "narrow_tenement",
+        "rule": "2-3 window bays; narrow retail or residential base; no forced wide stairs or storefronts; select partial fire escape if width permits."
+      },
+      {
+        "id": "residential_tenement",
+        "rule": "Separate entry, transom, stone surround, optional shallow stoop only if clearance allows; ground-floor windows; no shop fascia."
+      },
+      {
+        "id": "commercial_loft",
+        "rule": "Larger industrial window openings, strong vertical piers, taller commercial ground floor; restrained masonry or cast-iron language; fire escapes only where appropriate."
+      },
+      {
+        "id": "exception",
+        "rule": "For atypical, modern or unsupported building type retain exact shell and apply conservative materials, explicit uncertainty; do not force tenement architecture onto every lot."
+      }
+    ],
+    "dimensions_m_proposed": {
+      "ground_floor_height": [
+        3.2,
+        4.5
+      ],
+      "upper_floor_height": [
+        2.65,
+        3.4
+      ],
+      "window_width": [
+        0.75,
+        1.35
+      ],
+      "window_height": [
+        1.35,
+        1.9
+      ],
+      "window_sill_projection": [
+        0.12,
+        0.22
+      ],
+      "window_pier_min": 0.25,
+      "tenant_entry_width": [
+        1.3,
+        1.9
+      ],
+      "tenant_door_height": [
+        2.1,
+        2.5
+      ],
+      "shop_door_width": [
+        0.95,
+        1.25
+      ],
+      "shop_door_height": [
+        2.2,
+        2.75
+      ],
+      "sign_band_height": [
+        0.35,
+        0.65
+      ],
+      "awning_projection": [
+        0.65,
+        1.05
+      ],
+      "cornice_projection": [
+        0.12,
+        0.35
+      ],
+      "note": "Art targets only, not a building-code or survey claim. Adjust for actual facade dimensions and clearance; if infeasible omit detail rather than distort."
+    },
+    "facade_rules": [
+      "Use separate door, glass, jamb, transom, threshold and masonry surround geometry or efficient atlas-backed equivalent. No tenant entrance hidden behind a display window or awning.",
+      "Ground floor can host multiple independent businesses. Reserve contiguous nonoverlapping frontage intervals, each with separate entrance and fascia; do not center every shop door blindly.",
+      "Use four main upper windows arranged as two pairs on suitable widths; preserve believable vertical alignment and spacing; allow narrow stair-hall window where supported.",
+      "Use brick, painted brick, stone, subdued storefront colors and limited deterministic accents. Do not create rainbow-colored buildings or identical five-building repeats.",
+      "Model major silhouette features in 3D: cornices, sills, awnings, fire escapes, roof parapets, roof access volumes. Small molding, brick, vents and grilles should preferentially be texture detail.",
+      "Windows should read as recessed/dark glass; avoid perfect mirror, full transparency, emissive panels, or obvious floating black slabs.",
+      "Use deterministic per-BIN seeds; reruns preserve variants. No random changes on runtime load.",
+      "All detailed public-facing surfaces must be present from opposing sidewalks and oblique camera views; no front-only stage set."
+    ],
+    "fire_escape_contract": {
+      "reference": "V3 uses parallel ascending flights, broad platforms, bypass walkway and landing openings; preserve the owner-approved visual logic.",
+      "requirements": [
+        "Choose none, full-width or partial-width according to facade and evidence; not every building requires a fire escape.",
+        "Platforms sit at plausible window access heights and span intended windows, not the entire lot by default.",
+        "Stairs have consistent direction per facade, treads, stringers, handrails, support brackets, continuous landing paths. Do not regress to inexplicable crossing or zigzag stairs.",
+        "Incoming opening must cover projected upper portion of flight with visual head clearance; rear bypass remains continuous; no railing across landing access.",
+        "No stairs penetrating platform slabs or windows; no platform intersections with neighboring lots or perpendicular corner escapes.",
+        "Use texture/alpha cutout or simplified bars for distant grating; avoid hundreds of separate runtime MeshInstance nodes.",
+        "Decorative only in M02; no climb interaction, no high-poly collision for treads or bars."
+      ],
+      "illustrative_dimensions_m": {
+        "projection": [
+          1.25,
+          1.85
+        ],
+        "stair_width": [
+          0.65,
+          0.85
+        ],
+        "rail_height": [
+          0.85,
+          1.05
+        ],
+        "riser": [
+          0.16,
+          0.2
+        ],
+        "flight_run": [
+          2.8,
+          4.2
+        ],
+        "headroom_visual_target": 1.95
+      }
+    },
+    "roof_rules": [
+      "Keep exact footprint and measured roof elevation; no rectangular roof covering courtyard voids.",
+      "Small parapets/cornices may exceed registered envelope only as explicitly recorded trim; proposed max 0.35m unless evidenced.",
+      "Use restrained rooftop water tanks, chimneys, vents or bulkheads only where reference supports them or classified generic low-confidence details; no repetitive skyline clutter."
+    ]
+  },
+  "locations": {
+    "source_of_truth": "LOCATION_REGISTER.json and entrance_edges.json; existing marker transforms and metadata.",
+    "rules": [
+      "Treat address/PAD matches as evidence of footprint, not surveyed door. Existing estimated/medium labels remain unless new credible evidence justifies change.",
+      "Never invent logos, typography, names, entrances or exact real-world material claims. Blank fascia is preferable to invented branding.",
+      "If owner-approved photos or authorized references exist, record path/source/date and derive storefront composition; legacy RPG Maker art is reference only, not direct texture input.",
+      "Do not create out-of-scope businesses or expand world.",
+      "Keep visual door aligned with marker projected onto the assigned facade; preserve marker itself. If impossible, flag exception and keep interaction functional."
+    ],
+    "priority": [
+      {
+        "id": "lukes",
+        "bin": "1005447",
+        "address": "261 Broome",
+        "design": "Highest priority; Broome-facing retail interval, separate tenant entry where supported, awning/display proportions informed by owner reference. Do not fill entire building with Luke branding."
+      },
+      {
+        "id": "bar_valentina",
+        "bin": "1005447",
+        "address": "85 Orchard",
+        "design": "Independent Orchard-facing frontage; distinct from Dudleys; do not invent surveyed boundary."
+      },
+      {
+        "id": "dudleys",
+        "bin": "1005447",
+        "address": "85 Orchard",
+        "design": "Separate Orchard frontage interval on same shell; no duplicate building."
+      },
+      {
+        "id": "sunday_to_sunday",
+        "bin": "1005274",
+        "address": "88 Orchard",
+        "design": "Use existing marker and evidence; generic cafe if exact assets unavailable."
+      },
+      {
+        "id": "kallmeyer",
+        "bin": "1005448",
+        "address": "83 Orchard",
+        "design": "Use existing marker; generic boutique if exact assets unavailable."
+      }
+    ],
+    "out_of_scope": [
+      "scarrs",
+      "leisure_centre"
+    ]
+  },
+  "asset_production": {
+    "inputs": [
+      "tools/art/m02/generate_street_props.py (7 definitions)",
+      "tools/art/m02/generate_environment.py (6 reference buildings + 14 modules)",
+      "approved experiment scripts and .blend files"
+    ],
+    "required_outputs": [
+      "All 27 intended GLBs or explicit per-asset blocking report; no silent omissions",
+      "Original repeatable PNG texture library; exportable materials; asset manifest",
+      "Footprint-aware architecture generator consuming normalized geography and per-building style register",
+      "Generic additional residential, narrow and commercial loft facade modules where needed to cover actual slice",
+      "Separate editable source/tooling and generated runtime assets"
+    ],
+    "execution": [
+      "Run only in disposable Blender background process with --factory-startup and --python-exit-code 1. Existing scripts reset/delete scenes; do not execute inside open working art files.",
+      "Verify paths and script assumptions, fix errors; generator output assertions must fail nonzero. Avoid modifying user-approved study scripts when wrapper or production module suffices.",
+      "Audit current known generator risks: UV selection after mesh joining, named UV map availability, shader nodes supported by glTF, scene resets invalidating data references, per-asset budgets, origin at ground and mount anchors for modules.",
+      "Generate to staging directory; validate all outputs; replace generated directory only after success. Avoid stale files and partial manifests.",
+      "Ensure reproducibility: stable seeds, ordered inputs, relative paths, versioned parameters, tool versions; compare semantic mesh/material metrics across two builds. Do not promise byte identical GLBs unless verified.",
+      "Store asset IDs, source and license; no external assets without provenance and compatible reuse rights."
+    ],
+    "paths": {
+      "production_tools": "tools/art/m02/",
+      "reference_source": "art_source/blender/",
+      "runtime_models": "assets/models/environment/ and assets/models/street/",
+      "runtime_textures": "assets/textures/environment/",
+      "world_assembly": "world/lower_east_side/ or world/buildings/generated/m02/",
+      "evidence": "docs/world/m02/",
+      "tests": "tests/world/",
+      "style_register": "world/buildings/generated/m02/BUILDING_STYLE_REGISTER.json"
+    },
+    "glb_contract": [
+      "glTF 2.0 binary; self-contained textures or explicitly tracked valid relative dependencies; no absolute paths.",
+      "Metric scale, right-handed export, identity node scale where possible, consistent origin and bounding dimensions.",
+      "Correct outward normals, valid triangulation, no NaN/Inf, no zero-area triangles, no orphan materials, no inverted transforms.",
+      "One mesh per prop or small logical mesh group; building meshes grouped by compatible material and spatial culling unit. Do not create one giant city mesh.",
+      "For wall-mounted modules define local mounting plane and anchor, not ground-level origin requirement; for ground props origin at ground center.",
+      "Record actual exported triangles, primitives, texture dimensions, materials, bounds and file bytes by parsing GLB; compare against Blender counts."
+    ],
+    "manifest_fields": [
+      "asset_id",
+      "path",
+      "category",
+      "source",
+      "license",
+      "generator_version",
+      "seed",
+      "dimensions_m",
+      "bounds_min_max",
+      "anchor_type",
+      "axis_convention",
+      "triangle_count",
+      "primitive_count",
+      "material_count",
+      "textures",
+      "file_bytes",
+      "sha256",
+      "verification_status",
+      "known_flaws"
+    ]
+  },
+  "materials": {
+    "style": "Late 1990s/early 2000s textured 3D, not photoreal, not voxel, not pixel-art billboard. Use actual image textures and readable silhouettes.",
+    "texture_targets_px": [
+      128,
+      256,
+      512
+    ],
+    "texel_density_target_px_per_m": [
+      64,
+      128
+    ],
+    "rules": [
+      "Use seamless repeating UVs in meters; consistent brick dimensions across different walls, independent of building scale. Brick width approx 0.22m and course height approx 0.075m as art baseline.",
+      "Check brick texture on vertical and horizontal edges; no stripes caused by projecting horizontal coordinates onto vertical walls; no stretched corners.",
+      "Convert procedural brick nodes to image texture with correct UVs and repeat; Blender preview alone is not evidence of Godot material compatibility.",
+      "Use sRGB base color, linear data maps if used; roughness typically 0.75-1 for masonry/asphalt, muted glass; avoid strong metallic or bloom.",
+      "Do not bake directional shadows into tiling textures; optional subtle AO confined to local architectural detail.",
+      "Use mipmaps for distance; selective nearest or nearest-with-mipmap filtering for retro style, avoid shimmering.",
+      "Texture atlas gutters/padding where packed; no texture bleeding. Prefer material reuse; no per-window unique material.",
+      "Generate concrete with subtle slab seams at actual dimensions, asphalt low contrast grain, brick variants without high-frequency noise.",
+      "Road markings must be separate geometry or UV-local texture; do not repeat random lane dashes across entire road tiles.",
+      "Maintain original and derived texture attribution. No copyrighted reference photos as runtime texture without appropriate rights."
+    ]
+  },
+  "street_environment": {
+    "rules": [
+      "Use original roadbed and sidewalk polygons as ground; do not replace with modular rectangles. Tile assets are reference material sources only unless used in a verified local repair.",
+      "Preserve existing curb ramps and traversability; fix visible triangulation seams through material/normals or verified geometry repair, not by raising overlapping planes.",
+      "Use actual street centerlines and junction boundaries to orient markings; avoid invented bike lanes, crosswalk patterns or traffic direction if not evidenced.",
+      "Crosswalks and road markings must lie on road surface with small depth offset (proposed 0.002-0.005m) and no flicker; no decal physics.",
+      "Street furniture placed using sidewalk polygon sampling, outward street orientation, collision/entrance keepouts and deterministic seed.",
+      "Proposed clearance: continuous pedestrian corridor 1.5m where geometry allows, never reduce existing usable corridor below 1.2m; skip props when narrow. Keep 1.5m radius around entrance markers and spawn, and preserve ramps/crosswalk approaches.",
+      "No props floating, buried, inside building polygons, blocking doors or sitting in travel lanes. Use sampled ground height and footprint intersection tests.",
+      "Do not put one of every prop on every block. Use restrained plausible density and cluster purposefully.",
+      "Traffic signals only at supported intersections or mark generic estimate; lenses decorative, not simulation. Street signs use actual street names only when geometry supports assignment.",
+      "Outdoor dining only where adequate room and evidence/explicit generic designation; no fabricated restaurant identity."
+    ],
+    "prop_dimensions_reference_m": {
+      "hydrant_height": [
+        0.65,
+        0.9
+      ],
+      "streetlight_height": [
+        5.5,
+        8.0
+      ],
+      "trash_can_height": [
+        0.75,
+        1.1
+      ],
+      "bollard_height": [
+        0.8,
+        1.1
+      ],
+      "bench_seat_height": [
+        0.42,
+        0.5
+      ],
+      "tree_height": [
+        3,
+        7
+      ]
+    },
+    "placement_manifest_fields": [
+      "instance_id",
+      "asset_id",
+      "position_xyz",
+      "rotation_y",
+      "scale",
+      "surface_id",
+      "placement_basis",
+      "confidence",
+      "collision_policy",
+      "clearance_result"
+    ]
+  },
+  "collision_and_gameplay": {
+    "critical_existing_behavior": "world_collision.gd recursively creates static trimesh body for every MeshInstance3D. This MUST be constrained before adding decor.",
+    "requirements": [
+      "Preserve original geographic building and street collision faces even if greybox visuals hidden; invisible collider source must remain active and tested.",
+      "Restrict collision creation to explicit legacy/authoritative collision roots or tagged nodes; no automatic collision on decorative assets, windows, stairs, awnings, signs, foliage or markings.",
+      "Use simple box/capsule/convex collision only for substantial street obstacles when needed; layer 1 mask 0; player remains layer 2 mask 1.",
+      "Do not remove legacy collision unless a tested equivalent is provided. Do not duplicate collision on overlapping new visuals.",
+      "Maintain PlayerSpawn direct child Marker3D, exact transform; preserve Entrances child markers, IDs, metadata and transforms.",
+      "Keep existing main scene loader and CLI --world override; set production default world in game/main.tscn only if needed; ensure entrance_markers_path points to Entrances. Minimal composition change permitted; no player/camera/gameplay refactor.",
+      "Existing fixture must remain runnable. Interaction emits existing business_id; no interiors.",
+      "Check camera spring arm avoids building clipping and does not snag every tiny visual prop.",
+      "Test actual player in addition to existing capsule probes; test both movement and interactions after adding props."
+    ]
+  },
+  "rendering": {
+    "renderer": "Godot Compatibility (gl_compatibility); preserve existing working physics backend; verify current project setting before editing.",
+    "target": "1280x720 output; optional 640x360 internal render experiment only after baseline and without forced UI change.",
+    "lighting": [
+      "One restrained directional sun and world ambient, natural readable day lighting. Start sun energy 0.8-1.0 and ambient 0.35-0.6, tune from screenshots rather than treating as mandatory values.",
+      "No white blown-out facades or solid black opposite side; compare actual texture colors and shadows.",
+      "No expensive real-time GI, SSR, volumetric fog or Forward+ only features.",
+      "Restrained directional shadow distance appropriate to current slice, proposed 70-100m; inspect bias/acne/peter-panning.",
+      "Sky muted blue-gray; no exaggerated bloom, lens flare or cartoon post-processing.",
+      "Optional retro nearest filtering or subtle dither must not obscure architecture, text or gameplay. No mandatory retro shader until art baseline accepted."
+    ]
+  },
+  "performance": {
+    "status": "Proposed initial engineering budgets, not measured current capabilities. Report actual values; do not claim targets met without measurements. If exceeded, optimize or document exact exception and tradeoff.",
+    "budgets": {
+      "street_prop_triangles_typical": 800,
+      "complex_prop_triangles_max": 2000,
+      "near_building_triangles_target": 12000,
+      "near_building_triangles_hard_review": 24000,
+      "background_building_triangles_target": 2500,
+      "visible_triangles_target": 200000,
+      "visible_draw_calls_target": 200,
+      "visible_draw_calls_review_threshold": 350,
+      "runtime_mesh_instances_target": 500,
+      "unique_environment_materials_target": 48,
+      "texture_memory_mib_target": 64,
+      "compressed_environment_payload_mib_target": 25,
+      "desktop_fps_target": 60,
+      "desktop_p95_frame_ms_target": 25,
+      "web_fps_target": 30,
+      "web_p95_frame_ms_target": 50
+    },
+    "strategies": [
+      "Join repetitive geometry by material within one building or facade chunk; retain spatial culling.",
+      "Use shared materials, atlases and repeat textures; MultiMesh for repeated props if placement and collision remain separate.",
+      "Simplify grating and window detail at distance; use conservative lower-detail rear/party walls and far buildings.",
+      "Use distance visibility ranges/LOD only if no obvious popping during camera orbit; avoid hiding entire building silhouettes.",
+      "Do not instantiate all hundreds of individual Blender objects directly as Godot nodes.",
+      "Measure visible primitives/draw calls/triangles in actual runtime, not merely sum exported triangles.",
+      "Run repeatable camera route at fixed resolution after warm-up; record hardware, renderer, build mode, FPS median and p95 frame time, memory and asset bytes. At least 30s capture recommended.",
+      "Browser export/smoke test if templates and local browser available; if unavailable report blocker explicitly, no compatibility claim based on desktop alone."
+    ]
+  },
+  "work_packages": [
+    {
+      "id": "P0",
+      "depends_on": [],
+      "action": "Preflight and baseline",
+      "gate": "Clean branch, inputs audited, baseline tests/screenshots/metrics and hashes recorded."
+    },
+    {
+      "id": "P1",
+      "depends_on": [
+        "P0"
+      ],
+      "action": "Repair and run both Blender generators; validate all 27 assets; create reusable production modules",
+      "gate": "Manifest complete, GLBs parsed, textures verified in Blender and Godot isolated test scene; no errors or silent omissions."
+    },
+    {
+      "id": "P2",
+      "depends_on": [
+        "P1"
+      ],
+      "action": "Build footprint-edge classifier and style register for all 71 buildings; classify party walls and street edges",
+      "gate": "All IDs covered, original geometry unchanged, classification debug plot and exceptions recorded."
+    },
+    {
+      "id": "P3",
+      "depends_on": [
+        "P2"
+      ],
+      "action": "Integrate pilot BIN 1005447 and one adjacent mid-block building BIN 1005448; preserve original collision; test multi-frontage modules",
+      "gate": "Pilot passes geography, visibility, UV, collision and entrance gates; capture actual Godot street views before bulk rollout. Automated/agent assessment is not owner visual approval. If pilot fails, fix before proceeding."
+    },
+    {
+      "id": "P4",
+      "depends_on": [
+        "P3"
+      ],
+      "action": "Populate remaining 69 footprints with appropriate facade systems and exceptions; preserve coherent streetscape",
+      "gate": "Coverage 71/71 with explicit status for each; no naked greybox on public frontages except documented unresolved exception; no duplicate shells."
+    },
+    {
+      "id": "P5",
+      "depends_on": [
+        "P4"
+      ],
+      "action": "Integrate street materials, markings, props and lighting",
+      "gate": "Clearance and placement tests, visual review, no gameplay regressions."
+    },
+    {
+      "id": "P6",
+      "depends_on": [
+        "P5"
+      ],
+      "action": "Optimize, test desktop and available web runtime, capture evidence, produce handoff",
+      "gate": "All mandatory technical checks pass or explicit blocking report; commit and push feature branch only."
+    }
+  ],
+  "visual_acceptance": [
+    {
+      "id": "V01",
+      "test": "Overhead compared with baseline normalized polygons: all blocks, street orientations, corners and footprints remain recognizable and unchanged."
+    },
+    {
+      "id": "V02",
+      "test": "Eye-level views along all four street arms show continuous architectural street walls on both sides, no missing backs or stage-set facades."
+    },
+    {
+      "id": "V03",
+      "test": "Pilot corner building reads as one volume with distinct Broome and Orchard storefront zones; Luke, Bar Valentina and Dudleys not represented as separate buildings."
+    },
+    {
+      "id": "V04",
+      "test": "Window proportions, paired window rhythm, separate tenant entry, believable storefront scale relative to 1.8m player; no stretched or crushed facade modules."
+    },
+    {
+      "id": "V05",
+      "test": "Fire escapes match V3 circulation logic, no floating flights, intersecting rails, implausible stairs, or adjacent building penetration."
+    },
+    {
+      "id": "V06",
+      "test": "Brick courses horizontal and consistent on all visible walls; actual Godot materials show texture, not just Blender preview; no pink, missing or checkerboard materials."
+    },
+    {
+      "id": "V07",
+      "test": "Corners and oblique views are genuinely 3D; roof and side geometry, distinct facades and shared walls make spatial sense."
+    },
+    {
+      "id": "V08",
+      "test": "Road and sidewalk are believable, muted, continuous surfaces; no repeated random markings, flicker or obvious triangulation shading artifacts."
+    },
+    {
+      "id": "V09",
+      "test": "Prop placement plausible, scaled, grounded and uncluttered; doors and sidewalks remain usable."
+    },
+    {
+      "id": "V10",
+      "test": "Lighting readable in shadow and sun, no excessive white washout; aesthetic consistent with approved block study and GTA III-era target."
+    },
+    {
+      "id": "V11",
+      "test": "Camera orbit at close and distant range reveals no missing surfaces, z-fighting, extreme LOD popping or billboard cheats."
+    },
+    {
+      "id": "V12",
+      "test": "Named business identity is evidence-backed or explicitly neutral placeholder. Visual approval remains false pending Nate."
+    }
+  ],
+  "validation": {
+    "commands": [
+      "Godot --headless --path . --editor --import",
+      "Read tests/game/README.md and execute supported gameplay headless tests; Linux-only Xvfb/xdotool steps not applicable on macOS unless available; do not count skipped tests as passes",
+      "tools/geography/.venv/bin/python -m unittest tests.world.test_geography -v (create venv from requirements if absent)",
+      "Godot --headless --path . -s res://tests/world/validate_world.gd",
+      "Godot --path . -- --world=res://world/lower_east_side/broome_orchard.tscn",
+      "Use actual Blender executable with --background --factory-startup --python-exit-code 1 --python tools/art/m02/generate_street_props.py; repeat for generate_environment.py; use discovered paths if different"
+    ],
+    "new_tests": [
+      "Validate 27 assets and any additional assets; GLB headers, bounds, materials, UVs, triangle budget, origins, hashes, texture validity.",
+      "Validate source geographic hashes, 71 building IDs, boundary and height tolerances, exact marker transforms.",
+      "Validate frontage intervals, outward normals, neighbor intersections, no duplicate visible shell, no corner module overlaps.",
+      "Validate all five business markers bind exactly once and emit correct ID using actual main scene/interaction path.",
+      "Verify spawn rests at baseline height; walk all four street arms and cross streets, approach each entrance, collide with buildings, rotate camera 360, zoom and sprint; no falling through geometry.",
+      "Check collider count and layer/mask; no detailed decorative trimeshes; check prop clearance and ground contact.",
+      "Verify normal default launch and fixture override; check imports and runtime logs for new errors.",
+      "Capture performance baseline vs M02 using same camera route and settings; report any regressions."
+    ],
+    "evidence_views": [
+      "01 overhead north-up full slice and source overlay",
+      "02 Orchard north eye-level",
+      "03 Orchard south eye-level",
+      "04 Broome east eye-level",
+      "05 Broome west eye-level",
+      "06 intersection diagonal corner",
+      "07 Luke storefront from opposite sidewalk",
+      "08 Orchard face showing Bar Valentina and Dudleys intervals",
+      "09 Sunday to Sunday and Kallmeyer approaches",
+      "10 spawn actual player camera",
+      "11 close fire escape and window texture",
+      "12 opposite-side corner and roof oblique",
+      "13 street furniture/curb detail",
+      "14 wide player camera performance view"
+    ],
+    "evidence_policy": [
+      "Capture 1280x720 actual Godot screenshots using deterministic poses, same baseline comparison angles where possible. Record camera transform, FOV, renderer and commit.",
+      "Do not substitute Blender renders, Python plots, concept art or edited screenshots for runtime evidence. Label each separately.",
+      "Provide before/after comparison for pilot and street arms. Agent visual assessment separate from owner approval.",
+      "Store raw logs and machine-readable PASS/FAIL/SKIP with reason, exit code and evidence path."
+    ]
+  },
+  "git_and_handoff": {
+    "rules": [
+      "Stay on feature/m02-environment; do not merge main or change other branches.",
+      "Keep commits scoped by work package. Stage only intended source, runtime assets and evidence. No .godot cache, venv, temporary outputs, credentials or Blender backup files.",
+      "Do not overwrite existing owner studies. Preserve original geographic data and attribution.",
+      "Commit generated binary outputs and manifests after validation; if size warrants LFS, document before adopting; do not silently migrate repository history.",
+      "Use relative paths, document reproducible commands from repo root. Keep .gdignore for source/tooling/docs without hiding runtime asset dependencies.",
+      "Push branch and report exact SHA; no destructive git operations."
+    ],
+    "deliverables": [
+      "docs/world/m02/HANDOFF.md",
+      "docs/world/m02/HANDOFF.json",
+      "docs/world/m02/validation.json",
+      "docs/world/m02/performance.json",
+      "docs/world/m02/screenshots/",
+      "world/buildings/generated/m02/BUILDING_STYLE_REGISTER.json",
+      "asset manifests and placement manifest",
+      "reproducible build/run instructions"
+    ],
+    "handoff_fields": [
+      "task_id",
+      "branch",
+      "base_sha",
+      "head_sha",
+      "commits",
+      "changed_paths",
+      "tool_versions",
+      "commands",
+      "asset_counts",
+      "building_coverage",
+      "source_hash_comparison",
+      "tests",
+      "visual_gates",
+      "performance_baseline",
+      "performance_m02",
+      "exceptions",
+      "known_flaws",
+      "unverified_locations",
+      "owner_visual_approval",
+      "next_steps"
+    ],
+    "completion_states": [
+      "PASS_TECHNICAL_PENDING_OWNER_VISUAL",
+      "PARTIAL_BLOCKED",
+      "FAIL_TECHNICAL"
+    ],
+    "stop_conditions": [
+      "Stop bulk rollout if pilot geometry, collision, entrance binding, or visual architecture fails; fix before continuing.",
+      "If source data missing or contradictory, preserve baseline and report specific exception; do not invent geographic facts.",
+      "If runtime tests fail, do not describe milestone complete.",
+      "If context compaction approaches, write progress/checkpoint with completed gates, current files, next action and blockers to docs/world/m02/PROGRESS.md; resume from it.",
+      "If unable to finish within tool/runtime limits, commit safe validated increments and provide exact remaining work, never fake success."
+    ]
+  }
+}
