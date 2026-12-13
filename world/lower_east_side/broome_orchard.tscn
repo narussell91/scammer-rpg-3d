@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://world/buildings/generated/buildings.glb" id="1_buildings"]
+[ext_resource type="PackedScene" path="res://world/streets/generated/streets.glb" id="2_streets"]
+[ext_resource type="Script" path="res://world/lower_east_side/world_collision.gd" id="3_collision"]
+[sub_resource type="Environment" id="Environment_les"]
+background_mode = 1
+background_color = Color(0.58, 0.65, 0.7, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.8, 0.8, 0.78, 1)
+ambient_light_energy = 0.6
+
+[node name="BroomeOrchard" type="Node3D"]
+script = ExtResource("3_collision")
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(-0.023401, 0.000000, 0.999726, 0.000000, 1.000000, 0.000000, -0.999726, 0.000000, -0.023401, -18.704000, 0.152400, -0.438000)
+metadata/surface = "sidewalk"
+metadata/heading_note = "sidewalk beside the estimated Luke's entrance, 2.5 m along the facade"
+
+[node name="Buildings" type="Node3D" parent="."]
+
+[node name="BuildingVisual" parent="Buildings" instance=ExtResource("1_buildings")]
+
+[node name="Streets" type="Node3D" parent="."]
+
+[node name="StreetVisual" parent="Streets" instance=ExtResource("2_streets")]
+
+[node name="Sidewalks" type="Node3D" parent="."]
+
+[node name="Entrances" type="Node3D" parent="."]
+
+[node name="lukes" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0.931744, 0.000000, 0.363117, 0.000000, 1.000000, 0.000000, -0.363117, 0.000000, 0.931744, -16.592600, 0.152400, 1.028800)
+metadata/business_id = "lukes"
+metadata/verification_status = "estimated"
+metadata/confidence = "medium"
+metadata/building_id = "bin:1005447"
+
+[node name="bar_valentina" type="Marker3D" parent="Entrances"]
+transform = Transform3D(-0.363117, 0.000000, 0.931744, 0.000000, 1.000000, 0.000000, -0.931744, 0.000000, -0.363117, -13.146600, 0.152400, 16.581200)
+metadata/business_id = "bar_valentina"
+metadata/verification_status = "estimated"
+metadata/confidence = "medium"
+metadata/building_id = "bin:1005447"
+
+[node name="sunday_to_sunday" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0.362113, 0.000000, -0.932134, 0.000000, 1.000000, 0.000000, 0.932134, 0.000000, 0.362113, 2.680200, 0.152400, 13.331500)
+metadata/business_id = "sunday_to_sunday"
+metadata/verification_status = "estimated"
+metadata/confidence = "medium"
+metadata/building_id = "bin:1005274"
+
+[node name="dudleys" type="Marker3D" parent="Entrances"]
+transform = Transform3D(-0.363117, 0.000000, 0.931744, 0.000000, 1.000000, 0.000000, -0.931744, 0.000000, -0.363117, -9.229000, 0.152400, 6.529400)
+metadata/business_id = "dudleys"
+metadata/verification_status = "estimated"
+metadata/confidence = "medium"
+metadata/building_id = "bin:1005447"
+
+[node name="kallmeyer" type="Marker3D" parent="Entrances"]
+transform = Transform3D(-0.363117, 0.000000, 0.931744, 0.000000, 1.000000, 0.000000, -0.931744, 0.000000, -0.363117, -20.686000, 0.152400, 36.889000)
+metadata/business_id = "kallmeyer"
+metadata/verification_status = "estimated"
+metadata/confidence = "medium"
+metadata/building_id = "bin:1005448"
+
+[node name="Environment" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
+environment = SubResource("Environment_les")
+
+[node name="Sun" type="DirectionalLight3D" parent="Environment"]
+rotation_degrees = Vector3(-48, 35, 0)
+light_energy = 1.2
+shadow_enabled = true

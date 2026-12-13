@@ -1,0 +1,83 @@
+{
+  "crs_epsg": "EPSG:32118",
+  "crs_name": "NAD83 / New York Long Island",
+  "crs_reason": "NYC building footprints are surveyed in EPSG:2263 (NAD83 / New York Long Island, US survey feet). EPSG:32118 is that state-plane projection in meters. EPSG:26918 (NAD83 / UTM zone 18N) was the proposed candidate and would have been metrically fine at this scale, but it is a different projection from the city survey.",
+  "rejected_candidate_crs": "EPSG:26918",
+  "source_native_crs": "EPSG:2263",
+  "api_horizontal_crs": "EPSG:4326",
+  "units": "meters",
+  "godot_axes": {
+    "+X": "east",
+    "+Y": "up",
+    "-Z": "north"
+  },
+  "origin": {
+    "name": "Intersection of Broome Street and Orchard Street centerlines",
+    "method": "Intersection of CSCL centerline geometries whose street name is Broome or Orchard, nearest the NYC GeoSearch point for 261 Broome Street.",
+    "easting_m": 300825.0933676973,
+    "northing_m": 61237.991249071536,
+    "longitude": -73.990234700678,
+    "latitude": 40.718132325263014
+  },
+  "formula": {
+    "local_east_m": "easting_m - origin.easting_m",
+    "local_north_m": "northing_m - origin.northing_m",
+    "godot_x": "local_east_m",
+    "godot_y": "height_above_reference_ground_m",
+    "godot_z": "-(local_north_m)"
+  },
+  "inverse": {
+    "local_east_m": "godot_x",
+    "local_north_m": "-godot_z",
+    "easting_m": "origin.easting_m + godot_x",
+    "northing_m": "origin.northing_m - godot_z",
+    "longitude_latitude": "inverse of EPSG:32118"
+  },
+  "state_plane_agreement_m": 0.0,
+  "state_plane_agreement_note": "Origin converted WGS84 -> EPSG:32118 compared with WGS84 -> EPSG:2263 converted by the US survey foot. A sub-centimeter residual means the meter projection matches the native state plane.",
+  "reference_ground": {
+    "source": "Median NYC building ground_elevation in this slice, NAVD88 feet.",
+    "median_ground_elevation_ft": 38.0,
+    "span_m": 2.438,
+    "flattened": true,
+    "local_y": 0.0,
+    "assumption": "Building bases share y=0. Recorded NAVD88 ground elevations differ by only a few feet across the slice and the planimetric sidewalks have no height, so a sloped grade is not modeled. Each building's ground_elevation_ft remains in the register."
+  },
+  "vertical": {
+    "height_source": "NYC Building Footprints height_roof, feet above ground elevation.",
+    "feet_to_meters": 0.3048,
+    "provisional_height_m": 11.0,
+    "sidewalk_height_m": 0.1524,
+    "sidewalk_height_basis": "Estimated 6 inch NYC curb. Not a surveyed per-block measurement. Crossings are sloped so the curb does not block a pedestrian.",
+    "road_height_m": 0.0
+  },
+  "player_spawn": {
+    "position_godot": [
+      -18.704,
+      0.1524,
+      -0.438
+    ],
+    "forward_godot": [
+      0.9997,
+      0.0,
+      0.0234
+    ],
+    "rotation_y": -1.594208,
+    "surface": "sidewalk",
+    "surface_y_m": 0.1524,
+    "method": "sidewalk beside the estimated Luke's entrance, 2.5 m along the facade"
+  },
+  "extent": {
+    "select_radius_m": 95.0,
+    "local_bounds_east_north_m": {
+      "min_east": -116.282,
+      "min_north": -138.744,
+      "max_east": 140.255,
+      "max_north": 93.008,
+      "width_east_m": 256.537,
+      "depth_north_m": 231.752
+    },
+    "building_count": 71,
+    "corner_policy": "Buildings intersecting a 95 m radius are kept as complete footprints, so the bbox can exceed the radius."
+  }
+}

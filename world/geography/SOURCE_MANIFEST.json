@@ -1,0 +1,158 @@
+{
+  "task_id": "SCM-M01-WORLD",
+  "retrieved_at": "2026-12-13T19:34:24.869789+00:00",
+  "seed": {
+    "longitude": -73.990488,
+    "latitude": 40.718012,
+    "geocode_key": "lukes"
+  },
+  "fetch_bbox_wgs84": {
+    "west": -73.99400334421388,
+    "east": -73.98697237367782,
+    "south": 40.7153371408881,
+    "north": 40.72068675085523,
+    "seed_longitude": -73.990488,
+    "seed_latitude": 40.718012,
+    "radius_m": 220.0
+  },
+  "fetch_radius_m": 220.0,
+  "gameplay_network_access": false,
+  "sources": [
+    {
+      "id": "buildings",
+      "name": "NYC Building Footprints",
+      "socrata_id": "5zhs-2jue",
+      "page": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "documentation": "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "native_crs": "EPSG:2263",
+      "api_crs": "EPSG:4326",
+      "working_crs": "EPSG:32118",
+      "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+      "request_url": "https://data.cityofnewyork.us/resource/5zhs-2jue.geojson?%24where=within_box%28the_geom%2C+40.7206868%2C+-73.9940033%2C+40.7153371%2C+-73.9869724%29&%24limit=5000",
+      "http_date": "Sun, 13 Dec 2026 19:34:22 GMT",
+      "bbox_wgs84": {
+        "west": -73.99400334421388,
+        "east": -73.98697237367782,
+        "south": 40.7153371408881,
+        "north": 40.72068675085523,
+        "seed_longitude": -73.990488,
+        "seed_latitude": 40.718012,
+        "radius_m": 220.0
+      },
+      "where": "within_box(the_geom, 40.7206868, -73.9940033, 40.7153371, -73.9869724)",
+      "feature_count": 514,
+      "raw_path": "world/geography/raw/buildings.geojson",
+      "notes": []
+    },
+    {
+      "id": "sidewalks",
+      "name": "NYC Planimetric Database: Sidewalk",
+      "socrata_id": "52n9-sdep",
+      "page": "https://data.cityofnewyork.us/City-Government/NYC-Planimetric-Database-Sidewalk/52n9-sdep",
+      "documentation": "https://github.com/CityOfNewYork/nyc-planimetrics/blob/master/Capture_Rules.md",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "native_crs": "EPSG:2263",
+      "api_crs": "EPSG:4326",
+      "working_crs": "EPSG:32118",
+      "retrieved_at": "2026-12-13T19:34:23.451657+00:00",
+      "request_url": "https://data.cityofnewyork.us/resource/52n9-sdep.geojson?%24where=within_box%28the_geom%2C+40.7206868%2C+-73.9940033%2C+40.7153371%2C+-73.9869724%29&%24limit=5000",
+      "http_date": "Sun, 13 Dec 2026 19:34:23 GMT",
+      "bbox_wgs84": {
+        "west": -73.99400334421388,
+        "east": -73.98697237367782,
+        "south": 40.7153371408881,
+        "north": 40.72068675085523,
+        "seed_longitude": -73.990488,
+        "seed_latitude": 40.718012,
+        "radius_m": 220.0
+      },
+      "where": "within_box(the_geom, 40.7206868, -73.9940033, 40.7153371, -73.9869724)",
+      "feature_count": 50,
+      "raw_path": "world/geography/raw/sidewalks.geojson",
+      "notes": []
+    },
+    {
+      "id": "roadbed",
+      "name": "NYC Planimetric Database: Roadbed",
+      "socrata_id": "i36f-5ih7",
+      "page": "https://data.cityofnewyork.us/Transportation/NYC-Planimetric-Database-Roadbed/i36f-5ih7",
+      "documentation": "https://github.com/CityOfNewYork/nyc-planimetrics/blob/master/Capture_Rules.md",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "native_crs": "EPSG:2263",
+      "api_crs": "EPSG:4326",
+      "working_crs": "EPSG:32118",
+      "retrieved_at": "2026-12-13T19:34:24.003379+00:00",
+      "request_url": "https://data.cityofnewyork.us/resource/i36f-5ih7.geojson?%24where=within_box%28the_geom%2C+40.7206868%2C+-73.9940033%2C+40.7153371%2C+-73.9869724%29&%24limit=5000",
+      "http_date": "Sun, 13 Dec 2026 19:34:23 GMT",
+      "bbox_wgs84": {
+        "west": -73.99400334421388,
+        "east": -73.98697237367782,
+        "south": 40.7153371408881,
+        "north": 40.72068675085523,
+        "seed_longitude": -73.990488,
+        "seed_latitude": 40.718012,
+        "radius_m": 220.0
+      },
+      "where": "within_box(the_geom, 40.7206868, -73.9940033, 40.7153371, -73.9869724)",
+      "feature_count": 89,
+      "raw_path": "world/geography/raw/roadbed.geojson",
+      "notes": []
+    },
+    {
+      "id": "centerlines",
+      "name": "NYC Street Centerline (CSCL)",
+      "socrata_id": "inkn-q76z",
+      "page": "https://data.cityofnewyork.us/City-Government/Centerline/inkn-q76z",
+      "documentation": "https://data.cityofnewyork.us/api/views/inkn-q76z/files/4cff63bb-aeb0-4ca3-adb5-d6027dc133d5",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "native_crs": "EPSG:2263",
+      "api_crs": "EPSG:4326",
+      "working_crs": "EPSG:32118",
+      "retrieved_at": "2026-12-13T19:34:24.568630+00:00",
+      "request_url": "https://data.cityofnewyork.us/resource/inkn-q76z.geojson?%24where=within_box%28the_geom%2C+40.7206868%2C+-73.9940033%2C+40.7153371%2C+-73.9869724%29&%24limit=5000",
+      "http_date": "Sun, 13 Dec 2026 19:34:24 GMT",
+      "bbox_wgs84": {
+        "west": -73.99400334421388,
+        "east": -73.98697237367782,
+        "south": 40.7153371408881,
+        "north": 40.72068675085523,
+        "seed_longitude": -73.990488,
+        "seed_latitude": 40.718012,
+        "radius_m": 220.0
+      },
+      "where": "within_box(the_geom, 40.7206868, -73.9940033, 40.7153371, -73.9869724)",
+      "feature_count": 85,
+      "raw_path": "world/geography/raw/centerlines.geojson",
+      "notes": [
+        "The task names NYC LION. The LION portal entry 2v4z-66xt is a citywide file, not an extent query. CSCL is the maintained street centerline with names, address ranges, traffic direction and street width, so it is the centerline source for this slice. LION geometry is not merged with it."
+      ]
+    }
+  ],
+  "geocodes_path": "world/geography/raw/geocodes.json",
+  "not_used": [
+    {
+      "name": "NYC LION bulk file",
+      "portal_id": "2v4z-66xt",
+      "url": "https://www.nyc.gov/content/planning/pages/resources/datasets/lion",
+      "reason": "Bulk citywide file. CSCL centerline (inkn-q76z) supplies the same street names, ranges and topology for the clipped extent."
+    }
+  ],
+  "supplementary_points": [
+    {
+      "name": "OpenStreetMap POI nodes",
+      "license": "Open Database License (ODbL)",
+      "attribution": "\u00a9 OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/copyright",
+      "use": "Address points for Dudley's and Kallmeyer only. No OSM geometry was merged into footprints, roads or sidewalks.",
+      "nodes": [
+        "3147863534",
+        "12729319288"
+      ]
+    }
+  ]
+}

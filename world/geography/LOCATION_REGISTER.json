@@ -1,0 +1,393 @@
+{
+  "locations": [
+    {
+      "business_id": "lukes",
+      "display_name": "Luke's NYC",
+      "address": "261 BROOME STREET, New York, NY, USA",
+      "building_id": "bin:1005447",
+      "latitude": 40.718012,
+      "longitude": -73.990488,
+      "local_position": [
+        -21.4,
+        0.0,
+        13.364
+      ],
+      "entrance_position": [
+        -16.5926,
+        0.1524,
+        1.0288
+      ],
+      "entrance_facing": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "261 Broome Street, Manhattan, New York",
+          "gid": "nycpad:venue:36031",
+          "match_type": "fallback",
+          "pad_bin": "1005447",
+          "pad_bbl": "1004130043",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        }
+      ],
+      "verification_status": "estimated",
+      "confidence": "medium",
+      "notes": "Building BIN comes from NYC PAD via GeoSearch. The entrance marker is the footprint edge that faces the named street and is nearest the address point, moved outward onto the sidewalk. The door itself was not surveyed. CSCL left range 259-265 on Broome contains 261, and the footprint is on that side of the centerline.",
+      "address_range_evidence": {
+        "matches": [
+          {
+            "physicalid": "4035",
+            "full_street_name": "BROOME ST",
+            "side": "left",
+            "left_range": [
+              "259",
+              "265"
+            ],
+            "right_range": [
+              "260",
+              "270"
+            ],
+            "building_on_address_side": true,
+            "distance_m": 19.64,
+            "streetwidth_raw": "30"
+          }
+        ],
+        "confirmed": true
+      }
+    },
+    {
+      "business_id": "bar_valentina",
+      "display_name": "Bar Valentina",
+      "address": "85 ORCHARD STREET, New York, NY, USA",
+      "building_id": "bin:1005447",
+      "latitude": 40.718012,
+      "longitude": -73.990488,
+      "local_position": [
+        -21.4,
+        0.0,
+        13.364
+      ],
+      "entrance_position": [
+        -13.1466,
+        0.1524,
+        16.5812
+      ],
+      "entrance_facing": [
+        0.9317,
+        0.0,
+        0.3631
+      ],
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "85 Orchard Street, Manhattan, New York",
+          "gid": "nycpad:venue:36032",
+          "match_type": "fallback",
+          "pad_bin": "1005447",
+          "pad_bbl": "1004130043",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        },
+        {
+          "name": "Bar Valentina website",
+          "url": "https://barvalentinanyc.com/",
+          "retrieved_at": "2026-12-13",
+          "claim": "85 Orchard Street. Same street number Dudley's publishes."
+        }
+      ],
+      "verification_status": "estimated",
+      "confidence": "medium",
+      "notes": "Building BIN comes from NYC PAD via GeoSearch. The entrance marker is the footprint edge that faces the named street and is nearest the address point, moved outward onto the sidewalk. The door itself was not surveyed. Bar Valentina's site also publishes 85 Orchard Street. The marker uses that address. It is not a separately surveyed door from Dudley's.",
+      "address_range_evidence": {
+        "matches": [
+          {
+            "physicalid": "16749",
+            "full_street_name": "ORCHARD ST",
+            "side": "left",
+            "left_range": [
+              "67",
+              "89"
+            ],
+            "right_range": [
+              "66",
+              "88"
+            ],
+            "building_on_address_side": true,
+            "distance_m": 15.42,
+            "streetwidth_raw": "24"
+          }
+        ],
+        "confirmed": true
+      }
+    },
+    {
+      "business_id": "sunday_to_sunday",
+      "display_name": "Sunday to Sunday",
+      "address": "88 ORCHARD STREET, New York, NY, USA",
+      "building_id": "bin:1005274",
+      "latitude": 40.717983,
+      "longitude": -73.990104,
+      "local_position": [
+        11.045,
+        0.0,
+        16.581
+      ],
+      "entrance_position": [
+        2.6802,
+        0.1524,
+        13.3315
+      ],
+      "entrance_facing": [
+        -0.9321,
+        0.0,
+        -0.3621
+      ],
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "88 Orchard Street, Manhattan, New York",
+          "gid": "nycpad:venue:35410",
+          "match_type": "fallback",
+          "pad_bin": "1005274",
+          "pad_bbl": "1004080010",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        }
+      ],
+      "verification_status": "estimated",
+      "confidence": "medium",
+      "notes": "Building BIN comes from NYC PAD via GeoSearch. The entrance marker is the footprint edge that faces the named street and is nearest the address point, moved outward onto the sidewalk. The door itself was not surveyed. Placement uses the PAD geocode for the candidate address 88 Orchard Street. The business website was not checked.",
+      "address_range_evidence": {
+        "matches": [
+          {
+            "physicalid": "16749",
+            "full_street_name": "ORCHARD ST",
+            "side": "right",
+            "left_range": [
+              "67",
+              "89"
+            ],
+            "right_range": [
+              "66",
+              "88"
+            ],
+            "building_on_address_side": true,
+            "distance_m": 16.31,
+            "streetwidth_raw": "24"
+          }
+        ],
+        "confirmed": true
+      }
+    },
+    {
+      "business_id": "dudleys",
+      "display_name": "Dudley's",
+      "address": "85 ORCHARD STREET, New York, NY, USA",
+      "building_id": "bin:1005447",
+      "latitude": 40.7180802,
+      "longitude": -73.9903664,
+      "local_position": [
+        -11.127,
+        0.0,
+        5.79
+      ],
+      "entrance_position": [
+        -9.229,
+        0.1524,
+        6.5294
+      ],
+      "entrance_facing": [
+        0.9317,
+        0.0,
+        0.3631
+      ],
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "85 Orchard Street, Manhattan, New York",
+          "gid": "nycpad:venue:36032",
+          "match_type": "fallback",
+          "pad_bin": "1005447",
+          "pad_bbl": "1004130043",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        },
+        {
+          "name": "Dudley's website",
+          "url": "https://www.dudleysnyc.com/",
+          "retrieved_at": "2026-12-13",
+          "claim": "85 Orchard Street, corner of Orchard and Broome."
+        },
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/3147863534",
+          "license": "ODbL",
+          "latitude": 40.7180802,
+          "longitude": -73.9903664,
+          "claim": "Node named Dudleys at 85 Orchard Street. Used only as an address point, not as building geometry."
+        }
+      ],
+      "verification_status": "estimated",
+      "confidence": "medium",
+      "notes": "Building BIN comes from NYC PAD via GeoSearch. The entrance marker is the footprint edge that faces the named street and is nearest the address point, moved outward onto the sidewalk. The door itself was not surveyed. Dudley's own site and an OSM node place the business at 85 Orchard, on the corner with Broome. The marker is on the Orchard face of the shared corner footprint.",
+      "address_range_evidence": {
+        "matches": [
+          {
+            "physicalid": "16749",
+            "full_street_name": "ORCHARD ST",
+            "side": "left",
+            "left_range": [
+              "67",
+              "89"
+            ],
+            "right_range": [
+              "66",
+              "88"
+            ],
+            "building_on_address_side": true,
+            "distance_m": 15.42,
+            "streetwidth_raw": "24"
+          }
+        ],
+        "confirmed": true
+      }
+    },
+    {
+      "business_id": "kallmeyer",
+      "display_name": "Kallmeyer",
+      "address": "83 ORCHARD STREET, New York, NY, USA",
+      "building_id": "bin:1005448",
+      "latitude": 40.717843,
+      "longitude": -73.990624,
+      "local_position": [
+        -32.889,
+        0.0,
+        32.133
+      ],
+      "entrance_position": [
+        -20.686,
+        0.1524,
+        36.889
+      ],
+      "entrance_facing": [
+        0.9317,
+        0.0,
+        0.3631
+      ],
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "83 Orchard Street, Manhattan, New York",
+          "gid": "nycpad:venue:36039",
+          "match_type": "fallback",
+          "pad_bin": "1005448",
+          "pad_bbl": "1004130045",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        },
+        {
+          "name": "Kallmeyer website",
+          "url": "https://kallmeyer.nyc/pages/contact-sub-store-info",
+          "retrieved_at": "2026-12-13",
+          "claim": "83 Orchard Street, New York, NY 10002."
+        },
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/12729319288",
+          "license": "ODbL",
+          "latitude": 40.7178508,
+          "longitude": -73.9904843,
+          "claim": "Node named Kallmeyer at 83 Orchard Street. Address point only."
+        }
+      ],
+      "verification_status": "estimated",
+      "confidence": "medium",
+      "notes": "Building BIN comes from NYC PAD via GeoSearch. The entrance marker is the footprint edge that faces the named street and is nearest the address point, moved outward onto the sidewalk. The door itself was not surveyed. Kallmeyer's site publishes 83 Orchard Street. NYC PAD BIN 1005448 is the next building south of the corner BIN.",
+      "address_range_evidence": {
+        "matches": [
+          {
+            "physicalid": "16749",
+            "full_street_name": "ORCHARD ST",
+            "side": "left",
+            "left_range": [
+              "67",
+              "89"
+            ],
+            "right_range": [
+              "66",
+              "88"
+            ],
+            "building_on_address_side": true,
+            "distance_m": 19.07,
+            "streetwidth_raw": "24"
+          }
+        ],
+        "confirmed": true
+      }
+    },
+    {
+      "business_id": "scarrs",
+      "display_name": "Scarr's Pizza",
+      "address": "35 ORCHARD STREET, New York, NY, USA",
+      "building_id": "bin:1003865",
+      "latitude": 40.715797,
+      "longitude": -73.991673,
+      "local_position": [
+        -121.501,
+        0.0,
+        259.346
+      ],
+      "entrance_position": null,
+      "entrance_facing": null,
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "35 Orchard Street, Manhattan, New York",
+          "gid": "nycpad:venue:24789",
+          "match_type": "fallback",
+          "pad_bin": "1003865",
+          "pad_bbl": "1002990022",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        }
+      ],
+      "verification_status": "out_of_scope",
+      "confidence": "medium",
+      "notes": "Address geocoded, but its footprint is outside the milestone intersection slice. Not instantiated."
+    },
+    {
+      "business_id": "leisure_centre",
+      "display_name": "Leisure Centre",
+      "address": "48 HESTER STREET, New York, NY, USA",
+      "building_id": "bin:1075619",
+      "latitude": 40.715598,
+      "longitude": -73.990444,
+      "local_position": [
+        -17.653,
+        0.0,
+        281.434
+      ],
+      "entrance_position": null,
+      "entrance_facing": null,
+      "sources": [
+        {
+          "name": "NYC GeoSearch / PAD",
+          "url": "https://geosearch.planninglabs.nyc/",
+          "query": "48 Hester Street, Manhattan, New York",
+          "gid": "nycpad:venue:24719",
+          "match_type": "fallback",
+          "pad_bin": "1075619",
+          "pad_bbl": "1002977502",
+          "retrieved_from": "world/geography/raw/geocodes.json"
+        }
+      ],
+      "verification_status": "out_of_scope",
+      "confidence": "medium",
+      "notes": "Address geocoded, but its footprint is outside the milestone intersection slice. Not instantiated."
+    }
+  ]
+}
