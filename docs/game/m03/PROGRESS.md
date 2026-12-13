@@ -49,4 +49,6 @@ See `CHARACTER_WARDROBE.md`. `WardrobeAttachments` slot contract (headwear/top/p
 - M03 suite `tests/game/m03/run_m03_tests.gd`: **21/21 PASS headless and 21/21 PASS under Xvfb/X11**.
 - M01 regression (unchanged `tests/game/run_tests.gd`): **headless 16 PASS + G14 NOT_RUN** (needs a pointer, as in M01) and **Xvfb 17/17 PASS**. `--world=` override PASS.
 - Process note (2026-12-13): an Xvfb run of a suite takes ~6–8 min on this 2-core software-rendered (lavapipe) container. One status check used an unconditional sleep. It was replaced by direct process/log inspection and the run had already completed (no hang). Later runs use `timeout` bounds.
-- Graphical xdotool playtest: see HANDOFF.json `tests_executed` / `tests_not_run` for its actual outcome.
+- Graphical xdotool playtest (`tests/game/m03/playtest_m03.sh`, bounded with `timeout 300`, finished in ~75 s):
+  - **Run 1 PASS** with real X11 keys: accept, pickup, return, reward, status/Tab, F5 save, and a repeat talk that gave no reward. Screenshots 01–13, the game log and `save_after_playtest.json` (stage 3, $25, Luke 30).
+  - **Run 2 (relaunch + autoload) NOT COUNTED.** The second launch under Xvfb stopped presenting frames: shots 14/15 are identical and the status panel was never drawn. Its log shows "Save loaded". Persistence across relaunch is covered by automated I04. macOS graphical validation is planned at integration.

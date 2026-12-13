@@ -1,0 +1,26 @@
+{
+  "format": "scammer_rpg_ii_save",
+  "state": {
+    "cash": 25,
+    "employment": "unemployed",
+    "inventory": {},
+    "quests": {
+      "andruw_first_favor": 0,
+      "kemal_first_favor": 0,
+      "kris_first_favor": 0,
+      "luke_intro_favor": 3,
+      "matan_first_favor": 0,
+      "nate_first_favor": 0
+    },
+    "reputation": {
+      "andruw": 0,
+      "kemal": 0,
+      "kris": 0,
+      "luke": 30,
+      "matan": 0,
+      "nate": 0
+    },
+    "trial_tasks_done": []
+  },
+  "version": 1
+}
