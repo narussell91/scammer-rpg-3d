@@ -2,7 +2,7 @@
 Run in disposable Blender background process. Produces editable .blend and GLB.
 Blender X right, -Y front, Z up; glTF X right, +Z front, Y up.
 """
-import bpy, math, random, json
+import bpy, math, random, json, sys
 from pathlib import Path
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[3]
@@ -11,6 +11,7 @@ SRC=ROOT/"tools/art/businesses/source/urban_details"
 TEX=ROOT/"assets/textures/businesses/urban_details"
 for p in (OUT,SRC,TEX):p.mkdir(parents=True,exist_ok=True)
 ROWS=[]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 def mat(name,c,img=None):
     m=bpy.data.materials.get(name) or bpy.data.materials.new(name)
     m.use_nodes=True;m.diffuse_color=(*c,1)
@@ -51,8 +52,7 @@ def bitmap(name,w,h,fn,alpha=False):
         for x in range(w):vals.extend(max(0,min(1,v)) for v in fn(x,y,w,h))
     im.pixels.foreach_set(vals);im.filepath_raw=str(TEX/(name+".png"));im.file_format="PNG";im.save();im.pack();return im
 def label_image(name,label,bg,fg):
-    # Render actual readable lettering using Blender's bundled font, rasterized
-    # to an emission-free texture. No external font dependency.
+    # Original bitmap lettering shared with the storefront generator.
     from generate_storefronts import FONT
     scale=max(1,min(6, (256-12)//(6*len(label))))
     left=(256-6*len(label)*scale)//2;bottom=(64-7*scale)//2
@@ -197,8 +197,13 @@ def decal_textures():
             return (*c,1)
         bitmap("fictional_sticker_%02d"%idx,64,64,fn,True)
 def finish(key,kind,anchor,policy,budget):
-    bpy.ops.wm.save_as_mainfile(filepath=str(SRC/(key+".blend")))
     obs=[o for o in bpy.context.scene.objects if o.type=="MESH"]
+    bpy.context.view_layer.update()
+    if anchor=="ground":
+        floor=min((o.matrix_world @ Vector(v)).z for o in obs for v in o.bound_box)
+        for o in obs:o.location.z-=floor
+        bpy.context.view_layer.update()
+    bpy.ops.wm.save_as_mainfile(filepath=str(SRC/(key+".blend")))
     bpy.ops.object.select_all(action="DESELECT")
     for o in obs:o.select_set(True)
     bpy.context.view_layer.objects.active=obs[0];bpy.ops.object.join();o=bpy.context.object;o.name=key
