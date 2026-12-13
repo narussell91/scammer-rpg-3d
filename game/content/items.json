@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "status": "draft content; balance and names editable",
+  "items": [
+    {"id": "coffee_token", "name": "Coffee token", "quest_item": true, "max_stack": 9},
+    {"id": "phone_charger", "name": "Phone charger", "quest_item": true, "max_stack": 9}
+  ]
+}

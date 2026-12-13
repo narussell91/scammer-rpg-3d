@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[tests] display=headless renderer=gl_compatibility physics_tps=60
+[Main] World 'res://tests/game/test_environment.tscn' loaded; player spawned at (0.0, 0.0, 6.0).
+[G02] PASS — startup_error='', player=true, world=res://tests/game/test_environment.tscn, res://world exists=true
+WARNING: Jolt Physics job system exceeded the maximum number of jobs. This should not happen. Please report this. Waiting for jobs to become available...
+     at: CreateJob (modules/jolt_physics/spaces/jolt_job_system.cpp:124)
+[G03] PASS — spawn=(0.000, 0.000, 6.000) start=(0.000, 0.000, 6.000) horizontal_drift=0.0000 max_y_dev=0.0000 on_floor_frames=180/180
+[G04] PASS — {"arrow_Down":{"displacement":"(0.000, 0.000, 1.405)","dot_expected":1.0},"arrow_Left":{"displacement":"(-1.405, 0.000, 0.000)","dot_expected":1.0},"arrow_Right":{"displacement":"(1.405, 0.000, 0.000)","dot_expected":1.0},"arrow_Up":{"displacement":"(0.000, 0.000, -1.405)","dot_expected":1.0},"move_backward":{"displacement":"(0.000, 0.000, 1.575)","dot_expected":1.0},"move_forward":{"displacement":"(0.000, 0.000, -1.575)","dot_expected":1.0},"move_left":{"displacement":"(-1.575, 0.000, 0.000)","dot_expected":1.0},"move_right":{"displacement":"(1.575, 0.000, 0.000)","dot_expected":1.0}}
+[G05] PASS — max diagonal walk=3.0000, max diagonal run=5.5000, run diagonal dir dot=1.0000
+[G06] PASS — {"0":{"camera_forward_dot":1.0,"forward_dot":1.0,"right_dot":1.0},"180":{"camera_forward_dot":1.0,"forward_dot":1.0,"right_dot":1.0},"270":{"camera_forward_dot":1.0,"forward_dot":1.0,"right_dot":1.0},"90":{"camera_forward_dot":1.0,"forward_dot":1.0,"right_dot":1.0}}
+[G07] PASS — max x vs east wall (limit 3.68): 3.6396; min x vs west wall (limit -5.68): -5.6787
+[G08] PASS — {"back_y":0.000914870877750218,"curb_down":{"final":"(-1.214, 0.001, 0.000)","frames":69,"max_y":0.15076544880867,"of":1,"reached":1},"curb_on_floor":true,"curb_up_0.15m":{"final":"(-4.276, 0.151, 0.000)","frames":74,"max_y":0.15076544880867,"of":1,"reached":1},"curb_y":0.15076544880867,"external_corner":{"final":"(8.013, 0.000, 2.268)","frames":242,"max_y":0.0,"of":3,"reached":3},"narrow_passage_1m":{"final":"(0.002, 0.000, -16.753)","frames":140,"max_y":0.0,"of":2,"reached":2},"step_corrections":1}
+[G09] PASS — keyboard travel=360.0° in 180 frames, sectors=8/8, mouse drag travel=360.00°, player drift=0.0000/0.0000 m
+[G10] PASS — low=-65.00° (arm -65.00°), high=25.00° (arm 25.00°), camera right-vector y=0.000000
+[G11] PASS — min target=1.50 effective=1.500; max target=8.00 effective=8.000
+[G12] PASS — obstructed distance=1.808, camera inside column=false, first-frame growth=0.209 m, monotonic=true, recovered=4.500 after 24 frames
+[G13] PASS — arm mask=1 player layer=2; {"pitch-20_dist1.5":{"effective":1.5,"hit_length":1.5},"pitch-20_dist4.5":{"effective":4.5,"hit_length":4.5},"pitch-65_dist1.5":{"effective":1.5,"hit_length":1.5},"pitch25_dist1.5":{"effective":1.5,"hit_length":1.5}}
+[G14] NOT_RUN — display=headless captured_on_rmb=false released_on_rmb_up=true captured_again=false released_by_escape=true game_still_running=true orbiting_after_esc=false
+[G15] PASS — far: emissions=0 target=<null>; near (no press): emissions=0 target=lukes prompt_visible=true
+[Main] entry_requested("lukes") — interiors are not implemented in M01.
+[Main] entry_requested("lukes") — interiors are not implemented in M01.
+[Main] entry_requested("test_shop") — interiors are not implemented in M01.
+[G16] PASS — after press+echoes=["lukes"]; same-frame calls accepted=[true,false] total=2; binder entrance=["test_shop"]
+WARNING: [Main] entrance_markers_path 'EntranceMarkers' not found in world; no marker entrances bound.
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://game/main.gd:71)
+         [1] _start_main (res://tests/game/run_tests.gd:69)
+[Main] World 'res://tests/game/alt_world_fixture.tscn' loaded; player spawned at (20.0, 1.0, -20.0).
+ERROR: [Main] World 'res://tests/game/no_spawn_world_fixture.tscn' has no Marker3D at 'PlayerSpawn'. Player NOT spawned to avoid placing it inside geometry.
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _fail (res://game/main.gd:104)
+       [1] _ready (res://game/main.gd:51)
+       [2] _start_main (res://tests/game/run_tests.gd:69)
+[G17] PASS — alt: player=(20.000, 1.000, -20.000) on_floor=true marker_yaw=90.0 visual_yaw=90.0 camera_yaw=90.0 entrances bound=1; no-spawn: player_spawned=false diagnostic='World 'res://tests/game/no_spawn_world_fixture.tscn' has no Marker3D at 'PlayerSpawn'. Player NOT spawned to avoid placing it inside geometry.'
+[G19] PASS — setting=gl_compatibility active=gl_compatibility display=headless
+[tests] report: /home/claude/scammer-rpg-3d/tests/game/evidence/runtime_headless.json
+[tests] done: 17 results, 0 FAIL

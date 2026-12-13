@@ -1,0 +1,267 @@
+{
+  "display": "X11",
+  "engine": "4.8-stable (official)",
+  "physics_ticks_per_second": 60,
+  "renderer": "gl_compatibility",
+  "results": [
+    {
+      "actual_result": "startup_error='', player=true, world=res://tests/game/test_environment.tscn, res://world exists=true",
+      "evidence": {
+        "world_dir_present": true
+      },
+      "expected_result": "Main starts and spawns the player with no world/ directory present",
+      "limitations": "",
+      "method": "runtime: instantiate res://game/main.tscn",
+      "status": "PASS",
+      "test_id": "G02"
+    },
+    {
+      "actual_result": "spawn=(0.000, 0.000, 6.000) start=(0.000, 0.000, 6.000) horizontal_drift=0.0000 max_y_dev=0.0000 on_floor_frames=180/180",
+      "evidence": {},
+      "expected_result": "Player at PlayerSpawn, on floor, stable height",
+      "limitations": "",
+      "method": "runtime: 180 physics frames idle after spawn",
+      "status": "PASS",
+      "test_id": "G03"
+    },
+    {
+      "actual_result": "{\"arrow_Down\":{\"displacement\":\"(0.000, 0.000, 1.405)\",\"dot_expected\":1.0},\"arrow_Left\":{\"displacement\":\"(-1.405, 0.000, 0.000)\",\"dot_expected\":1.0},\"arrow_Right\":{\"displacement\":\"(1.405, 0.000, 0.000)\",\"dot_expected\":1.0},\"arrow_Up\":{\"displacement\":\"(0.000, 0.000, -1.405)\",\"dot_expected\":1.0},\"move_backward\":{\"displacement\":\"(0.000, 0.000, 1.575)\",\"dot_expected\":1.0},\"move_forward\":{\"displacement\":\"(0.000, 0.000, -1.575)\",\"dot_expected\":1.0},\"move_left\":{\"displacement\":\"(-1.575, 0.000, 0.000)\",\"dot_expected\":1.0},\"move_right\":{\"displacement\":\"(1.575, 0.000, 0.000)\",\"dot_expected\":1.0}}",
+      "evidence": {
+        "arrow_Down": {
+          "displacement": "(0.000, 0.000, 1.405)",
+          "dot_expected": 1.0
+        },
+        "arrow_Left": {
+          "displacement": "(-1.405, 0.000, 0.000)",
+          "dot_expected": 1.0
+        },
+        "arrow_Right": {
+          "displacement": "(1.405, 0.000, 0.000)",
+          "dot_expected": 1.0
+        },
+        "arrow_Up": {
+          "displacement": "(0.000, 0.000, -1.405)",
+          "dot_expected": 1.0
+        },
+        "move_backward": {
+          "displacement": "(0.000, 0.000, 1.575)",
+          "dot_expected": 1.0
+        },
+        "move_forward": {
+          "displacement": "(0.000, 0.000, -1.575)",
+          "dot_expected": 1.0
+        },
+        "move_left": {
+          "displacement": "(-1.575, 0.000, 0.000)",
+          "dot_expected": 1.0
+        },
+        "move_right": {
+          "displacement": "(1.575, 0.000, 0.000)",
+          "dot_expected": 1.0
+        }
+      },
+      "expected_result": "Each direction moves >1 m along the expected axis (dot>0.99)",
+      "limitations": "",
+      "method": "runtime: InputMap actions (Input.action_press) + arrow InputEventKey through Input.parse_input_event; camera yaw 0",
+      "status": "PASS",
+      "test_id": "G04"
+    },
+    {
+      "actual_result": "max diagonal walk=3.0000, max diagonal run=5.5000, run diagonal dir dot=1.0000",
+      "evidence": {},
+      "expected_result": "Diagonal speed never exceeds walk 3.00 / run 5.50 m/s",
+      "limitations": "",
+      "method": "runtime: hold two directions, sample speed every physics frame",
+      "status": "PASS",
+      "test_id": "G05"
+    },
+    {
+      "actual_result": "{\"0\":{\"camera_forward_dot\":1.0,\"forward_dot\":1.0,\"right_dot\":1.0},\"180\":{\"camera_forward_dot\":1.0,\"forward_dot\":1.0,\"right_dot\":1.0},\"270\":{\"camera_forward_dot\":1.0,\"forward_dot\":1.0,\"right_dot\":1.0},\"90\":{\"camera_forward_dot\":1.0,\"forward_dot\":1.0,\"right_dot\":1.0}}",
+      "evidence": {
+        "0": {
+          "camera_forward_dot": 1.0,
+          "forward_dot": 1.0,
+          "right_dot": 1.0
+        },
+        "180": {
+          "camera_forward_dot": 1.0,
+          "forward_dot": 1.0,
+          "right_dot": 1.0
+        },
+        "270": {
+          "camera_forward_dot": 1.0,
+          "forward_dot": 1.0,
+          "right_dot": 1.0
+        },
+        "90": {
+          "camera_forward_dot": 1.0,
+          "forward_dot": 1.0,
+          "right_dot": 1.0
+        }
+      },
+      "expected_result": "Displacement matches camera planar forward/right (dot>0.99)",
+      "limitations": "",
+      "method": "runtime: forward/right held at camera yaw 0/90/180/270",
+      "status": "PASS",
+      "test_id": "G06"
+    },
+    {
+      "actual_result": "max x vs east wall (limit 3.68): 3.6396; min x vs west wall (limit -5.68): -5.6787",
+      "evidence": {},
+      "expected_result": "Player centre stays >= capsule radius (0.32 m) from wall faces",
+      "limitations": "",
+      "method": "runtime: sprint into two building walls for 3 s each, track extreme position",
+      "status": "PASS",
+      "test_id": "G07"
+    },
+    {
+      "actual_result": "{\"back_y\":0.000914870877750218,\"curb_down\":{\"final\":\"(-1.214, 0.001, 0.000)\",\"frames\":69,\"max_y\":0.15076544880867,\"of\":1,\"reached\":1},\"curb_on_floor\":true,\"curb_up_0.15m\":{\"final\":\"(-4.276, 0.151, 0.000)\",\"frames\":74,\"max_y\":0.15076544880867,\"of\":1,\"reached\":1},\"curb_y\":0.15076544880867,\"external_corner\":{\"final\":\"(8.013, 0.000, 2.268)\",\"frames\":242,\"max_y\":0.0,\"of\":3,\"reached\":3},\"narrow_passage_1m\":{\"final\":\"(0.002, 0.000, -16.753)\",\"frames\":140,\"max_y\":0.0,\"of\":2,\"reached\":2},\"step_corrections\":1}",
+      "evidence": {
+        "back_y": 0.000914870877750218,
+        "curb_down": {
+          "final": "(-1.214, 0.001, 0.000)",
+          "frames": 69,
+          "max_y": 0.15076544880867,
+          "of": 1,
+          "reached": 1
+        },
+        "curb_on_floor": true,
+        "curb_up_0.15m": {
+          "final": "(-4.276, 0.151, 0.000)",
+          "frames": 74,
+          "max_y": 0.15076544880867,
+          "of": 1,
+          "reached": 1
+        },
+        "curb_y": 0.15076544880867,
+        "external_corner": {
+          "final": "(8.013, 0.000, 2.268)",
+          "frames": 242,
+          "max_y": 0.0,
+          "of": 3,
+          "reached": 3
+        },
+        "narrow_passage_1m": {
+          "final": "(0.002, 0.000, -16.753)",
+          "frames": 140,
+          "max_y": 0.0,
+          "of": 2,
+          "reached": 2
+        },
+        "step_corrections": 1
+      },
+      "expected_result": "All waypoints reached; player stands at y=0.15 on curb and y=0 after stepping down",
+      "limitations": "Waypoint steering is automated, not a human playtest.",
+      "method": "runtime: camera-steered waypoint navigation (forward held) around external corner at (4,0), through 1.0 m gap, up/down 0.15 m curb",
+      "status": "PASS",
+      "test_id": "G08"
+    },
+    {
+      "actual_result": "keyboard travel=360.0° in 180 frames, sectors=8/8, mouse drag travel=360.00°, player drift=0.0000/0.0000 m",
+      "evidence": {},
+      "expected_result": "Full 360° orbit by keyboard and mouse; camera visits all 8 sectors; player does not move while orbiting",
+      "limitations": "",
+      "method": "runtime: hold camera_left (Q) until 360°; then RMB drag via parsed mouse events",
+      "status": "PASS",
+      "test_id": "G09"
+    },
+    {
+      "actual_result": "low=-65.00° (arm -65.00°), high=25.00° (arm 25.00°), camera right-vector y=0.000000",
+      "evidence": {},
+      "expected_result": "Pitch clamps to [-65°, 25°]; camera has no roll",
+      "limitations": "",
+      "method": "runtime: extreme vertical mouse drag both ways",
+      "status": "PASS",
+      "test_id": "G10"
+    },
+    {
+      "actual_result": "min target=1.50 effective=1.500; max target=8.00 effective=8.000",
+      "evidence": {},
+      "expected_result": "Zoom target clamps to 1.5–8.0 m and the camera reaches it",
+      "limitations": "Effective distance includes spring-arm margin/probe radius effects.",
+      "method": "runtime: 30 wheel-up then 30 wheel-down events in open space",
+      "status": "PASS",
+      "test_id": "G11"
+    },
+    {
+      "actual_result": "obstructed distance=1.808, camera inside column=false, first-frame growth=0.209 m, monotonic=true, recovered=4.500 after 24 frames",
+      "evidence": {},
+      "expected_result": "Arm retracts in front of the column, then extends smoothly (not instantly) back to 4.5 m",
+      "limitations": "",
+      "method": "runtime: camera behind a 4 m column, then orbit to clear side",
+      "status": "PASS",
+      "test_id": "G12"
+    },
+    {
+      "actual_result": "arm mask=1 player layer=2; {\"pitch-20_dist1.5\":{\"effective\":1.5,\"hit_length\":1.5},\"pitch-20_dist4.5\":{\"effective\":4.5,\"hit_length\":4.5},\"pitch-65_dist1.5\":{\"effective\":1.5,\"hit_length\":1.5},\"pitch25_dist1.5\":{\"effective\":1.5,\"hit_length\":1.5}}",
+      "evidence": {
+        "pitch-20_dist1.5": {
+          "effective": 1.5,
+          "hit_length": 1.5
+        },
+        "pitch-20_dist4.5": {
+          "effective": 4.5,
+          "hit_length": 4.5
+        },
+        "pitch-65_dist1.5": {
+          "effective": 1.5,
+          "hit_length": 1.5
+        },
+        "pitch25_dist1.5": {
+          "effective": 1.5,
+          "hit_length": 1.5
+        }
+      },
+      "expected_result": "Spring arm never shortens because of the player's own capsule",
+      "limitations": "",
+      "method": "runtime: open space, several pitch/zoom combos; mask check",
+      "status": "PASS",
+      "test_id": "G13"
+    },
+    {
+      "actual_result": "display=X11 captured_on_rmb=true released_on_rmb_up=true captured_again=true released_by_escape=true game_still_running=true orbiting_after_esc=false",
+      "evidence": {},
+      "expected_result": "RMB captures, release frees, Escape frees without quitting",
+      "limitations": "Xvfb X server, not a desktop session; browser pointer-lock untested.",
+      "method": "runtime (X11 display): RMB press/release and Escape key events",
+      "status": "PASS",
+      "test_id": "G14"
+    },
+    {
+      "actual_result": "far: emissions=0 target=<null>; near (no press): emissions=0 target=lukes prompt_visible=true",
+      "evidence": {},
+      "expected_result": "No emission without proximity, none from proximity alone; target + prompt shown when near",
+      "limitations": "",
+      "method": "runtime: F pressed far from doors; then 60 frames idle next to door without pressing",
+      "status": "PASS",
+      "test_id": "G15"
+    },
+    {
+      "actual_result": "after press+echoes=[\"lukes\"]; same-frame calls accepted=[true,false] total=2; binder entrance=[\"test_shop\"]",
+      "evidence": {},
+      "expected_result": "Exactly one entry_requested(\"lukes\") per press; echoes and same-frame repeats ignored; marker-bound entrance emits its own ID",
+      "limitations": "",
+      "method": "runtime: one F press + 5 echo events; two try_interact() in one frame; binder marker",
+      "status": "PASS",
+      "test_id": "G16"
+    },
+    {
+      "actual_result": "alt: player=(20.000, 1.000, -20.000) on_floor=true marker_yaw=90.0 visual_yaw=90.0 camera_yaw=90.0 entrances bound=1; no-spawn: player_spawned=false diagnostic='World 'res://tests/game/no_spawn_world_fixture.tscn' has no Marker3D at 'PlayerSpawn'. Player NOT spawned to avoid placing it inside geometry.'",
+      "evidence": {},
+      "expected_result": "Player spawns on the substitute world's marker with its heading; missing spawn gives explicit diagnostic and no player",
+      "limitations": "Real Broome/Orchard world not available on this branch.",
+      "method": "runtime: Main with world_scene replaced by alt fixture (raised floor, rotated spawn) and by a world lacking PlayerSpawn",
+      "status": "PASS",
+      "test_id": "G17"
+    },
+    {
+      "actual_result": "setting=gl_compatibility active=gl_compatibility display=X11",
+      "evidence": {},
+      "expected_result": "Compatibility renderer configured (and active when a display exists)",
+      "limitations": "",
+      "method": "runtime: ProjectSettings + RenderingServer.get_current_rendering_method()",
+      "status": "PASS",
+      "test_id": "G19"
+    }
+  ]
+}

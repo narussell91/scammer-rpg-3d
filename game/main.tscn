@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://game/main.gd" id="1_main"]
 [ext_resource type="PackedScene" path="res://tests/game/test_environment.tscn" id="2_world"]
 [ext_resource type="Script" path="res://game/debug_hud.gd" id="3_hud"]
+[ext_resource type="Script" path="res://game/gameplay/gameplay_director.gd" id="4_gameplay"]
 
 [node name="Main" type="Node3D"]
 script = ExtResource("1_main")
@@ -11,3 +12,7 @@ entrance_markers_path = NodePath("EntranceMarkers")
 
 [node name="DebugHud" type="CanvasLayer" parent="."]
 script = ExtResource("3_hud")
+
+[node name="Gameplay" type="Node" parent="."]
+script = ExtResource("4_gameplay")
+editor_description = "M03 favor loop. Activates only when the world exposes entrances for lukes and every active quest destination."

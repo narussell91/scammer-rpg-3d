@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "stages": {"0": "not_started", "1": "accepted", "2": "objective_complete", "3": "turned_in"},
+  "employment": {
+    "states": ["unemployed", "trial_unlocked", "trial_complete", "hired"],
+    "trial_threshold_per_staff": 30,
+    "trial_tasks": [
+      {"id": "trial_shift_draft", "status": "draft_inactive", "note": "Placeholder ID so the trial gate can be tested. No trial content is approved or playable."}
+    ]
+  },
+  "quests": [
+    {
+      "id": "luke_intro_favor",
+      "giver": "luke",
+      "title": "Coffee Run",
+      "status": "active",
+      "draft": true,
+      "draft_note": "DRAFT REPLACEMENT for 'The Lunch Run' (destination scarrs is outside the current geographic scope). Uses the in-scope Sunday to Sunday entrance. Text and balance need owner approval.",
+      "destination": "sunday_to_sunday",
+      "objective": {"type": "collect", "item": "coffee_token", "count": 1, "proxy_prompt": "Pick up coffee token"},
+      "objective_text": {
+        "1": "Pick up a coffee token at Sunday to Sunday.",
+        "2": "Bring the coffee token back to Luke at Luke's.",
+        "3": "Coffee Run done."
+      },
+      "reward": {"cash": 5, "reputation": {"luke": 30}, "items": {}}
+    },
+    {
+      "id": "nate_first_favor", "giver": "nate", "title": "Low Battery", "status": "draft_inactive", "draft": true,
+      "draft_note": "Contract draft concept. Destination is in scope; content not approved.",
+      "destination": "bar_valentina",
+      "objective": {"type": "collect", "item": "phone_charger", "count": 1, "proxy_prompt": "Pick up charger"},
+      "objective_text": {"1": "Retrieve the charger at Bar Valentina.", "2": "Return the charger to Nate.", "3": "Low Battery done."},
+      "reward": {"cash": 0, "reputation": {"nate": 30}, "items": {}}
+    },
+    {
+      "id": "kris_first_favor", "giver": "kris", "title": "Morning Shift", "status": "draft_inactive", "draft": true,
+      "draft_note": "Contract draft concept. Destination is in scope; it overlaps the active Coffee Run and needs owner direction.",
+      "destination": "sunday_to_sunday",
+      "objective": {"type": "collect", "item": "coffee_token", "count": 1, "proxy_prompt": "Pick up coffee order"},
+      "objective_text": {"1": "Collect the coffee order.", "2": "Bring it back to Kris.", "3": "Morning Shift done."},
+      "reward": {"cash": 0, "reputation": {"kris": 30}, "items": {}}
+    },
+    {
+      "id": "matan_first_favor", "giver": "matan", "title": "Read the Tag", "status": "draft_inactive", "draft": true,
+      "draft_note": "Contract destination leisure_centre is outside current scope. Awaiting destination and content approval.",
+      "destination": null, "destination_out_of_scope": "leisure_centre",
+      "objective": null, "objective_text": {}, "reward": {"cash": 0, "reputation": {"matan": 30}, "items": {}}
+    },
+    {
+      "id": "andruw_first_favor", "giver": "andruw", "title": "The Grail Hunt", "status": "draft_inactive", "draft": true,
+      "draft_note": "Contract destination colbo is outside current scope. Awaiting destination and content approval.",
+      "destination": null, "destination_out_of_scope": "colbo",
+      "objective": null, "objective_text": {}, "reward": {"cash": 0, "reputation": {"andruw": 30}, "items": {}}
+    },
+    {
+      "id": "kemal_first_favor", "giver": "kemal", "title": "Missing SKU", "status": "draft_inactive", "draft": true,
+      "draft_note": "Contract destination ending_soon is outside current scope. Awaiting destination and content approval.",
+      "destination": null, "destination_out_of_scope": "ending_soon",
+      "objective": null, "objective_text": {}, "reward": {"cash": 0, "reputation": {"kemal": 30}, "items": {}}
+    }
+  ]
+}

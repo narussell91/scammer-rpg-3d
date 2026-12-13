@@ -1,0 +1,58 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://tests/game/gameplay_fixture.gd" id="1_fixture"]
+
+[sub_resource type="ProceduralSkyMaterial" id="Sky_mat"]
+sky_top_color = Color(0.45, 0.6, 0.78, 1)
+sky_horizon_color = Color(0.72, 0.76, 0.8, 1)
+ground_horizon_color = Color(0.72, 0.76, 0.8, 1)
+
+[sub_resource type="Sky" id="Sky_res"]
+sky_material = SubResource("Sky_mat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 2
+sky = SubResource("Sky_res")
+ambient_light_source = 3
+ambient_light_energy = 0.55
+
+[node name="GameplayFixture" type="Node3D"]
+script = ExtResource("1_fixture")
+editor_description = "M03 gameplay engineering fixture. Not the Lower East Side."
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.25, 0.433013, 0, 0.866025, 0.5, -0.5, -0.433013, 0.75, 0, 20, 0)
+shadow_enabled = true
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 0.15, 6)
+
+[node name="Entrances" type="Node3D" parent="."]
+
+[node name="lukes" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -8, 0.15, -4)
+metadata/business_id = "lukes"
+metadata/display_name = "Luke's"
+
+[node name="bar_valentina" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -8, 0.15, 14)
+metadata/business_id = "bar_valentina"
+metadata/display_name = "Bar Valentina"
+
+[node name="dudleys" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -8, 0.15, 22)
+metadata/business_id = "dudleys"
+metadata/display_name = "Dudley's"
+
+[node name="sunday_to_sunday" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8, 0.15, -12)
+metadata/business_id = "sunday_to_sunday"
+metadata/display_name = "Sunday to Sunday"
+
+[node name="kallmeyer" type="Marker3D" parent="Entrances"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8, 0.15, 10)
+metadata/business_id = "kallmeyer"
+metadata/display_name = "Kallmeyer"

@@ -29,12 +29,15 @@ extends CharacterBody3D
 var _gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity", 9.8)
 ## Number of curb/step corrections applied; diagnostic only.
 var steps_taken: int = 0
+## False while a modal UI (dialogue) owns input. Movement input reads as
+## zero, so the body decelerates normally and gravity still applies.
+var input_enabled: bool = true
 
 
 func _physics_process(delta: float) -> void:
 	var input := _read_move_input()
 	var direction := _camera_relative(input)
-	var speed := run_speed_mps if Input.is_action_pressed(&"sprint") else walk_speed_mps
+	var speed := run_speed_mps if input_enabled and Input.is_action_pressed(&"sprint") else walk_speed_mps
 	var target := direction * speed
 
 	var horizontal := Vector3(velocity.x, 0.0, velocity.z)
@@ -57,6 +60,8 @@ func _physics_process(delta: float) -> void:
 
 
 func _read_move_input() -> Vector2:
+	if not input_enabled:
+		return Vector2.ZERO
 	# get_vector clamps the combined vector to length 1, so diagonals are
 	# never faster than a single direction.
 	return Input.get_vector(&"move_left", &"move_right", &"move_forward", &"move_backward")
@@ -127,3 +132,12 @@ func place_at(spawn: Transform3D) -> void:
 
 func get_horizontal_speed() -> float:
 	return Vector2(velocity.x, velocity.z).length()
+
+
+## Gates player-driven movement, camera and interaction input together (used
+## by modal UI such as dialogue). Re-enabling restores the exact same camera
+## yaw, pitch and zoom, because disabling never changes them.
+func set_gameplay_input_enabled(enabled: bool) -> void:
+	input_enabled = enabled
+	camera_controller.set_input_enabled(enabled)
+	interaction.input_enabled = enabled

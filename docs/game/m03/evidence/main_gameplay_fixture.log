@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://saves/savegame_v1.json
