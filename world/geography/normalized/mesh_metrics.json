@@ -1,0 +1,21 @@
+{
+  "building_count": 71,
+  "building_part_count": 71,
+  "mesh_object_count": 267,
+  "triangle_count": 16624,
+  "material_names": [
+    "building_floor",
+    "building_roof",
+    "building_wall",
+    "courtyard_provisional",
+    "curb_ramp",
+    "lukes_storefront_placeholder",
+    "road",
+    "sidewalk"
+  ],
+  "ramp_width_m": 1.0,
+  "frontage_polygon_count": 0,
+  "courtyard_polygon_count": 2,
+  "road_building_overlap_m2": 0.0,
+  "sidewalk_building_overlap_m2": 0.0
+}

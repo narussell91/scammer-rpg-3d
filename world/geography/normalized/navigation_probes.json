@@ -1,0 +1,58 @@
+{
+  "spawn": [
+    -18.704,
+    0.1524,
+    -0.438
+  ],
+  "forward": [
+    0.9997,
+    0.0,
+    0.0234
+  ],
+  "road_targets": [
+    {
+      "id": "orchard_north_8",
+      "position": [
+        2.885,
+        0.2,
+        -7.462
+      ]
+    },
+    {
+      "id": "orchard_south_8",
+      "position": [
+        -2.885,
+        0.2,
+        7.462
+      ]
+    },
+    {
+      "id": "broome_east_8",
+      "position": [
+        7.432,
+        0.2,
+        2.961
+      ]
+    },
+    {
+      "id": "broome_west_8",
+      "position": [
+        -7.432,
+        0.2,
+        -2.961
+      ]
+    }
+  ],
+  "inside_lukes": [
+    -21.429,
+    1.0,
+    12.652
+  ],
+  "lukes_entrance": [
+    -16.5926,
+    0.1524,
+    1.0288
+  ],
+  "sidewalk_y": 0.1524,
+  "road_y": 0.0
+}

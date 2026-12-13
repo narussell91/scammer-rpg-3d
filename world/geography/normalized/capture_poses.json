@@ -1,0 +1,157 @@
+{
+  "poses": [
+    {
+      "id": "v02_overhead",
+      "position": [
+        0,
+        286.537,
+        0
+      ],
+      "look_at": [
+        0,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        -1
+      ],
+      "projection": "orthogonal",
+      "ortho_size": 286.537
+    },
+    {
+      "id": "v03_orchard_north",
+      "position": [
+        5.771,
+        1.65,
+        -14.923
+      ],
+      "look_at": [
+        -5.771,
+        1.4,
+        14.923
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    },
+    {
+      "id": "v04_orchard_south",
+      "position": [
+        -5.771,
+        1.65,
+        14.923
+      ],
+      "look_at": [
+        5.771,
+        1.4,
+        -14.923
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    },
+    {
+      "id": "v05_broome_east",
+      "position": [
+        14.863,
+        1.65,
+        5.923
+      ],
+      "look_at": [
+        -14.863,
+        1.4,
+        -5.923
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    },
+    {
+      "id": "v06_broome_west",
+      "position": [
+        -14.863,
+        1.65,
+        -5.923
+      ],
+      "look_at": [
+        14.863,
+        1.4,
+        5.923
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    },
+    {
+      "id": "v08_lukes",
+      "position": [
+        -14.414,
+        1.65,
+        -4.561
+      ],
+      "look_at": [
+        -16.593,
+        1.5,
+        1.029
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    },
+    {
+      "id": "v09_spawn",
+      "position": [
+        -16.162,
+        1.7,
+        -6.96
+      ],
+      "look_at": [
+        -18.704,
+        0.4,
+        -0.438
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    },
+    {
+      "id": "v07_corner",
+      "position": [
+        7.72,
+        8.0,
+        -9.99
+      ],
+      "look_at": [
+        -9.962,
+        10.0,
+        4.418
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective"
+    }
+  ]
+}

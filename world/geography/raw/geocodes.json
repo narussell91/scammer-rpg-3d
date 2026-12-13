@@ -1,0 +1,3906 @@
+{
+  "intersection_search": {
+    "query": "Orchard Street & Broome Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:34:20.171019+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=Orchard+Street+%26+Broome+Street%2C+Manhattan%2C+New+York",
+    "features": []
+  },
+  "lukes": {
+    "query": "261 Broome Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:34:20.444413+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=261+Broome+Street%2C+Manhattan%2C+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990488,
+            40.718012
+          ]
+        },
+        "properties": {
+          "id": "36031",
+          "gid": "nycpad:venue:36031",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "36031",
+          "country_code": "US",
+          "name": "261 BROOME STREET",
+          "housenumber": "261",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "261 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004130043",
+              "bin": "1005447",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.985737,
+            40.717062
+          ]
+        },
+        "properties": {
+          "id": "27876",
+          "gid": "nycpad:venue:27876",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "27876",
+          "country_code": "US",
+          "name": "176 BROOME STREET",
+          "housenumber": "176",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "176 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003477501",
+              "bin": "1089451",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.988281,
+            40.717373
+          ]
+        },
+        "properties": {
+          "id": "28266",
+          "gid": "nycpad:venue:28266",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "28266",
+          "country_code": "US",
+          "name": "211 BROOME STREET",
+          "housenumber": "211",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "211 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003510001",
+              "bin": "1083428",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.988281,
+            40.717373
+          ]
+        },
+        "properties": {
+          "id": "28270",
+          "gid": "nycpad:venue:28270",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "28270",
+          "country_code": "US",
+          "name": "219 BROOME STREET",
+          "housenumber": "219",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "219 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003510001",
+              "bin": "1083428",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.989324,
+            40.717491
+          ]
+        },
+        "properties": {
+          "id": "35436",
+          "gid": "nycpad:venue:35436",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "35436",
+          "country_code": "US",
+          "name": "227 BROOME STREET",
+          "housenumber": "227",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "227 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004080030",
+              "bin": "1005283",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.989324,
+            40.717491
+          ]
+        },
+        "properties": {
+          "id": "35441",
+          "gid": "nycpad:venue:35441",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "35441",
+          "country_code": "US",
+          "name": "237 BROOME STREET",
+          "housenumber": "237",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "237 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004080030",
+              "bin": "1005283",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.989324,
+            40.717491
+          ]
+        },
+        "properties": {
+          "id": "35443",
+          "gid": "nycpad:venue:35443",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "35443",
+          "country_code": "US",
+          "name": "241 BROOME STREET",
+          "housenumber": "241",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "241 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004080030",
+              "bin": "1005283",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991305,
+            40.718598
+          ]
+        },
+        "properties": {
+          "id": "36111",
+          "gid": "nycpad:venue:36111",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "36111",
+          "country_code": "US",
+          "name": "282 BROOME STREET",
+          "housenumber": "282",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "282 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004140028",
+              "bin": "1005466",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991411,
+            40.718643
+          ]
+        },
+        "properties": {
+          "id": "36117",
+          "gid": "nycpad:venue:36117",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "36117",
+          "country_code": "US",
+          "name": "286 BROOME STREET",
+          "housenumber": "286",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "286 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004140030",
+              "bin": "1005467",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991531,
+            40.718762
+          ]
+        },
+        "properties": {
+          "id": "36123",
+          "gid": "nycpad:venue:36123",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "36123",
+          "country_code": "US",
+          "name": "290 BROOME STREET",
+          "housenumber": "290",
+          "street": "BROOME STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "290 BROOME STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004140032",
+              "bin": "1005469",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "bar_valentina": {
+    "query": "85 Orchard Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:34:20.744891+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=85+Orchard+Street%2C+Manhattan%2C+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990488,
+            40.718012
+          ]
+        },
+        "properties": {
+          "id": "36032",
+          "gid": "nycpad:venue:36032",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "36032",
+          "country_code": "US",
+          "name": "85 ORCHARD STREET",
+          "housenumber": "85",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "85 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004130043",
+              "bin": "1005447",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991327,
+            40.715483
+          ]
+        },
+        "properties": {
+          "id": "24729",
+          "gid": "nycpad:venue:24729",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24729",
+          "country_code": "US",
+          "name": "26 ORCHARD STREET",
+          "housenumber": "26",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "26 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002980007",
+              "bin": "1003843",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991262,
+            40.715611
+          ]
+        },
+        "properties": {
+          "id": "24776",
+          "gid": "nycpad:venue:24776",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24776",
+          "country_code": "US",
+          "name": "30 ORCHARD STREET",
+          "housenumber": "30",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "30 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002987504",
+              "bin": "1003845",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991516,
+            40.715914
+          ]
+        },
+        "properties": {
+          "id": "24786",
+          "gid": "nycpad:venue:24786",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24786",
+          "country_code": "US",
+          "name": "37A ORCHARD STREET",
+          "housenumber": "37A",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "37A ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990021",
+              "bin": "1003864",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991721,
+            40.715662
+          ]
+        },
+        "properties": {
+          "id": "24797",
+          "gid": "nycpad:venue:24797",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24797",
+          "country_code": "US",
+          "name": "31B ORCHARD STREET",
+          "housenumber": "31B",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "31B ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990024",
+              "bin": "1077599",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991923,
+            40.715218
+          ]
+        },
+        "properties": {
+          "id": "24812",
+          "gid": "nycpad:venue:24812",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24812",
+          "country_code": "US",
+          "name": "15 ORCHARD STREET",
+          "housenumber": "15",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "15 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990032",
+              "bin": "1003874",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990953,
+            40.717075
+          ]
+        },
+        "properties": {
+          "id": "25210",
+          "gid": "nycpad:venue:25210",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25210",
+          "country_code": "US",
+          "name": "65 ORCHARD STREET",
+          "housenumber": "65",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "65 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080015",
+              "bin": "1003987",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991126,
+            40.716906
+          ]
+        },
+        "properties": {
+          "id": "25221",
+          "gid": "nycpad:venue:25221",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25221",
+          "country_code": "US",
+          "name": "59 ORCHARD STREET",
+          "housenumber": "59",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "59 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080016",
+              "bin": "1003988",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991193,
+            40.716622
+          ]
+        },
+        "properties": {
+          "id": "25234",
+          "gid": "nycpad:venue:25234",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25234",
+          "country_code": "US",
+          "name": "53 ORCHARD STREET",
+          "housenumber": "53",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "53 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080021",
+              "bin": "1079022",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991363,
+            40.716193
+          ]
+        },
+        "properties": {
+          "id": "25244",
+          "gid": "nycpad:venue:25244",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25244",
+          "country_code": "US",
+          "name": "41 ORCHARD STREET",
+          "housenumber": "41",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "41 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080027",
+              "bin": "1003994",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "sunday_to_sunday": {
+    "query": "88 Orchard Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:34:21.024141+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=88+Orchard+Street%2C+Manhattan%2C+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990104,
+            40.717983
+          ]
+        },
+        "properties": {
+          "id": "35410",
+          "gid": "nycpad:venue:35410",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "35410",
+          "country_code": "US",
+          "name": "88 ORCHARD STREET",
+          "housenumber": "88",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "88 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004080010",
+              "bin": "1005274",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991327,
+            40.715483
+          ]
+        },
+        "properties": {
+          "id": "24729",
+          "gid": "nycpad:venue:24729",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24729",
+          "country_code": "US",
+          "name": "26 ORCHARD STREET",
+          "housenumber": "26",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "26 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002980007",
+              "bin": "1003843",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991262,
+            40.715611
+          ]
+        },
+        "properties": {
+          "id": "24776",
+          "gid": "nycpad:venue:24776",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24776",
+          "country_code": "US",
+          "name": "30 ORCHARD STREET",
+          "housenumber": "30",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "30 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002987504",
+              "bin": "1003845",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991516,
+            40.715914
+          ]
+        },
+        "properties": {
+          "id": "24786",
+          "gid": "nycpad:venue:24786",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24786",
+          "country_code": "US",
+          "name": "37A ORCHARD STREET",
+          "housenumber": "37A",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "37A ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990021",
+              "bin": "1003864",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991721,
+            40.715662
+          ]
+        },
+        "properties": {
+          "id": "24797",
+          "gid": "nycpad:venue:24797",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24797",
+          "country_code": "US",
+          "name": "31B ORCHARD STREET",
+          "housenumber": "31B",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "31B ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990024",
+              "bin": "1077599",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991923,
+            40.715218
+          ]
+        },
+        "properties": {
+          "id": "24812",
+          "gid": "nycpad:venue:24812",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24812",
+          "country_code": "US",
+          "name": "15 ORCHARD STREET",
+          "housenumber": "15",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "15 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990032",
+              "bin": "1003874",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990953,
+            40.717075
+          ]
+        },
+        "properties": {
+          "id": "25210",
+          "gid": "nycpad:venue:25210",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25210",
+          "country_code": "US",
+          "name": "65 ORCHARD STREET",
+          "housenumber": "65",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "65 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080015",
+              "bin": "1003987",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991126,
+            40.716906
+          ]
+        },
+        "properties": {
+          "id": "25221",
+          "gid": "nycpad:venue:25221",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25221",
+          "country_code": "US",
+          "name": "59 ORCHARD STREET",
+          "housenumber": "59",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "59 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080016",
+              "bin": "1003988",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991193,
+            40.716622
+          ]
+        },
+        "properties": {
+          "id": "25234",
+          "gid": "nycpad:venue:25234",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25234",
+          "country_code": "US",
+          "name": "53 ORCHARD STREET",
+          "housenumber": "53",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "53 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080021",
+              "bin": "1079022",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991363,
+            40.716193
+          ]
+        },
+        "properties": {
+          "id": "25244",
+          "gid": "nycpad:venue:25244",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25244",
+          "country_code": "US",
+          "name": "41 ORCHARD STREET",
+          "housenumber": "41",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "41 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080027",
+              "bin": "1003994",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "scarrs": {
+    "query": "35 Orchard Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:34:21.324334+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=35+Orchard+Street%2C+Manhattan%2C+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991673,
+            40.715797
+          ]
+        },
+        "properties": {
+          "id": "24789",
+          "gid": "nycpad:venue:24789",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24789",
+          "country_code": "US",
+          "name": "35 ORCHARD STREET",
+          "housenumber": "35",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "35 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990022",
+              "bin": "1003865",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.789341,
+            40.845972
+          ]
+        },
+        "properties": {
+          "id": "694840",
+          "gid": "nycpad:venue:694840",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "694840",
+          "country_code": "US",
+          "name": "35 ORCHARD STREET",
+          "housenumber": "35",
+          "street": "ORCHARD STREET",
+          "postalcode": "10464",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "Bronx County",
+          "county_gid": "whosonfirst:county:102083063",
+          "county_a": "BX",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Bronx",
+          "borough_gid": "whosonfirst:borough:421205773",
+          "neighbourhood": "City Island",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85811075",
+          "label": "35 ORCHARD STREET, Bronx, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "2056290052",
+              "bin": "2082131",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.789472,
+            40.846201
+          ]
+        },
+        "properties": {
+          "id": "694842",
+          "gid": "nycpad:venue:694842",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "694842",
+          "country_code": "US",
+          "name": "35 REAR ORCHARD STREET",
+          "housenumber": "35 REAR",
+          "street": "ORCHARD STREET",
+          "postalcode": "10464",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "Bronx County",
+          "county_gid": "whosonfirst:county:102083063",
+          "county_a": "BX",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Bronx",
+          "borough_gid": "whosonfirst:borough:421205773",
+          "neighbourhood": "City Island",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85811075",
+          "label": "35 REAR ORCHARD STREET, Bronx, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "2056290052",
+              "bin": "2109163",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991327,
+            40.715483
+          ]
+        },
+        "properties": {
+          "id": "24729",
+          "gid": "nycpad:venue:24729",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24729",
+          "country_code": "US",
+          "name": "26 ORCHARD STREET",
+          "housenumber": "26",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "26 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002980007",
+              "bin": "1003843",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991262,
+            40.715611
+          ]
+        },
+        "properties": {
+          "id": "24776",
+          "gid": "nycpad:venue:24776",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24776",
+          "country_code": "US",
+          "name": "30 ORCHARD STREET",
+          "housenumber": "30",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "30 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002987504",
+              "bin": "1003845",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991516,
+            40.715914
+          ]
+        },
+        "properties": {
+          "id": "24786",
+          "gid": "nycpad:venue:24786",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24786",
+          "country_code": "US",
+          "name": "37A ORCHARD STREET",
+          "housenumber": "37A",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "37A ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990021",
+              "bin": "1003864",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991721,
+            40.715662
+          ]
+        },
+        "properties": {
+          "id": "24797",
+          "gid": "nycpad:venue:24797",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24797",
+          "country_code": "US",
+          "name": "31B ORCHARD STREET",
+          "housenumber": "31B",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "31B ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990024",
+              "bin": "1077599",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991923,
+            40.715218
+          ]
+        },
+        "properties": {
+          "id": "24812",
+          "gid": "nycpad:venue:24812",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24812",
+          "country_code": "US",
+          "name": "15 ORCHARD STREET",
+          "housenumber": "15",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "15 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990032",
+              "bin": "1003874",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990953,
+            40.717075
+          ]
+        },
+        "properties": {
+          "id": "25210",
+          "gid": "nycpad:venue:25210",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25210",
+          "country_code": "US",
+          "name": "65 ORCHARD STREET",
+          "housenumber": "65",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "65 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080015",
+              "bin": "1003987",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991126,
+            40.716906
+          ]
+        },
+        "properties": {
+          "id": "25221",
+          "gid": "nycpad:venue:25221",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25221",
+          "country_code": "US",
+          "name": "59 ORCHARD STREET",
+          "housenumber": "59",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "59 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080016",
+              "bin": "1003988",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "leisure_centre": {
+    "query": "48 Hester Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:34:21.681208+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=48+Hester+Street%2C+Manhattan%2C+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990444,
+            40.715598
+          ]
+        },
+        "properties": {
+          "id": "24719",
+          "gid": "nycpad:venue:24719",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24719",
+          "country_code": "US",
+          "name": "48 HESTER STREET",
+          "housenumber": "48",
+          "street": "HESTER STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "48 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002977502",
+              "bin": "1075619",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.999125,
+            40.718758
+          ]
+        },
+        "properties": {
+          "id": "19220",
+          "gid": "nycpad:venue:19220",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19220",
+          "country_code": "US",
+          "name": "217 HESTER STREET",
+          "housenumber": "217",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Little Italy",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85830947",
+          "label": "217 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002350029",
+              "bin": "1003070",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.998801,
+            40.718679
+          ]
+        },
+        "properties": {
+          "id": "19227",
+          "gid": "nycpad:venue:19227",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19227",
+          "country_code": "US",
+          "name": "211 HESTER STREET",
+          "housenumber": "211",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Little Italy",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85830947",
+          "label": "211 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002357501",
+              "bin": "1087870",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.998155,
+            40.718452
+          ]
+        },
+        "properties": {
+          "id": "19246",
+          "gid": "nycpad:venue:19246",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19246",
+          "country_code": "US",
+          "name": "199 HESTER STREET",
+          "housenumber": "199",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Little Italy",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85830947",
+          "label": "199 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002360033",
+              "bin": "1003085",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.998319,
+            40.718772
+          ]
+        },
+        "properties": {
+          "id": "19276",
+          "gid": "nycpad:venue:19276",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19276",
+          "country_code": "US",
+          "name": "201 HESTER STREET",
+          "housenumber": "201",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Little Italy",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85830947",
+          "label": "201 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002360038",
+              "bin": "1003086",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.997214,
+            40.718054
+          ]
+        },
+        "properties": {
+          "id": "19365",
+          "gid": "nycpad:venue:19365",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19365",
+          "country_code": "US",
+          "name": "177 HESTER STREET",
+          "housenumber": "177",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Little Italy",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85830947",
+          "label": "177 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002370029",
+              "bin": "1003096",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.997214,
+            40.718054
+          ]
+        },
+        "properties": {
+          "id": "19367",
+          "gid": "nycpad:venue:19367",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19367",
+          "country_code": "US",
+          "name": "179A HESTER STREET",
+          "housenumber": "179A",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Little Italy",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85830947",
+          "label": "179A HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002370029",
+              "bin": "1003096",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.995897,
+            40.717789
+          ]
+        },
+        "properties": {
+          "id": "19495",
+          "gid": "nycpad:venue:19495",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "19495",
+          "country_code": "US",
+          "name": "157 HESTER STREET",
+          "housenumber": "157",
+          "street": "HESTER STREET",
+          "postalcode": "10013",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "157 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002397501",
+              "bin": "1003115",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990003,
+            40.715521
+          ]
+        },
+        "properties": {
+          "id": "24693",
+          "gid": "nycpad:venue:24693",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24693",
+          "country_code": "US",
+          "name": "40 HESTER STREET",
+          "housenumber": "40",
+          "street": "HESTER STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "40 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002970017",
+              "bin": "1078949",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990107,
+            40.715552
+          ]
+        },
+        "properties": {
+          "id": "24695",
+          "gid": "nycpad:venue:24695",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24695",
+          "country_code": "US",
+          "name": "42 HESTER STREET",
+          "housenumber": "42",
+          "street": "HESTER STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "42 HESTER STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002970017",
+              "bin": "1079637",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "dudleys": {
+    "query": "Dudley's Orchard Street Manhattan New York",
+    "retrieved_at": "2026-12-13T19:34:21.950079+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=Dudley%27s+Orchard+Street+Manhattan+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991327,
+            40.715483
+          ]
+        },
+        "properties": {
+          "id": "24729",
+          "gid": "nycpad:venue:24729",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24729",
+          "country_code": "US",
+          "name": "26 ORCHARD STREET",
+          "housenumber": "26",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "26 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002980007",
+              "bin": "1003843",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991262,
+            40.715611
+          ]
+        },
+        "properties": {
+          "id": "24776",
+          "gid": "nycpad:venue:24776",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24776",
+          "country_code": "US",
+          "name": "30 ORCHARD STREET",
+          "housenumber": "30",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "30 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002987504",
+              "bin": "1003845",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991516,
+            40.715914
+          ]
+        },
+        "properties": {
+          "id": "24786",
+          "gid": "nycpad:venue:24786",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24786",
+          "country_code": "US",
+          "name": "37A ORCHARD STREET",
+          "housenumber": "37A",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "37A ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990021",
+              "bin": "1003864",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991721,
+            40.715662
+          ]
+        },
+        "properties": {
+          "id": "24797",
+          "gid": "nycpad:venue:24797",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24797",
+          "country_code": "US",
+          "name": "31B ORCHARD STREET",
+          "housenumber": "31B",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "31B ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990024",
+              "bin": "1077599",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991923,
+            40.715218
+          ]
+        },
+        "properties": {
+          "id": "24812",
+          "gid": "nycpad:venue:24812",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24812",
+          "country_code": "US",
+          "name": "15 ORCHARD STREET",
+          "housenumber": "15",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "15 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990032",
+              "bin": "1003874",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990953,
+            40.717075
+          ]
+        },
+        "properties": {
+          "id": "25210",
+          "gid": "nycpad:venue:25210",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25210",
+          "country_code": "US",
+          "name": "65 ORCHARD STREET",
+          "housenumber": "65",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "65 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080015",
+              "bin": "1003987",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991126,
+            40.716906
+          ]
+        },
+        "properties": {
+          "id": "25221",
+          "gid": "nycpad:venue:25221",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25221",
+          "country_code": "US",
+          "name": "59 ORCHARD STREET",
+          "housenumber": "59",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "59 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080016",
+              "bin": "1003988",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991193,
+            40.716622
+          ]
+        },
+        "properties": {
+          "id": "25234",
+          "gid": "nycpad:venue:25234",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25234",
+          "country_code": "US",
+          "name": "53 ORCHARD STREET",
+          "housenumber": "53",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "53 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080021",
+              "bin": "1079022",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991363,
+            40.716193
+          ]
+        },
+        "properties": {
+          "id": "25244",
+          "gid": "nycpad:venue:25244",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25244",
+          "country_code": "US",
+          "name": "41 ORCHARD STREET",
+          "housenumber": "41",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "41 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080027",
+              "bin": "1003994",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990488,
+            40.717346
+          ]
+        },
+        "properties": {
+          "id": "35397",
+          "gid": "nycpad:venue:35397",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "35397",
+          "country_code": "US",
+          "name": "66 ORCHARD STREET",
+          "housenumber": "66",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "66 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004080001",
+              "bin": "1081938",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "kallmeyer": {
+    "query": "Kallmeyer Orchard Street Manhattan New York",
+    "retrieved_at": "2026-12-13T19:34:22.253665+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=Kallmeyer+Orchard+Street+Manhattan+New+York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991327,
+            40.715483
+          ]
+        },
+        "properties": {
+          "id": "24729",
+          "gid": "nycpad:venue:24729",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24729",
+          "country_code": "US",
+          "name": "26 ORCHARD STREET",
+          "housenumber": "26",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "26 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002980007",
+              "bin": "1003843",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991262,
+            40.715611
+          ]
+        },
+        "properties": {
+          "id": "24776",
+          "gid": "nycpad:venue:24776",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24776",
+          "country_code": "US",
+          "name": "30 ORCHARD STREET",
+          "housenumber": "30",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "30 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002987504",
+              "bin": "1003845",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991516,
+            40.715914
+          ]
+        },
+        "properties": {
+          "id": "24786",
+          "gid": "nycpad:venue:24786",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24786",
+          "country_code": "US",
+          "name": "37A ORCHARD STREET",
+          "housenumber": "37A",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "37A ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990021",
+              "bin": "1003864",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991721,
+            40.715662
+          ]
+        },
+        "properties": {
+          "id": "24797",
+          "gid": "nycpad:venue:24797",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24797",
+          "country_code": "US",
+          "name": "31B ORCHARD STREET",
+          "housenumber": "31B",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "31B ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990024",
+              "bin": "1077599",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991923,
+            40.715218
+          ]
+        },
+        "properties": {
+          "id": "24812",
+          "gid": "nycpad:venue:24812",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24812",
+          "country_code": "US",
+          "name": "15 ORCHARD STREET",
+          "housenumber": "15",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "15 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990032",
+              "bin": "1003874",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990953,
+            40.717075
+          ]
+        },
+        "properties": {
+          "id": "25210",
+          "gid": "nycpad:venue:25210",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25210",
+          "country_code": "US",
+          "name": "65 ORCHARD STREET",
+          "housenumber": "65",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "65 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080015",
+              "bin": "1003987",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991126,
+            40.716906
+          ]
+        },
+        "properties": {
+          "id": "25221",
+          "gid": "nycpad:venue:25221",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25221",
+          "country_code": "US",
+          "name": "59 ORCHARD STREET",
+          "housenumber": "59",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "59 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080016",
+              "bin": "1003988",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991193,
+            40.716622
+          ]
+        },
+        "properties": {
+          "id": "25234",
+          "gid": "nycpad:venue:25234",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25234",
+          "country_code": "US",
+          "name": "53 ORCHARD STREET",
+          "housenumber": "53",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "53 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080021",
+              "bin": "1079022",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991363,
+            40.716193
+          ]
+        },
+        "properties": {
+          "id": "25244",
+          "gid": "nycpad:venue:25244",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25244",
+          "country_code": "US",
+          "name": "41 ORCHARD STREET",
+          "housenumber": "41",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "41 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080027",
+              "bin": "1003994",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990488,
+            40.717346
+          ]
+        },
+        "properties": {
+          "id": "35397",
+          "gid": "nycpad:venue:35397",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "35397",
+          "country_code": "US",
+          "name": "66 ORCHARD STREET",
+          "housenumber": "66",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "66 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004080001",
+              "bin": "1081938",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "kallmeyer_address": {
+    "query": "83 Orchard Street, Manhattan, New York",
+    "retrieved_at": "2026-12-13T19:40:00+00:00",
+    "url": "https://geosearch.planninglabs.nyc/v2/search?text=83%20Orchard%20Street,%20Manhattan,%20New%20York",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990624,
+            40.717843
+          ]
+        },
+        "properties": {
+          "id": "36039",
+          "gid": "nycpad:venue:36039",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "36039",
+          "country_code": "US",
+          "name": "83 ORCHARD STREET",
+          "housenumber": "83",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Lower East Side",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85831563",
+          "label": "83 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1004130045",
+              "bin": "1005448",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991327,
+            40.715483
+          ]
+        },
+        "properties": {
+          "id": "24729",
+          "gid": "nycpad:venue:24729",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24729",
+          "country_code": "US",
+          "name": "26 ORCHARD STREET",
+          "housenumber": "26",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "26 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002980007",
+              "bin": "1003843",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991262,
+            40.715611
+          ]
+        },
+        "properties": {
+          "id": "24776",
+          "gid": "nycpad:venue:24776",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24776",
+          "country_code": "US",
+          "name": "30 ORCHARD STREET",
+          "housenumber": "30",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "30 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002987504",
+              "bin": "1003845",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991516,
+            40.715914
+          ]
+        },
+        "properties": {
+          "id": "24786",
+          "gid": "nycpad:venue:24786",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24786",
+          "country_code": "US",
+          "name": "37A ORCHARD STREET",
+          "housenumber": "37A",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "37A ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990021",
+              "bin": "1003864",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991721,
+            40.715662
+          ]
+        },
+        "properties": {
+          "id": "24797",
+          "gid": "nycpad:venue:24797",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24797",
+          "country_code": "US",
+          "name": "31B ORCHARD STREET",
+          "housenumber": "31B",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "31B ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990024",
+              "bin": "1077599",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991923,
+            40.715218
+          ]
+        },
+        "properties": {
+          "id": "24812",
+          "gid": "nycpad:venue:24812",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "24812",
+          "country_code": "US",
+          "name": "15 ORCHARD STREET",
+          "housenumber": "15",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "15 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1002990032",
+              "bin": "1003874",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.990953,
+            40.717075
+          ]
+        },
+        "properties": {
+          "id": "25210",
+          "gid": "nycpad:venue:25210",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25210",
+          "country_code": "US",
+          "name": "65 ORCHARD STREET",
+          "housenumber": "65",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "65 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080015",
+              "bin": "1003987",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991126,
+            40.716906
+          ]
+        },
+        "properties": {
+          "id": "25221",
+          "gid": "nycpad:venue:25221",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25221",
+          "country_code": "US",
+          "name": "59 ORCHARD STREET",
+          "housenumber": "59",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "59 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080016",
+              "bin": "1003988",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991193,
+            40.716622
+          ]
+        },
+        "properties": {
+          "id": "25234",
+          "gid": "nycpad:venue:25234",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25234",
+          "country_code": "US",
+          "name": "53 ORCHARD STREET",
+          "housenumber": "53",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "53 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080021",
+              "bin": "1079022",
+              "version": "26d"
+            }
+          }
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -73.991363,
+            40.716193
+          ]
+        },
+        "properties": {
+          "id": "25244",
+          "gid": "nycpad:venue:25244",
+          "layer": "venue",
+          "source": "nycpad",
+          "source_id": "25244",
+          "country_code": "US",
+          "name": "41 ORCHARD STREET",
+          "housenumber": "41",
+          "street": "ORCHARD STREET",
+          "postalcode": "10002",
+          "confidence": 0.8,
+          "match_type": "fallback",
+          "accuracy": "point",
+          "country": "United States",
+          "country_gid": "whosonfirst:country:85633793",
+          "country_a": "USA",
+          "region": "New York",
+          "region_gid": "whosonfirst:region:85688543",
+          "region_a": "NY",
+          "county": "New York County",
+          "county_gid": "whosonfirst:county:102081863",
+          "locality": "New York",
+          "locality_gid": "whosonfirst:locality:85977539",
+          "locality_a": "NYC",
+          "borough": "Manhattan",
+          "borough_gid": "whosonfirst:borough:421205771",
+          "neighbourhood": "Chinatown",
+          "neighbourhood_gid": "whosonfirst:neighbourhood:85810885",
+          "label": "41 ORCHARD STREET, New York, NY, USA",
+          "addendum": {
+            "pad": {
+              "bbl": "1003080027",
+              "bin": "1003994",
+              "version": "26d"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

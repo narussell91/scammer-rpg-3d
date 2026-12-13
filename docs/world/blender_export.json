@@ -1,0 +1,9 @@
+{
+  "blender_version": "5.3.1",
+  "building_objects": 214,
+  "street_objects": 53,
+  "coordinate_space_in": "blender_z_up_y_north_x_east_meters",
+  "export_yup": true,
+  "buildings_glb": "/Users/admin/Dev/scammer-world/world/buildings/generated/buildings.glb",
+  "streets_glb": "/Users/admin/Dev/scammer-world/world/streets/generated/streets.glb"
+}

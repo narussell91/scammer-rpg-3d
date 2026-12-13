@@ -1,0 +1,28 @@
+{
+  "id": "buildings",
+  "name": "NYC Building Footprints",
+  "socrata_id": "5zhs-2jue",
+  "page": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+  "documentation": "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md",
+  "agency": "Office of Technology and Innovation (OTI)",
+  "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+  "native_crs": "EPSG:2263",
+  "api_crs": "EPSG:4326",
+  "working_crs": "EPSG:32118",
+  "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+  "request_url": "https://data.cityofnewyork.us/resource/5zhs-2jue.geojson?%24where=within_box%28the_geom%2C+40.7206868%2C+-73.9940033%2C+40.7153371%2C+-73.9869724%29&%24limit=5000",
+  "http_date": "Sun, 13 Dec 2026 19:34:22 GMT",
+  "bbox_wgs84": {
+    "west": -73.99400334421388,
+    "east": -73.98697237367782,
+    "south": 40.7153371408881,
+    "north": 40.72068675085523,
+    "seed_longitude": -73.990488,
+    "seed_latitude": 40.718012,
+    "radius_m": 220.0
+  },
+  "where": "within_box(the_geom, 40.7206868, -73.9940033, 40.7153371, -73.9869724)",
+  "feature_count": 514,
+  "raw_path": "world/geography/raw/buildings.geojson",
+  "notes": []
+}
