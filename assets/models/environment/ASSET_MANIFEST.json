@@ -1,0 +1,362 @@
+[
+  {
+    "asset_id": "tenement_red",
+    "path": "assets/models/environment/tenement_red.glb",
+    "category": "building",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      10.5,
+      15.56,
+      14.22
+    ],
+    "triangle_count": 10296,
+    "triangle_budget": 24000,
+    "material_slots": 9,
+    "texture_size": 256,
+    "verification_status": "generated; visual review pending",
+    "notes": "Rectangular reference archetype; front +Z in Godot, footprint not surveyed. Preserve geographic collision separately."
+  },
+  {
+    "asset_id": "tenement_brown",
+    "path": "assets/models/environment/tenement_brown.glb",
+    "category": "building",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      8.0,
+      12.66,
+      16.22
+    ],
+    "triangle_count": 6252,
+    "triangle_budget": 24000,
+    "material_slots": 9,
+    "texture_size": 256,
+    "verification_status": "generated; visual review pending",
+    "notes": "Rectangular reference archetype; front +Z in Godot, footprint not surveyed. Preserve geographic collision separately."
+  },
+  {
+    "asset_id": "tenement_painted",
+    "path": "assets/models/environment/tenement_painted.glb",
+    "category": "building",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      11.0,
+      18.46,
+      17.22
+    ],
+    "triangle_count": 12984,
+    "triangle_budget": 24000,
+    "material_slots": 9,
+    "texture_size": 256,
+    "verification_status": "generated; visual review pending",
+    "notes": "Rectangular reference archetype; front +Z in Godot, footprint not surveyed. Preserve geographic collision separately."
+  },
+  {
+    "asset_id": "tenement_dark",
+    "path": "assets/models/environment/tenement_dark.glb",
+    "category": "building",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      12.0,
+      15.56,
+      18.22
+    ],
+    "triangle_count": 11064,
+    "triangle_budget": 24000,
+    "material_slots": 9,
+    "texture_size": 256,
+    "verification_status": "generated; visual review pending",
+    "notes": "Rectangular reference archetype; front +Z in Godot, footprint not surveyed. Preserve geographic collision separately."
+  },
+  {
+    "asset_id": "corner_red",
+    "path": "assets/models/environment/corner_red.glb",
+    "category": "building",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      11.71,
+      15.66,
+      18.81
+    ],
+    "triangle_count": 12192,
+    "triangle_budget": 24000,
+    "material_slots": 7,
+    "texture_size": 256,
+    "verification_status": "generated; visual review pending",
+    "notes": "Rectangular reference archetype; front +Z in Godot, footprint not surveyed. Preserve geographic collision separately."
+  },
+  {
+    "asset_id": "corner_brown",
+    "path": "assets/models/environment/corner_brown.glb",
+    "category": "building",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      12.71,
+      18.56,
+      19.81
+    ],
+    "triangle_count": 15636,
+    "triangle_budget": 24000,
+    "material_slots": 7,
+    "texture_size": 256,
+    "verification_status": "generated; visual review pending",
+    "notes": "Rectangular reference archetype; front +Z in Godot, footprint not surveyed. Preserve geographic collision separately."
+  },
+  {
+    "asset_id": "tree",
+    "path": "assets/models/environment/tree.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      2.696,
+      4.5,
+      2.682
+    ],
+    "triangle_count": 296,
+    "triangle_budget": 2000,
+    "material_slots": 2,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "bench",
+    "path": "assets/models/environment/bench.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      1.8,
+      0.908,
+      0.573
+    ],
+    "triangle_count": 200,
+    "triangle_budget": 2000,
+    "material_slots": 2,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "bike_rack",
+    "path": "assets/models/environment/bike_rack.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.77,
+      0.835,
+      0.07
+    ],
+    "triangle_count": 84,
+    "triangle_budget": 2000,
+    "material_slots": 1,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "street_sign",
+    "path": "assets/models/environment/street_sign.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.85,
+      3.39,
+      0.85
+    ],
+    "triangle_count": 60,
+    "triangle_budget": 2000,
+    "material_slots": 2,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "outdoor_dining",
+    "path": "assets/models/environment/outdoor_dining.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      3.2,
+      2.58,
+      1.8
+    ],
+    "triangle_count": 192,
+    "triangle_budget": 2000,
+    "material_slots": 3,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "window_ac",
+    "path": "assets/models/environment/window_ac.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      0.68,
+      0.46,
+      0.581
+    ],
+    "triangle_count": 108,
+    "triangle_budget": 2000,
+    "material_slots": 2,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "awning",
+    "path": "assets/models/environment/awning.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      3.0,
+      0.569,
+      1.067
+    ],
+    "triangle_count": 80,
+    "triangle_budget": 2000,
+    "material_slots": 2,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "rollup_shutter",
+    "path": "assets/models/environment/rollup_shutter.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      2.92,
+      2.7,
+      0.133
+    ],
+    "triangle_count": 396,
+    "triangle_budget": 2000,
+    "material_slots": 2,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "boutique_front",
+    "path": "assets/models/environment/boutique_front.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      5.0,
+      3.2,
+      0.2
+    ],
+    "triangle_count": 132,
+    "triangle_budget": 2000,
+    "material_slots": 3,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "bodega_front",
+    "path": "assets/models/environment/bodega_front.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      5.0,
+      3.2,
+      0.725
+    ],
+    "triangle_count": 204,
+    "triangle_budget": 2000,
+    "material_slots": 4,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "restaurant_front",
+    "path": "assets/models/environment/restaurant_front.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      5.0,
+      3.2,
+      1.055
+    ],
+    "triangle_count": 144,
+    "triangle_budget": 2000,
+    "material_slots": 3,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "sidewalk_tile",
+    "path": "assets/models/environment/sidewalk_tile.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      2.0,
+      0.15,
+      2.0
+    ],
+    "triangle_count": 12,
+    "triangle_budget": 2000,
+    "material_slots": 1,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "curb",
+    "path": "assets/models/environment/curb.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      2.0,
+      0.18,
+      0.18
+    ],
+    "triangle_count": 12,
+    "triangle_budget": 2000,
+    "material_slots": 1,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  },
+  {
+    "asset_id": "road_tile",
+    "path": "assets/models/environment/road_tile.glb",
+    "category": "environment_prop",
+    "source": "Original procedural project geometry",
+    "license": "Project-owned original asset",
+    "dimensions_m": [
+      4.0,
+      0.05,
+      4.0
+    ],
+    "triangle_count": 12,
+    "triangle_budget": 2000,
+    "material_slots": 1,
+    "texture_size": null,
+    "verification_status": "generated; visual review pending",
+    "notes": "Generic modular asset; signs intentionally blank; facade modules mount to host geometry."
+  }
+]

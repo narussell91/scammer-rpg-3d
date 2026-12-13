@@ -1,0 +1,67 @@
+{
+  "suite": "m02",
+  "owner_visual_approval": false,
+  "completion": "PASS_TECHNICAL_PENDING_OWNER_VISUAL",
+  "results": [
+    {
+      "test_id": "test_m02_geometry",
+      "status": "PASS",
+      "command": "tools/geography/.venv/bin/python -m unittest tests.world.test_m02_geometry -v",
+      "actual_result": "13 tests, OK",
+      "covers": "source hashes, 71 ids, marker transforms, yaw frames, outward normals, party-wall ownership, footprint vertices, roof heights, 27 GLBs, sidewalk placement"
+    },
+    {
+      "test_id": "test_geography",
+      "status": "PASS",
+      "command": "tools/geography/.venv/bin/python -m unittest tests.world.test_geography -v",
+      "actual_result": "7 tests, OK"
+    },
+    {
+      "test_id": "godot_import",
+      "status": "PASS",
+      "command": "Godot --headless --path . --editor --import --quit",
+      "actual_result": "exit 0"
+    },
+    {
+      "test_id": "validate_world",
+      "status": "PASS",
+      "command": "Godot --headless --path . -s res://tests/world/validate_world.gd",
+      "actual_result": "scene_contract, ground_rays, spawn_rest, street_crossing, building_collision PASS"
+    },
+    {
+      "test_id": "validate_m02",
+      "status": "PASS",
+      "command": "Godot --headless --path . -s res://tests/world/validate_m02.gd",
+      "actual_result": "default_fixture, world_launch, collision_split (354 bodies, 0 leaked, 87 proxies), entrance_bind_once, camera_yaw_frame, four_street_arms, building_collision, business_emit, camera_orbit_zoom PASS",
+      "evidence": "docs/world/m02/validation_runtime.json"
+    },
+    {
+      "test_id": "game_headless",
+      "status": "PASS",
+      "command": "Godot --headless --path . --fixed-fps 60 -s res://tests/game/run_tests.gd",
+      "actual_result": "17 results, 0 FAIL",
+      "skips": "G14 NOT_RUN because the display was headless. Not counted as a pass. xvfb/xdotool were not used; this machine is macOS."
+    },
+    {
+      "test_id": "screenshots",
+      "status": "PASS",
+      "command": "Godot --path . --rendering-method gl_compatibility -s res://tests/world/capture_m02.gd",
+      "actual_result": "14 PNGs at 1280x720, 0 decorative trimesh colliders, 87 proxies",
+      "evidence": "docs/world/m02/screenshots/"
+    },
+    {
+      "test_id": "performance_desktop",
+      "status": "PASS",
+      "command": "Godot --path . --rendering-method gl_compatibility -s res://tests/world/perf_m02.gd",
+      "actual_result": "1803 frames, median 60.09 fps, p95 17.154 ms, primitives median 106738, draw calls median 730",
+      "evidence": "docs/world/m02/performance.json",
+      "exception": "Draw calls exceed the 350 review threshold. Frame time and triangle count met the desktop budgets."
+    },
+    {
+      "test_id": "web_export",
+      "status": "BLOCKED",
+      "command": "Godot --headless --path . --export-release Web /tmp/m02_web_test/index.html",
+      "actual_result": "exit 1. Project has no export_presets.cfg. No web FPS recorded."
+    }
+  ]
+}

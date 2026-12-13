@@ -1,0 +1,263 @@
+{
+  "commit": "5be28e4",
+  "note": "Shots are included in the commit that adds this file. Owner visual approval is false.",
+  "renderer": "gl_compatibility",
+  "size": [
+    1280,
+    720
+  ],
+  "views": [
+    {
+      "basis_z": [
+        0.0,
+        1.0,
+        -0.0000000437113882867379
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "01_overhead",
+      "origin": [
+        0.0,
+        220.0,
+        0.0
+      ],
+      "path": "res://docs/world/m02/screenshots/01_overhead_godot.png",
+      "projection": "ortho",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.326070576906204,
+        -0.0200840570032597,
+        -0.945132076740265
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "02_orchard_north",
+      "origin": [
+        5.80000019073486,
+        1.64999997615814,
+        -18.0
+      ],
+      "path": "res://docs/world/m02/screenshots/02_orchard_north_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.31577855348587,
+        -0.053287610411644,
+        0.947335422039032
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "03_orchard_south",
+      "origin": [
+        -8.0,
+        1.64999997615814,
+        28.0
+      ],
+      "path": "res://docs/world/m02/screenshots/03_orchard_south_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.979627430438995,
+        -0.0440832376480103,
+        0.195925444364548
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "04_broome_east",
+      "origin": [
+        12.0,
+        1.64999997615814,
+        6.0
+      ],
+      "path": "res://docs/world/m02/screenshots/04_broome_east_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        -0.872284591197968,
+        -0.0654213353991508,
+        -0.484602630138397
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "05_broome_west",
+      "origin": [
+        -22.0,
+        1.64999997615814,
+        -8.0
+      ],
+      "path": "res://docs/world/m02/screenshots/05_broome_west_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.945372939109802,
+        -0.224526092410088,
+        -0.236343279480934
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "06_corner",
+      "origin": [
+        -4.0,
+        2.20000004768372,
+        8.0
+      ],
+      "path": "res://docs/world/m02/screenshots/06_corner_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.368330210447311,
+        -0.0781306475400925,
+        -0.92640620470047
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "07_lukes",
+      "origin": [
+        -13.3000001907349,
+        1.70000004768372,
+        -7.30000019073486
+      ],
+      "path": "res://docs/world/m02/screenshots/07_lukes_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.977254569530487,
+        -0.0514344498515129,
+        0.205737829208374
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "08_orchard_shops",
+      "origin": [
+        -6.5,
+        1.70000004768372,
+        14.0
+      ],
+      "path": "res://docs/world/m02/screenshots/08_orchard_shops_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.413205534219742,
+        -0.0537167228758335,
+        -0.909052073955536
+      ],
+      "fov": 60.0,
+      "height": 720,
+      "id": "09_sunday_kallmeyer",
+      "origin": [
+        -4.0,
+        1.70000004768372,
+        6.0
+      ],
+      "path": "res://docs/world/m02/screenshots/09_sunday_kallmeyer_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.712470471858978,
+        -0.284988164901733,
+        -0.641223549842834
+      ],
+      "fov": 40.0,
+      "height": 720,
+      "id": "11_windows",
+      "origin": [
+        -12.5,
+        4.5,
+        -2.0
+      ],
+      "path": "res://docs/world/m02/screenshots/11_windows_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.842151999473572,
+        0.336860805749893,
+        0.421075940132141
+      ],
+      "fov": 55.0,
+      "height": 720,
+      "id": "12_oblique",
+      "origin": [
+        -2.0,
+        16.0,
+        18.0
+      ],
+      "path": "res://docs/world/m02/screenshots/12_oblique_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.808580756187439,
+        0.235836029052734,
+        0.539053380489349
+      ],
+      "fov": 45.0,
+      "height": 720,
+      "id": "13_furniture",
+      "origin": [
+        -19.4440002441406,
+        1.65199995040894,
+        -75.4169998168945
+      ],
+      "path": "res://docs/world/m02/screenshots/13_furniture_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.939435303211212,
+        0.342020124197006,
+        -0.0219897069036961
+      ],
+      "fov": 65.0,
+      "height": 720,
+      "id": "10_spawn_player",
+      "origin": [
+        -17.2854557037354,
+        2.13567304611206,
+        -0.471204400062561
+      ],
+      "path": "res://docs/world/m02/screenshots/10_spawn_player_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    },
+    {
+      "basis_z": [
+        0.977879762649536,
+        0.207911714911461,
+        -0.0228895898908377
+      ],
+      "fov": 65.0,
+      "height": 720,
+      "id": "14_wide_player",
+      "origin": [
+        -16.0441646575928,
+        2.18474316596985,
+        -0.500259757041931
+      ],
+      "path": "res://docs/world/m02/screenshots/14_wide_player_godot.png",
+      "projection": "perspective",
+      "width": 1280
+    }
+  ]
+}

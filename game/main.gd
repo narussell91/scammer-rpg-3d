@@ -59,6 +59,12 @@ func _ready() -> void:
 
 	if not entrance_markers_path.is_empty():
 		var markers := world.get_node_or_null(entrance_markers_path)
+		# The fixture parents markers at EntranceMarkers. The surveyed world
+		# parents them at Entrances. Either name binds; neither is renamed.
+		if markers == null:
+			markers = world.get_node_or_null(^"Entrances")
+		if markers == null:
+			markers = world.get_node_or_null(^"EntranceMarkers")
 		if markers:
 			EntranceBinder.bind_markers(markers)
 		else:

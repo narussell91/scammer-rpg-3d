@@ -1,0 +1,122 @@
+{
+  "task_id": "m02-environment",
+  "completion": "PASS_TECHNICAL_PENDING_OWNER_VISUAL",
+  "branch": "feature/m02-environment",
+  "base_sha": "5be28e4cd0f7ea74df3277f50af073e207ebabe9",
+  "head_sha": "this file is inside the commit; git rev-parse HEAD on feature/m02-environment",
+  "commits": [],
+  "changed_paths_note": "See git show --stat for the commit that adds this file.",
+  "tool_versions": {
+    "godot": "4.8.stable.official.6b1d9928d",
+    "blender": "5.3.1",
+    "python": "3.12",
+    "renderer": "gl_compatibility",
+    "physics": "Jolt Physics"
+  },
+  "commands": [
+    "tools/geography/.venv/bin/python tools/art/m02/classify_frontages.py",
+    "tools/geography/.venv/bin/python tools/art/m02/build_facades.py",
+    "tools/geography/.venv/bin/python tools/art/m02/place_props.py",
+    "tools/geography/.venv/bin/python -m unittest tests.world.test_m02_geometry tests.world.test_geography -v",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --editor --import --quit",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . -s res://tests/world/validate_world.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . -s res://tests/world/validate_m02.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --fixed-fps 60 -s res://tests/game/run_tests.gd -- --report=tests/game/evidence/runtime_headless.json",
+    "/Applications/Godot.app/Contents/MacOS/Godot --path . --rendering-method gl_compatibility --rendering-driver opengl3 --display-driver macos --audio-driver Dummy -s res://tests/world/capture_m02.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --path . --rendering-method gl_compatibility --rendering-driver opengl3 --display-driver macos --audio-driver Dummy -s res://tests/world/perf_m02.gd"
+  ],
+  "asset_counts": {
+    "kit_glbs": 27,
+    "street_kit": 7,
+    "environment_kit": 20,
+    "facade_buildings": 71,
+    "facade_triangles": 191085,
+    "facade_bytes": 21136748,
+    "facade_materials": 16,
+    "props": 207,
+    "prop_kinds": {
+      "streetlight": 54,
+      "tree": 31,
+      "bollard": 30,
+      "trash_can": 36,
+      "planter": 25,
+      "hydrant": 22,
+      "bench": 5,
+      "traffic_signal": 2,
+      "street_sign": 2
+    },
+    "collision_proxies": 87,
+    "outdoor_dining": "not_placed",
+    "dumpster": "kit_only_not_instanced"
+  },
+  "building_coverage": {
+    "expected": 71,
+    "facade_nodes": 71,
+    "register_rows": 71,
+    "archetypes": {
+      "corner_mixed_use": 22,
+      "midblock_mixed_use": 33,
+      "exception": 8,
+      "narrow_tenement": 6,
+      "residential_tenement": 2,
+      "commercial_loft": 0
+    }
+  },
+  "source_hash_comparison": {
+    "world/geography/normalized/buildings.geojson": "8d30c021ec1b376a9fc4767d0d006d8d28d2784b197d04d08a118db6fa564557",
+    "world/geography/normalized/entrance_edges.json": "fd8c58076c854a30d63d8db0a5e08d2f58305ba03d29a41290b812b511aa0bfc",
+    "world/geography/BUILDING_REGISTER.json": "634a19d0dac5f4835749c98a32dedfd3e1d4414d1411311f673017c75325620c",
+    "world/geography/LOCATION_REGISTER.json": "081f1ddb2989e151aa794038e16cdcef5d8c68d8d08098952b1ab2d215ee449f",
+    "world/geography/WORLD_ORIGIN.json": "6ab385e80dfe256577c63308d00ea1b07fa63936a237fd25c1a541aae19bbcfc",
+    "world/geography/normalized/mesh_metrics.json": "12cb5c66d5c7fd1709f695ec77c71454f1c7502fe8802170e37368d5e11b8b15",
+    "result": "unchanged"
+  },
+  "tests": "docs/world/m02/validation.json",
+  "visual_gates": {
+    "V01": {"status": "PASS", "evidence": "docs/world/m02/screenshots/01_overhead_godot.png", "owner": false},
+    "V02": {"status": "PASS", "evidence": "docs/world/m02/screenshots/02_orchard_north_godot.png", "owner": false},
+    "V03": {"status": "PASS", "evidence": "docs/world/m02/screenshots/06_corner_godot.png", "owner": false},
+    "V04": {"status": "PASS", "evidence": "docs/world/m02/screenshots/07_lukes_godot.png", "note": "Shop glass is one pane. Green awning reads very dark in this sun angle.", "owner": false},
+    "V05": {"status": "PASS", "evidence": "docs/world/m02/screenshots/12_oblique_godot.png", "note": "Agent read of landings and rails, not a match against the study mesh.", "owner": false},
+    "V06": {"status": "PASS", "evidence": "docs/world/m02/screenshots/11_windows_godot.png", "owner": false},
+    "V07": {"status": "PASS", "evidence": "docs/world/m02/screenshots/12_oblique_godot.png", "owner": false},
+    "V08": {"status": "PASS", "evidence": "docs/world/m02/screenshots/04_broome_east_godot.png", "owner": false},
+    "V09": {"status": "PASS", "evidence": "docs/world/m02/screenshots/13_furniture_godot.png", "owner": false},
+    "V10": {"status": "PASS", "evidence": "docs/world/m02/screenshots/02_orchard_north_godot.png", "note": "Agent read only. Some storefronts in shade are dark.", "owner": false},
+    "V11": {"status": "PASS", "evidence": "docs/world/m02/screenshots/12_oblique_godot.png", "note": "Stills show solid volumes. Popping was not filmed separately.", "owner": false},
+    "V12": {"status": "PASS", "evidence": "docs/world/m02/screenshots/08_orchard_shops_godot.png", "note": "Fascia is unlettered.", "owner": false}
+  },
+  "performance_baseline": {
+    "frame_time": "not captured before this facade pass",
+    "mesh_baseline": "docs/world/HANDOFF.json greybox counts"
+  },
+  "performance_m02": "docs/world/m02/performance.json",
+  "exceptions": [
+    "Draw calls median 730 and p95 1015 exceed the 200 target and 350 review threshold. Visible primitives and desktop frame time met their budgets, so per-building meshes were kept.",
+    "Web export did not run. The project has no export_presets.cfg. No web FPS is claimed.",
+    "Outdoor dining was not placed.",
+    "Dumpster remains a kit asset and is not instanced.",
+    "Traffic signals are generic_estimate placements, not a surveyed inventory.",
+    "commercial_loft count is 0 after the party-edge fix."
+  ],
+  "known_flaws": [
+    "Shop windows are single dark panes.",
+    "The Luke's awning reads nearly black in view 07.",
+    "Tree canopies are low poly and can visually crowd a facade.",
+    "Rooftop tanks are generic boxes, not surveyed towers.",
+    "The first performance frame logged look_at before the camera was in the tree. The 1803-frame sample followed it."
+  ],
+  "unverified_locations": [
+    "Traffic signal poles at the Broome/Orchard sidewalk corners.",
+    "All five business entrances remain estimated/medium as in the source markers.",
+    "Rooftop tanks.",
+    "Web runtime."
+  ],
+  "owner_visual_approval": false,
+  "next_steps": [
+    "Nate reviews the 14 Godot screenshots and sets visual approval.",
+    "If draw calls matter on a weaker GPU, merge facade primitives by material.",
+    "Add a Web export preset and templates before claiming a browser frame time.",
+    "Do not merge this branch into main from this task."
+  ]
+}

@@ -69,6 +69,17 @@ def finish(name,objects,budget,kind,notes=""):
     bpy.ops.object.join();o=bpy.context.object;o.name=name
     bpy.context.scene.cursor.location=(0,0,0)
     bpy.ops.object.origin_set(type="ORIGIN_CURSOR")
+    # Join can leave the render UV on a non-brick map. Buildings authored
+    # BrickUV in meters; that layer has to stay active or the glTF bakes
+    # the wrong coordinates and Godot shows stretched brick.
+    brick_uv=o.data.uv_layers.get("BrickUV")
+    if brick_uv:
+        o.data.uv_layers.active=brick_uv
+        brick_uv.active_render=True
+    if kind=="building":
+        assert brick_uv is not None, (name, [layer.name for layer in o.data.uv_layers])
+    elif any(slot.material and slot.material.node_tree and any(n.type=="TEX_IMAGE" for n in slot.material.node_tree.nodes) for slot in o.material_slots):
+        assert o.data.uv_layers.active is not None, name
     o.data.calc_loop_triangles(); tris=len(o.data.loop_triangles)
     assert tris<=budget,(name,tris,budget)
     points=[o.matrix_world@Vector(v) for v in o.bound_box]
