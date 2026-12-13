@@ -2,8 +2,8 @@
 
 Brick courses are 0.075 m and brick widths are 0.22 m. A 256 px tile covers
 2.0 m, which is 128 px/m. UVs are position_in_meters / 2.0, so the pattern
-does not stretch when a wall gets longer. Asphalt and concrete use a 4 m
-tile (64 px/m at 256 px) because ground grain should stay quieter than brick.
+does not stretch when a wall gets longer. Ground grain is low amplitude.
+The street shader repeats asphalt every 6 m and concrete every 4 m.
 """
 
 from __future__ import annotations
@@ -57,7 +57,15 @@ def brick_image(base: tuple[int, int, int], mortar: tuple[int, int, int], seed: 
     return image
 
 
-def grain_image(size: int, base: tuple[int, int, int], seed: int, seams: float | None) -> Image.Image:
+def grain_image(
+    size: int,
+    base: tuple[int, int, int],
+    seed: int,
+    seams: float | None,
+    amplitude: float = 10.0,
+    seam_strength: float = 18.0,
+    sine: float = 3.0,
+) -> Image.Image:
     rng = random.Random(seed)
     # Low-frequency field, then a slight per-pixel wobble. Avoids stripes.
     field = [[rng.uniform(-1, 1) for _ in range(32)] for _ in range(32)]
@@ -79,12 +87,12 @@ def grain_image(size: int, base: tuple[int, int, int], seed: int, seams: float |
                 + field[y1][x0] * (1 - tx) * ty
                 + field[y1][x1] * tx * ty
             )
-            delta = noise * 10 + math.sin(x * 0.05 + y * 0.04) * 3
+            delta = noise * amplitude + math.sin(x * 0.05 + y * 0.04) * sine
             if seams:
                 mx = x % seams
                 my = y % seams
                 if mx < 2 or my < 2:
-                    delta -= 18
+                    delta -= seam_strength
             pixels[x, y] = _shift(base, delta)
     return image
 
@@ -99,16 +107,17 @@ LIBRARY = {
     "brick_buff": ("brick", (168, 150, 122), (96, 90, 80), 23),
     "brick_dark": ("brick", (78, 42, 36), (58, 54, 50), 29),
     "stone": ("grain", (138, 126, 108), 31, None),
-    "asphalt": ("grain", (58, 58, 56), 41, None),
-    "concrete": ("grain", (148, 142, 130), 47, 96),
+    "asphalt": ("grain", (54, 54, 52), 41, None),
+    "concrete": ("grain", (158, 150, 136), 47, 96),
+    "lot": ("grain", (132, 126, 114), 67, None),
     "roof": ("grain", (42, 42, 40), 53, None),
     "iron": ("grain", (28, 30, 32), 59, None),
     "door": ("grain", (62, 40, 28), 61, None),
-    "glass": ("flat", (18, 32, 40)),
-    "shop_green": ("flat", (18, 36, 28)),
-    "shop_burgundy": ("flat", (72, 28, 32)),
-    "shop_navy": ("flat", (24, 36, 52)),
-    "shop_black": ("flat", (22, 22, 24)),
+    "glass": ("flat", (52, 74, 86)),
+    "shop_green": ("flat", (46, 78, 58)),
+    "shop_burgundy": ("flat", (110, 48, 54)),
+    "shop_navy": ("flat", (42, 58, 82)),
+    "shop_black": ("flat", (48, 48, 52)),
     "shop_cream": ("flat", (176, 160, 128)),
     "brass": ("flat", (120, 92, 48)),
 }
@@ -144,8 +153,16 @@ def write_textures(directory: Path | None = None) -> dict[str, bytes]:
         if kind == "brick":
             image = brick_image(spec[1], spec[2], spec[3])
         elif kind == "grain":
-            size = GROUND_SIZE if name in {"asphalt", "concrete"} else 128 if name in {"stone", "roof", "iron", "door"} else 64
-            image = grain_image(size, spec[1], spec[2], spec[3])
+            size = GROUND_SIZE if name in {"asphalt", "concrete", "lot"} else 128 if name in {"stone", "roof", "iron", "door"} else 64
+            # Asphalt and lot stay low-contrast. Concrete keeps a slab seam, quieter than M02.
+            if name == "asphalt":
+                image = grain_image(size, spec[1], spec[2], spec[3], amplitude=4.0, seam_strength=0.0, sine=0.0)
+            elif name == "concrete":
+                image = grain_image(size, spec[1], spec[2], spec[3], amplitude=5.0, seam_strength=9.0, sine=1.2)
+            elif name == "lot":
+                image = grain_image(size, spec[1], spec[2], spec[3], amplitude=4.0, seam_strength=0.0, sine=0.0)
+            else:
+                image = grain_image(size, spec[1], spec[2], spec[3])
         else:
             image = flat_image(spec[1])
         target = directory / f"{name}.png"

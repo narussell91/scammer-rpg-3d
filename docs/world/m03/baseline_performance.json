@@ -1,0 +1,35 @@
+{
+  "baseline": "No M01 frame-time route was captured on this machine before the facade pass. docs/world/HANDOFF.json records the greybox mesh counts only.",
+  "budgets": {
+    "desktop_fps_target": 60,
+    "desktop_p95_frame_ms_target": 25,
+    "visible_draw_calls_review_threshold": 350,
+    "visible_draw_calls_target": 200,
+    "visible_triangles_target": 200000
+  },
+  "buffer_mem_bytes": 21437112,
+  "cpu": "Apple M5 Pro",
+  "draw_calls_median": 730,
+  "draw_calls_p95": 1015,
+  "duration_s": 30.009708,
+  "fps_median": 139.024051160851,
+  "frame_ms_median": 7.193,
+  "frame_ms_p95": 13.409,
+  "frames": 3603,
+  "godot": "4.8-stable (official)",
+  "gpu": "Apple M5 Pro",
+  "gpu_api": "4.1 Metal - 90.5",
+  "node_count": 1085,
+  "os": "macOS 26.6.2",
+  "physics": "Jolt Physics",
+  "primitives_median": 106738,
+  "primitives_p95": 181947,
+  "renderer": "gl_compatibility",
+  "resolution": [
+    1280,
+    720
+  ],
+  "route": "street-level polyline around Broome/Orchard, eye height 1.65 m, FOV 65, looped for 30 s after 3 s warmup",
+  "static_mem_bytes": 117218213,
+  "texture_mem_bytes": 10836977
+}

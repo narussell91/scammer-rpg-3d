@@ -1,0 +1,71 @@
+{
+  "task_id": "M03-B",
+  "base_sha": "4c32a71fea138e40d216142317a1b7eab52aa472",
+  "head_sha_or_git_rev_parse_instruction": "This file is in the M03-B commit. git rev-parse HEAD on feature/m03-world-refinement is the head SHA. Do not merge into main.",
+  "branch": "feature/m03-world-refinement",
+  "owner_visual_approval": false,
+  "changed_paths": [
+    "assets/textures/environment/",
+    "docs/world/m03/",
+    "export_presets.cfg",
+    "tests/world/",
+    "tools/art/m02/build_facades.py",
+    "tools/art/m02/ground_continuity.py",
+    "tools/art/m02/textures.py",
+    "world/buildings/generated/m02/",
+    "world/lower_east_side/",
+    "world/streets/generated/m03/"
+  ],
+  "run_commands": [
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --import",
+    "tools/geography/.venv/bin/python -m unittest discover -s tests/world -v",
+    "/Applications/Godot.app/Contents/MacOS/Godot --path . -s res://tests/world/perf_m03.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --path . -s res://tests/world/capture_m03.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . -s res://tests/world/validate_m03.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . -s res://tests/world/validate_m02.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . -s res://tests/world/validate_world.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . -s res://tests/game/run_tests.gd",
+    "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --export-release Web export/web/index.html",
+    "python3 -m http.server 8765 --bind 127.0.0.1 --directory export/web"
+  ],
+  "tests_executed": [
+    "tests/world unittest: 25 passed",
+    "validate_m03: facade_batches, generic_kept, boundary_collision, ground_rays, storefront_fixture passed",
+    "validate_m02: fixture, world launch, collision split, five entrances, four street arms, building stop, camera orbit passed",
+    "validate_world: scene contract, ground rays, spawn rest, street crossing, building collision passed",
+    "tests/game/run_tests.gd: 17 results, 0 FAIL"
+  ],
+  "tests_not_run": [
+    "G14 mouse-capture release: NOT_RUN because the game suite was headless and the right mouse button did not capture the pointer"
+  ],
+  "screenshots": "docs/world/m03/screenshots/ — matched M02 poses 01-14, seam 15, boundary 16, and web_startup, web_after_w, web_after_e, web_probe",
+  "metrics": {
+    "desktop_before": "docs/world/m03/baseline_performance.json median draws 730, primitives 106738, fps 139.0, p95 frame 13.409 ms",
+    "desktop_after": "docs/world/m03/performance.json median draws 339, p95 draws 504, primitives 123329, p95 primitives 196841, fps 158.9, p95 frame 13.861 ms, texture 11361263 bytes",
+    "draw_call_review_350": "median pass, route p95 504 does not",
+    "draw_call_stretch_200": "not met",
+    "web_fps_median": 59.88,
+    "web_bytes": {"pck": 13398752, "wasm": 32012415, "js": 282807, "html": 5523}
+  },
+  "assumptions": [
+    "Godot (x, y, z) = (east, up, -north). Storefront and prop fronts are +Z. The player and camera face -Z.",
+    "Courtyard holes stay on the existing facade floor and are not filled again.",
+    "No lane-marking survey is in the normalized centerlines, so no markings were added.",
+    "Directional shadows use two splits so the street route can sit near the draw-call review line. Four splits remain available by setting directional_shadow_mode back to 2.",
+    "The production business manifest is absent. Generic storefronts stay up, and the adapter was proved with tests/world/fixtures/businesses/MANIFEST.json."
+  ],
+  "known_flaws": [
+    "Median draw calls are 339, under the 350 review line. The 200 stretch target is not met, and the route p95 is 504.",
+    "Two shadow splits are a measured tradeoff. Owner visual approval is still false.",
+    "The web page logs a missing res://tests/game/test_environment.tscn because the main scene still references that fixture and tests/ are excluded from the pack. --world= then loads the surveyed block.",
+    "Outside the surveyed slice the background is empty on purpose. The boundary is a 1.15 m wall on the parcel exterior, not a new city block.",
+    "The seam camera can show light triangulation edges on a back lot. Street views in the matched set do not show sky strips.",
+    "perf_m03 still logs one look_at error on the first frame before the camera enters the tree. The 30 s sample continues after that."
+  ],
+  "integration_requirements": [
+    "Point game/main.tscn world_scene at res://world/lower_east_side/broome_orchard.tscn. project.godot was not edited.",
+    "Until that change, the web index.html args must be [\"--\", \"--world=res://world/lower_east_side/broome_orchard.tscn\"]. The tested page also set ensureCrossOriginIsolationHeaders to false. The single-threaded export does not need COOP or COEP.",
+    "Optional storefronts belong in res://assets/models/businesses/MANIFEST.json using the shared schema. Missing or invalid rows keep the generic ground-floor interval.",
+    "Serve the export over HTTP. Do not open index.html as a file URL. The build under export/web is gitignored."
+  ]
+}

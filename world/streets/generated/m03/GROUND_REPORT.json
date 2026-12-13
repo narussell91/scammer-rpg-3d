@@ -1,0 +1,46 @@
+{
+  "seam_m": 1.5,
+  "courtyard_m2": 39.65,
+  "block_interior_m2": 8809.72,
+  "narrow_seam_m2": 868.17,
+  "outer_creep_excluded_m2": 99.42,
+  "fill_m2": 4905.04,
+  "high_m2": 4863.67,
+  "low_m2": 51.99,
+  "high_triangles": 5144,
+  "low_triangles": 112,
+  "lip_triangles": 36,
+  "boundary_length_m": 4052.47,
+  "boundary_triangles": 3750,
+  "triangles": 9042,
+  "bytes": 1008740,
+  "sidewalk_y": 0.1524,
+  "road_y": 0.0,
+  "wall_height_m": 1.15,
+  "markings": "not_added",
+  "markings_reason": "Normalized centerlines and roadbed have no lane-marking survey. None were invented.",
+  "courtyards": "building interior rings keep the existing facade floor; they are not filled again",
+  "source_polygons": "unchanged",
+  "ray_samples": [
+    {
+      "east": 0.0,
+      "north": 0.0,
+      "kind": "surveyed_intersection"
+    },
+    {
+      "east": 65.44,
+      "north": 30.07,
+      "kind": "fill"
+    },
+    {
+      "east": 100.89,
+      "north": -98.04,
+      "kind": "fill"
+    },
+    {
+      "east": 40.77,
+      "north": -66.48,
+      "kind": "fill"
+    }
+  ]
+}

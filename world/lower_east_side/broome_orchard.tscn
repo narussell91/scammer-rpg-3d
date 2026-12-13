@@ -1,16 +1,18 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=9 format=3]
 
 [ext_resource type="PackedScene" path="res://world/buildings/generated/buildings.glb" id="1_buildings"]
 [ext_resource type="PackedScene" path="res://world/streets/generated/streets.glb" id="2_streets"]
 [ext_resource type="Script" path="res://world/lower_east_side/world_collision.gd" id="3_collision"]
 [ext_resource type="Script" path="res://world/lower_east_side/m02_visuals.gd" id="4_m02"]
 [ext_resource type="Script" path="res://world/lower_east_side/street_dressing.gd" id="5_dress"]
+[ext_resource type="PackedScene" path="res://world/streets/generated/m03/ground_fill.glb" id="6_ground"]
+[ext_resource type="Script" path="res://world/lower_east_side/m03_web_probe.gd" id="7_probe"]
 [sub_resource type="Environment" id="Environment_les"]
 background_mode = 1
 background_color = Color(0.58, 0.65, 0.7, 1)
 ambient_light_source = 2
-ambient_light_color = Color(0.72, 0.74, 0.76, 1)
-ambient_light_energy = 0.45
+ambient_light_color = Color(0.78, 0.8, 0.82, 1)
+ambient_light_energy = 0.62
 
 [node name="BroomeOrchard" type="Node3D"]
 script = ExtResource("3_collision")
@@ -72,6 +74,13 @@ metadata/verification_status = "estimated"
 metadata/confidence = "medium"
 metadata/building_id = "bin:1005448"
 
+[node name="GroundContinuity" type="Node3D" parent="." groups=["authoritative_collision"]]
+
+[node name="Fill" parent="GroundContinuity" instance=ExtResource("6_ground")]
+
+[node name="WebProbe" type="Node" parent="."]
+script = ExtResource("7_probe")
+
 [node name="Environment" type="Node3D" parent="."]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
@@ -79,7 +88,8 @@ environment = SubResource("Environment_les")
 
 [node name="Sun" type="DirectionalLight3D" parent="Environment"]
 rotation_degrees = Vector3(-48, 35, 0)
-light_energy = 0.9
+light_energy = 1.0
 shadow_enabled = true
-directional_shadow_max_distance = 85.0
-shadow_bias = 0.04
+directional_shadow_mode = 1
+directional_shadow_max_distance = 90.0
+shadow_bias = 0.045

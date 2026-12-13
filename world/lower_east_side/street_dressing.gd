@@ -23,14 +23,16 @@ func _dress(node: Node, shader: Shader, asphalt: Texture2D, concrete: Texture2D)
 				material.shader = shader
 				if "road" in label:
 					material.set_shader_parameter("albedo", asphalt)
-					material.set_shader_parameter("tile_m", 4.0)
+					material.set_shader_parameter("tile_m", 6.0)
+					material.set_shader_parameter("tint", Color(0.92, 0.92, 0.9))
 				elif "courtyard" in label:
 					material.set_shader_parameter("albedo", concrete)
-					material.set_shader_parameter("tile_m", 3.0)
-					material.set_shader_parameter("tint", Color(0.72, 0.7, 0.64))
+					material.set_shader_parameter("tile_m", 4.0)
+					material.set_shader_parameter("tint", Color(0.78, 0.76, 0.7))
 				else:
 					material.set_shader_parameter("albedo", concrete)
-					material.set_shader_parameter("tile_m", 3.0)
+					material.set_shader_parameter("tile_m", 4.0)
+					material.set_shader_parameter("tint", Color(0.98, 0.96, 0.92))
 				mesh_node.set_surface_override_material(index, material)
 	for child in node.get_children():
 		if child is StaticBody3D and String(child.name) == "CollisionBody":
