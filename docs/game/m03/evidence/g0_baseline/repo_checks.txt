@@ -1,0 +1,7 @@
+engine: 4.8.stable.official.6b1d9928d
+G01 PASS: import and 120-frame main run have no script/parse errors
+G17-cli PASS: --world= override spawned player at alt PlayerSpawn
+G18 FAIL: outside ownership:
+docs/m03/M03_CLAUDE_GAMEPLAY_TASK.json
+docs/m03/M03_SHARED_CONTRACT.json
+G20 PASS (static scan): no deferred-system keywords in game/player/systems scripts

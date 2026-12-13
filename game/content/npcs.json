@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "policy": "Neutral placeholder NPCs. Names and roles come from docs/ENGINEERING_CONTRACT.json. No likenesses, appearance, personal habits or personality traits are modelled. The visual is a generic grey mannequin.",
+  "anchor_business_id": "lukes",
+  "npcs": [
+    {"id": "luke",   "name": "Luke",   "role": "Founder",            "quest": "luke_intro_favor",   "dialogue": "luke_intro"},
+    {"id": "nate",   "name": "Nate",   "role": "Technology",         "quest": "nate_first_favor",   "dialogue": "staff_unavailable"},
+    {"id": "kris",   "name": "Kris",   "role": "Security",           "quest": "kris_first_favor",   "dialogue": "staff_unavailable"},
+    {"id": "matan",  "name": "Matan",  "role": "Head buyer",         "quest": "matan_first_favor",  "dialogue": "staff_unavailable"},
+    {"id": "andruw", "name": "Andruw", "role": "Buyer",              "quest": "andruw_first_favor", "dialogue": "staff_unavailable"},
+    {"id": "kemal",  "name": "Kemal",  "role": "Inventory manager",  "quest": "kemal_first_favor",  "dialogue": "staff_unavailable"}
+  ]
+}

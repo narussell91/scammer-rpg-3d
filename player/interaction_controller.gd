@@ -13,6 +13,8 @@ signal interaction_performed(target: Interactable)
 @export_range(0.0, 2.0) var facing_weight: float = 0.75
 
 var current_target: Interactable = null
+## False while modal UI owns input; F presses are then ignored here.
+var input_enabled: bool = true
 var _candidates: Array[Interactable] = []
 var _interactor: Node
 
@@ -44,6 +46,8 @@ func _physics_process(_delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if not input_enabled:
+		return
 	# is_action_pressed(..., false) ignores key-repeat echoes.
 	if event.is_action_pressed(&"interact", false):
 		if try_interact():
@@ -52,6 +56,8 @@ func _unhandled_input(event: InputEvent) -> void:
 
 ## Interacts with the current target, if any. Returns true when accepted.
 func try_interact() -> bool:
+	if not input_enabled:
+		return false
 	_refresh_target()
 	if current_target == null:
 		return false

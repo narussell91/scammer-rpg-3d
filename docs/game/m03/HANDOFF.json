@@ -1,0 +1,163 @@
+{
+  "task_id": "M03-C",
+  "branch": "feature/m03-gameplay",
+  "base_sha": "4c32a71fea138e40d216142317a1b7eab52aa472",
+  "head_sha_or_git_rev_parse_instruction": "git rev-parse origin/feature/m03-gameplay (implementation commit 0972019; this handoff is in the following commit)",
+  "engine": "Godot 4.8.stable.official.6b1d9928d (official Linux build), Compatibility renderer, Jolt",
+  "changed_paths": [
+    "docs/game/m03/CHARACTER_WARDROBE.md",
+    "docs/game/m03/HANDOFF.json",
+    "docs/game/m03/PROGRESS.md",
+    "docs/game/m03/evidence/g0_baseline/cli_world_override.log",
+    "docs/game/m03/evidence/g0_baseline/repo_checks.txt",
+    "docs/game/m03/evidence/g0_baseline/runtime_headless.json",
+    "docs/game/m03/evidence/g0_baseline/runtime_headless.log",
+    "docs/game/m03/evidence/g0_baseline/runtime_xvfb.json",
+    "docs/game/m03/evidence/g0_baseline/runtime_xvfb.log",
+    "docs/game/m03/evidence/m01_regression/cli_world_override.log",
+    "docs/game/m03/evidence/m01_regression/runtime_headless.json",
+    "docs/game/m03/evidence/m01_regression/runtime_headless.log",
+    "docs/game/m03/evidence/m01_regression/runtime_xvfb.json",
+    "docs/game/m03/evidence/m01_regression/runtime_xvfb.log",
+    "docs/game/m03/evidence/m03_headless.json",
+    "docs/game/m03/evidence/m03_headless.log",
+    "docs/game/m03/evidence/m03_xvfb.json",
+    "docs/game/m03/evidence/main_gameplay_fixture.log",
+    "docs/game/m03/evidence/playtest/*",
+    "docs/m03/M03_CLAUDE_GAMEPLAY_TASK.json",
+    "docs/m03/M03_SHARED_CONTRACT.json",
+    "game/content/dialogue.json",
+    "game/content/items.json",
+    "game/content/npcs.json",
+    "game/content/quests.json",
+    "game/gameplay/gameplay_director.gd",
+    "game/gameplay/gameplay_director.gd.uid",
+    "game/main.tscn",
+    "player/animation_adapter.gd",
+    "player/animation_adapter.gd.uid",
+    "player/camera_controller.gd",
+    "player/interaction_controller.gd",
+    "player/player.gd",
+    "player/player.tscn",
+    "player/wardrobe_attachments.gd",
+    "player/wardrobe_attachments.gd.uid",
+    "systems/dialogue/dialogue_panel.gd",
+    "systems/dialogue/dialogue_panel.gd.uid",
+    "systems/dialogue/dialogue_runner.gd",
+    "systems/dialogue/dialogue_runner.gd.uid",
+    "systems/gameplay/game_content.gd",
+    "systems/gameplay/game_content.gd.uid",
+    "systems/gameplay/game_state.gd",
+    "systems/gameplay/game_state.gd.uid",
+    "systems/gameplay/inventory.gd",
+    "systems/gameplay/inventory.gd.uid",
+    "systems/npc/npc_interactable.gd",
+    "systems/npc/npc_interactable.gd.uid",
+    "systems/npc/npc_spawn_adapter.gd",
+    "systems/npc/npc_spawn_adapter.gd.uid",
+    "systems/npc/objective_interactable.gd",
+    "systems/npc/objective_interactable.gd.uid",
+    "systems/save/save_service.gd",
+    "systems/save/save_service.gd.uid",
+    "systems/ui/status_panel.gd",
+    "systems/ui/status_panel.gd.uid",
+    "systems/ui/ui_scale.gd",
+    "systems/ui/ui_scale.gd.uid",
+    "tests/game/gameplay_fixture.gd",
+    "tests/game/gameplay_fixture.gd.uid",
+    "tests/game/gameplay_fixture.tscn",
+    "tests/game/m03/playtest_m03.sh",
+    "tests/game/m03/run_m03.sh",
+    "tests/game/m03/run_m03_tests.gd",
+    "tests/game/m03/run_m03_tests.gd.uid"
+  ],
+  "run_commands": [
+    "godot --path . -- --world=res://tests/game/gameplay_fixture.tscn            # playable favor loop (fixture)",
+    "godot --path . -- --world=res://world/lower_east_side/broome_orchard.tscn   # optional real-world adapter",
+    "add --new-game to skip autoload; --save-path=user://<name>.json to isolate saves",
+    "GODOT=godot tests/game/m03/run_m03.sh                                        # all M03 + M01 regression gates",
+    "GODOT=godot tests/game/m03/playtest_m03.sh                                   # X11 xdotool playtest (Linux/Xvfb)"
+  ],
+  "controls": "WASD/arrows move, Shift run, Q/E or RMB-drag orbit, wheel zoom, F interact, Esc release mouse (M01, unchanged). Dialogue: Up/Down, Enter/Space, 1-9, Esc. F5 save, F9 load, Tab status detail.",
+  "tests_executed": [
+    {
+      "suite": "M03 run_m03_tests.gd headless",
+      "result": "21/21 PASS",
+      "evidence": "docs/game/m03/evidence/m03_headless.json"
+    },
+    {
+      "suite": "M03 run_m03_tests.gd Xvfb/X11 (llvmpipe)",
+      "result": "21/21 PASS incl. I05 window resize 1280x720..640x360",
+      "evidence": "docs/game/m03/evidence/m03_xvfb.json"
+    },
+    {
+      "suite": "M01 run_tests.gd (unchanged) headless",
+      "result": "16 PASS, G14 NOT_RUN (needs pointer, same as M01)",
+      "evidence": "docs/game/m03/evidence/m01_regression/runtime_headless.json"
+    },
+    {
+      "suite": "M01 run_tests.gd (unchanged) Xvfb",
+      "result": "17/17 PASS",
+      "evidence": "docs/game/m03/evidence/m01_regression/runtime_xvfb.json"
+    },
+    {
+      "suite": "M01 --world= override",
+      "result": "PASS",
+      "evidence": "docs/game/m03/evidence/m01_regression/cli_world_override.log"
+    },
+    {
+      "suite": "G0 baseline before changes",
+      "result": "Xvfb 17/17, headless 16+1 NOT_RUN",
+      "evidence": "docs/game/m03/evidence/g0_baseline/"
+    },
+    {
+      "suite": "Graphical playtest run 1 (real X11 key events, fixture)",
+      "result": "PASS: accept, travel, pickup, return, reward (+30 Luke,+$5), status, Tab, F5 save, repeat talk gives no reward; confirmed by game log, screenshots 01-13 and save_after_playtest.json (stage 3, cash 25, luke 30)",
+      "evidence": "docs/game/m03/evidence/playtest/"
+    }
+  ],
+  "tests_not_run": [
+    {
+      "item": "Graphical playtest run 2 (relaunch + autoload, screenshots 14-15)",
+      "status": "NOT COUNTED",
+      "reason": "Second Godot launch under the same Xvfb stopped presenting frames after startup (14 and 15 are byte-identical; player never moved, status panel never drawn) although the log shows 'Save loaded' and director active. Environment limitation (llvmpipe/Xvfb), not counted as pass. Save->relaunch->autoload->no duplicate reward is covered by automated I04 (PASS headless and Xvfb)."
+    },
+    {
+      "item": "Real-world walking playtest",
+      "status": "NOT RUN",
+      "reason": "W01 validates the real world by teleporting between points through the real InteractionController; walking routes on real sidewalks to be checked during integration."
+    },
+    {
+      "item": "Web/browser export, macOS graphical validation",
+      "status": "NOT RUN",
+      "reason": "No export presets owned by this branch; owner plans macOS validation at integration."
+    }
+  ],
+  "screenshots": "docs/game/m03/evidence/playtest/01..13 (run 1 valid); 14-15 stale frames, not evidence",
+  "metrics": {
+    "m03_tests": 21,
+    "corrupt_save_cases": 29,
+    "npc_spacing_m_fixture": 1.4,
+    "npc_spacing_m_real_world": 1.4,
+    "min_physical_font_px_640x360": 13.0
+  },
+  "assumptions": [
+    "Coffee Run (luke_intro_favor) is a DRAFT replacement for the out-of-scope Scarr's Lunch Run; text, reward (+30 rep, +$5) and starting cash 20 are draft values.",
+    "NPCs stand outside Luke's (no interiors); they are non-solid so they cannot block narrow sidewalks.",
+    "Autoload of an existing save at startup is the default; --new-game opts out.",
+    "Staff names/roles taken from docs/ENGINEERING_CONTRACT.json; no appearance or personality modelled."
+  ],
+  "known_flaws": [
+    "World entrance marker axes are not aligned with facades in broome_orchard.tscn; adapter therefore ignores marker orientation (grid search). World owner may want to align markers or add optional NpcSpawns/<npc_id> Marker3Ds.",
+    "Playtest run 1 log shows a brief extra dialogue with Kemal at the very end (after the scripted Return); no state change (draft staff line). Likely timing drift of scripted keys; not reproduced in automated tests.",
+    "DebugHud 'Target:' line still shows while dialogue is open (cosmetic, M01 HUD).",
+    "Hiring loop is not playable by design: five favors are inactive drafts and trial task content does not exist."
+  ],
+  "integration_requirements": [
+    "No project.godot changes required (uses existing actions + built-in ui_* + raw keys).",
+    "game/main.tscn gains a Gameplay child node; keep it when setting world_scene to broome_orchard.",
+    "World must keep Entrances/<id> markers with business_id metadata for lukes and sunday_to_sunday; collision on layer 1.",
+    "Export must include res://game/content/*.json (JSON resources; included by default 'export all resources')."
+  ],
+  "owner_visual_approval": "NOT REQUESTED/NOT CLAIMED; placeholder visuals only"
+}
