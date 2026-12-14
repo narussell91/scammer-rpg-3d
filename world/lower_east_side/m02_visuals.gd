@@ -7,6 +7,7 @@ extends Node3D
 const FACADE_PATH := "res://world/buildings/generated/m02/facades.glb"
 const PLACEMENT_PATH := "res://world/buildings/generated/m02/PLACEMENT.json"
 const StorefrontAdapter := preload("res://world/lower_east_side/storefront_adapter.gd")
+const BRICK_SHADER := preload("res://world/lower_east_side/facade_surface.gdshader")
 
 ## Spatial batches stay inside 20–40 m so a street corner can cull the next block.
 const CELL_M := 36.0
@@ -58,6 +59,7 @@ func _batch_facades(source: Node, facades: Node3D) -> void:
 			continue
 		if mi.mesh == null:
 			continue
+		var building_tint := _building_tint(mi)
 		var center: Vector3 = mi.global_transform * mi.mesh.get_aabb().get_center()
 		var cx := int(floor(center.x / CELL_M))
 		var cz := int(floor(center.z / CELL_M))
@@ -65,11 +67,16 @@ func _batch_facades(source: Node, facades: Node3D) -> void:
 		var basis := xf.basis
 		for surface in mi.mesh.get_surface_count():
 			var mat := mi.get_active_material(surface)
+			var brick := _material_name(mat).begins_with("brick_")
+			if brick:
+				mat = _brick_material(mat)
+			elif _material_name(mat) == "glass" and mat is BaseMaterial3D:
+				(mat as BaseMaterial3D).cull_mode = BaseMaterial3D.CULL_BACK
 			var key := "%s|%d|%d" % [_material_name(mat), cx, cz]
 			if not buckets.has(key):
 				# Plain Arrays, not Packed*Arrays. A Packed array stored in a
 				# Dictionary is copied on read, so append would be discarded.
-				buckets[key] = {"mat": mat, "verts": [], "norms": [], "uvs": [], "idx": []}
+				buckets[key] = {"mat": mat, "verts": [], "norms": [], "uvs": [], "colors": [], "idx": []}
 			var bucket: Dictionary = buckets[key]
 			var arrays: Array = mi.mesh.surface_get_arrays(surface)
 			var verts: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
@@ -80,13 +87,16 @@ func _batch_facades(source: Node, facades: Node3D) -> void:
 			var out_verts: Array = bucket["verts"]
 			var out_norms: Array = bucket["norms"]
 			var out_uvs: Array = bucket["uvs"]
+			var out_colors: Array = bucket["colors"]
 			var out_idx: Array = bucket["idx"]
+			var tint := building_tint if brick else Color.WHITE
 			for i in verts.size():
 				out_verts.append(xf * verts[i])
 				var normal := Vector3.UP
 				if norms != null and i < norms.size():
 					normal = (basis * norms[i]).normalized()
 				out_norms.append(normal)
+				out_colors.append(tint)
 				if uvs != null and i < uvs.size():
 					out_uvs.append(uvs[i])
 				else:
@@ -104,6 +114,7 @@ func _batch_facades(source: Node, facades: Node3D) -> void:
 		merged[Mesh.ARRAY_VERTEX] = PackedVector3Array(bucket["verts"])
 		merged[Mesh.ARRAY_NORMAL] = PackedVector3Array(bucket["norms"])
 		merged[Mesh.ARRAY_TEX_UV] = PackedVector2Array(bucket["uvs"])
+		merged[Mesh.ARRAY_COLOR] = PackedColorArray(bucket["colors"])
 		merged[Mesh.ARRAY_INDEX] = PackedInt32Array(bucket["idx"])
 		var mesh := ArrayMesh.new()
 		mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, merged)
@@ -130,6 +141,30 @@ func _storefront_name(node: Node) -> String:
 			return node_name
 		current = current.get_parent()
 	return ""
+
+
+func _brick_material(source: Material) -> ShaderMaterial:
+	var shader_mat := ShaderMaterial.new()
+	shader_mat.shader = BRICK_SHADER
+	shader_mat.resource_name = _material_name(source)
+	if source is BaseMaterial3D:
+		shader_mat.set_shader_parameter("albedo", (source as BaseMaterial3D).albedo_texture)
+	return shader_mat
+
+
+func _building_tint(node: Node) -> Color:
+	var current := node
+	while current != null:
+		var node_name := String(current.name)
+		if node_name.begins_with("bin_"):
+			var h := node_name.hash()
+			return Color(
+				0.93 + float(absi(h % 13)) * 0.008,
+				0.94 + float(absi((h >> 5) % 11)) * 0.007,
+				0.92 + float(absi((h >> 9) % 9)) * 0.008
+			)
+		current = current.get_parent()
+	return Color.WHITE
 
 
 func _material_name(mat: Material) -> String:

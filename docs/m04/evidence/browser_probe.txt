@@ -1,0 +1,15 @@
+Headless Chrome, ANGLE, WebGL 2.0, Compatibility, single-threaded.
+Page args: --world=res://world/lower_east_side/broome_orchard.tscn --m03-probe --save-path=user://m04/web_coffee.json
+Served from export/web over HTTP. Pack 14795280 bytes. Wasm 32012415 bytes.
+
+[M03-PROBE] ready persistent true storefronts 5
+[M03-PROBE] fog_enabled true background_mode 2 textures 33550032
+[M03-PROBE] moved 0.0
+[M03-PROBE] quest to_luke true accepted true to_corner true to_sunday true picked true back_corner true back_luke true rewarded true after true no_second true saved true cash 25 luke 30 rewards 1
+[M03-PROBE] signals lukes,bar_valentina,sunday_to_sunday,dudleys,kallmeyer
+[M03-PROBE] fps_median 59.9 frames 182 p95_ms 16.8
+[M03-PROBE] done
+
+moved 0.0 means no external key or mouse event arrived during the 8 s gesture window. The probe's own scripted input walked the Coffee Run and pressed the five entrances. The fps figure is a 3 s standing sample after that walk, not the 30 s desktop camera route.
+
+A second run forced SwiftShader and measured fps_median 6.1, p95_ms 176.7. That figure is the software renderer, not the ANGLE result above.

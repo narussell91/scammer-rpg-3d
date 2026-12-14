@@ -1,0 +1,51 @@
+{
+  "baseline": "docs/world/m03/baseline_performance.json is the same route before M03 batching, recorded this session at 730 median draws.",
+  "budgets": {
+    "desktop_fps_target": 60,
+    "desktop_p95_frame_ms_target": 25,
+    "visible_draw_calls_review_threshold": 350,
+    "visible_draw_calls_target": 200,
+    "visible_triangles_target": 200000
+  },
+  "buffer_mem_bytes": 28950386,
+  "cpu": "Apple M5 Pro",
+  "directional_shadow_mode": "2_splits",
+  "draw_calls_median": 396,
+  "draw_calls_p95": 647,
+  "duration_s": 30.0008380000001,
+  "facade_cell_m": 36,
+  "fps_median": 119.703136222169,
+  "frame_ms_median": 8.354,
+  "frame_ms_p95": 13.276,
+  "frames": 3577,
+  "godot": "4.8-stable (official)",
+  "gpu": "Apple M5 Pro",
+  "gpu_api": "4.1 Metal - 90.5",
+  "node_count": 1379,
+  "os": "macOS 26.6.2",
+  "physics": "Jolt Physics",
+  "primitives_median": 126937,
+  "primitives_p95": 202488,
+  "renderer": "gl_compatibility",
+  "resolution": [
+    1280,
+    720
+  ],
+  "route": "street-level polyline around Broome/Orchard, eye height 1.65 m, FOV 65, looped for 30 s after 3 s warmup",
+  "static_mem_bytes": 123485200,
+  "texture_mem_bytes": 34047684,
+  "vsync_mode": 1,
+  "browser": {
+    "client": "headless Chrome, ANGLE, WebGL 2.0, Compatibility, single-threaded",
+    "sample": "3 s standing sample after the scripted Coffee Run walk, 182 frames. Not the 30 s desktop camera polyline.",
+    "fps_median": 59.9,
+    "frame_ms_p95": 16.8,
+    "texture_mem_bytes": 33550032,
+    "fog_enabled": true,
+    "background_mode": 2,
+    "pck_bytes": 14795280,
+    "wasm_bytes": 32012415,
+    "swiftshader_control_fps_median": 6.1,
+    "note": "The SwiftShader run is a software-GL control. The reported browser figures are the ANGLE run."
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "project": "Scammer RPG II: Get a Job",
+  "repository": "narussell91/scammer-rpg-3d",
+  "baseline_commit": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "baseline_tag": "v0.3.0 (verify exists; do not assume)",
+  "authority": [
+    "Owner latest direction",
+    "This contract",
+    "M03 shared interfaces and accepted functional baseline"
+  ],
+  "prohibitions": [
+    "No new geography in playable area, quests, characters, clothing, combat or interiors",
+    "No merge to main or other agent branches",
+    "No fabricated reference provenance or test evidence",
+    "No long unconditional sleep polling",
+    "Do not change authoritative surveyed footprint, street geometry, entrance IDs or save schema"
+  ],
+  "schema_version": "1.0",
+  "task_id": "M04-A-HERO-ART",
+  "branch": "feature/m04-environment-art",
+  "mode": "implementation_until_owner_review",
+  "objective": "Create a cohesive early-2000s textured low-poly urban game environment at Broome/Orchard. Quality, readability and visual identity precede asset count. Preserve the playable M03 baseline. Stop at hero approval, not neighborhood propagation.",
+  "inputs": [
+    "docs/integration/m03/HANDOFF.md",
+    "docs/integration/m03/HANDOFF.json",
+    "docs/integration/m03/screenshots/poses.json",
+    "docs/integration/m03/performance.json",
+    "world/buildings/generated/m03/URBAN_PLACEMENT.json",
+    "world/geography/LOCATION_REGISTER.json",
+    "world/geography/normalized/entrance_edges.json",
+    "world/lower_east_side/broome_orchard.tscn",
+    "tools/art/businesses/generate_storefronts.py",
+    "tools/art/businesses/generate_urban_details.py",
+    "tools/art/businesses/generate_urban_expansion.py",
+    "docs/m03/M03_SHARED_CONTRACT.json"
+  ],
+  "ownership": {
+    "grok": "Existing world/art/assets/rendering implementation; only minimal game interface adjustments with tests and explicit rationale",
+    "claude": "Separate feature/m04-visual-qa; new tests/visual/ and docs/qa/m04/ only",
+    "chatgpt": "Separate feature/m04-art-reference; docs/art/m04/ only; reference research and source specifications, optional isolated experiments in tools/art/m04_studies/ if later authorized",
+    "integration": "No concurrent changes to same paths; QA/reference branches are optional inputs after review; do not wait on them"
+  },
+  "art_direction": {
+    "primary": "GTA III (2001): textured urban architecture, recognizable silhouette, economical geometry and atmospheric perspective",
+    "secondary": "Ape Escape (1999): readable playful silhouettes and selective saturated accents; Ocarina of Time (1998): landmark composition and exploration framing",
+    "avoid": [
+      "Photoreal PBR showroom",
+      "Voxel/block primitive look",
+      "Uniform black glass",
+      "Unmotivated neon/cel outlines",
+      "Global pixelation filter used to disguise bad geometry",
+      "Overly orange cinematic grading",
+      "Identical dirt patterns repeated across every shop"
+    ],
+    "palette_srgb": {
+      "brick": "#965C48",
+      "masonry": "#A89C83",
+      "concrete": "#777873",
+      "asphalt": "#414449",
+      "ironwork": "#354D40",
+      "foliage": "#667C46",
+      "sky": "#A6B9C5",
+      "sunlight": "#E4C499"
+    },
+    "palette_note": "Starting color relationships, not mandatory literal material values. Tune in engine with exposure and lighting.",
+    "reference_policy": "Use genuine street photographs from user or accessible public sources for architectural details; record URL, access date, visible features, confidence and license. Generated concepts are not photographs. Never claim exact storefront match without evidence. Do not copy copyrighted image pixels into distributable assets absent permission."
+  },
+  "hero_scope": {
+    "center": "Broome and Orchard intersection; Luke’s and facing corner",
+    "radius_m_initial": 45,
+    "include": [
+      "Luke’s frontage and tenant door",
+      "Dudley’s and Bar Valentina adjoining frontage",
+      "Sunday to Sunday opposite side",
+      "Kallmeyer if visible on coffee route",
+      "Near corner streets, roofs, ground surfaces, first visible background street ends"
+    ],
+    "boundary": "Visual-only background geometry may extend outside playable area; no new playable streets or altered collision extent.",
+    "review": "Capture hero block before scaling; owner_visual_approval remains false. Stop after handoff. Do not propagate across 71 buildings without explicit owner approval."
+  },
+  "coordinate_contract": {
+    "world": "X east, Y up, Z south; meters; EPSG:32118; origin easting 300825.093 northing 61237.991",
+    "asset": "GLB X right Y up +Z outward for wall models; preserve frontage midpoint baseline pivots",
+    "authoritative": "Existing survey source hashes, player spawn and five entrance transforms unchanged unless owner explicitly authorizes corrections; preserve collisions and marker IDs"
+  },
+  "performance": {
+    "renderer": "Godot Compatibility / WebGL2 single-threaded; do not switch to Forward+",
+    "baseline": {
+      "desktop_median_draws": 396,
+      "desktop_p95_draws": 680,
+      "desktop_median_triangles": 126381,
+      "desktop_p95_triangles": 202785,
+      "desktop_p95_ms": 13.868,
+      "texture_mib": 14.1,
+      "web_pck_bytes": 14474732,
+      "web_wasm_bytes": 32012415,
+      "web_sample_note": "119 FPS standing 3 seconds is not comparable to 30s route"
+    },
+    "targets": {
+      "desktop_median_draws": 350,
+      "desktop_median_fps_min": 60,
+      "desktop_p95_ms_max": 25,
+      "browser_median_fps_min": 30,
+      "browser_p95_ms_max": 50,
+      "texture_mib_max": 64,
+      "median_triangles_max": 200000
+    },
+    "measurement": "Same 30s route, camera path, resolution 1280x720, renderer, VSync and hardware; report matched baseline and new measurements, actual browser route not standing probe. Exceedance requires explanation, profile and owner review, not deletion of visual quality. Preserve resource inclusion/exclusion."
+  },
+  "work_packages": [
+    {
+      "id": "A0",
+      "objective": "Establish reproducible visual baseline",
+      "actions": [
+        "Verify ancestry from M03 commit; clean worktree; read inputs; capture all existing matched poses plus gameplay camera street approach",
+        "Inspect actual generator/material/UV code and GLB geometry; inventory visible defects with screenshot coordinates and source paths",
+        "Record real photo references; select three hero viewpoints; establish baseline performance and tests"
+      ],
+      "acceptance_gates": [
+        "Baseline evidence saved; no claims of unavailable photographs; known issues tracked"
+      ]
+    },
+    {
+      "id": "A1",
+      "objective": "Lighting and atmosphere exploration",
+      "actions": [
+        "Produce three in-engine lighting variants of identical hero scene: neutral overcast, warm afternoon, muted hazy daylight",
+        "Use supported Compatibility features only; verify fog support with actual browser export, use distance-fade/background color alternative if needed",
+        "Tune sun angle/color, ambient fill, contact shading and sky gradient; avoid black shadows and blown-out sidewalks",
+        "Use original baked AO/vertex color/contact textures where dynamic AO unavailable; keep material color space consistent"
+      ],
+      "acceptance_gates": [
+        "Matched captures for all three; choose one with rationale; browser rendering checked; no unsupported feature silently ignored"
+      ]
+    },
+    {
+      "id": "A2",
+      "objective": "Material library and surface fidelity",
+      "actions": [
+        "Author coherent 256–512 px repeating brick, mortar, limestone, painted metal, gray concrete, asphalt and curb materials; atlas small decals at 512–1024 when useful",
+        "Use real-world UV scale: brick nominal 0.20–0.23m length and 0.06–0.08m course; sidewalk joints match slab dimensions rather than repeating indoor tiles; verify actual scale visually",
+        "Create macro variation, grime gradients at wall bases, patching and directional runoff; texture variations deterministic per building",
+        "Use mipmaps and appropriate filtering to reduce shimmer; nearest only where deliberate; avoid checkerboard/noise-only procedural appearance",
+        "Bake or batch cracks, patches, dirt and faded markings, avoid z-fighting"
+      ],
+      "acceptance_gates": [
+        "Street level close-up and third-person images show credible concrete/asphalt; no obvious tiling or overbright slabs; texture budget reported"
+      ]
+    },
+    {
+      "id": "A3",
+      "objective": "Architecture and storefront remaster",
+      "actions": [
+        "Refine existing hero facades not survey shells; preserve footprint and existing structural fire escape detail",
+        "Add coherent cornices, lintels, sills, sash frames, recessed windows, variation in blinds/curtains and a few AC units, with building-specific style register",
+        "Audit side faces for missing walls, floating windows, inconsistent material assignment and backface issues",
+        "Replace crude bitmap shop lettering with reference-informed readable typography, appropriate spacing and sign proportions; preserve name and door alignment",
+        "Replace repetitive display stripes with varied textured shelves, silhouettes and recessed display planes; no full interiors; avoid glass overlays that obscure signage",
+        "Respect adjoining shop intervals and tenant entrances, no duplicated shells, overlap or coplanar surfaces"
+      ],
+      "acceptance_gates": [
+        "All five doors remain reachable and aligned; three near/oblique hero views pass visual self-review; actual references distinguished from provisional choices"
+      ]
+    },
+    {
+      "id": "A4",
+      "objective": "Vehicle and vegetation remaster",
+      "actions": [
+        "Remodel at least sedan and taxi, plus visible parked hatchback/SUV as needed, with wheel arches, bumpers, grilles, headlights, mirrors, door seams and window frames",
+        "Use beveled low-poly silhouettes and shared texture atlas; no primitive rectangular body with disconnected cabin or floating wheels",
+        "Remaster tree silhouette with branching trunk, irregular textured foliage clusters or alpha-scissor cards; avoid bright spherical clusters and excessive alpha overdraw",
+        "Replace existing instances rather than duplicate; preserve road/sidewalk clearance; validate wheel and trunk ground contact"
+      ],
+      "acceptance_gates": [
+        "Front/side/three-quarter asset contact sheets and gameplay-distance images; compare assets to architecture fidelity; no geometry protruding into pedestrian routes"
+      ]
+    },
+    {
+      "id": "A5",
+      "objective": "Street composition and boundary treatment",
+      "actions": [
+        "Review existing placement manifest; prioritize composition of hero view rather than quantity; vary density and keep clear paths",
+        "Add selective existing kit details, weathering and facade accessories where visible; correct graffiti crossing tenant door and intercom embedment",
+        "Use actual surveyed street tangents; no invented traffic regulations or specific vandalism claims",
+        "Inspect boundary from all reachable player and camera orientations; fix orphan windows, visible sky holes and missing facade faces",
+        "Build visual-only simplified backdrop masses/skyline aligned to street vista, retain authoritative collision and no new playable streets; use coherent closures and distance haze"
+      ],
+      "acceptance_gates": [
+        "No visible voids or floating facade pieces from reachable hero viewpoints; no blocked entrances or spawn; photo-grounded versus artistic placement labeled"
+      ]
+    },
+    {
+      "id": "A6",
+      "objective": "Integration and visual review",
+      "actions": [
+        "Preserve gameplay, save/load and fixture; run geography, M01, M03 and world regression suites; walk real Coffee Run and verify one-time reward",
+        "Capture matched before/after at existing poses, three hero composition views, storefront front/oblique, vehicle/tree closeups, boundary views, and actual player camera",
+        "Export Chrome build, test same route, all five signals, input, persistence and dynamic textures; report console errors and pack bytes",
+        "Record actual generated/placed counts, performance, screenshots, source diffs, limitations and suggested next iteration",
+        "Commit and push only feature/m04-environment-art; stop for Nate visual approval; no main merge or wider propagation"
+      ],
+      "acceptance_gates": [
+        "Technical regressions pass or explicitly reported blockers; owner_visual_approval=false; visual evidence readable and reproducible; complete handoff"
+      ]
+    }
+  ],
+  "deliverables": {
+    "progress": "docs/m04/PROGRESS.md",
+    "handoff": "docs/m04/HANDOFF.json and HANDOFF.md",
+    "reference_register": "docs/m04/REFERENCE_REGISTER.json",
+    "visual_evidence": "docs/m04/evidence/ with pose manifest and matched images",
+    "metrics": "docs/m04/performance.json",
+    "art_spec": "docs/m04/ART_DIRECTION.md",
+    "handoff_fields": [
+      "head_sha or rev-parse instruction",
+      "base_sha",
+      "changed_paths",
+      "reference provenance",
+      "art decisions and rejected variants",
+      "tests executed/not run",
+      "desktop and browser metrics",
+      "known flaws",
+      "owner_visual_approval",
+      "next iteration"
+    ]
+  },
+  "stop_conditions": [
+    "Do not proceed to neighborhood-wide application without explicit approval",
+    "If hero looks inconsistent, iterate locally before handoff; do not mark aesthetic approval yourself",
+    "If test fails diagnose with bounded execution; report unresolved blockers rather than fabricate success"
+  ]
+}

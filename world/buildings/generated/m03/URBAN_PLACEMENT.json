@@ -34,17 +34,17 @@
       "asset_id": "intercom_6",
       "path": "res://assets/models/businesses/urban_details/intercom_6.glb",
       "position_xyz": [
-        -12.435,
-        1.332,
-        3.39
+        -12.117,
+        1.28,
+        3.524
       ],
       "rotation_y": 2.76996,
       "mount": "wall",
       "collision_policy": "none",
-      "reason": "Tenant jamb beside the residential entry on BIN 1005447. Bottom of the plate is 1.18 m above the sidewalk. Not a surveyed intercom.",
+      "reason": "Plate sits on the tenant jamb, proud of the brick, not in the shop glass.",
       "seed": 2,
       "clearance_m": 0.4,
-      "source_confidence": "provisional_game_design",
+      "source_confidence": "artistic_placement",
       "building_id": "bin:1005447",
       "business_id": "lukes",
       "size_m": [
@@ -57,17 +57,17 @@
       "asset_id": "intercom_12",
       "path": "res://assets/models/businesses/urban_details/intercom_12.glb",
       "position_xyz": [
-        -19.397,
-        1.332,
-        28.791
+        -19.532,
+        1.28,
+        29.109
       ],
       "rotation_y": 1.19915,
       "mount": "wall",
       "collision_policy": "none",
-      "reason": "Tenant jamb beside the residential entry on BIN 1005448. Bottom of the plate is 1.18 m above the sidewalk. Not a surveyed intercom.",
+      "reason": "Plate sits on the tenant jamb, proud of the brick, not in the shop glass.",
       "seed": 3,
       "clearance_m": 0.4,
-      "source_confidence": "provisional_game_design",
+      "source_confidence": "artistic_placement",
       "building_id": "bin:1005448",
       "business_id": "kallmeyer",
       "size_m": [
@@ -703,9 +703,9 @@
       "asset_id": "fictional_tag_00",
       "path": "res://assets/textures/businesses/urban_details/fictional_tag_00.png",
       "position_xyz": [
-        -10.475,
-        1.05,
-        4.165
+        -10.914,
+        3.11,
+        4.004
       ],
       "normal_xyz": [
         0.3631,
@@ -718,17 +718,17 @@
       ],
       "mount": "wall",
       "collision_policy": "none",
-      "reason": "Original fictional mark on a lower side wall, not on a named storefront sign.",
+      "reason": "Moved off the tenant door onto the brick band above it. Fictional mark, not a surveyed tag.",
       "seed": 400,
-      "source_confidence": "provisional_game_design"
+      "source_confidence": "artistic_placement"
     },
     {
       "asset_id": "fictional_tag_02",
       "path": "res://assets/textures/businesses/urban_details/fictional_tag_02.png",
       "position_xyz": [
-        -10.642,
-        1.43,
-        4.099
+        -11.52,
+        3.11,
+        3.768
       ],
       "normal_xyz": [
         0.3631,
@@ -741,17 +741,17 @@
       ],
       "mount": "wall",
       "collision_policy": "none",
-      "reason": "Original fictional mark on a lower side wall, not on a named storefront sign.",
+      "reason": "Moved off the tenant door onto the brick band above it. Fictional mark, not a surveyed tag.",
       "seed": 401,
-      "source_confidence": "provisional_game_design"
+      "source_confidence": "artistic_placement"
     },
     {
       "asset_id": "fictional_sticker_01",
       "path": "res://assets/textures/businesses/urban_details/fictional_sticker_01.png",
       "position_xyz": [
-        -10.81,
-        1.05,
-        4.034
+        -11.944,
+        3.03,
+        3.603
       ],
       "normal_xyz": [
         0.3631,
@@ -764,9 +764,9 @@
       ],
       "mount": "wall",
       "collision_policy": "none",
-      "reason": "Original fictional mark on a lower side wall, not on a named storefront sign.",
+      "reason": "Moved off the tenant door onto the brick band above it. Fictional mark, not a surveyed tag.",
       "seed": 402,
-      "source_confidence": "provisional_game_design"
+      "source_confidence": "artistic_placement"
     },
     {
       "asset_id": "gum_00",

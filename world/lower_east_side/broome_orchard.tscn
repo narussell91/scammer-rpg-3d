@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3]
+[gd_scene load_steps=13 format=3]
 
 [ext_resource type="PackedScene" path="res://world/buildings/generated/buildings.glb" id="1_buildings"]
 [ext_resource type="PackedScene" path="res://world/streets/generated/streets.glb" id="2_streets"]
@@ -8,12 +8,27 @@
 [ext_resource type="PackedScene" path="res://world/streets/generated/m03/ground_fill.glb" id="6_ground"]
 [ext_resource type="Script" path="res://world/lower_east_side/m03_web_probe.gd" id="7_probe"]
 [ext_resource type="Script" path="res://world/lower_east_side/urban_dressing.gd" id="8_dress"]
+[ext_resource type="PackedScene" path="res://world/buildings/generated/m04/hero_dressing.glb" id="9_hero"]
+[sub_resource type="ProceduralSkyMaterial" id="SkyMat_les"]
+sky_top_color = Color(0.58, 0.66, 0.74, 1)
+sky_horizon_color = Color(0.78, 0.76, 0.7, 1)
+ground_horizon_color = Color(0.58, 0.55, 0.5, 1)
+ground_bottom_color = Color(0.3, 0.29, 0.27, 1)
+sun_angle_max = 22.0
+
+[sub_resource type="Sky" id="Sky_les"]
+sky_material = SubResource("SkyMat_les")
+
 [sub_resource type="Environment" id="Environment_les"]
-background_mode = 1
-background_color = Color(0.58, 0.65, 0.7, 1)
+background_mode = 2
+sky = SubResource("Sky_les")
 ambient_light_source = 2
-ambient_light_color = Color(0.78, 0.8, 0.82, 1)
+ambient_light_color = Color(0.74, 0.75, 0.76, 1)
 ambient_light_energy = 0.62
+fog_enabled = true
+fog_light_color = Color(0.76, 0.76, 0.73, 1)
+fog_density = 0.0045
+fog_aerial_perspective = 0.4
 
 [node name="BroomeOrchard" type="Node3D"]
 script = ExtResource("3_collision")
@@ -88,8 +103,9 @@ script = ExtResource("7_probe")
 environment = SubResource("Environment_les")
 
 [node name="Sun" type="DirectionalLight3D" parent="Environment"]
-rotation_degrees = Vector3(-48, 35, 0)
-light_energy = 1.0
+rotation_degrees = Vector3(-52, 28, 0)
+light_color = Color(0.95, 0.88, 0.76, 1)
+light_energy = 1.1
 shadow_enabled = true
 directional_shadow_mode = 1
 directional_shadow_max_distance = 90.0
@@ -99,3 +115,7 @@ shadow_bias = 0.045
 
 [node name="Dressing" type="Node3D" parent="."]
 script = ExtResource("8_dress")
+
+[node name="HeroDressing" type="Node3D" parent="."]
+
+[node name="Visual" parent="HeroDressing" instance=ExtResource("9_hero")]
