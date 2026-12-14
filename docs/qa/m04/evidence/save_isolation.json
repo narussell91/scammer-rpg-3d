@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "after_node_after_reload": true,
+    "autoload_restores": true,
+    "default_save_untouched": true,
+    "director_active": true,
+    "loop_complete": true,
+    "no_duplicate_reward_after_reload": true,
+    "no_second_reward_same_session": true,
+    "save_path_redirected": true,
+    "saved": true
+  },
+  "default_save": "user://saves/savegame_v1.json",
+  "default_save_after": {
+    "exists": false
+  },
+  "default_save_before": {
+    "exists": false
+  },
+  "display": "headless",
+  "engine": "4.8-stable (official)",
+  "error": "",
+  "failed": [],
+  "isolated_save": "user://m04_qa/isolation.json",
+  "note": "default_save_untouched compares the default save fingerprint before/after; if it did not exist before, it must still not exist.",
+  "status": "PASS",
+  "tool": "tests/visual/ui/save_isolation.gd",
+  "world": "res://world/lower_east_side/broome_orchard.tscn"
+}

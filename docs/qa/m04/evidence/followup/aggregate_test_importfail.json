@@ -1,0 +1,25 @@
+{
+  "tool": "tests/visual/run_all.sh",
+  "label": "agg",
+  "commit": "8149254f0e9e261863efbf00c255db8e69a37402",
+  "engine": "4.8.fake",
+  "os": "Linux 6.18.44-fc-v1607",
+  "timeout_backend": "timeout",
+  "aggregate_exit_code": 3,
+  "aggregate_status": "ABORTED",
+  "abort_reason": "Godot import failed or timed out; dependent steps not run",
+  "failed_required": [
+    "import"
+  ],
+  "steps": [
+    {
+      "name": "import",
+      "status": "FAIL",
+      "exit_code": "1",
+      "expected": "0",
+      "required": true,
+      "seconds": 0,
+      "log": "import.log"
+    }
+  ]
+}

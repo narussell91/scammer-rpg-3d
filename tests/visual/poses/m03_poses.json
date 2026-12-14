@@ -1,0 +1,847 @@
+{
+  "schema": "m04_pose_manifest/1",
+  "generated_by": "tests/visual/tools/freeze_poses.gd",
+  "source_commit": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "resolution": [
+    1280,
+    720
+  ],
+  "renderer": "gl_compatibility",
+  "world": "res://world/lower_east_side/broome_orchard.tscn",
+  "defaults": {
+    "near": 0.05,
+    "far": 4000.0,
+    "warmup_frames": 40,
+    "settle_frames": 6
+  },
+  "note": "Poses frozen from the M03 capture scripts. Reference images were captured on macOS/Metal by the integration agent; a Linux/llvmpipe capture of the same pose is NOT pixel-comparable to them (different GPU/driver). Compare like with like.",
+  "poses": [
+    {
+      "id": "01_overhead",
+      "kind": "art",
+      "projection": "ortho",
+      "ortho_size": 220.0,
+      "fov": 55.0,
+      "position": [
+        0.0,
+        220.0,
+        0.0
+      ],
+      "look_at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/01_overhead_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/01_overhead_godot.png"
+      }
+    },
+    {
+      "id": "02_orchard_north",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        5.80000019073486,
+        1.64999997615814,
+        -18.0
+      ],
+      "look_at": [
+        -8.0,
+        2.5,
+        22.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/02_orchard_north_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/02_orchard_north_godot.png"
+      }
+    },
+    {
+      "id": "03_orchard_south",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        -8.0,
+        1.64999997615814,
+        28.0
+      ],
+      "look_at": [
+        -16.0,
+        3.0,
+        4.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/03_orchard_south_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/03_orchard_south_godot.png"
+      }
+    },
+    {
+      "id": "04_broome_east",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        12.0,
+        1.64999997615814,
+        6.0
+      ],
+      "look_at": [
+        -18.0,
+        3.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/04_broome_east_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/04_broome_east_godot.png"
+      }
+    },
+    {
+      "id": "05_broome_west",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        -22.0,
+        1.64999997615814,
+        -8.0
+      ],
+      "look_at": [
+        -4.0,
+        3.0,
+        2.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/05_broome_west_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/05_broome_west_godot.png"
+      }
+    },
+    {
+      "id": "06_corner",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        -4.0,
+        2.20000004768372,
+        8.0
+      ],
+      "look_at": [
+        -20.0,
+        6.0,
+        12.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/06_corner_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/06_corner_godot.png"
+      }
+    },
+    {
+      "id": "boundary",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        96.0,
+        1.64999997615814,
+        94.0
+      ],
+      "look_at": [
+        104.0,
+        0.800000011920929,
+        108.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/16_boundary_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/15_boundary_godot.png"
+      }
+    },
+    {
+      "id": "07_lukes",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        -13.3000001907349,
+        1.70000004768372,
+        -7.30000019073486
+      ],
+      "look_at": [
+        -16.6000003814697,
+        2.40000009536743,
+        1.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/07_lukes_godot.png"
+      },
+      "scale_figure": {
+        "position": [
+          -16.6,
+          0.9,
+          1.0
+        ],
+        "radius": 0.28,
+        "height": 1.8,
+        "color": [
+          0.85,
+          0.45,
+          0.2
+        ]
+      }
+    },
+    {
+      "id": "08_orchard_shops",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        -6.5,
+        1.70000004768372,
+        14.0
+      ],
+      "look_at": [
+        -16.0,
+        2.20000004768372,
+        12.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/08_orchard_shops_godot.png"
+      }
+    },
+    {
+      "id": "09_sunday_kallmeyer",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 60.0,
+      "position": [
+        -4.0,
+        1.70000004768372,
+        6.0
+      ],
+      "look_at": [
+        -14.0,
+        3.0,
+        28.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/09_sunday_kallmeyer_godot.png"
+      }
+    },
+    {
+      "id": "11_windows",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 40.0,
+      "position": [
+        -12.5,
+        4.5,
+        -2.0
+      ],
+      "look_at": [
+        -17.5,
+        6.5,
+        2.5
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/11_windows_godot.png"
+      }
+    },
+    {
+      "id": "12_oblique",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        -2.0,
+        16.0,
+        18.0
+      ],
+      "look_at": [
+        -22.0,
+        8.0,
+        8.0
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/12_oblique_godot.png"
+      }
+    },
+    {
+      "id": "13_furniture",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 45.0,
+      "position": [
+        -19.4440002441406,
+        1.65199995040894,
+        -75.4169998168945
+      ],
+      "look_at": [
+        -21.8439998626709,
+        0.952000021934509,
+        -77.0169982910156
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/13_furniture_godot.png"
+      }
+    },
+    {
+      "id": "15_seam",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 55.0,
+      "position": [
+        62.0,
+        1.64999997615814,
+        -27.0
+      ],
+      "look_at": [
+        68.5,
+        0.150000005960464,
+        -33.5
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/15_seam_godot.png"
+      }
+    },
+    {
+      "id": "shop_sunday_to_sunday_front",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -4.08668851852417,
+        1.60000002384186,
+        10.7290344238281
+      ],
+      "look_at": [
+        3.37039995193481,
+        1.79999995231628,
+        13.6259002685547
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_sunday_to_sunday_front_godot.png"
+      }
+    },
+    {
+      "id": "shop_sunday_to_sunday_oblique",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -4.78403949737549,
+        1.70000004768372,
+        15.2857551574707
+      ],
+      "look_at": [
+        3.37039995193481,
+        1.79999995231628,
+        13.6259002685547
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_sunday_to_sunday_oblique_godot.png"
+      }
+    },
+    {
+      "id": "shop_kallmeyer_front",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -15.1868534088135,
+        1.60000002384186,
+        39.852596282959
+      ],
+      "look_at": [
+        -22.6406993865967,
+        1.79999995231628,
+        36.9473991394043
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_kallmeyer_front_godot.png"
+      }
+    },
+    {
+      "id": "shop_kallmeyer_oblique",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -14.4844093322754,
+        1.70000004768372,
+        35.2966613769531
+      ],
+      "look_at": [
+        -22.6406993865967,
+        1.79999995231628,
+        36.9473991394043
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_kallmeyer_oblique_godot.png"
+      }
+    },
+    {
+      "id": "shop_bar_valentina_front",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -8.31062698364258,
+        1.60000002384186,
+        22.2102317810059
+      ],
+      "look_at": [
+        -15.7644996643066,
+        1.79999995231628,
+        19.3050994873047
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_bar_valentina_front_godot.png"
+      }
+    },
+    {
+      "id": "shop_bar_valentina_oblique",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -7.60822439193726,
+        1.70000004768372,
+        17.6542873382568
+      ],
+      "look_at": [
+        -15.7644996643066,
+        1.79999995231628,
+        19.3050994873047
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_bar_valentina_oblique_godot.png"
+      }
+    },
+    {
+      "id": "shop_dudleys_front",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -3.90722799301147,
+        1.60000002384186,
+        10.9119319915771
+      ],
+      "look_at": [
+        -11.3611001968384,
+        1.79999995231628,
+        8.00679969787598
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_dudleys_front_godot.png"
+      }
+    },
+    {
+      "id": "shop_dudleys_oblique",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -3.20482540130615,
+        1.70000004768372,
+        6.35598707199097
+      ],
+      "look_at": [
+        -11.3611001968384,
+        1.79999995231628,
+        8.00679969787598
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_dudleys_oblique_godot.png"
+      }
+    },
+    {
+      "id": "shop_lukes_front",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -15.1813659667969,
+        1.60000002384186,
+        -6.20237112045288
+      ],
+      "look_at": [
+        -18.0865001678467,
+        1.79999995231628,
+        1.25150001049042
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_lukes_front_godot.png"
+      }
+    },
+    {
+      "id": "shop_lukes_oblique",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 42.0,
+      "position": [
+        -19.7373104095459,
+        1.70000004768372,
+        -6.90477514266968
+      ],
+      "look_at": [
+        -18.0865001678467,
+        1.79999995231628,
+        1.25150001049042
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_lukes_oblique_godot.png"
+      }
+    },
+    {
+      "id": "prop_orchard_broome_sign",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 40.0,
+      "position": [
+        -3.06172657012939,
+        1.69999992847443,
+        6.08041381835938
+      ],
+      "look_at": [
+        -9.11800003051758,
+        2.95000004768372,
+        3.72000002861023
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_orchard_broome_sign_godot.png"
+      }
+    },
+    {
+      "id": "prop_intercom_6",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 40.0,
+      "position": [
+        -11.5634708404541,
+        2.88199996948242,
+        1.15383434295654
+      ],
+      "look_at": [
+        -12.4350004196167,
+        2.68200016021729,
+        3.39000010490417
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_intercom_6_godot.png"
+      }
+    },
+    {
+      "id": "prop_sedan",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 40.0,
+      "position": [
+        10.5413961410522,
+        1.5699999332428,
+        9.67949199676514
+      ],
+      "look_at": [
+        14.7360000610352,
+        1.22000002861023,
+        11.3090000152588
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_sedan_godot.png"
+      }
+    },
+    {
+      "id": "prop_street_tree_a",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 40.0,
+      "position": [
+        -8.04476070404053,
+        1.68099999427795,
+        21.3801193237305
+      ],
+      "look_at": [
+        -12.2430000305176,
+        1.33100008964539,
+        19.7600002288818
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_street_tree_a_godot.png"
+      }
+    },
+    {
+      "id": "prop_trash_bag_cluster",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 40.0,
+      "position": [
+        -9.66688251495361,
+        1.69999992847443,
+        7.37818956375122
+      ],
+      "look_at": [
+        -11.3009996414185,
+        1.35000002384186,
+        11.5710000991821
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_trash_bag_cluster_godot.png"
+      }
+    },
+    {
+      "id": "decal_fictional_tag_00",
+      "kind": "art",
+      "projection": "perspective",
+      "ortho_size": 0.0,
+      "fov": 35.0,
+      "position": [
+        -9.67614269256592,
+        1.25,
+        2.11516404151917
+      ],
+      "look_at": [
+        -10.4750003814697,
+        1.04999995231628,
+        4.16499996185303
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/decal_fictional_tag_00_godot.png"
+      }
+    },
+    {
+      "id": "10_spawn_player",
+      "kind": "third_person",
+      "player_position": [
+        -18.7040004730225,
+        0.152400001883507,
+        -0.437999993562698
+      ],
+      "player_basis_z": [
+        0.999725997447968,
+        0.0,
+        -0.0234009996056557
+      ],
+      "camera": "default (CameraController defaults at spawn, settled 20 physics frames)",
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/10_spawn_player_godot.png",
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/10_spawn_player_godot.png"
+      },
+      "reference_note": "I0 and integrated captured the same default player camera at that commit's PlayerSpawn."
+    },
+    {
+      "id": "14_wide_player",
+      "kind": "third_person",
+      "player_position": [
+        -18.7040004730225,
+        0.152400001883507,
+        -0.437999993562698
+      ],
+      "player_basis_z": [
+        0.999725997447968,
+        0.0,
+        -0.0234009996056557
+      ],
+      "camera": "distance 8 m, pitch -12 deg (capture_baseline.gd)",
+      "camera_distance_m": 8.0,
+      "camera_pitch_deg": -12.0,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/14_wide_player_godot.png"
+      }
+    },
+    {
+      "id": "ui_hud_spawn",
+      "kind": "ui",
+      "player_position": [
+        -18.7040004730225,
+        0.152400001883507,
+        -0.437999993562698
+      ],
+      "player_basis_z": [
+        0.999725997447968,
+        0.0,
+        -0.0234009996056557
+      ],
+      "camera": "default; game/main.tscn with debug HUD, status panel; isolated save; no reference image",
+      "reference_images": {}
+    }
+  ]
+}

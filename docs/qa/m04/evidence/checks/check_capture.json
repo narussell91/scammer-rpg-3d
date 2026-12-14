@@ -1,0 +1,675 @@
+{
+  "set": "linux_xvfb_llvmpipe",
+  "meta": {
+    "label": "linux_xvfb_llvmpipe",
+    "commit": "45be7deffdf32584787ade1b3bcbb431ced420af",
+    "status": "RENDERED",
+    "engine": "4.8-stable (official)",
+    "display_server": "X11",
+    "os": "Linux 24.04",
+    "renderer": "gl_compatibility",
+    "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+    "adapter_api": "4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+    "project_render_settings": {
+      "msaa_3d": 0,
+      "directional_shadow_size": 4096,
+      "stretch_mode": "canvas_items"
+    }
+  },
+  "images": {
+    "01_overhead": {
+      "path": "<run_dir>/capture/01_overhead.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fcd29f8c42f93f86f882d86db84ecdf2961f2d638313a4df7b494bf65928df81",
+      "mean_luma": 121.34,
+      "channel_std": [
+        52.46,
+        56.27,
+        59.79
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.395,
+        "warn": true
+      },
+      "warnings": [
+        "sky-coloured pixels in floor region (39.5%); possible void"
+      ],
+      "status": "WARN"
+    },
+    "02_orchard_north": {
+      "path": "<run_dir>/capture/02_orchard_north.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "532aea898c6570b97cae34438c00eaaca49d2466aaeb6156a06e873ab6aebcd2",
+      "mean_luma": 79.49,
+      "channel_std": [
+        66.46,
+        63.73,
+        58.78
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.22)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "03_orchard_south": {
+      "path": "<run_dir>/capture/03_orchard_south.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "21f65efe0cf7edb9f3262005fac87bff6adb9d139a7137d45f21f6d79670bbea",
+      "mean_luma": 79.5,
+      "channel_std": [
+        64.84,
+        63.75,
+        61.08
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.0025,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "04_broome_east": {
+      "path": "<run_dir>/capture/04_broome_east.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "95352e2e152c7a53535652e8527bd57a059f0adb5fd5a56420ef51475bf4aad2",
+      "mean_luma": 78.32,
+      "channel_std": [
+        60.46,
+        58.53,
+        54.58
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.24)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "05_broome_west": {
+      "path": "<run_dir>/capture/05_broome_west.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "73069fcfeadf8dc80adc438d6cbeb3a13216df3a22cb6e05aea803544903b328",
+      "mean_luma": 73.93,
+      "channel_std": [
+        56.28,
+        55.25,
+        52.49
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.0037,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "06_corner": {
+      "path": "<run_dir>/capture/06_corner.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fd167e06e7008301c33c971e43fcdb0b667305ed9e26402262d328b98226023d",
+      "mean_luma": 65.65,
+      "channel_std": [
+        53.49,
+        47.38,
+        42.65
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.12)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "boundary": {
+      "path": "<run_dir>/capture/boundary.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7c1036dfe81d2d2393e90c1814731a9d56ae1995d403b7c49fda998bbbd95a15",
+      "mean_luma": 147.89,
+      "channel_std": [
+        34.69,
+        38.33,
+        43.57
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.8896,
+        "warn": true
+      },
+      "warnings": [
+        "sky-coloured pixels in floor region (89.0%); possible void"
+      ],
+      "status": "WARN"
+    },
+    "07_lukes": {
+      "path": "<run_dir>/capture/07_lukes.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1a2ffbef427de5e5c8692482f2e7a44797386db1c4058da2cb0b61edcdf4878c",
+      "mean_luma": 47.56,
+      "channel_std": [
+        36.14,
+        36.19,
+        34.7
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.10)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "08_orchard_shops": {
+      "path": "<run_dir>/capture/08_orchard_shops.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "42223cdc8848a2aa44093caf37fa156c7f7d7a3082d95cab495ebc953723e576",
+      "mean_luma": 87.49,
+      "channel_std": [
+        79.13,
+        73.66,
+        66.19
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.01)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "09_sunday_kallmeyer": {
+      "path": "<run_dir>/capture/09_sunday_kallmeyer.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4258549a8bfaf3b13cf584e28d1cca5ef5088f7d7a0bab12311cc9e998b2219b",
+      "mean_luma": 77.52,
+      "channel_std": [
+        64.82,
+        64.08,
+        61.14
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.0114,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "11_windows": {
+      "path": "<run_dir>/capture/11_windows.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "eac41b3ef0872c31f6b39df999b988e4661cee21e7ce87f41e9faf93360ee57d",
+      "mean_luma": 40.59,
+      "channel_std": [
+        20.03,
+        21.59,
+        21.32
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "12_oblique": {
+      "path": "<run_dir>/capture/12_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "720d53f7f09f6ea3fde2ea0d2d0c5d37bb43b9f1be0463bc54d9d3198c314456",
+      "mean_luma": 67.5,
+      "channel_std": [
+        44.91,
+        41.07,
+        38.16
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.06)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "13_furniture": {
+      "path": "<run_dir>/capture/13_furniture.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9108a9f7c3c5509670a9b12f11b0b5da670f13b544a064427843c9340748c051",
+      "mean_luma": 144.65,
+      "channel_std": [
+        54.24,
+        53.34,
+        51.39
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "15_seam": {
+      "path": "<run_dir>/capture/15_seam.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b43e96d3bf80420707bceb53846ee0f5fe2fdef10c45bac5a472d083441b2925",
+      "mean_luma": 88.08,
+      "channel_std": [
+        26.28,
+        23.61,
+        20.44
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.02)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_sunday_to_sunday_front": {
+      "path": "<run_dir>/capture/shop_sunday_to_sunday_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "910733da1d4ec72740847659fea2e7df553ebef406dbe931f3bca6b4e92ca4a5",
+      "mean_luma": 58.62,
+      "channel_std": [
+        39.46,
+        36.98,
+        34.03
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.01)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_sunday_to_sunday_oblique": {
+      "path": "<run_dir>/capture/shop_sunday_to_sunday_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9114f4f9534d357e9a1d714e8a2aae6723abf0ed613d0e4691782b588df1070b",
+      "mean_luma": 67.28,
+      "channel_std": [
+        49.42,
+        44.63,
+        39.93
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.03)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_kallmeyer_front": {
+      "path": "<run_dir>/capture/shop_kallmeyer_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8b0f5cac3c5d49d51727b1d9b36c78f1d9f2e4942e7455acee87cff8dded11ce",
+      "mean_luma": 105.33,
+      "channel_std": [
+        82.0,
+        77.02,
+        68.66
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.07)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_kallmeyer_oblique": {
+      "path": "<run_dir>/capture/shop_kallmeyer_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "28823624944f1a4ac33a5e959accd967af8831b589aa3d136c74daebd2d9bac6",
+      "mean_luma": 107.31,
+      "channel_std": [
+        78.76,
+        73.66,
+        66.18
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.07)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_bar_valentina_front": {
+      "path": "<run_dir>/capture/shop_bar_valentina_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "87ab8ec19c4ea220b5edd4eddd9f3ba1621420fdd9bd4fd1c70d58a66ee03b41",
+      "mean_luma": 104.99,
+      "channel_std": [
+        78.09,
+        75.0,
+        61.97
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.04)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_bar_valentina_oblique": {
+      "path": "<run_dir>/capture/shop_bar_valentina_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "88807aea7e23b09d06be23d274a06715f03358092794a1403f594793a630e11f",
+      "mean_luma": 95.29,
+      "channel_std": [
+        69.4,
+        69.13,
+        59.68
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.01)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_dudleys_front": {
+      "path": "<run_dir>/capture/shop_dudleys_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "359c6222f445e2194c98e1ca4b5b43d7cd0b4b681b2d7e789de5da84bc8ba6b1",
+      "mean_luma": 102.91,
+      "channel_std": [
+        82.53,
+        76.4,
+        69.88
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.08)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_dudleys_oblique": {
+      "path": "<run_dir>/capture/shop_dudleys_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1ede2098fd7a72403c57d26f40c9341c138938897eecd71a2506e69cd5412aae",
+      "mean_luma": 95.58,
+      "channel_std": [
+        79.5,
+        73.72,
+        66.6
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.06)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_lukes_front": {
+      "path": "<run_dir>/capture/shop_lukes_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "264b0bc13728892eb61d9a33e7d62b17607e4925eda3f1c2be466e6c801dc3bd",
+      "mean_luma": 37.94,
+      "channel_std": [
+        29.9,
+        28.54,
+        25.69
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "shop_lukes_oblique": {
+      "path": "<run_dir>/capture/shop_lukes_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3e230f0b2b2186d857c9a95b7b15505ea5da402d60365928e00503cd486b607b",
+      "mean_luma": 41.27,
+      "channel_std": [
+        33.75,
+        32.21,
+        28.89
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "prop_orchard_broome_sign": {
+      "path": "<run_dir>/capture/prop_orchard_broome_sign.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4ee011a0e4657cda975e242f0f7500cc3dcc5fb384edd821bb99aa63c15f31cd",
+      "mean_luma": 98.64,
+      "channel_std": [
+        57.41,
+        59.58,
+        62.91
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.0302,
+        "warn": true
+      },
+      "warnings": [
+        "sky-coloured pixels in floor region (3.0%); possible void"
+      ],
+      "status": "WARN"
+    },
+    "prop_intercom_6": {
+      "path": "<run_dir>/capture/prop_intercom_6.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "461248075df792edb6a2acadb574eb08802cf30127ec4ead5def38dbdc40cb18",
+      "mean_luma": 28.1,
+      "channel_std": [
+        22.89,
+        21.0,
+        20.26
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "prop_sedan": {
+      "path": "<run_dir>/capture/prop_sedan.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ad73220797414d22cc54ac0f692ab45b23897503a082e3876e2c2eb2f27efeed",
+      "mean_luma": 74.68,
+      "channel_std": [
+        47.79,
+        46.97,
+        46.93
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.17)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "prop_street_tree_a": {
+      "path": "<run_dir>/capture/prop_street_tree_a.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "26460fd1bfbe73227f93f4cbc2643c6c771013c129ed2c3fa1573d5369340609",
+      "mean_luma": 117.58,
+      "channel_std": [
+        78.89,
+        77.41,
+        68.26
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "prop_trash_bag_cluster": {
+      "path": "<run_dir>/capture/prop_trash_bag_cluster.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8b23555de38f40712c5cb2d1e7815720b098ef823c496a08ef5ec98935e4755b",
+      "mean_luma": 91.68,
+      "channel_std": [
+        75.58,
+        70.54,
+        65.36
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.17)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "decal_fictional_tag_00": {
+      "path": "<run_dir>/capture/decal_fictional_tag_00.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a14352fc8d73de643914bdabf6b64af1225b9747aba436b1e40ef76bc702b95c",
+      "mean_luma": 56.31,
+      "channel_std": [
+        60.74,
+        60.53,
+        55.1
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "10_spawn_player": {
+      "path": "<run_dir>/capture/10_spawn_player.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c412bc8d16097c9b4a1a92c047db0c2df799ee4c01b8396fa71731bdf9876655",
+      "mean_luma": 50.71,
+      "channel_std": [
+        49.18,
+        45.43,
+        43.64
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.16)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "14_wide_player": {
+      "path": "<run_dir>/capture/14_wide_player.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "80f12aa9ecdc8762d5ca7dc807aab7947fb2bcb035ae4282eb9cdcc2b60b5d0a",
+      "mean_luma": 60.79,
+      "channel_std": [
+        50.86,
+        48.93,
+        48.82
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          178
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "ui_hud_spawn": {
+      "path": "<run_dir>/capture/ui_hud_spawn.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "cbe63ce070bb0735e0c51696349e7cdc16cc602b69b300af87a1232df0a57a57",
+      "mean_luma": 44.77,
+      "channel_std": [
+        42.75,
+        40.96,
+        39.34
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.06)"
+      },
+      "warnings": [],
+      "status": "OK"
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "01_overhead: sky-coloured pixels in floor region (39.5%); possible void",
+    "boundary: sky-coloured pixels in floor region (89.0%); possible void",
+    "prop_orchard_broome_sign: sky-coloured pixels in floor region (3.0%); possible void"
+  ]
+}

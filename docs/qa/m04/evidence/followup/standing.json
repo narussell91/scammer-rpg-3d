@@ -1,0 +1,56 @@
+{
+  "tool": "tests/visual/perf/perf_route.gd",
+  "label": "linux_xvfb_llvmpipe_fix",
+  "commit": "8149254f0e9e261863efbf00c255db8e69a37402+dirty",
+  "mode": "standing",
+  "route_definition": "standing probe at (0.0, 1.65, 0.0) looking toward (8.0, 1.65, -18.0); NOT comparable to route results",
+  "engine": "4.8-stable (official)",
+  "display_server": "X11",
+  "os": "Linux 24.04",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cpu_count": 2,
+  "renderer": "gl_compatibility",
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "adapter_api": "4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+  "physics": "Jolt Physics",
+  "fixed_fps_flag": 0,
+  "comparison_rule": "Only compare results whose engine, os, cpu, adapter, renderer, resolution, vsync and mode all match.",
+  "status": "MEASURED",
+  "resolution": [
+    1280.0,
+    720.0
+  ],
+  "window_size": [
+    1280,
+    720
+  ],
+  "vsync_mode": 0,
+  "warmup_s": 3.0,
+  "duration_s": 30.119,
+  "frames": 153,
+  "frame_ms_median": 194.654,
+  "frame_ms_p95": 226.441,
+  "frame_ms_max": 269.894,
+  "fps_median": 5.14,
+  "draw_calls_median": 378,
+  "draw_calls_p95": 378,
+  "primitives_median": 115856,
+  "primitives_p95": 115856,
+  "texture_mem_bytes": 14791037,
+  "buffer_mem_bytes": 26562190,
+  "video_mem_bytes": 41353227,
+  "static_mem_bytes": 123051067,
+  "node_count": 1375,
+  "console": {
+    "errors": 1,
+    "warnings": 2,
+    "environment_noise_errors": 1,
+    "project_error_lines": [],
+    "log": "standing.log"
+  },
+  "exit_code": 0,
+  "pack": {
+    "status": "NOT_RUN",
+    "reason": "no exported pack supplied (--pack=); this branch owns no export presets"
+  }
+}

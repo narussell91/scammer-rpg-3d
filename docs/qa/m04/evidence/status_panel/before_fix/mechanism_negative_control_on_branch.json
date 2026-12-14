@@ -1,0 +1,81 @@
+{
+  "assertion": "panel height == minimum height one frame after bind, without refresh()",
+  "display": "headless",
+  "engine": "4.8-stable (official)",
+  "rows": [
+    {
+      "frame": 0,
+      "label_min_height": 22.0,
+      "label_width": 1.0,
+      "label_y_in_panel": 0.0,
+      "panel_height": 42.0,
+      "panel_min_height": 42.0,
+      "tag": "after _ready, before bind"
+    },
+    {
+      "frame": 0,
+      "label_min_height": 4347.0,
+      "label_width": 1.0,
+      "label_y_in_panel": 0.0,
+      "panel_height": 4367.0,
+      "panel_min_height": 4367.0,
+      "tag": "immediately after bind"
+    },
+    {
+      "frame": 0,
+      "label_min_height": 222.0,
+      "label_width": 310.0,
+      "label_y_in_panel": 2072.0,
+      "panel_height": 4367.0,
+      "panel_min_height": 242.0,
+      "tag": "bind + 1 frame(s)"
+    },
+    {
+      "frame": 1,
+      "label_min_height": 222.0,
+      "label_width": 310.0,
+      "label_y_in_panel": 2072.0,
+      "panel_height": 4367.0,
+      "panel_min_height": 242.0,
+      "tag": "bind + 2 frame(s)"
+    },
+    {
+      "frame": 2,
+      "label_min_height": 222.0,
+      "label_width": 310.0,
+      "label_y_in_panel": 2072.0,
+      "panel_height": 4367.0,
+      "panel_min_height": 242.0,
+      "tag": "bind + 3 frame(s)"
+    },
+    {
+      "frame": 2,
+      "label_min_height": 222.0,
+      "label_width": 310.0,
+      "label_y_in_panel": 2072.0,
+      "panel_height": 242.0,
+      "panel_min_height": 242.0,
+      "tag": "immediately after refresh()"
+    },
+    {
+      "frame": 3,
+      "label_min_height": 222.0,
+      "label_width": 310.0,
+      "label_y_in_panel": 10.0,
+      "panel_height": 242.0,
+      "panel_min_height": 242.0,
+      "tag": "refresh + 1 frame(s)"
+    },
+    {
+      "frame": 4,
+      "label_min_height": 222.0,
+      "label_width": 310.0,
+      "label_y_in_panel": 10.0,
+      "panel_height": 242.0,
+      "panel_min_height": 242.0,
+      "tag": "refresh + 2 frame(s)"
+    }
+  ],
+  "status": "FAIL",
+  "tool": "tests/visual/ui/status_panel_mechanism.gd"
+}

@@ -1,0 +1,880 @@
+{
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "anomalous_boots": [],
+  "anomalous_steps": [],
+  "boot_samples": [
+    {
+      "autoload": false,
+      "frames_sampled": 45,
+      "max_abs_slack_px": 0.0,
+      "max_panel_height": 242.0,
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "autoload": true,
+      "frames_sampled": 45,
+      "max_abs_slack_px": 0.0,
+      "max_panel_height": 267.0,
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "autoload": false,
+      "frames_sampled": 45,
+      "max_abs_slack_px": 0.0,
+      "max_panel_height": 368.0,
+      "window": [
+        640,
+        360
+      ]
+    }
+  ],
+  "display": "X11",
+  "engine": "4.8-stable (official)",
+  "headless": false,
+  "missing_steps": [],
+  "rendered": true,
+  "renderer": "gl_compatibility",
+  "status": "PASS",
+  "steps": [
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "A1_boot_1280_no_resize",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "A2_same_size_request_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "A3_after_refresh_toggle_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": true,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "B1_dialogue_open_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": true,
+      "enclosed": true,
+      "font_px": 26,
+      "label_global_rect": [
+        708.0,
+        20.0,
+        552.0,
+        348.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        348.0
+      ],
+      "label_size": [
+        552.0,
+        348.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        572.0,
+        368.0
+      ],
+      "panel_custom_min": [
+        572.0,
+        0.0
+      ],
+      "panel_rect": [
+        698.0,
+        10.0,
+        572.0,
+        368.0
+      ],
+      "phys_per_logical": 0.5,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "B2_dialogue_open_640",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        640,
+        360
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": true,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "B3_dialogue_open_back_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "B4_dialogue_closed_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        247.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        247.0
+      ],
+      "label_size": [
+        310.0,
+        247.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        267.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        267.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "C1_quest_accepted_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        247.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        247.0
+      ],
+      "label_size": [
+        310.0,
+        247.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        267.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        267.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "C2_after_F9_load_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 26,
+      "label_global_rect": [
+        708.0,
+        20.0,
+        552.0,
+        387.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        387.0
+      ],
+      "label_size": [
+        552.0,
+        387.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        572.0,
+        407.0
+      ],
+      "panel_custom_min": [
+        572.0,
+        0.0
+      ],
+      "panel_rect": [
+        698.0,
+        10.0,
+        572.0,
+        407.0
+      ],
+      "phys_per_logical": 0.5,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "C3_after_load_640",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        640,
+        360
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        247.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        247.0
+      ],
+      "label_size": [
+        310.0,
+        247.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        267.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        267.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "C4_after_load_back_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        247.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        247.0
+      ],
+      "label_size": [
+        310.0,
+        247.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        267.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        267.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "D1_relaunch_autoload_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 26,
+      "label_global_rect": [
+        708.0,
+        20.0,
+        552.0,
+        387.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        387.0
+      ],
+      "label_size": [
+        552.0,
+        387.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        572.0,
+        407.0
+      ],
+      "panel_custom_min": [
+        572.0,
+        0.0
+      ],
+      "panel_rect": [
+        698.0,
+        10.0,
+        572.0,
+        407.0
+      ],
+      "phys_per_logical": 0.5,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "D2_relaunch_640",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        640,
+        360
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        247.0
+      ],
+      "label_lines": 10,
+      "label_min": [
+        1.0,
+        247.0
+      ],
+      "label_size": [
+        310.0,
+        247.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        267.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        267.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 1,
+      "slack_px": 0.0,
+      "step": "D3_relaunch_back_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 26,
+      "label_global_rect": [
+        708.0,
+        20.0,
+        552.0,
+        348.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        348.0
+      ],
+      "label_size": [
+        552.0,
+        348.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        572.0,
+        368.0
+      ],
+      "panel_custom_min": [
+        572.0,
+        0.0
+      ],
+      "panel_rect": [
+        698.0,
+        10.0,
+        572.0,
+        368.0
+      ],
+      "phys_per_logical": 0.5,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "E1_boot_at_640",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        640,
+        360
+      ]
+    },
+    {
+      "anomaly": "",
+      "corner_ok": true,
+      "dialogue_open": false,
+      "enclosed": true,
+      "font_px": 15,
+      "label_global_rect": [
+        950.0,
+        20.0,
+        310.0,
+        222.0
+      ],
+      "label_lines": 9,
+      "label_min": [
+        1.0,
+        222.0
+      ],
+      "label_size": [
+        310.0,
+        222.0
+      ],
+      "ok": true,
+      "overlaps_dialogue": false,
+      "panel_combined_min": [
+        330.0,
+        242.0
+      ],
+      "panel_custom_min": [
+        330.0,
+        0.0
+      ],
+      "panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        242.0
+      ],
+      "phys_per_logical": 1.0,
+      "quest_stage": 0,
+      "slack_px": 0.0,
+      "step": "E2_grow_to_1280",
+      "text_lines": 8,
+      "text_visible": true,
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "tool": "tests/visual/ui/status_panel_repro.gd",
+  "world": "res://world/lower_east_side/broome_orchard.tscn"
+}

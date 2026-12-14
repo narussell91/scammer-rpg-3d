@@ -1,0 +1,103 @@
+{
+  "project": "Scammer RPG II: Get a Job",
+  "repository": "narussell91/scammer-rpg-3d",
+  "baseline_commit": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "baseline_tag": "v0.3.0 (verify exists; do not assume)",
+  "authority": [
+    "Owner latest direction",
+    "This contract",
+    "M03 shared interfaces and accepted functional baseline"
+  ],
+  "prohibitions": [
+    "No new geography in playable area, quests, characters, clothing, combat or interiors",
+    "No merge to main or other agent branches",
+    "No fabricated reference provenance or test evidence",
+    "No long unconditional sleep polling",
+    "Do not change authoritative surveyed footprint, street geometry, entrance IDs or save schema"
+  ],
+  "schema_version": "1.0",
+  "task_id": "M04-QA",
+  "branch": "feature/m04-visual-qa",
+  "objective": "Build independent reproducible visual regression and performance diagnostics against M03. No artistic implementation edits.",
+  "ownership": {
+    "allowed": [
+      "tests/visual/",
+      "docs/qa/m04/"
+    ],
+    "forbidden": [
+      "world/",
+      "assets/",
+      "tools/art/",
+      "game/",
+      "player/",
+      "systems/",
+      "project.godot",
+      "export_presets.cfg"
+    ]
+  },
+  "work_packages": [
+    {
+      "id": "Q0",
+      "objective": "Read baseline",
+      "actions": [
+        "Read M03 handoff, screenshot poses and gameplay test scripts; inspect available Godot and display support"
+      ],
+      "acceptance_gates": [
+        "Document environment and baseline commit"
+      ]
+    },
+    {
+      "id": "Q1",
+      "objective": "Visual capture harness",
+      "actions": [
+        "Create standalone script/scene runner using existing world; load pose manifest, capture deterministic frames with fixed resolution, camera, lighting state and warmup; no edits to production scenes",
+        "Support third-person camera and existing fixed views; hide debug UI for art views, capture separate UI test",
+        "Produce metadata with commit, renderer, resolution, camera transforms, timing and file hashes"
+      ],
+      "acceptance_gates": [
+        "Repeat capture works with explicit timeout; headless cannot claim rendered image success"
+      ]
+    },
+    {
+      "id": "Q2",
+      "objective": "Visual diagnostics",
+      "actions": [
+        "Generate side-by-side contact sheets and optional pixel difference images; compare matched poses only, report changed pixel fractions as diagnostics not artistic scores",
+        "Detect missing images, invalid dimensions, all-black/flat frames, repeated frame hashes and suspicious sky-colored floor regions as warnings not proof",
+        "Provide manual checklist for boundary voids, floating windows, grounded props, signage readability, seams, glass and style consistency"
+      ],
+      "acceptance_gates": [
+        "Run on M03 baseline screenshots; report false positives and limits"
+      ]
+    },
+    {
+      "id": "Q3",
+      "objective": "Runtime performance and UI tests",
+      "actions": [
+        "Add standalone matched 30s route runner for desktop/browser where environment permits; record median/p95 frame time, draws, triangles, texture memory where exposed, pack size, console errors",
+        "Investigate status panel resize anomaly with external test only; isolate reproducible steps at 640x360 and 1280x720 including save reload; do not patch production files",
+        "Verify save isolation and nonduplicate reward; distinguish browser standing probe from route"
+      ],
+      "acceptance_gates": [
+        "Actual measurements or explicitly NOT_RUN; no long sleep loops; no hardware comparison claims across unmatched environments"
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "Handoff",
+      "actions": [
+        "Commit and push only QA branch; provide commands for Mac and Linux; document exact dependencies, outputs and limitations"
+      ],
+      "acceptance_gates": [
+        "Owner visual approval false; no main merge"
+      ]
+    }
+  ],
+  "deliverables": [
+    "tests/visual/ reusable runner and comparison utilities",
+    "docs/qa/m04/HANDOFF.md",
+    "docs/qa/m04/baseline evidence and machine-readable results",
+    "Reproduction instructions for status-panel anomaly"
+  ],
+  "stop": "Do not wait for Grok. Baseline work must be independent and mergeable after hero review."
+}

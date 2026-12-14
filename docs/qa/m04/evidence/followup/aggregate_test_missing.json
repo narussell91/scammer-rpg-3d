@@ -1,0 +1,25 @@
+{
+  "tool": "tests/visual/run_all.sh",
+  "label": "agg",
+  "commit": "8149254f0e9e261863efbf00c255db8e69a37402",
+  "engine": "",
+  "os": "Linux 6.18.44-fc-v1607",
+  "timeout_backend": "timeout",
+  "aggregate_exit_code": 3,
+  "aggregate_status": "ABORTED",
+  "abort_reason": "preflight: Godot not runnable: /nonexistent/godot",
+  "failed_required": [
+    "preflight"
+  ],
+  "steps": [
+    {
+      "name": "preflight",
+      "status": "FAIL",
+      "exit_code": "-",
+      "expected": "dependencies",
+      "required": true,
+      "seconds": 0,
+      "log": "preflight.log"
+    }
+  ]
+}

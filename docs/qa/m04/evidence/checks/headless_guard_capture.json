@@ -1,0 +1,33 @@
+{
+  "tool": "m04-capture/1",
+  "status": "NOT_RENDERED",
+  "message": "headless display server: no images captured",
+  "label": "headless_guard",
+  "commit": "45be7deffdf32584787ade1b3bcbb431ced420af",
+  "poses": "",
+  "pose_manifest_source_commit": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "engine": "4.8-stable (official)",
+  "display_server": "headless",
+  "os": "Linux 24.04",
+  "renderer": "gl_compatibility",
+  "adapter": "",
+  "adapter_vendor": "",
+  "adapter_api": "",
+  "resolution_requested": [
+    1280,
+    720
+  ],
+  "window_size": [],
+  "vsync_mode": -1,
+  "physics_ticks_per_second": 60,
+  "fixed_fps_flag": 0,
+  "project_render_settings": {
+    "msaa_3d": 0,
+    "directional_shadow_size": 4096,
+    "stretch_mode": "canvas_items"
+  },
+  "lighting_state": {},
+  "elapsed_ms": 1,
+  "errors": [],
+  "images": []
+}
