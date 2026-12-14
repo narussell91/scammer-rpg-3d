@@ -169,8 +169,10 @@ def tree(kind):
         a=i*math.tau/7+rng.uniform(-.25,.25);r=rng.uniform(.48,1.04)
         p=(r*math.cos(a),r*math.sin(a),height*rng.uniform(.62,.88))
         rod("branch",(0,.04,height*.42),p,.045,bark,7)
-        ico("leaf cluster",p,(.65,.58,.70),[leaf,light,shade][i%3],2,seed+i)
-    ico("crown",(0,0,height*.90),(.74,.64,.70),leaf,2,seed)
+        # Subdivision 1 keeps the crown inside the 1200 triangle cap.
+        # Subdivision 2 is a smooth sphere and blows the budget.
+        ico("leaf cluster",p,(.65,.58,.70),[leaf,light,shade][i%3],1,seed+i)
+    ico("crown",(0,0,height*.90),(.74,.64,.70),leaf,1,seed)
 def decal_textures():
     # Opaque overlays are avoided: PNG alpha retained, use alpha scissor in Godot
     # or bake these original marks into existing facade textures.
@@ -206,8 +208,13 @@ def finish(key,kind,anchor,policy,budget):
     bpy.ops.wm.save_as_mainfile(filepath=str(SRC/(key+".blend")))
     bpy.ops.object.select_all(action="DESELECT")
     for o in obs:o.select_set(True)
-    bpy.context.view_layer.objects.active=obs[0];bpy.ops.object.join();o=bpy.context.object;o.name=key
+    # Join inherits the active object's rotation. Prefer an unrotated part,
+    # then bake so the exported node is identity and accessors are Y-up.
+    upright=[o for o in obs if abs(o.rotation_euler.x)+abs(o.rotation_euler.y)+abs(o.rotation_euler.z)<1e-4]
+    bpy.context.view_layer.objects.active=upright[0] if upright else obs[0]
+    bpy.ops.object.join();o=bpy.context.object;o.name=key
     bpy.context.scene.cursor.location=(0,0,0);bpy.ops.object.origin_set(type="ORIGIN_CURSOR")
+    bpy.ops.object.transform_apply(location=False,rotation=True,scale=True)
     o.data.calc_loop_triangles();tris=len(o.data.loop_triangles)
     assert tris<=budget,(key,tris,budget)
     pts=[o.matrix_world@Vector(v) for v in o.bound_box]

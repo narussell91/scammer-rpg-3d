@@ -18,7 +18,7 @@ def palette():
     return {k:mat(k,c) for k,c in {
       "iron":(.10,.12,.11),"steel":(.36,.38,.36),"wood":(.31,.21,.13),
       "black":(.035,.04,.04),"cream":(.68,.63,.52),"red":(.52,.11,.08),
-      "green":(.12,.23,.15),"yellow":(.75,.46,.06),"glass":(.10,.18,.22),
+      "green":(.12,.23,.15),"yellow":(.75,.46,.06),"glass":(.25,.36,.40),
       "white":(.75,.73,.66),"concrete":(.40,.38,.34),"blue":(.12,.24,.40)
     }.items()}
 def B(p,s,m,n="part"):return box(n,p,s,m)
@@ -126,26 +126,32 @@ def vehicle(k,p):
       "suv":(4.7,1.92,1.80,g),"cargo_van":(5.15,1.96,2.28,wh),
       "box_truck":(6.2,2.18,2.85,c),"taxi":(4.85,1.87,1.50,y)}[k]
     # Local front +Z after glTF export, i.e. Blender -Y.
+    # Body is narrower than the track so the tires sit outside the shell.
     wheel=.33 if k!="box_truck" else .40
+    body_w=W*.78
     for a in (-L*.32,L*.32):
-        for x in (-W*.48,W*.48):
-            R((x-.11,a,wheel),(x+.11,a,wheel),wheel,b,"tire")
-            R((x-.118,a,wheel),(x+.118,a,wheel),wheel*.58,s,"hub")
-    B((0,0,.65),(W,L,.64),color,"body")
+        for x in (-W*.46,W*.46):
+            R((x-.08,a,wheel),(x+.08,a,wheel),wheel,b,"tire")
+            R((x-.09,a,wheel),(x+.09,a,wheel),wheel*.55,s,"hub")
+    # Rocker, hood and trunk instead of one slab, so the cabin reads as a car.
+    B((0,0,wheel*.72),(body_w,L*.94,wheel*.7),color,"rocker")
     if k in ("cargo_van","box_truck"):
-        B((0,L*.14,(H+.90)/2),(W*.98,L*.65,H-.90),color,"cargo")
-        B((0,-L*.33,1.30),(W*.93,L*.30,.75),color,"cab")
-        B((0,-L*.48,1.44),(W*.83,.035,.43),v,"windscreen")
+        B((0,L*.12,(H+.55)/2),(body_w*.98,L*.62,H-.55),color,"cargo")
+        B((0,-L*.30,wheel+.38),(body_w*.96,L*.32,.36),color,"hood")
+        B((0,-L*.34,1.22),(body_w*.90,L*.28,.62),color,"cab")
+        B((0,-L*.48,1.38),(body_w*.82,.04,.40),v,"windscreen")
     else:
-        # Sloped real cabin mesh, separate opaque glass faces.
-        bottom=[(-W*.46,-L*.27,.95),(W*.46,-L*.27,.95),(W*.46,L*.27,.95),(-W*.46,L*.27,.95)]
-        top=[(-W*.36,-L*.15,H),(W*.36,-L*.15,H),(W*.36,L*.15,H),(-W*.36,L*.15,H)]
+        B((0,-L*.30,wheel+.34),(body_w,L*.34,.32),color,"hood")
+        B((0,L*.30,wheel+.32),(body_w*.96,L*.28,.28),color,"trunk")
+        # Cabin sits behind the hood. Opaque dark glass, roof in body color.
+        bottom=[(-body_w*.46,-L*.16,wheel+.48),(body_w*.46,-L*.16,wheel+.48),(body_w*.46,L*.22,wheel+.48),(-body_w*.46,L*.22,wheel+.48)]
+        top=[(-body_w*.38,-L*.02,H),(body_w*.38,-L*.02,H),(body_w*.38,L*.16,H),(-body_w*.38,L*.16,H)]
         mesh=bpy.data.meshes.new("cabin");mesh.from_pydata(bottom+top,[],[(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7),(4,5,6,7)]);mesh.update()
         ob=bpy.data.objects.new("cabin",mesh);bpy.context.collection.objects.link(ob);ob.data.materials.append(v);ob.data.materials.append(color);ob.data.polygons[-1].material_index=1
-        if k=="taxi":B((0,0,H+.075),(.54,.24,.15),c)
+        if k=="taxi":B((0,L*.06,H+.06),(.42,.22,.10),c)
     for a in (-L/2,L/2):
-        B((0,a,.46),(W*.94,.12,.16),i)
-        for x in (-W*.36,W*.36):B((x,a,.73),(.26,.045,.15),wh if a<0 else r)
+        B((0,a,wheel*.55),(body_w*.92,.10,.14),i)
+        for x in (-body_w*.28,body_w*.28):B((x,a,wheel+.22),(.22,.04,.12),wh if a<0 else r)
 def commercial(k,p):
     i,s,w,b,c,r,g,y,v,wh,st,bl=[p[x] for x in ("iron","steel","wood","black","cream","red","green","yellow","glass","white","concrete","blue")]
     if k in ("bistro_table","folding_table"):

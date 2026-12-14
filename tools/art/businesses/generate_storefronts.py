@@ -146,6 +146,7 @@ def build(key,s):
     bpy.context.view_layer.objects.active=meshes[0]
     bpy.ops.object.join();o=bpy.context.object;o.name=key
     bpy.context.scene.cursor.location=(0,0,0);bpy.ops.object.origin_set(type="ORIGIN_CURSOR")
+    bpy.ops.object.transform_apply(location=False,rotation=True,scale=True)
     o.data.calc_loop_triangles();tris=len(o.data.loop_triangles)
     assert tris<=2500 and len(o.data.materials)<=6,(key,tris,len(o.data.materials))
     pts=[o.matrix_world@Vector(v) for v in o.bound_box]
@@ -166,7 +167,9 @@ if __name__=="__main__":
             SPECS[key].update(patch)
     rows=[]
     for key,s in SPECS.items():
-        assert 3<=s["width"]<=16 and 3.32<=s["height"]<=4.5 and 0<=s["door"]<=1
+        # Width follows the measured commercial interval. Bar Valentina's
+        # Orchard share is 17.515 m; the triangle cap below stays the budget.
+        assert 3<=s["width"]<=18.5 and 3.32<=s["height"]<=4.5 and 0<=s["door"]<=1
         rows.append(build(key,s))
     (OUT/"MANIFEST.json").write_text(json.dumps(dict(schema_version="1.0",assets=rows),indent=2)+"\n")
     print(json.dumps(rows,indent=2))
