@@ -18,8 +18,8 @@ WARNING: [M03] business manifest missing at res://assets/models/businesses/MANIF
 [Main] entry_requested("sunday_to_sunday") — interiors are not implemented in M01.
 [Main] entry_requested("dudleys") — interiors are not implemented in M01.
 [Main] entry_requested("kallmeyer") — interiors are not implemented in M01.
-default_fixture PASS path res://tests/game/test_environment.tscn y 0.000 error 
-world_launch PASS path res://world/lower_east_side/broome_orchard.tscn y 0.119 error 
+default_fixture PASS path res://tests/game/test_environment.tscn y 0.000 error
+world_launch PASS path res://world/lower_east_side/broome_orchard.tscn y 0.119 error
 collision_split PASS bodies 356 leaked 0 proxies 87 expected 87 bad_layer 0 greybox_hidden true
 entrance_bind_once PASS {"bar_valentina":1,"dudleys":1,"kallmeyer":1,"lukes":1,"sunday_to_sunday":1} extra 0
 camera_yaw_frame PASS yaw0 ok yaw-90 (1.0, 0.0, 0.0)
