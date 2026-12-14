@@ -1,0 +1,348 @@
+{
+  "set": "ref:m03_i0",
+  "meta": {
+    "source": "pose manifest reference_images[m03_i0]",
+    "note": "Poses frozen from the M03 capture scripts. Reference images were captured on macOS/Metal by the integration agent; a Linux/llvmpipe capture of the same pose is NOT pixel-comparable to them (different GPU/driver). Compare like with like."
+  },
+  "images": {
+    "01_overhead": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/01_overhead_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "86babebb723885f227d7112157c54b39f98894a97c2d426cffb5c709c70b3dd7",
+      "mean_luma": 121.27,
+      "channel_std": [
+        52.55,
+        56.38,
+        60.34
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.395,
+        "warn": true
+      },
+      "warnings": [
+        "sky-coloured pixels in floor region (39.5%); possible void"
+      ],
+      "status": "WARN"
+    },
+    "02_orchard_north": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/02_orchard_north_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "40e0d0f11619566a16c952baabc0f5eb00c28124a41626d2f2f98e6577122880",
+      "mean_luma": 79.56,
+      "channel_std": [
+        66.29,
+        63.44,
+        58.55
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.22)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "03_orchard_south": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/03_orchard_south_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9147292df3cb333cce2a78885ba208a42c7b0a2add2ed283649bd874d6874645",
+      "mean_luma": 81.98,
+      "channel_std": [
+        64.62,
+        65.29,
+        61.6
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.011,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "04_broome_east": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/04_broome_east_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "81d2e2b455db185992b52edf4bbf5761745e400e690851072c589a7c598070bc",
+      "mean_luma": 78.53,
+      "channel_std": [
+        60.03,
+        58.26,
+        54.59
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.24)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "05_broome_west": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/05_broome_west_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "39486bff322b3f7cecb27fc897b0e4661eb055bd784a2334ea31bf797d6e0aa3",
+      "mean_luma": 75.48,
+      "channel_std": [
+        55.85,
+        53.66,
+        50.77
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.0054,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "06_corner": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/06_corner_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "222e87437ea2c37441bd692cdd89a13dea3f9eedba814744faee8a31ab0cda14",
+      "mean_luma": 68.0,
+      "channel_std": [
+        49.92,
+        46.06,
+        44.29
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.12)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "boundary": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/16_boundary_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d4d1a2d42955b7985765bbf161a136c466fedc5c4530f3cefa2429cbf8b169aa",
+      "mean_luma": 147.9,
+      "channel_std": [
+        34.86,
+        38.38,
+        43.97
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.8896,
+        "warn": true
+      },
+      "warnings": [
+        "sky-coloured pixels in floor region (89.0%); possible void"
+      ],
+      "status": "WARN"
+    },
+    "07_lukes": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/07_lukes_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8cb818a86a60159deb75b5d5a498ae4bc7f057e36d2f9cd843c27c85e64204cc",
+      "mean_luma": 50.67,
+      "channel_std": [
+        34.86,
+        33.75,
+        32.6
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.10)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "08_orchard_shops": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/08_orchard_shops_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "11402f759c0b1cc8fa3e1e8f57e2b94e0293d57a5c4691feffcc470978e0d635",
+      "mean_luma": 91.27,
+      "channel_std": [
+        77.25,
+        71.56,
+        62.54
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.01)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "09_sunday_kallmeyer": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/09_sunday_kallmeyer_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "34087c69e5a0a8a1f8052be8f40dce2bf4c976e639640292b4c91cd74fc97811",
+      "mean_luma": 78.54,
+      "channel_std": [
+        64.08,
+        63.88,
+        61.12
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.0125,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "11_windows": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/11_windows_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d2df278cc52565bff2088e6bc0ef3fd0a40c3ac0c05cb7c015e929a0f33903ef",
+      "mean_luma": 40.45,
+      "channel_std": [
+        20.03,
+        21.52,
+        21.34
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "12_oblique": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/12_oblique_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4ad7df063bff1e5cb13d8240ff1d7d1fb13c6a058ae4bcd72e275216e9293187",
+      "mean_luma": 67.33,
+      "channel_std": [
+        44.72,
+        40.9,
+        38.11
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.06)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "13_furniture": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/13_furniture_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7695520e181e53b16dffc0538ca981625e5ac020da3cf4c0918323cb0472f7bb",
+      "mean_luma": 144.61,
+      "channel_std": [
+        54.25,
+        53.47,
+        51.58
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "15_seam": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/15_seam_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "62493f0b96e9377a854aedc9f116dbaf3e4d4abaf5d26e23f22fdd6ab8e0918c",
+      "mean_luma": 87.88,
+      "channel_std": [
+        26.3,
+        23.66,
+        20.49
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.02)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "10_spawn_player": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/10_spawn_player_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "60022032a392547f1ef33819077a46fd559cbe2b6ac6cdc9c8bb39de6b700e35",
+      "mean_luma": 59.33,
+      "channel_std": [
+        43.27,
+        36.71,
+        35.06
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.16)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "14_wide_player": {
+      "path": "<repo>/docs/integration/m03/baseline/screenshots/14_wide_player_godot.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3d075c94eed60cdb6eb64740580b3d8f4bbacafe31a3727a7f71322900521286",
+      "mean_luma": 61.2,
+      "channel_std": [
+        46.8,
+        39.87,
+        39.19
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          148,
+          166,
+          179
+        ],
+        "floor_sky_fraction": 0.0054,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "01_overhead: sky-coloured pixels in floor region (39.5%); possible void",
+    "boundary: sky-coloured pixels in floor region (89.0%); possible void"
+  ]
+}

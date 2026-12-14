@@ -1,0 +1,133 @@
+{
+  "task_id": "M04-QA",
+  "branch": "feature/m04-visual-qa",
+  "baseline_commit": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "baseline_tag": "v0.3.0 exists -> 3bbf6e970f7403e022870fd5610f5a92730e0211 (tree identical to c180876)",
+  "owner_visual_approval": false,
+  "environment": {
+    "os": "Linux container",
+    "cpu_cores": 2,
+    "gpu": "none (Mesa llvmpipe, LLVM 20.1.2)",
+    "display": "Xvfb 1280x720x24",
+    "engine": "4.8.stable.official.6b1d9928d",
+    "renderer": "gl_compatibility",
+    "physics": "Jolt"
+  },
+  "items": [
+    {
+      "id": "Q0",
+      "status": "PASS",
+      "detail": "Environment and baseline documented (HANDOFF.md). M03 handoff, poses, capture/perf/ui scripts read."
+    },
+    {
+      "id": "Q1.capture",
+      "status": "PASS",
+      "detail": "33 poses rendered at 1280x720; repeat_identical true for 33/33 within a run.",
+      "evidence": "docs/qa/m04/evidence/capture_linux_llvmpipe/capture.json"
+    },
+    {
+      "id": "Q1.reproducible",
+      "status": "PASS",
+      "detail": "Separate process runs byte-identical 33/33 (sha256).",
+      "evidence": "docs/qa/m04/evidence/compare_run_vs_previous/compare.json"
+    },
+    {
+      "id": "Q1.headless_guard",
+      "status": "PASS",
+      "detail": "Headless capture exits 2 with NOT_RENDERED and 0 images.",
+      "evidence": "docs/qa/m04/evidence/checks/headless_guard_capture.json"
+    },
+    {
+      "id": "Q1.timeout",
+      "status": "PASS",
+      "detail": "All runs bounded by timeout; run_all.sh step durations in summary.txt.",
+      "evidence": "docs/qa/m04/evidence/summary.txt"
+    },
+    {
+      "id": "Q2.reference_match",
+      "status": "PASS",
+      "detail": "23 art poses vs M03 integrated (macOS) refs: changed fraction max 0.00027, median 0.00007 at threshold 24 (diagnostic; environments differ). 10_spawn_player 0.378 converged / 0.0645 with reference timing (reference shot mid camera-ease).",
+      "evidence": "docs/qa/m04/evidence/compare_ref_integrated/"
+    },
+    {
+      "id": "Q2.checks_on_baseline",
+      "status": "PASS",
+      "detail": "0 errors on ref:m03_integrated (24), ref:m03_i0 (16), Linux capture (33). Sky-floor warnings: boundary true positive, 01_overhead expected, prop_orchard_broome_sign false positive.",
+      "evidence": "docs/qa/m04/evidence/checks/"
+    },
+    {
+      "id": "Q2.manual_checklist",
+      "status": "PASS",
+      "detail": "docs/qa/m04/MANUAL_CHECKLIST.md"
+    },
+    {
+      "id": "Q3.perf_route_desktop_linux",
+      "status": "MEASURED",
+      "detail": {
+        "frames": 167,
+        "duration_s": 30.028,
+        "frame_ms_median": 177.98,
+        "frame_ms_p95": 229.012,
+        "draw_calls_median": 384,
+        "draw_calls_p95": 674,
+        "primitives_median": 122212,
+        "primitives_p95": 200474,
+        "texture_mem_bytes": 14791037,
+        "video_mem_bytes": 41353227
+      },
+      "note": "llvmpipe software rendering; earlier run draws median 393 (coarse ~5.6 fps sampling); no cross-hardware claim.",
+      "evidence": "docs/qa/m04/evidence/perf/route.json"
+    },
+    {
+      "id": "Q3.perf_standing_probe",
+      "status": "MEASURED",
+      "detail": {
+        "frames": 164,
+        "frame_ms_median": 183.935,
+        "frame_ms_p95": 197.857,
+        "draw_calls_median": 378,
+        "primitives_median": 115856
+      },
+      "note": "Standing probe; not comparable to route.",
+      "evidence": "docs/qa/m04/evidence/perf/standing.json"
+    },
+    {
+      "id": "Q3.console_errors",
+      "status": "PASS",
+      "detail": "1 error per launch = ALSA no-audio-device environment noise; 0 project errors.",
+      "evidence": "docs/qa/m04/evidence/perf/route.log"
+    },
+    {
+      "id": "Q3.pack_size",
+      "status": "NOT_RUN",
+      "detail": "No export templates/presets in this environment; run_perf.sh --pack= supported."
+    },
+    {
+      "id": "Q3.browser_route",
+      "status": "NOT_RUN",
+      "detail": "No browser in this environment. Not to be confused with the M03 3 s standing probe."
+    },
+    {
+      "id": "Q3.macos",
+      "status": "NOT_RUN",
+      "detail": "Commands in HANDOFF.md."
+    },
+    {
+      "id": "Q3.status_panel",
+      "status": "FINDING_REPRODUCED",
+      "detail": "boot_tall on every fresh boot/relaunch (4367/4667/6803 px, text off-screen); stale_tall after shrink-then-grow (126-140 px). Deterministic, world-independent; mechanism confirmed. Not patched (production file).",
+      "evidence": "docs/qa/m04/STATUS_PANEL_ANOMALY.md"
+    },
+    {
+      "id": "Q3.save_isolation_nonduplicate",
+      "status": "PASS",
+      "detail": "Isolated user://m04_qa save; reward once; relaunch autoload restores stage 3/$25/Luke 30; no second reward; default save untouched (absent before and after in this environment).",
+      "evidence": "docs/qa/m04/evidence/save_isolation.json"
+    },
+    {
+      "id": "Q4",
+      "status": "PASS",
+      "detail": "Committed and pushed feature/m04-visual-qa only; no merge."
+    }
+  ]
+}

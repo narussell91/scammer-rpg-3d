@@ -1,0 +1,14 @@
+engine: 4.8.stable.official.6b1d9928d  commit: 45be7deffdf32584787ade1b3bcbb431ced420af  label: linux_xvfb_llvmpipe
+capture PASS (181s)
+capture_headless_guard EXIT_2 (0s)
+check_capture PASS (2s)
+check_ref_integrated PASS (1s)
+check_ref_i0 PASS (1s)
+compare_ref_integrated PASS (5s)
+compare_previous PASS (5s)
+perf_route PASS (35s)
+perf_standing PASS (34s)
+status_panel_repro PASS (93s)
+status_panel_mechanism PASS (0s)
+save_isolation PASS (3s)
+done: <run_dir>

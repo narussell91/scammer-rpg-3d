@@ -1,0 +1,1571 @@
+{
+  "tool": "m04-capture/1",
+  "status": "RENDERED",
+  "message": "",
+  "label": "linux_llvmpipe_A",
+  "commit": "45be7deffdf32584787ade1b3bcbb431ced420af",
+  "poses": "",
+  "pose_manifest_source_commit": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "engine": "4.8-stable (official)",
+  "display_server": "X11",
+  "os": "Linux 24.04",
+  "renderer": "gl_compatibility",
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "adapter_vendor": "Mesa",
+  "adapter_api": "4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+  "resolution_requested": [
+    1280,
+    720
+  ],
+  "window_size": [
+    1280,
+    720
+  ],
+  "vsync_mode": 0,
+  "physics_ticks_per_second": 60,
+  "fixed_fps_flag": 0,
+  "project_render_settings": {
+    "msaa_3d": 0,
+    "directional_shadow_size": 4096,
+    "stretch_mode": "canvas_items"
+  },
+  "lighting_state": {
+    "directional_lights": [
+      {
+        "path": "Environment/Sun",
+        "rotation_deg": [
+          -48.0,
+          35.0,
+          0.0
+        ],
+        "energy": 1.0,
+        "color": "ffffffff",
+        "shadow": true,
+        "shadow_mode": 1
+      }
+    ],
+    "environments": [
+      {
+        "path": "Environment/WorldEnvironment",
+        "background_mode": 1,
+        "ambient_source": 2,
+        "ambient_energy": 0.620000004768372,
+        "tonemap": 0,
+        "fog": false,
+        "glow": false,
+        "ssao": false
+      }
+    ]
+  },
+  "elapsed_ms": 181782,
+  "errors": [],
+  "images": [
+    {
+      "id": "01_overhead",
+      "kind": "art",
+      "file": "01_overhead.png",
+      "sha256": "fcd29f8c42f93f86f882d86db84ecdf2961f2d638313a4df7b494bf65928df81",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "fcd29f8c42f93f86f882d86db84ecdf2961f2d638313a4df7b494bf65928df81"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2268,
+      "frame": 51,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/01_overhead_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/01_overhead_godot.png"
+      },
+      "camera": {
+        "origin": [
+          0.0,
+          220.0,
+          0.0
+        ],
+        "basis_x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "basis_y": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 75.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "02_orchard_north",
+      "kind": "art",
+      "file": "02_orchard_north.png",
+      "sha256": "532aea898c6570b97cae34438c00eaaca49d2466aaeb6156a06e873ab6aebcd2",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "532aea898c6570b97cae34438c00eaaca49d2466aaeb6156a06e873ab6aebcd2"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2769,
+      "frame": 63,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/02_orchard_north_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/02_orchard_north_godot.png"
+      },
+      "camera": {
+        "origin": [
+          5.8,
+          1.65,
+          -18.0
+        ],
+        "basis_x": [
+          -0.9453,
+          0.0,
+          -0.3261
+        ],
+        "basis_y": [
+          0.0066,
+          0.9998,
+          -0.019
+        ],
+        "basis_z": [
+          0.3261,
+          -0.0201,
+          -0.9451
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "03_orchard_south",
+      "kind": "art",
+      "file": "03_orchard_south.png",
+      "sha256": "21f65efe0cf7edb9f3262005fac87bff6adb9d139a7137d45f21f6d79670bbea",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "21f65efe0cf7edb9f3262005fac87bff6adb9d139a7137d45f21f6d79670bbea"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2759,
+      "frame": 75,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/03_orchard_south_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/03_orchard_south_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -8.0,
+          1.65,
+          28.0
+        ],
+        "basis_x": [
+          0.9487,
+          0.0,
+          -0.3162
+        ],
+        "basis_y": [
+          0.0169,
+          0.9986,
+          0.0506
+        ],
+        "basis_z": [
+          0.3158,
+          -0.0533,
+          0.9473
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "04_broome_east",
+      "kind": "art",
+      "file": "04_broome_east.png",
+      "sha256": "95352e2e152c7a53535652e8527bd57a059f0adb5fd5a56420ef51475bf4aad2",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "95352e2e152c7a53535652e8527bd57a059f0adb5fd5a56420ef51475bf4aad2"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2674,
+      "frame": 87,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/04_broome_east_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/04_broome_east_godot.png"
+      },
+      "camera": {
+        "origin": [
+          12.0,
+          1.65,
+          6.0
+        ],
+        "basis_x": [
+          0.1961,
+          0.0,
+          -0.9806
+        ],
+        "basis_y": [
+          0.0432,
+          0.999,
+          0.0086
+        ],
+        "basis_z": [
+          0.9796,
+          -0.0441,
+          0.1959
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "05_broome_west",
+      "kind": "art",
+      "file": "05_broome_west.png",
+      "sha256": "73069fcfeadf8dc80adc438d6cbeb3a13216df3a22cb6e05aea803544903b328",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "73069fcfeadf8dc80adc438d6cbeb3a13216df3a22cb6e05aea803544903b328"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3098,
+      "frame": 99,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/05_broome_west_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/05_broome_west_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -22.0,
+          1.65,
+          -8.0
+        ],
+        "basis_x": [
+          -0.4856,
+          0.0,
+          0.8742
+        ],
+        "basis_y": [
+          -0.0572,
+          0.9979,
+          -0.0318
+        ],
+        "basis_z": [
+          -0.8723,
+          -0.0654,
+          -0.4846
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "06_corner",
+      "kind": "art",
+      "file": "06_corner.png",
+      "sha256": "fd167e06e7008301c33c971e43fcdb0b667305ed9e26402262d328b98226023d",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "fd167e06e7008301c33c971e43fcdb0b667305ed9e26402262d328b98226023d"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2618,
+      "frame": 111,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/06_corner_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/06_corner_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -4.0,
+          2.2,
+          8.0
+        ],
+        "basis_x": [
+          -0.2425,
+          0.0,
+          -0.9701
+        ],
+        "basis_y": [
+          0.2178,
+          0.9745,
+          -0.0545
+        ],
+        "basis_z": [
+          0.9454,
+          -0.2245,
+          -0.2363
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "boundary",
+      "kind": "art",
+      "file": "boundary.png",
+      "sha256": "7c1036dfe81d2d2393e90c1814731a9d56ae1995d403b7c49fda998bbbd95a15",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "7c1036dfe81d2d2393e90c1814731a9d56ae1995d403b7c49fda998bbbd95a15"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 952,
+      "frame": 123,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/16_boundary_godot.png",
+        "m03_integrated": "res://docs/integration/m03/screenshots/15_boundary_godot.png"
+      },
+      "camera": {
+        "origin": [
+          96.0,
+          1.65,
+          94.0
+        ],
+        "basis_x": [
+          -0.8682,
+          0.0,
+          0.4961
+        ],
+        "basis_y": [
+          0.0261,
+          0.9986,
+          0.0457
+        ],
+        "basis_z": [
+          -0.4955,
+          0.0526,
+          -0.867
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "07_lukes",
+      "kind": "art",
+      "file": "07_lukes.png",
+      "sha256": "1a2ffbef427de5e5c8692482f2e7a44797386db1c4058da2cb0b61edcdf4878c",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "1a2ffbef427de5e5c8692482f2e7a44797386db1c4058da2cb0b61edcdf4878c"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2496,
+      "frame": 135,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/07_lukes_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -13.3,
+          1.7,
+          -7.3
+        ],
+        "basis_x": [
+          -0.9292,
+          0.0,
+          -0.3695
+        ],
+        "basis_y": [
+          0.0289,
+          0.9969,
+          -0.0726
+        ],
+        "basis_z": [
+          0.3683,
+          -0.0781,
+          -0.9264
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "08_orchard_shops",
+      "kind": "art",
+      "file": "08_orchard_shops.png",
+      "sha256": "42223cdc8848a2aa44093caf37fa156c7f7d7a3082d95cab495ebc953723e576",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "42223cdc8848a2aa44093caf37fa156c7f7d7a3082d95cab495ebc953723e576"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2619,
+      "frame": 147,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/08_orchard_shops_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -6.5,
+          1.7,
+          14.0
+        ],
+        "basis_x": [
+          0.206,
+          0.0,
+          -0.9785
+        ],
+        "basis_y": [
+          0.0503,
+          0.9987,
+          0.0106
+        ],
+        "basis_z": [
+          0.9773,
+          -0.0514,
+          0.2057
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "09_sunday_kallmeyer",
+      "kind": "art",
+      "file": "09_sunday_kallmeyer.png",
+      "sha256": "4258549a8bfaf3b13cf584e28d1cca5ef5088f7d7a0bab12311cc9e998b2219b",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "4258549a8bfaf3b13cf584e28d1cca5ef5088f7d7a0bab12311cc9e998b2219b"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2607,
+      "frame": 159,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/09_sunday_kallmeyer_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -4.0,
+          1.7,
+          6.0
+        ],
+        "basis_x": [
+          -0.9104,
+          0.0,
+          -0.4138
+        ],
+        "basis_y": [
+          0.0222,
+          0.9986,
+          -0.0489
+        ],
+        "basis_z": [
+          0.4132,
+          -0.0537,
+          -0.9091
+        ],
+        "projection": "perspective",
+        "fov": 60.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "11_windows",
+      "kind": "art",
+      "file": "11_windows.png",
+      "sha256": "eac41b3ef0872c31f6b39df999b988e4661cee21e7ce87f41e9faf93360ee57d",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "eac41b3ef0872c31f6b39df999b988e4661cee21e7ce87f41e9faf93360ee57d"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 1977,
+      "frame": 171,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/11_windows_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -12.5,
+          4.5,
+          -2.0
+        ],
+        "basis_x": [
+          -0.669,
+          0.0,
+          -0.7433
+        ],
+        "basis_y": [
+          0.2118,
+          0.9585,
+          -0.1906
+        ],
+        "basis_z": [
+          0.7125,
+          -0.285,
+          -0.6412
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "12_oblique",
+      "kind": "art",
+      "file": "12_oblique.png",
+      "sha256": "720d53f7f09f6ea3fde2ea0d2d0c5d37bb43b9f1be0463bc54d9d3198c314456",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "720d53f7f09f6ea3fde2ea0d2d0c5d37bb43b9f1be0463bc54d9d3198c314456"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2913,
+      "frame": 183,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/12_oblique_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -2.0,
+          16.0,
+          18.0
+        ],
+        "basis_x": [
+          0.4472,
+          0.0,
+          -0.8944
+        ],
+        "basis_y": [
+          -0.3013,
+          0.9416,
+          -0.1506
+        ],
+        "basis_z": [
+          0.8422,
+          0.3369,
+          0.4211
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "13_furniture",
+      "kind": "art",
+      "file": "13_furniture.png",
+      "sha256": "9108a9f7c3c5509670a9b12f11b0b5da670f13b544a064427843c9340748c051",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "9108a9f7c3c5509670a9b12f11b0b5da670f13b544a064427843c9340748c051"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 1534,
+      "frame": 195,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/13_furniture_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -19.444,
+          1.652,
+          -75.417
+        ],
+        "basis_x": [
+          0.5547,
+          0.0,
+          -0.8321
+        ],
+        "basis_y": [
+          -0.1962,
+          0.9718,
+          -0.1308
+        ],
+        "basis_z": [
+          0.8086,
+          0.2358,
+          0.5391
+        ],
+        "projection": "perspective",
+        "fov": 45.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "15_seam",
+      "kind": "art",
+      "file": "15_seam.png",
+      "sha256": "b43e96d3bf80420707bceb53846ee0f5fe2fdef10c45bac5a472d083441b2925",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "b43e96d3bf80420707bceb53846ee0f5fe2fdef10c45bac5a472d083441b2925"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 1527,
+      "frame": 207,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/15_seam_godot.png"
+      },
+      "camera": {
+        "origin": [
+          62.0,
+          1.65,
+          -27.0
+        ],
+        "basis_x": [
+          0.7071,
+          0.0,
+          0.7071
+        ],
+        "basis_y": [
+          0.1139,
+          0.9869,
+          -0.1139
+        ],
+        "basis_z": [
+          -0.6979,
+          0.161,
+          0.6979
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_sunday_to_sunday_front",
+      "kind": "art",
+      "file": "shop_sunday_to_sunday_front.png",
+      "sha256": "910733da1d4ec72740847659fea2e7df553ebef406dbe931f3bca6b4e92ca4a5",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "910733da1d4ec72740847659fea2e7df553ebef406dbe931f3bca6b4e92ca4a5"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2930,
+      "frame": 219,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_sunday_to_sunday_front_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -4.0867,
+          1.6,
+          10.729
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9321
+        ],
+        "basis_y": [
+          -0.0233,
+          0.9997,
+          -0.009
+        ],
+        "basis_z": [
+          -0.9318,
+          -0.025,
+          -0.362
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_sunday_to_sunday_oblique",
+      "kind": "art",
+      "file": "shop_sunday_to_sunday_oblique.png",
+      "sha256": "9114f4f9534d357e9a1d714e8a2aae6723abf0ed613d0e4691782b588df1070b",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "9114f4f9534d357e9a1d714e8a2aae6723abf0ed613d0e4691782b588df1070b"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2673,
+      "frame": 231,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_sunday_to_sunday_oblique_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -4.784,
+          1.7,
+          15.2858
+        ],
+        "basis_x": [
+          0.1995,
+          0.0,
+          0.9799
+        ],
+        "basis_y": [
+          -0.0118,
+          0.9999,
+          0.0024
+        ],
+        "basis_z": [
+          -0.9798,
+          -0.012,
+          0.1994
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_kallmeyer_front",
+      "kind": "art",
+      "file": "shop_kallmeyer_front.png",
+      "sha256": "8b0f5cac3c5d49d51727b1d9b36c78f1d9f2e4942e7455acee87cff8dded11ce",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "8b0f5cac3c5d49d51727b1d9b36c78f1d9f2e4942e7455acee87cff8dded11ce"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2354,
+      "frame": 243,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_kallmeyer_front_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -15.1869,
+          1.6,
+          39.8526
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.0233,
+          0.9997,
+          0.0091
+        ],
+        "basis_z": [
+          0.9314,
+          -0.025,
+          0.363
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_kallmeyer_oblique",
+      "kind": "art",
+      "file": "shop_kallmeyer_oblique.png",
+      "sha256": "28823624944f1a4ac33a5e959accd967af8831b589aa3d136c74daebd2d9bac6",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "28823624944f1a4ac33a5e959accd967af8831b589aa3d136c74daebd2d9bac6"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2472,
+      "frame": 255,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_kallmeyer_oblique_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -14.4844,
+          1.7,
+          35.2967
+        ],
+        "basis_x": [
+          -0.1984,
+          0.0,
+          -0.9801
+        ],
+        "basis_y": [
+          0.0118,
+          0.9999,
+          -0.0024
+        ],
+        "basis_z": [
+          0.9801,
+          -0.012,
+          -0.1984
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_bar_valentina_front",
+      "kind": "art",
+      "file": "shop_bar_valentina_front.png",
+      "sha256": "87ab8ec19c4ea220b5edd4eddd9f3ba1621420fdd9bd4fd1c70d58a66ee03b41",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "87ab8ec19c4ea220b5edd4eddd9f3ba1621420fdd9bd4fd1c70d58a66ee03b41"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2368,
+      "frame": 267,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_bar_valentina_front_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -8.3106,
+          1.6,
+          22.2102
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.0233,
+          0.9997,
+          0.0091
+        ],
+        "basis_z": [
+          0.9314,
+          -0.025,
+          0.363
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_bar_valentina_oblique",
+      "kind": "art",
+      "file": "shop_bar_valentina_oblique.png",
+      "sha256": "88807aea7e23b09d06be23d274a06715f03358092794a1403f594793a630e11f",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "88807aea7e23b09d06be23d274a06715f03358092794a1403f594793a630e11f"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2502,
+      "frame": 279,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_bar_valentina_oblique_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -7.6082,
+          1.7,
+          17.6543
+        ],
+        "basis_x": [
+          -0.1984,
+          0.0,
+          -0.9801
+        ],
+        "basis_y": [
+          0.0118,
+          0.9999,
+          -0.0024
+        ],
+        "basis_z": [
+          0.9801,
+          -0.012,
+          -0.1984
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_dudleys_front",
+      "kind": "art",
+      "file": "shop_dudleys_front.png",
+      "sha256": "359c6222f445e2194c98e1ca4b5b43d7cd0b4b681b2d7e789de5da84bc8ba6b1",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "359c6222f445e2194c98e1ca4b5b43d7cd0b4b681b2d7e789de5da84bc8ba6b1"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2457,
+      "frame": 291,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_dudleys_front_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -3.9072,
+          1.6,
+          10.9119
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.0233,
+          0.9997,
+          0.0091
+        ],
+        "basis_z": [
+          0.9314,
+          -0.025,
+          0.363
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_dudleys_oblique",
+      "kind": "art",
+      "file": "shop_dudleys_oblique.png",
+      "sha256": "1ede2098fd7a72403c57d26f40c9341c138938897eecd71a2506e69cd5412aae",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "1ede2098fd7a72403c57d26f40c9341c138938897eecd71a2506e69cd5412aae"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2556,
+      "frame": 303,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_dudleys_oblique_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -3.2048,
+          1.7,
+          6.356
+        ],
+        "basis_x": [
+          -0.1984,
+          0.0,
+          -0.9801
+        ],
+        "basis_y": [
+          0.0118,
+          0.9999,
+          -0.0024
+        ],
+        "basis_z": [
+          0.9801,
+          -0.012,
+          -0.1984
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_lukes_front",
+      "kind": "art",
+      "file": "shop_lukes_front.png",
+      "sha256": "264b0bc13728892eb61d9a33e7d62b17607e4925eda3f1c2be466e6c801dc3bd",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "264b0bc13728892eb61d9a33e7d62b17607e4925eda3f1c2be466e6c801dc3bd"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2334,
+      "frame": 315,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_lukes_front_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -15.1814,
+          1.6,
+          -6.2024
+        ],
+        "basis_x": [
+          -0.9317,
+          0.0,
+          -0.3631
+        ],
+        "basis_y": [
+          0.0091,
+          0.9997,
+          -0.0233
+        ],
+        "basis_z": [
+          0.363,
+          -0.025,
+          -0.9314
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "shop_lukes_oblique",
+      "kind": "art",
+      "file": "shop_lukes_oblique.png",
+      "sha256": "3e230f0b2b2186d857c9a95b7b15505ea5da402d60365928e00503cd486b607b",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "3e230f0b2b2186d857c9a95b7b15505ea5da402d60365928e00503cd486b607b"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2785,
+      "frame": 327,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/shop_lukes_oblique_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -19.7373,
+          1.7,
+          -6.9048
+        ],
+        "basis_x": [
+          -0.9801,
+          0.0,
+          0.1984
+        ],
+        "basis_y": [
+          -0.0024,
+          0.9999,
+          -0.0118
+        ],
+        "basis_z": [
+          -0.1984,
+          -0.012,
+          -0.9801
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "prop_orchard_broome_sign",
+      "kind": "art",
+      "file": "prop_orchard_broome_sign.png",
+      "sha256": "4ee011a0e4657cda975e242f0f7500cc3dcc5fb384edd821bb99aa63c15f31cd",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "4ee011a0e4657cda975e242f0f7500cc3dcc5fb384edd821bb99aa63c15f31cd"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2386,
+      "frame": 339,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_orchard_broome_sign_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -3.0617,
+          1.7,
+          6.0804
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.176,
+          0.982,
+          0.0686
+        ],
+        "basis_z": [
+          0.915,
+          -0.1888,
+          0.3566
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "prop_intercom_6",
+      "kind": "art",
+      "file": "prop_intercom_6.png",
+      "sha256": "461248075df792edb6a2acadb574eb08802cf30127ec4ead5def38dbdc40cb18",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "461248075df792edb6a2acadb574eb08802cf30127ec4ead5def38dbdc40cb18"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2073,
+      "frame": 351,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_intercom_6_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -11.5635,
+          2.882,
+          1.1538
+        ],
+        "basis_x": [
+          -0.9317,
+          0.0,
+          -0.3631
+        ],
+        "basis_y": [
+          -0.0302,
+          0.9965,
+          0.0774
+        ],
+        "basis_z": [
+          0.3619,
+          0.083,
+          -0.9285
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "prop_sedan",
+      "kind": "art",
+      "file": "prop_sedan.png",
+      "sha256": "ad73220797414d22cc54ac0f692ab45b23897503a082e3876e2c2eb2f27efeed",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "ad73220797414d22cc54ac0f692ab45b23897503a082e3876e2c2eb2f27efeed"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2593,
+      "frame": 363,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_sedan_godot.png"
+      },
+      "camera": {
+        "origin": [
+          10.5414,
+          1.57,
+          9.6795
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9321
+        ],
+        "basis_y": [
+          0.0723,
+          0.997,
+          0.0281
+        ],
+        "basis_z": [
+          -0.9293,
+          0.0775,
+          -0.361
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "prop_street_tree_a",
+      "kind": "art",
+      "file": "prop_street_tree_a.png",
+      "sha256": "26460fd1bfbe73227f93f4cbc2643c6c771013c129ed2c3fa1573d5369340609",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "26460fd1bfbe73227f93f4cbc2643c6c771013c129ed2c3fa1573d5369340609"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2383,
+      "frame": 375,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_street_tree_a_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -8.0448,
+          1.681,
+          21.3801
+        ],
+        "basis_x": [
+          0.36,
+          0.0,
+          -0.9329
+        ],
+        "basis_y": [
+          -0.0723,
+          0.997,
+          -0.0279
+        ],
+        "basis_z": [
+          0.9301,
+          0.0775,
+          0.3589
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "prop_trash_bag_cluster",
+      "kind": "art",
+      "file": "prop_trash_bag_cluster.png",
+      "sha256": "8b23555de38f40712c5cb2d1e7815720b098ef823c496a08ef5ec98935e4755b",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "8b23555de38f40712c5cb2d1e7815720b098ef823c496a08ef5ec98935e4755b"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2715,
+      "frame": 387,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/prop_trash_bag_cluster_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -9.6669,
+          1.7,
+          7.3782
+        ],
+        "basis_x": [
+          -0.9317,
+          0.0,
+          -0.3631
+        ],
+        "basis_y": [
+          -0.0282,
+          0.997,
+          0.0723
+        ],
+        "basis_z": [
+          0.362,
+          0.0775,
+          -0.9289
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "decal_fictional_tag_00",
+      "kind": "art",
+      "file": "decal_fictional_tag_00.png",
+      "sha256": "a14352fc8d73de643914bdabf6b64af1225b9747aba436b1e40ef76bc702b95c",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "a14352fc8d73de643914bdabf6b64af1225b9747aba436b1e40ef76bc702b95c"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2086,
+      "frame": 399,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/decal_fictional_tag_00_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -9.6761,
+          1.25,
+          2.1152
+        ],
+        "basis_x": [
+          -0.9317,
+          0.0,
+          -0.3631
+        ],
+        "basis_y": [
+          -0.0329,
+          0.9959,
+          0.0844
+        ],
+        "basis_z": [
+          0.3616,
+          0.0905,
+          -0.9279
+        ],
+        "projection": "perspective",
+        "fov": 35.0,
+        "ortho_size": 220.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 6651
+    },
+    {
+      "id": "10_spawn_player",
+      "kind": "third_person",
+      "file": "10_spawn_player.png",
+      "sha256": "c412bc8d16097c9b4a1a92c047db0c2df799ee4c01b8396fa71731bdf9876655",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "c412bc8d16097c9b4a1a92c047db0c2df799ee4c01b8396fa71731bdf9876655"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2153,
+      "frame": 680,
+      "reference_images": {
+        "m03_integrated": "res://docs/integration/m03/screenshots/10_spawn_player_godot.png",
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/10_spawn_player_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -14.4765,
+          3.1583,
+          -0.537
+        ],
+        "basis_x": [
+          -0.0234,
+          0.0,
+          -0.9997
+        ],
+        "basis_y": [
+          -0.3419,
+          0.9397,
+          0.008
+        ],
+        "basis_z": [
+          0.9394,
+          0.342,
+          -0.022
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -18.704,
+        0.1192,
+        -0.438
+      ],
+      "player_settle_physics_frames": 180
+    },
+    {
+      "id": "14_wide_player",
+      "kind": "third_person",
+      "file": "14_wide_player.png",
+      "sha256": "80f12aa9ecdc8762d5ca7dc807aab7947fb2bcb035ae4282eb9cdcc2b60b5d0a",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "80f12aa9ecdc8762d5ca7dc807aab7947fb2bcb035ae4282eb9cdcc2b60b5d0a"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2189,
+      "frame": 962,
+      "reference_images": {
+        "m03_i0": "res://docs/integration/m03/baseline/screenshots/14_wide_player_godot.png"
+      },
+      "camera": {
+        "origin": [
+          -10.881,
+          3.2825,
+          -0.6211
+        ],
+        "basis_x": [
+          -0.0234,
+          0.0,
+          -0.9997
+        ],
+        "basis_y": [
+          -0.2079,
+          0.9781,
+          0.0049
+        ],
+        "basis_z": [
+          0.9779,
+          0.2079,
+          -0.0229
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -18.704,
+        0.1192,
+        -0.438
+      ],
+      "player_settle_physics_frames": 180
+    },
+    {
+      "id": "ui_hud_spawn",
+      "kind": "ui",
+      "file": "ui_hud_spawn.png",
+      "sha256": "cbe63ce070bb0735e0c51696349e7cdc16cc602b69b300af87a1232df0a57a57",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "cbe63ce070bb0735e0c51696349e7cdc16cc602b69b300af87a1232df0a57a57"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2199,
+      "frame": 1055,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -14.4765,
+          3.1583,
+          -0.537
+        ],
+        "basis_x": [
+          -0.0234,
+          0.0,
+          -0.9997
+        ],
+        "basis_y": [
+          -0.3419,
+          0.9397,
+          0.008
+        ],
+        "basis_z": [
+          0.9394,
+          0.342,
+          -0.022
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "gameplay_active": true,
+      "status_panel_rect": [
+        940.0,
+        10.0,
+        330.0,
+        4367.0
+      ]
+    }
+  ]
+}
