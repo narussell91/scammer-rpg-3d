@@ -149,9 +149,12 @@ func _add_props() -> void:
 		push_error("[M02] placement manifest is not an object")
 		return
 	var props: Array = parsed.get("props", [])
+	var replaced := _replaced_ids()
 	var grouped := {}
 	for item in props:
 		if typeof(item) != TYPE_DICTIONARY:
+			continue
+		if replaced.has(String(item.get("instance_id", ""))):
 			continue
 		var path := String(item.get("path", ""))
 		if not grouped.has(path):
@@ -223,6 +226,19 @@ func _add_group(root: Node3D, path: String, items: Array) -> void:
 		shape_node.position = Vector3(0.0, size.y * 0.5, 0.0)
 		body.add_child(shape_node)
 		holder.add_child(body)
+
+
+func _replaced_ids() -> Dictionary:
+	var found := {}
+	var path := "res://world/buildings/generated/m03/URBAN_PLACEMENT.json"
+	if not FileAccess.file_exists(path):
+		return found
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return found
+	for id in (parsed as Dictionary).get("replaced_prop_ids", []):
+		found[String(id)] = true
+	return found
 
 
 func _transform(item: Dictionary) -> Transform3D:

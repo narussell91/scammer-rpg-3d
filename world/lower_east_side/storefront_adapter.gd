@@ -78,7 +78,9 @@ static func _invalid(item: Dictionary) -> String:
 	var path := String(item.get("path", ""))
 	if not path.begins_with("res://"):
 		return "path must be a res:// path"
-	if not FileAccess.file_exists(path):
+	# Exported packs keep the imported scene and a .remap, not the source GLB.
+	# FileAccess.file_exists is false there even when load() succeeds.
+	if not ResourceLoader.exists(path):
 		return "file missing at " + path
 	for key in ["width_m", "height_m", "depth_m"]:
 		var value: Variant = item.get(key, null)
