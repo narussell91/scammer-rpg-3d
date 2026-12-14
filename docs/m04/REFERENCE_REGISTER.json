@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "access_date": "2026-12-13",
+  "policy": "Photographs inform proportions and materials. No photograph pixels were copied into game textures. Generated signs and displays are not the real shop logos or interiors.",
+  "entries": [
+    {
+      "id": "wmc-97-orchard-front",
+      "url": "https://commons.wikimedia.org/wiki/File:97_Orchard_Street_Front.jpg",
+      "retrieved": "2026-12-13",
+      "author": "Fletcher6",
+      "date": "2010-05-22",
+      "license": "See the Wikimedia file page before any reuse. Not embedded in this project.",
+      "place": "97 Orchard Street, Lower East Side Tenement Museum. One block north of Broome, not Luke's or the five hero shops.",
+      "visible_features": "Catalogued as the street front of the 1863 brick tenement. Used as a nearby example of Orchard Street brick, a ground-floor shop, and upper sash windows.",
+      "confidence": "medium",
+      "use": "Architectural family for hero cornices, sash, and brick course. Not a measured elevation of any hero business."
+    },
+    {
+      "id": "nypl-96-orchard-1929",
+      "url": "https://urbanarchive.org/o/nypl/img/8bc72a6b-dc22-4057-b5d6-2cc49b5e9df1",
+      "retrieved": "2026-12-13",
+      "author": "P. L. Sperr / New York Public Library",
+      "date": "1929-04-07",
+      "license": "NYPL catalog item. Not embedded. Confirm the library rights statement before any reuse.",
+      "place": "96-98 Orchard Street, east side, between Broome and Delancey.",
+      "visible_features": "Catalogued street photograph of the Orchard block just north of Broome. Used only as evidence that this block is continuous brick tenement frontage, not as a tracing.",
+      "confidence": "medium",
+      "use": "Street-wall continuity and backdrop massing. Not a current storefront match."
+    },
+    {
+      "id": "business-identity-pages",
+      "url": [
+        "https://lukes.store/pages/about-luke",
+        "https://barvalentinanyc.com/",
+        "https://www.dudleysnyc.com/",
+        "https://sundaytosundaynyc.com/",
+        "https://kallmeyer.nyc/shop"
+      ],
+      "retrieved": "2026-12-13",
+      "license": "Shop sites. Names only. No logos or page images copied.",
+      "place": "Named businesses already in the M03 register.",
+      "visible_features": "These pages identify the businesses. They were not used as facade photographs.",
+      "confidence": "high for names, none for facade geometry",
+      "use": "Keep the existing names and door fractions. Lettering is original geometric type, not a brand logo."
+    }
+  ],
+  "not_claimed": [
+    "No hero storefront is an exact match to a photograph.",
+    "Graffiti in the scene is fictional and was moved off the tenant door.",
+    "Backdrop buildings past the surveyed block are artistic closures, not new footprints."
+  ]
+}

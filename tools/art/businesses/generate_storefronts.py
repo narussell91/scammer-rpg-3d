@@ -36,53 +36,118 @@ def material(name,color,img=None):
     n=m.node_tree.nodes;p=n.get("Principled BSDF")
     p.inputs["Base Color"].default_value=(*color,1);p.inputs["Roughness"].default_value=.82
     if img:
-        t=n.new("ShaderNodeTexImage");t.image=img;t.interpolation="Closest"
+        t=n.new("ShaderNodeTexImage");t.image=img;t.interpolation="Linear"
         m.node_tree.links.new(t.outputs["Color"],p.inputs["Base Color"])
     return m
 def weather(c,x,y,rng,amount=1):
-    dirt=(.035*rng.random()+.045*(math.sin(x*.14)*math.sin(y*.11)))*amount
-    if rng.random()<.014*amount: dirt-=.12
-    return tuple(v-dirt for v in c)
+    # Low-frequency grime only. Per-pixel chips read as static and shimmer.
+    dirt=(.04*math.sin(x*.05)+.03*math.sin(y*.04)+.02*math.sin((x+y)*.02))*amount
+    return tuple(max(0,min(1,v-dirt)) for v in c)
+GLYPHS={
+"A":[[(0.16,0.04),(0.50,0.96),(0.84,0.04)],[(0.30,0.40),(0.70,0.40)]],
+"B":[[(0.18,0.04),(0.18,0.96),(0.62,0.96),(0.80,0.82),(0.80,0.58),(0.58,0.50),(0.18,0.50)],[(0.18,0.50),(0.64,0.50),(0.82,0.34),(0.82,0.16),(0.18,0.04)]],
+"C":[[(0.82,0.18),(0.62,0.04),(0.28,0.04),(0.14,0.22),(0.14,0.78),(0.28,0.96),(0.62,0.96),(0.82,0.82)]],
+"D":[[(0.18,0.04),(0.18,0.96),(0.58,0.96),(0.84,0.74),(0.84,0.26),(0.58,0.04),(0.18,0.04)]],
+"E":[[(0.82,0.04),(0.18,0.04),(0.18,0.96),(0.82,0.96)],[(0.18,0.50),(0.68,0.50)]],
+"F":[[(0.18,0.04),(0.18,0.96),(0.82,0.96)],[(0.18,0.52),(0.66,0.52)]],
+"G":[[(0.78,0.22),(0.60,0.04),(0.28,0.04),(0.14,0.24),(0.14,0.76),(0.30,0.96),(0.66,0.96),(0.84,0.78),(0.84,0.48),(0.52,0.48)]],
+"H":[[(0.18,0.04),(0.18,0.96)],[(0.82,0.04),(0.82,0.96)],[(0.18,0.50),(0.82,0.50)]],
+"I":[[(0.28,0.04),(0.72,0.04)],[(0.50,0.04),(0.50,0.96)],[(0.28,0.96),(0.72,0.96)]],
+"J":[[(0.30,0.16),(0.42,0.04),(0.62,0.04),(0.74,0.18),(0.74,0.96)],[(0.48,0.96),(0.80,0.96)]],
+"K":[[(0.18,0.04),(0.18,0.96)],[(0.80,0.96),(0.18,0.48),(0.80,0.04)]],
+"L":[[(0.18,0.96),(0.18,0.04),(0.82,0.04)]],
+"M":[[(0.12,0.04),(0.12,0.96),(0.50,0.48),(0.88,0.96),(0.88,0.04)]],
+"N":[[(0.16,0.04),(0.16,0.96),(0.84,0.04),(0.84,0.96)]],
+"O":[[(0.28,0.04),(0.14,0.24),(0.14,0.76),(0.28,0.96),(0.72,0.96),(0.86,0.76),(0.86,0.24),(0.72,0.04),(0.28,0.04)]],
+"P":[[(0.18,0.04),(0.18,0.96),(0.66,0.96),(0.84,0.80),(0.84,0.60),(0.66,0.46),(0.18,0.46)]],
+"Q":[[(0.28,0.04),(0.14,0.24),(0.14,0.76),(0.28,0.96),(0.72,0.96),(0.86,0.76),(0.86,0.24),(0.72,0.04),(0.28,0.04)],[(0.58,0.28),(0.88,0.02)]],
+"R":[[(0.18,0.04),(0.18,0.96),(0.64,0.96),(0.82,0.80),(0.82,0.60),(0.60,0.46),(0.18,0.46)],[(0.52,0.46),(0.84,0.04)]],
+"S":[[(0.80,0.82),(0.62,0.96),(0.30,0.96),(0.16,0.80),(0.28,0.62),(0.72,0.46),(0.84,0.28),(0.70,0.04),(0.28,0.04),(0.14,0.18)]],
+"T":[[(0.10,0.96),(0.90,0.96)],[(0.50,0.96),(0.50,0.04)]],
+"U":[[(0.16,0.96),(0.16,0.28),(0.30,0.04),(0.70,0.04),(0.84,0.28),(0.84,0.96)]],
+"V":[[(0.10,0.96),(0.50,0.04),(0.90,0.96)]],
+"W":[[(0.06,0.96),(0.24,0.04),(0.50,0.62),(0.76,0.04),(0.94,0.96)]],
+"X":[[(0.14,0.96),(0.86,0.04)],[(0.86,0.96),(0.14,0.04)]],
+"Y":[[(0.12,0.96),(0.50,0.52),(0.88,0.96)],[(0.50,0.52),(0.50,0.04)]],
+"Z":[[(0.14,0.96),(0.86,0.96),(0.14,0.04),(0.86,0.04)]],
+"'":[[(0.42,0.78),(0.58,0.96),(0.46,0.70)]],
+}
+def _segdist(px,py,ax,ay,bx,by):
+    dx,dy=bx-ax,by-ay
+    t=max(0,min(1,((px-ax)*dx+(py-ay)*dy)/(dx*dx+dy*dy+1e-9)))
+    return math.hypot(px-(ax+t*dx),py-(ay+t*dy))
+def _glyph(ch,gx,gy):
+    if ch not in GLYPHS or not (0<=gx<=1 and 0<=gy<=1):return False
+    best=9
+    for stroke in GLYPHS[ch]:
+        for a,b in zip(stroke,stroke[1:]):
+            best=min(best,_segdist(gx,gy,*a,*b))
+    return best<0.085
 def textures(key,s):
     rng=random.Random(key)
-    label=s["label"];scale=min(5, int(480/(6*len(label))))
-    left=(512-len(label)*6*scale)//2; bottom=(64-7*scale)//2
+    label=s["label"]
+    fascia_h=0.58
+    advances=[0.42 if ch==" " else 1.0 for ch in label]
+    usable=max(1.6, s["width"]*0.62)
+    unit=min(0.62, usable/max(1e-6,sum(advances)))
+    letter_h=min(0.38, unit*1.2)
+    text_w=unit*sum(advances)
+    text_x0=(s["width"]-text_w)*0.5
+    text_y0=(fascia_h-letter_h)*0.5
     def sign(x,y,w,h):
-        i=(x-left)//(6*scale); gx=((x-left)//scale)%6;gy=(y-bottom)//scale
+        wx=(x+0.5)/w*s["width"]
+        wy=(y+0.5)/h*fascia_h
         c=s["sign"]
-        if 0<=i<len(label) and 0<=gx<5 and 0<=gy<7 and label[i] in FONT:
-            if FONT[label[i]].split("/")[6-gy][gx]=="1":c=s["ink"]
-        return weather(c,x,y,rng,.65)
+        if wy<0.035 or wy>fascia_h-0.035:
+            c=tuple(v*0.72 for v in c)
+        cursor=text_x0
+        for ch,adv in zip(label,advances):
+            cell=unit*adv
+            if cursor<=wx<=cursor+cell and ch!=" ":
+                gx=(wx-cursor)/cell
+                gy=(wy-text_y0)/letter_h
+                if _glyph(ch,gx,gy):
+                    c=s["ink"]
+            cursor+=cell
+        return weather(c,x,y,rng,.35)
     def frame(x,y,w,h):
         c=s["frame"]
-        if y<10:c=tuple(v*.68 for v in c)
-        # localized paint chips and sticker residue, no copied tags
-        if 7<x<20 and 9<y<25 and (x+y)%7!=0:c=(.39,.35,.29)
-        return weather(c,x,y,rng,1)
+        if y<8:c=tuple(v*.72 for v in c)
+        return weather(c,x,y,rng,.45)
     def window(x,y,w,h):
-        u=x/w;v=y/h; kind=s["display"]
-        c=(.22,.19,.15) if kind!="boutique" else (.49,.43,.34)
-        # Dark ceiling, floor and rear wall, stylized opaque interior illusion.
-        if v>.83:c=(.15,.13,.10)
-        if v<.14:c=(.24,.19,.14)
-        if .72<v<.76 and int(u*8)%3==1:c=(.87,.69,.39)
-        if kind in ("resale","boutique"):
-            if .26<v<.66:
-                if abs(v-.62)<.016:c=(.46,.39,.28)
-                elif (int(u*19)%3)!=0:
-                    c=[(.27,.30,.26),(.42,.31,.23),(.19,.22,.25),(.55,.49,.37)][int(u*19)%4]
-            if .16<v<.23:c=(.43,.34,.23)
-        else:
-            if .42<v<.65 and int(u*23)%4!=0:c=(.43,.28,.14)
-            if .37<v<.40:c=(.55,.38,.20)
-            if .19<v<.25 and int(u*5)%2==0:c=(.47,.33,.20)
-        if abs(u-.18-v*.20)<.035 or abs(u-.72-v*.13)<.025:
-            c=tuple(a*.76+b*.24 for a,b in zip(c,(.52,.61,.62)))
-        return weather(c,x,y,rng,.42)
+        u=x/w; v=y/h
+        kind=s["display"]
+        walls={"resale":(.30,.24,.20),"bar":(.14,.11,.10),"bistro":(.34,.22,.16),"cafe":(.40,.30,.22),"boutique":(.52,.47,.41)}
+        wall=walls.get(kind,(.28,.22,.18))
+        c=wall
+        if v<.08:c=tuple(a*.62 for a in wall)
+        elif v>.90:c=tuple(a*.48 for a in wall)
+        shelves=(.30,.50,.70)
+        goods={"resale":[(.42,.30,.22),(.24,.28,.32),(.55,.48,.36),(.33,.22,.20)],
+               "bar":[(.16,.28,.18),(.45,.12,.10),(.62,.48,.22),(.20,.16,.14)],
+               "bistro":[(.62,.58,.48),(.28,.16,.12),(.46,.22,.16)],
+               "cafe":[(.55,.42,.30),(.72,.66,.52),(.30,.18,.12)],
+               "boutique":[(.22,.24,.28),(.48,.32,.30),(.62,.56,.48),(.18,.18,.20)]}[kind]
+        col=int(u*11)
+        local=(u*11)%1
+        if .10<local<.90:
+            for si,shelf in enumerate(shelves):
+                if abs(v-shelf)<.010:
+                    c=tuple(min(1,a*1.25+.06) for a in wall)
+                pick=random.Random(f"{key}:{kind}:{col}:{si}")
+                present=pick.random()>0.22
+                height=0.04+pick.random()*0.075
+                tone=goods[pick.randrange(len(goods))]
+                if present and shelf-height<v<shelf-.012:
+                    c=tone
+        return weather(c,x,y,rng,.2)
     def canopy(x,y,w,h):
-        c=(.51,.19,.15) if s.get("stripe") and (x//16)%2 else ((.69,.63,.49) if s.get("stripe") else s["sign"])
-        return weather(c,x,y,rng,.75)
-    return [image(key+"_sign",512,64,sign),image(key+"_frame",128,128,frame),image(key+"_display",256,256,window),image(key+"_awning",128,128,canopy)]
+        if s.get("stripe"):
+            c=(.55,.20,.16) if (x//28)%2 else (.74,.68,.54)
+        else:
+            c=s["sign"]
+        return weather(c,x,y,rng,.4)
+    return [image(key+"_sign",1024,128,sign),image(key+"_frame",128,128,frame),image(key+"_display",512,512,window),image(key+"_awning",128,64,canopy)]
 def box(name,x,z,w,h,depth,front,mat):
     # front is outward depth from baseline. Geometry centered at y=-front+depth/2.
     bpy.ops.mesh.primitive_cube_add(size=1,location=(x,-front+depth/2,z))

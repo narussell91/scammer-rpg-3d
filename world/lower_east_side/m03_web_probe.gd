@@ -30,6 +30,13 @@ func _run() -> void:
 		return
 	var origin := main.player.global_position
 	print("[M03-PROBE] ready persistent ", OS.is_userfs_persistent(), " storefronts ", _storefront_count())
+	var env_node := get_parent().get_node_or_null(^"Environment/WorldEnvironment") as WorldEnvironment
+	var fog_on := false
+	var sky_mode := -1
+	if env_node != null and env_node.environment != null:
+		fog_on = env_node.environment.fog_enabled
+		sky_mode = env_node.environment.background_mode
+	print("[M03-PROBE] fog_enabled ", fog_on, " background_mode ", sky_mode, " textures ", int(Performance.get_monitor(Performance.RENDER_TEXTURE_MEM_USED)))
 	# Window for a real browser key and mouse event before the scripted route.
 	await get_tree().create_timer(8.0).timeout
 	var moved := main.player.global_position.distance_to(origin)

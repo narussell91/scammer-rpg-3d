@@ -1,0 +1,80 @@
+{
+  "milestone": "M04-A-HERO-ART",
+  "branch": "feature/m04-environment-art",
+  "head_sha": "git rev-parse HEAD",
+  "base_sha": "c1808768d217e49e45010dbda098a550d9c72baa",
+  "contract_sha": "1a68926e4a639bcef56d2644f12243a3e6f156f6",
+  "owner_visual_approval": false,
+  "changed_paths": [
+    "docs/m04/",
+    "tests/world/capture_m04.gd",
+    "tools/art/m02/textures.py",
+    "tools/art/m04/",
+    "tools/art/businesses/generate_storefronts.py",
+    "tools/art/businesses/source/",
+    "assets/textures/environment/",
+    "assets/textures/businesses/",
+    "assets/models/businesses/",
+    "world/buildings/generated/m02/facades.glb",
+    "world/buildings/generated/m02/FACADE_MANIFEST.json",
+    "world/buildings/generated/m03/URBAN_PLACEMENT.json",
+    "world/buildings/generated/m04/hero_dressing.glb",
+    "world/lower_east_side/broome_orchard.tscn",
+    "world/lower_east_side/m02_visuals.gd",
+    "world/lower_east_side/street_dressing.gd",
+    "world/lower_east_side/street_surface.gdshader",
+    "world/lower_east_side/facade_surface.gdshader",
+    "world/lower_east_side/m03_web_probe.gd"
+  ],
+  "reference_provenance": "docs/m04/REFERENCE_REGISTER.json",
+  "art_decisions": {
+    "locked": "Muted daylight in broome_orchard.tscn. Procedural sky, sun Color(0.95, 0.88, 0.76) energy 1.1 rotation (-52, 28, 0), ambient energy 0.62, exponential fog density 0.0045.",
+    "rejected": [
+      "warm afternoon: orange grade",
+      "hazy density 0.012: storefronts disappeared",
+      "neutral overcast: kept only as the flat control"
+    ],
+    "scope": "Shared materials and single-sided glass are neighborhood-wide. Cornices, window cards, air conditioners, and the backdrop are hero bins 1005447, 1005274, 1005448 only."
+  },
+  "tests": {
+    "world_unittest": "25 passed",
+    "validate_m03": "PASS batches 255, storefronts 5, ground rays 4/4",
+    "m01_headless": "17 results, 0 FAIL, G14 NOT_RUN",
+    "m03_headless": "21 results, 0 FAIL, Coffee Run W01 passed on broome_orchard",
+    "run_m03_sh": "not a product result; ownership gate forbids world/ edits",
+    "desktop_perf": "docs/m04/performance.json",
+    "browser": "docs/m04/evidence/browser_probe.txt"
+  },
+  "desktop_metrics": {
+    "fps_median": 119.7,
+    "frame_ms_median": 8.354,
+    "frame_ms_p95": 13.276,
+    "draw_calls_median": 396,
+    "draw_calls_p95": 647,
+    "primitives_median": 126937,
+    "primitives_p95": 202488,
+    "texture_mem_bytes": 34047684
+  },
+  "browser_metrics": {
+    "fps_median": 59.9,
+    "frame_ms_p95": 16.8,
+    "frames": 182,
+    "sample": "3 s standing sample after the scripted Coffee Run, headless Chrome ANGLE",
+    "fog_enabled": true,
+    "texture_mem_bytes": 33550032,
+    "pck_bytes": 14795280,
+    "wasm_bytes": 32012415,
+    "signals": ["lukes", "bar_valentina", "sunday_to_sunday", "dudleys", "kallmeyer"],
+    "coffee_run_once": true
+  },
+  "known_flaws": [
+    "Outward boundary camera still sees the skirt edge because it looks away from the block.",
+    "Street trees are a young cutout canopy.",
+    "Draw-call median 396 remains above the 350 review line and matches the shipped M03 median.",
+    "Triangle p95 202488 is in line with the M03 p95 and above 200000.",
+    "Browser fps is not the 30 s desktop route.",
+    "Headless Chrome received no external input event (moved 0.0); the probe scripted the walk.",
+    "Storefront verification_status was reset to generated. Door centers are unchanged."
+  ],
+  "next_iteration": "Do not propagate cornices, window cards, air conditioners, or storefront logic beyond the hero intersection until Nate approves this look."
+}
