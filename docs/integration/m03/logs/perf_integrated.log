@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5 Pro
+
+ERROR: Condition "!is_inside_tree()" is true. Returning: Transform3D()
+   at: get_global_transform (scene/3d/node_3d.cpp:641)
+   GDScript backtrace (most recent call first):
+       [0] _frame (res://tests/integration/perf_integrated.gd:99)
+       [1] _initialize (res://tests/integration/perf_integrated.gd:29)
+ERROR: Node not inside tree. Use look_at_from_position() instead.
+   at: look_at (scene/3d/node_3d.cpp:1245)
+   GDScript backtrace (most recent call first):
+       [0] _frame (res://tests/integration/perf_integrated.gd:100)
+       [1] _initialize (res://tests/integration/perf_integrated.gd:29)
+PERF fps 85.0701829008932 p95_ms 13.868 draws 396 prims 126381

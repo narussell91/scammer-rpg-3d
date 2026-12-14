@@ -1,0 +1,61 @@
+{
+  "owner_visual_approval": false,
+  "tests": [
+    {
+      "name": "geography unittest",
+      "command": "/Users/admin/Dev/scammer-world/tools/geography/.venv/bin/python -m unittest discover -s tests/world",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/logs/unittest_after.txt",
+      "notes": "25 tests, OK, after integration edits. System Python 3.9 has no numpy or pyproj."
+    },
+    {
+      "name": "validate_m03",
+      "command": "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --script tests/world/validate_m03.gd",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/logs/validate_m03_after_exists.log",
+      "notes": "255 facade batches, 0 visible generic storefronts, 5 business assets. Fixture still replaces only Luke."
+    },
+    {
+      "name": "validate_world",
+      "command": "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --script tests/world/validate_world.gd",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/logs/validate_world_after.log",
+      "notes": "Scene contract, ground rays, spawn rest, four street crossings, building collision. Run after dressing was added."
+    },
+    {
+      "name": "validate_m02",
+      "command": "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --script tests/world/validate_m02.gd",
+      "status": "PASS",
+      "evidence_path": "docs/world/m02/validation_runtime.json",
+      "notes": "Default scene is Broome and Orchard. Five entrance signals. Collision proxies 85 after two tree replacements."
+    },
+    {
+      "name": "M01 gameplay headless",
+      "command": "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --script tests/game/run_tests.gd",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/logs/m01_headless.json",
+      "notes": "17 results, 0 FAIL. G14 mouse capture is NOT_RUN in headless mode."
+    },
+    {
+      "name": "M03 gameplay headless",
+      "command": "/Applications/Godot.app/Contents/MacOS/Godot --headless --path . --script tests/game/m03/run_m03_tests.gd",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/logs/m03_headless.json",
+      "notes": "21 results, 0 FAIL, 0 NOT_RUN. W01 uses the placed staff on Broome and Orchard."
+    },
+    {
+      "name": "desktop coffee run walk",
+      "command": "/Applications/Godot.app/Contents/MacOS/Godot --path . --script tests/integration/walk_favor.gd",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/walk_favor.json",
+      "notes": "Walked, not teleported. First attempt finished the loop and then crashed while writing the report. The repeat wrote the file. Cash 25, Luke 30, no second reward, reload kept the save."
+    },
+    {
+      "name": "Chrome web probe",
+      "command": "python3 -m http.server 8765 --bind 127.0.0.1 in export/web; Chrome 158 with --m03-probe",
+      "status": "PASS",
+      "evidence_path": "docs/integration/m03/web_probe.json",
+      "notes": "Final pack: 5 storefronts, no missing loader, save restored, five signals, W moved 3.41 m. Full walk console is logs/chrome_quest_run.txt from the immediately previous pack. 3 s fps sample, not the 30 s route. G14 not part of this run."
+    }
+  ]
+}

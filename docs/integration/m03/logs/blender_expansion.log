@@ -1,0 +1,349 @@
+Info: Saved as "cellar_double.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.006417989730834961 s
+
+Info: Saved as "cellar_single.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0029420852661132812 s
+
+Info: Saved as "water_tower.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cylinder.008
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0033180713653564453 s
+
+Info: Saved as "sidewalk_shed.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 3
+19:02:10 | INFO: Finished glTF 2.0 export in 0.003804922103881836 s
+
+Info: Saved as "scaffold_bay.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 3
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0050890445709228516 s
+
+Info: Saved as "conduit.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0028002262115478516 s
+
+Info: Saved as "drainpipe.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.002863168716430664 s
+
+Info: Saved as "gas_meter.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 3
+19:02:10 | INFO: Finished glTF 2.0 export in 0.003961086273193359 s
+
+Info: Saved as "security_camera.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 3
+19:02:10 | INFO: Finished glTF 2.0 export in 0.003863811492919922 s
+
+Info: Saved as "window_bars.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 1
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0019981861114501953 s
+
+Info: Saved as "satellite_dish.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Icosphere
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.003223896026611328 s
+
+Info: Saved as "vent_duct.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0030670166015625 s
+
+Info: Saved as "roof_hatch.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0027768611907958984 s
+
+Info: Saved as "window_blinds.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.003427267074584961 s
+
+Info: Saved as "window_curtains.blend"
+19:02:10 | INFO: Starting glTF 2.0 export
+19:02:10 | INFO: Extracting primitive: Cube
+19:02:10 | INFO: Primitives created: 2
+19:02:10 | INFO: Finished glTF 2.0 export in 0.0030820369720458984 s
+
+Info: Saved as "flower_box.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0028600692749023438 s
+
+Info: Saved as "door_hardware.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 3
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0036857128143310547 s
+
+Info: Saved as "security_gate.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0029671192169189453 s
+
+Info: Saved as "sedan.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 7
+19:02:11 | INFO: Finished glTF 2.0 export in 0.006716728210449219 s
+
+Info: Saved as "hatchback.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 6
+19:02:11 | INFO: Finished glTF 2.0 export in 0.006320953369140625 s
+
+Info: Saved as "suv.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 7
+19:02:11 | INFO: Finished glTF 2.0 export in 0.00641322135925293 s
+
+Info: Saved as "cargo_van.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 6
+19:02:11 | INFO: Finished glTF 2.0 export in 0.00590205192565918 s
+
+Info: Saved as "box_truck.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 7
+19:02:11 | INFO: Finished glTF 2.0 export in 0.006682157516479492 s
+
+Info: Saved as "taxi.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 8
+19:02:11 | INFO: Finished glTF 2.0 export in 0.007630825042724609 s
+
+Info: Saved as "bicycle.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 3
+19:02:11 | INFO: Finished glTF 2.0 export in 0.004132986068725586 s
+
+Info: Saved as "delivery_ebike.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 4
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0051648616790771484 s
+
+Info: Saved as "cargo_bike.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 4
+19:02:11 | INFO: Finished glTF 2.0 export in 0.004944801330566406 s
+
+Info: Saved as "scooter.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 4
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0049669742584228516 s
+
+Info: Saved as "bistro_table.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cylinder
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.003547191619873047 s
+
+Info: Saved as "folding_table.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0032210350036621094 s
+
+Info: Saved as "bistro_chair.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0028409957885742188 s
+
+Info: Saved as "folding_chair.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.003010988235473633 s
+
+Info: Saved as "sandwich_board.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube.002
+19:02:11 | INFO: Primitives created: 3
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0037851333618164062 s
+
+Info: Saved as "produce_stand.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 5
+19:02:11 | INFO: Finished glTF 2.0 export in 0.005413055419921875 s
+
+Info: Saved as "merchandise_rack.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cylinder
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.003027200698852539 s
+
+Info: Saved as "neon_open.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 2
+19:02:11 | INFO: Finished glTF 2.0 export in 0.0031197071075439453 s
+
+Info: Saved as "menu_case.blend"
+19:02:11 | INFO: Starting glTF 2.0 export
+19:02:11 | INFO: Extracting primitive: Cube
+19:02:11 | INFO: Primitives created: 3
+19:02:11 | INFO: Finished glTF 2.0 export in 0.004597902297973633 s
+
+Info: Saved as "delivery_boxes.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.002821207046508789 s
+
+Info: Saved as "hand_truck.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 3
+19:02:12 | INFO: Finished glTF 2.0 export in 0.003790140151977539 s
+
+Info: Saved as "beer_keg.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0030231475830078125 s
+
+Info: Saved as "umbrella.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 3
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0040569305419921875 s
+
+Info: Saved as "planter_rect.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0028328895568847656 s
+
+Info: Saved as "outdoor_dining_rail.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 1
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0023729801177978516 s
+
+Info: Saved as "pedestrian_signal.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 4
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0045049190521240234 s
+
+Info: Saved as "one_way_sign.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.003641843795776367 s
+
+Info: Saved as "parking_sign.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.012193918228149414 s
+
+Info: Saved as "parking_meter.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0027680397033691406 s
+
+Info: Saved as "crosswalk_stripe.blend"
+Warning: No mesh data to join
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 1
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0020570755004882812 s
+
+Info: Saved as "lane_marking.blend"
+Warning: No mesh data to join
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 1
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0017478466033935547 s
+
+Info: Saved as "tree_guard.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 1
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0023279190063476562 s
+
+Info: Saved as "vent_grate.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0030248165130615234 s
+
+Info: Saved as "construction_cone.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 3
+19:02:12 | INFO: Finished glTF 2.0 export in 0.00391387939453125 s
+
+Info: Saved as "police_barricade.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 1
+19:02:12 | INFO: Finished glTF 2.0 export in 0.0024847984313964844 s
+
+Info: Saved as "construction_fence.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cylinder
+19:02:12 | INFO: Primitives created: 1
+19:02:12 | INFO: Finished glTF 2.0 export in 0.002543926239013672 s
+
+Info: Saved as "newspaper_box.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 3
+19:02:12 | INFO: Finished glTF 2.0 export in 0.003343820571899414 s
+
+Info: Saved as "junction_box.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.002811908721923828 s
+
+Info: Saved as "public_seat.blend"
+19:02:12 | INFO: Starting glTF 2.0 export
+19:02:12 | INFO: Extracting primitive: Cube
+19:02:12 | INFO: Primitives created: 2
+19:02:12 | INFO: Finished glTF 2.0 export in 0.003392934799194336 s
+
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

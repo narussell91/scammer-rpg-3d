@@ -1,0 +1,31 @@
+test_blender_export_mapping (test_geography.CoordinateTests.test_blender_export_mapping) ... ok
+test_godot_roundtrip (test_geography.CoordinateTests.test_godot_roundtrip) ... ok
+test_projection_roundtrip (test_geography.CoordinateTests.test_projection_roundtrip) ... ok
+test_yaw_matches_godot_48 (test_geography.CoordinateTests.test_yaw_matches_godot_48) ... ok
+test_shared_edge_is_not_a_wall (test_geography.MeshTests.test_shared_edge_is_not_a_wall) ... ok
+test_square_and_hole_area (test_geography.MeshTests.test_square_and_hole_area) ... ok
+test_wall_normal_points_outward (test_geography.MeshTests.test_wall_normal_points_outward) ... ok
+test_facade_glb_covers_every_building (test_m02_geometry.FacadeMeshTests.test_facade_glb_covers_every_building) ... ok
+test_footprints_and_roof_heights (test_m02_geometry.FacadeMeshTests.test_footprints_and_roof_heights) ... ok
+test_east_north_round_trip (test_m02_geometry.FrameTests.test_east_north_round_trip) ... ok
+test_outward_normal_on_a_square_ignores_winding_guess (test_m02_geometry.FrameTests.test_outward_normal_on_a_square_ignores_winding_guess) ... ok
+test_player_minus_z_yaw_is_a_different_helper (test_m02_geometry.FrameTests.test_player_minus_z_yaw_is_a_different_helper) ... ok
+test_prop_plus_z_yaw_matches_the_only_helper (test_m02_geometry.FrameTests.test_prop_plus_z_yaw_matches_the_only_helper) ... ok
+test_outward_normals_leave_the_footprint (test_m02_geometry.FrontageTests.test_outward_normals_leave_the_footprint) ... ok
+test_public_edges_are_drawn_and_party_walls_have_an_owner (test_m02_geometry.FrontageTests.test_public_edges_are_drawn_and_party_walls_have_an_owner) ... ok
+test_twenty_seven_assets (test_m02_geometry.LibraryTests.test_twenty_seven_assets) ... ok
+test_props_sit_on_the_sidewalk_and_clear_doors (test_m02_geometry.PlacementTests.test_props_sit_on_the_sidewalk_and_clear_doors) ... ok
+test_marker_transforms_unchanged (test_m02_geometry.SourceTests.test_marker_transforms_unchanged) ... ok
+test_seventy_one_ids_and_registered_heights (test_m02_geometry.SourceTests.test_seventy_one_ids_and_registered_heights) ... ok
+test_source_hashes_unchanged (test_m02_geometry.SourceTests.test_source_hashes_unchanged) ... ok
+test_entrances_stay_on_surveyed_ground_inside_the_wall (test_m03_world.GroundTests.test_entrances_stay_on_surveyed_ground_inside_the_wall) ... ok
+test_fill_covers_gaps_without_covering_surveyed_surfaces (test_m03_world.GroundTests.test_fill_covers_gaps_without_covering_surveyed_surfaces) ... ok
+test_fill_mesh_normals_point_up_and_wall_is_separate (test_m03_world.GroundTests.test_fill_mesh_normals_point_up_and_wall_is_separate) ... ok
+test_outer_creep_is_not_a_new_block (test_m03_world.GroundTests.test_outer_creep_is_not_a_new_block) ... ok
+test_five_slots_face_outward_from_the_footprint_edge (test_m03_world.StorefrontSlotTests.test_five_slots_face_outward_from_the_footprint_edge) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.269s
+
+OK
+EXIT:0

@@ -1,0 +1,125 @@
+/Users/admin/Dev/scammer-integration-m03/tools/art/businesses/generate_urban_details.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True;m.diffuse_color=(*c,1)
+Info: Saved as "orchard_broome_sign.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cylinder
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.007796287536621094 s
+/Users/admin/Dev/scammer-integration-m03/tools/art/businesses/generate_urban_details.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True;m.diffuse_color=(*c,1)
+
+Info: Saved as "intercom_6.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.004076957702636719 s
+
+Info: Saved as "intercom_12.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.005446910858154297 s
+
+Info: Saved as "trash_bag.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Icosphere
+19:02:08 | INFO: Primitives created: 1
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0023620128631591797 s
+
+Info: Saved as "trash_bag_cluster.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Icosphere
+19:02:08 | INFO: Primitives created: 1
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0024139881134033203 s
+
+Info: Saved as "wire_trash_can.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cylinder
+19:02:08 | INFO: Primitives created: 2
+19:02:08 | INFO: Finished glTF 2.0 export in 0.003117084503173828 s
+
+Info: Saved as "wheelie_bin.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 2
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0030069351196289062 s
+
+Info: Saved as "coffee_cup.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cylinder
+19:02:08 | INFO: Primitives created: 2
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0028662681579589844 s
+
+Info: Saved as "crushed_can.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cylinder
+19:02:08 | INFO: Primitives created: 2
+19:02:08 | INFO: Finished glTF 2.0 export in 0.002779245376586914 s
+
+Info: Saved as "paper_litter.blend"
+Warning: No mesh data to join
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Icosphere
+19:02:08 | INFO: Primitives created: 1
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0020599365234375 s
+
+Info: Saved as "flattened_cardboard.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 2
+19:02:08 | INFO: Finished glTF 2.0 export in 0.002759218215942383 s
+
+Info: Saved as "milk_crate.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 1
+19:02:08 | INFO: Finished glTF 2.0 export in 0.002407073974609375 s
+
+Info: Saved as "garbage_pile.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Icosphere
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0037670135498046875 s
+
+Info: Saved as "manhole.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cylinder
+19:02:08 | INFO: Primitives created: 2
+19:02:08 | INFO: Finished glTF 2.0 export in 0.003428220748901367 s
+
+Info: Saved as "storm_drain.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0036401748657226562 s
+
+Info: Saved as "utility_box.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.0037467479705810547 s
+
+Info: Saved as "mailbox.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Cube
+19:02:08 | INFO: Primitives created: 3
+19:02:08 | INFO: Finished glTF 2.0 export in 0.004658937454223633 s
+
+Info: Saved as "street_tree_a.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Icosphere
+19:02:08 | INFO: Primitives created: 4
+19:02:08 | INFO: Finished glTF 2.0 export in 0.004493236541748047 s
+
+Info: Saved as "street_tree_b.blend"
+19:02:08 | INFO: Starting glTF 2.0 export
+19:02:08 | INFO: Extracting primitive: Icosphere
+19:02:08 | INFO: Primitives created: 4
+19:02:08 | INFO: Finished glTF 2.0 export in 0.004608154296875 s
+
+Generated 19 detail models
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

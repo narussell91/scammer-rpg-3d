@@ -1,0 +1,35 @@
+{
+  "accepted": true,
+  "active": true,
+  "after_node": true,
+  "back_corner": true,
+  "back_luke": true,
+  "failed": [],
+  "luke_targeted": true,
+  "no_duplicate_after_load": true,
+  "no_second_reward": true,
+  "picked_up": true,
+  "pickup_targeted": true,
+  "player_end": [
+    -16.49,
+    0.02,
+    -0.12
+  ],
+  "reload_after": true,
+  "reload_walk": true,
+  "reloaded_cash": 25,
+  "reloaded_luke": 30,
+  "reloaded_stage": 3,
+  "reward_count": 1,
+  "rewarded": true,
+  "saved": true,
+  "spawn": [
+    -18.7,
+    0.14,
+    -0.44
+  ],
+  "to_corner": true,
+  "to_luke": true,
+  "to_sunday": true,
+  "world": "res://world/lower_east_side/broome_orchard.tscn"
+}

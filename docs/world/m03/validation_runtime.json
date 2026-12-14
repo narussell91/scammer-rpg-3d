@@ -8,8 +8,8 @@
       "test_id": "facade_batches"
     },
     {
-      "actual_result": "visible 5",
-      "expected_result": "Missing production manifest leaves every generic storefront visible",
+      "actual_result": "visible_generic 0 assets 5",
+      "expected_result": "Production manifest replaces all five generic storefront intervals",
       "status": "PASS",
       "test_id": "generic_kept"
     },

@@ -46,13 +46,17 @@ func _batches(world: Node) -> Dictionary:
 
 func _generic_storefronts(world: Node) -> Dictionary:
 	var visible := 0
+	var assets := 0
 	var facades := world.get_node_or_null("Architecture/Facades")
 	if facades != null:
 		for child in facades.get_children():
-			if str(child.name).begins_with("storefront_") and child.visible:
+			var node_name := str(child.name)
+			if node_name.begins_with("storefront_") and child.visible:
 				visible += 1
-	var ok := visible == 5
-	return _row("generic_kept", ok, "Missing production manifest leaves every generic storefront visible", "visible %d" % visible)
+			if node_name.begins_with("BusinessAsset_"):
+				assets += 1
+	var ok := visible == 0 and assets == 5
+	return _row("generic_kept", ok, "Production manifest replaces all five generic storefront intervals", "visible_generic %d assets %d" % [visible, assets])
 
 
 func _ground_collision(world: Node) -> Dictionary:
@@ -91,6 +95,16 @@ func _ground_rays(world: Node) -> Dictionary:
 
 func _adapter(world: Node) -> Dictionary:
 	var facades := world.get_node("Architecture/Facades")
+	var dropped: Array[Node] = []
+	for child in facades.get_children():
+		var node_name := str(child.name)
+		if node_name.begins_with("BusinessAsset_"):
+			dropped.append(child)
+		elif node_name.begins_with("storefront_"):
+			child.visible = true
+	for node in dropped:
+		facades.remove_child(node)
+		node.free()
 	var script: Script = load("res://world/lower_east_side/storefront_adapter.gd")
 	script.call("apply", facades, FIXTURE)
 	var lukes := facades.find_child("storefront_lukes", true, false) as Node3D

@@ -1,0 +1,33 @@
+Chrome console from the web export that instantiated all five storefront scenes,
+before their extracted sign/frame/display/awning PNGs were added back to the pack.
+That export logged "No loader found" for those PNGs. The walk itself is below.
+The following export (web_probe.json) includes the PNGs and does not log a missing loader.
+Chrome 158.0.8127.109, WebGL 2.0, single-threaded, http://127.0.0.1:8765/index.html
+Args: -- --m03-probe --save-path=user://integration_m03/web_coffee.json
+
+[M03-PROBE] ready persistent true storefronts 5
+[M03-PROBE] moved 3.41
+[M03-PROBE] boot stage 0 cash 20 luke 0 save user://integration_m03/web_coffee.json
+[Gameplay] dialogue open: luke node=offer
+[Gameplay] quest luke_intro_favor not_started -> accepted
+[Gameplay] Favor accepted: Coffee Run
+[Gameplay] quest luke_intro_favor accepted -> objective_complete
+[Gameplay] Picked up: Coffee token
+[Gameplay] quest luke_intro_favor objective_complete -> turned_in
+[Gameplay] Favor complete: Coffee Run. +30 Luke reputation, +$5
+[Gameplay] dialogue open: luke node=after
+[Gameplay] Game saved
+[M03-PROBE] quest to_luke true accepted true to_corner true to_sunday true picked true back_corner true back_luke true rewarded true after true no_second true saved true cash 25 luke 30 rewards 1
+[M03-PROBE] interact lukes accepted true target lukes
+[M03-PROBE] interact bar_valentina accepted true target bar_valentina
+[M03-PROBE] interact sunday_to_sunday accepted true target sunday_to_sunday
+[M03-PROBE] interact dudleys accepted true target dudleys
+[M03-PROBE] interact kallmeyer accepted true target kallmeyer
+[M03-PROBE] signals lukes,bar_valentina,sunday_to_sunday,dudleys,kallmeyer
+[M03-PROBE] fps_median 120.5 frames 362 p95_ms 9.3
+[M03-PROBE] done
+
+Same-origin reload of that page:
+[Gameplay] Save loaded
+[M03-PROBE] boot stage 3 cash 25 luke 30
+[M03-PROBE] reload walked true after true clean true stage 3 cash 25 luke 30

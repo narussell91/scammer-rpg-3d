@@ -1,0 +1,141 @@
+/Users/admin/Dev/scammer-integration-m03/tools/art/businesses/generate_storefronts.py:35: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
+Info: Saved as "lukes.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+18:59:03 | INFO: Starting glTF 2.0 export
+18:59:03 | INFO: Extracting primitive: Cube
+18:59:03 | INFO: Primitives created: 5
+18:59:03 | INFO: Finished glTF 2.0 export in 0.010866165161132812 s
+/Users/admin/Dev/scammer-integration-m03/tools/art/businesses/generate_storefronts.py:35: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
+
+Info: Saved as "bar_valentina.blend"
+18:59:03 | INFO: Starting glTF 2.0 export
+18:59:03 | INFO: Extracting primitive: Cube
+18:59:03 | INFO: Primitives created: 6
+18:59:03 | INFO: Finished glTF 2.0 export in 0.008151054382324219 s
+
+Info: Saved as "dudleys.blend"
+18:59:03 | INFO: Starting glTF 2.0 export
+18:59:03 | INFO: Extracting primitive: Cube
+18:59:03 | INFO: Primitives created: 6
+18:59:03 | INFO: Finished glTF 2.0 export in 0.006783008575439453 s
+
+Info: Saved as "sunday_to_sunday.blend"
+18:59:03 | INFO: Starting glTF 2.0 export
+18:59:03 | INFO: Extracting primitive: Cube
+18:59:03 | INFO: Primitives created: 6
+18:59:03 | INFO: Finished glTF 2.0 export in 0.00682377815246582 s
+
+Info: Saved as "kallmeyer.blend"
+18:59:04 | INFO: Starting glTF 2.0 export
+18:59:04 | INFO: Extracting primitive: Cube
+18:59:04 | INFO: Primitives created: 5
+18:59:04 | INFO: Finished glTF 2.0 export in 0.006285905838012695 s
+
+[
+  {
+    "business_id": "lukes",
+    "path": "res://assets/models/businesses/lukes.glb",
+    "width_m": 12.774,
+    "height_m": 3.7,
+    "depth_m": 0.25,
+    "anchor": "frontage_midpoint_ground",
+    "front": "+Z",
+    "source_status": "provisional",
+    "source_refs": [
+      "https://lukes.store/pages/about-luke",
+      "Owner accepted generated concept art for provisional game use; not a verified photo"
+    ],
+    "triangle_count": 276,
+    "material_slots": 5,
+    "verification_status": "generated",
+    "building_id": "bin:1005447",
+    "door_center_x_m": -1.311,
+    "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+  },
+  {
+    "business_id": "bar_valentina",
+    "path": "res://assets/models/businesses/bar_valentina.glb",
+    "width_m": 17.515,
+    "height_m": 3.7,
+    "depth_m": 0.84,
+    "anchor": "frontage_midpoint_ground",
+    "front": "+Z",
+    "source_status": "provisional",
+    "source_refs": [
+      "https://barvalentinanyc.com/",
+      "Owner accepted generated concept art for provisional game use; not a verified photo"
+    ],
+    "triangle_count": 444,
+    "material_slots": 6,
+    "verification_status": "generated",
+    "building_id": "bin:1005447",
+    "door_center_x_m": 3.489,
+    "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+  },
+  {
+    "business_id": "dudleys",
+    "path": "res://assets/models/businesses/dudleys.glb",
+    "width_m": 6.737,
+    "height_m": 3.7,
+    "depth_m": 0.84,
+    "anchor": "frontage_midpoint_ground",
+    "front": "+Z",
+    "source_status": "provisional",
+    "source_refs": [
+      "https://www.dudleysnyc.com/",
+      "Owner accepted generated concept art for provisional game use; not a verified photo"
+    ],
+    "triangle_count": 444,
+    "material_slots": 6,
+    "verification_status": "generated",
+    "building_id": "bin:1005447",
+    "door_center_x_m": 2.151,
+    "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+  },
+  {
+    "business_id": "sunday_to_sunday",
+    "path": "res://assets/models/businesses/sunday_to_sunday.glb",
+    "width_m": 5.487,
+    "height_m": 3.7,
+    "depth_m": 0.84,
+    "anchor": "frontage_midpoint_ground",
+    "front": "+Z",
+    "source_status": "provisional",
+    "source_refs": [
+      "https://sundaytosundaynyc.com/",
+      "Owner accepted generated concept art for provisional game use; not a verified photo"
+    ],
+    "triangle_count": 252,
+    "material_slots": 6,
+    "verification_status": "generated",
+    "building_id": "bin:1005274",
+    "door_center_x_m": -0.025,
+    "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+  },
+  {
+    "business_id": "kallmeyer",
+    "path": "res://assets/models/businesses/kallmeyer.glb",
+    "width_m": 13.245,
+    "height_m": 3.7,
+    "depth_m": 0.25,
+    "anchor": "frontage_midpoint_ground",
+    "front": "+Z",
+    "source_status": "provisional",
+    "source_refs": [
+      "https://kallmeyer.nyc/shop",
+      "Owner accepted generated concept art for provisional game use; not a verified photo"
+    ],
+    "triangle_count": 324,
+    "material_slots": 5,
+    "verification_status": "generated",
+    "building_id": "bin:1005448",
+    "door_center_x_m": 0.764,
+    "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+  }
+]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

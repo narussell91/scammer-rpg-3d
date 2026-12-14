@@ -1,0 +1,434 @@
+/Users/admin/Dev/scammer-integration-m03/tools/art/businesses/render_contact_sheets.py:37: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+engine BLENDER_EEVEE count 81
+19:03:24 | INFO: Data are loaded, start creating Blender stuff
+19:03:24 | INFO: Blender create Mesh node Cube
+19:03:24 | INFO: glTF import finished in 0.00s
+00:01.440  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/bar_valentina_front.png'
+00:01.519  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/bar_valentina_oblique.png'
+/Users/admin/Dev/scammer-integration-m03/tools/art/businesses/render_contact_sheets.py:37: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+render bar_valentina.glb ['bar_valentina_front.png', 'bar_valentina_oblique.png']
+19:03:25 | INFO: Data are loaded, start creating Blender stuff
+19:03:25 | INFO: Blender create Mesh node Cube
+19:03:25 | INFO: glTF import finished in 0.00s
+00:01.646  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/dudleys_front.png'
+00:01.751  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/dudleys_oblique.png'
+render dudleys.glb ['dudleys_front.png', 'dudleys_oblique.png']
+19:03:25 | INFO: Data are loaded, start creating Blender stuff
+19:03:25 | INFO: Blender create Mesh node Cube
+19:03:25 | INFO: glTF import finished in 0.00s
+00:01.884  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/kallmeyer_front.png'
+00:01.982  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/kallmeyer_oblique.png'
+render kallmeyer.glb ['kallmeyer_front.png', 'kallmeyer_oblique.png']
+19:03:25 | INFO: Data are loaded, start creating Blender stuff
+19:03:25 | INFO: Blender create Mesh node Cube
+19:03:25 | INFO: glTF import finished in 0.00s
+00:02.113  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/lukes_front.png'
+00:02.212  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/lukes_oblique.png'
+render lukes.glb ['lukes_front.png', 'lukes_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Cube
+19:03:26 | INFO: glTF import finished in 0.00s
+00:02.339  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/sunday_to_sunday_front.png'
+00:02.432  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/sunday_to_sunday_oblique.png'
+render sunday_to_sunday.glb ['sunday_to_sunday_front.png', 'sunday_to_sunday_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Cylinder
+19:03:26 | INFO: glTF import finished in 0.00s
+00:02.534  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/coffee_cup_oblique.png'
+render coffee_cup.glb ['coffee_cup_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Cylinder
+19:03:26 | INFO: glTF import finished in 0.00s
+00:02.643  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/crushed_can_oblique.png'
+render crushed_can.glb ['crushed_can_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Cube
+19:03:26 | INFO: glTF import finished in 0.00s
+00:02.751  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/flattened_cardboard_oblique.png'
+render flattened_cardboard.glb ['flattened_cardboard_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Icosphere
+19:03:26 | INFO: glTF import finished in 0.00s
+00:02.869  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/garbage_pile_oblique.png'
+render garbage_pile.glb ['garbage_pile_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Cube
+19:03:26 | INFO: glTF import finished in 0.00s
+00:02.985  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/intercom_12_front.png'
+00:03.073  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/intercom_12_oblique.png'
+render intercom_12.glb ['intercom_12_front.png', 'intercom_12_oblique.png']
+19:03:26 | INFO: Data are loaded, start creating Blender stuff
+19:03:26 | INFO: Blender create Mesh node Cube
+19:03:26 | INFO: glTF import finished in 0.00s
+00:03.198  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/intercom_6_front.png'
+00:03.293  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/intercom_6_oblique.png'
+render intercom_6.glb ['intercom_6_front.png', 'intercom_6_oblique.png']
+19:03:27 | INFO: Data are loaded, start creating Blender stuff
+19:03:27 | INFO: Blender create Mesh node Cube
+19:03:27 | INFO: glTF import finished in 0.00s
+00:03.420  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/mailbox_oblique.png'
+render mailbox.glb ['mailbox_oblique.png']
+19:03:27 | INFO: Data are loaded, start creating Blender stuff
+19:03:27 | INFO: Blender create Mesh node Cylinder
+19:03:27 | INFO: glTF import finished in 0.00s
+00:03.532  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/manhole_front.png'
+00:03.627  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/manhole_oblique.png'
+render manhole.glb ['manhole_front.png', 'manhole_oblique.png']
+19:03:27 | INFO: Data are loaded, start creating Blender stuff
+19:03:27 | INFO: Blender create Mesh node Cube
+19:03:27 | INFO: glTF import finished in 0.00s
+00:03.747  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/milk_crate_oblique.png'
+render milk_crate.glb ['milk_crate_oblique.png']
+19:03:27 | INFO: Data are loaded, start creating Blender stuff
+19:03:27 | INFO: Blender create Mesh node Cylinder
+19:03:27 | INFO: glTF import finished in 0.00s
+00:03.865  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/orchard_broome_sign_front.png'
+00:03.953  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/orchard_broome_sign_oblique.png'
+render orchard_broome_sign.glb ['orchard_broome_sign_front.png', 'orchard_broome_sign_oblique.png']
+19:03:27 | INFO: Data are loaded, start creating Blender stuff
+19:03:27 | INFO: Blender create Mesh node Icosphere
+19:03:27 | INFO: glTF import finished in 0.00s
+00:04.071  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/paper_litter_oblique.png'
+render paper_litter.glb ['paper_litter_oblique.png']
+19:03:27 | INFO: Data are loaded, start creating Blender stuff
+19:03:27 | INFO: Blender create Mesh node Cube
+19:03:27 | INFO: glTF import finished in 0.00s
+00:04.196  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/storm_drain_front.png'
+00:04.284  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/storm_drain_oblique.png'
+render storm_drain.glb ['storm_drain_front.png', 'storm_drain_oblique.png']
+19:03:28 | INFO: Data are loaded, start creating Blender stuff
+19:03:28 | INFO: Blender create Mesh node Icosphere
+19:03:28 | INFO: glTF import finished in 0.00s
+00:04.414  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/street_tree_a_front.png'
+00:04.511  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/street_tree_a_oblique.png'
+render street_tree_a.glb ['street_tree_a_front.png', 'street_tree_a_oblique.png']
+19:03:28 | INFO: Data are loaded, start creating Blender stuff
+19:03:28 | INFO: Blender create Mesh node Icosphere
+19:03:28 | INFO: glTF import finished in 0.00s
+00:04.634  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/street_tree_b_front.png'
+00:04.731  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/street_tree_b_oblique.png'
+render street_tree_b.glb ['street_tree_b_front.png', 'street_tree_b_oblique.png']
+19:03:28 | INFO: Data are loaded, start creating Blender stuff
+19:03:28 | INFO: Blender create Mesh node Icosphere
+19:03:28 | INFO: glTF import finished in 0.00s
+00:04.853  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/trash_bag_oblique.png'
+render trash_bag.glb ['trash_bag_oblique.png']
+19:03:28 | INFO: Data are loaded, start creating Blender stuff
+19:03:28 | INFO: Blender create Mesh node Icosphere
+19:03:28 | INFO: glTF import finished in 0.00s
+00:04.975  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/trash_bag_cluster_front.png'
+00:05.066  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/trash_bag_cluster_oblique.png'
+render trash_bag_cluster.glb ['trash_bag_cluster_front.png', 'trash_bag_cluster_oblique.png']
+19:03:28 | INFO: Data are loaded, start creating Blender stuff
+19:03:28 | INFO: Blender create Mesh node Cube
+19:03:28 | INFO: glTF import finished in 0.00s
+00:05.184  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/utility_box_oblique.png'
+render utility_box.glb ['utility_box_oblique.png']
+19:03:28 | INFO: Data are loaded, start creating Blender stuff
+19:03:28 | INFO: Blender create Mesh node Cube
+19:03:28 | INFO: glTF import finished in 0.00s
+00:05.296  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/wheelie_bin_front.png'
+00:05.385  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/wheelie_bin_oblique.png'
+render wheelie_bin.glb ['wheelie_bin_front.png', 'wheelie_bin_oblique.png']
+19:03:29 | INFO: Data are loaded, start creating Blender stuff
+19:03:29 | INFO: Blender create Mesh node Cylinder
+19:03:29 | INFO: glTF import finished in 0.00s
+00:05.502  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/wire_trash_can_oblique.png'
+render wire_trash_can.glb ['wire_trash_can_oblique.png']
+19:03:29 | INFO: Data are loaded, start creating Blender stuff
+19:03:29 | INFO: Blender create Mesh node Cylinder
+19:03:29 | INFO: glTF import finished in 0.00s
+00:05.619  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/beer_keg_oblique.png'
+render beer_keg.glb ['beer_keg_oblique.png']
+19:03:29 | INFO: Data are loaded, start creating Blender stuff
+19:03:29 | INFO: Blender create Mesh node Cube
+19:03:29 | INFO: glTF import finished in 0.00s
+00:05.739  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/bicycle_front.png'
+00:05.828  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/bicycle_oblique.png'
+render bicycle.glb ['bicycle_front.png', 'bicycle_oblique.png']
+19:03:29 | INFO: Data are loaded, start creating Blender stuff
+19:03:29 | INFO: Blender create Mesh node Cube
+19:03:29 | INFO: glTF import finished in 0.00s
+00:05.948  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/bistro_chair_oblique.png'
+render bistro_chair.glb ['bistro_chair_oblique.png']
+19:03:29 | INFO: Data are loaded, start creating Blender stuff
+19:03:29 | INFO: Blender create Mesh node Cylinder
+19:03:29 | INFO: glTF import finished in 0.00s
+00:06.060  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/bistro_table_oblique.png'
+render bistro_table.glb ['bistro_table_oblique.png']
+19:03:29 | INFO: Data are loaded, start creating Blender stuff
+19:03:29 | INFO: Blender create Mesh node Cube
+19:03:29 | INFO: glTF import finished in 0.00s
+00:06.184  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/box_truck_front.png'
+00:06.280  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/box_truck_oblique.png'
+render box_truck.glb ['box_truck_front.png', 'box_truck_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cube
+19:03:30 | INFO: glTF import finished in 0.00s
+00:06.403  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/cargo_bike_oblique.png'
+render cargo_bike.glb ['cargo_bike_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cube
+19:03:30 | INFO: glTF import finished in 0.00s
+00:06.527  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/cargo_van_front.png'
+00:06.624  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/cargo_van_oblique.png'
+render cargo_van.glb ['cargo_van_front.png', 'cargo_van_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cube
+19:03:30 | INFO: glTF import finished in 0.00s
+00:06.744  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/cellar_double_oblique.png'
+render cellar_double.glb ['cellar_double_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cube
+19:03:30 | INFO: glTF import finished in 0.00s
+00:06.864  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/cellar_single_oblique.png'
+render cellar_single.glb ['cellar_single_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cube
+19:03:30 | INFO: glTF import finished in 0.00s
+00:06.979  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/conduit_oblique.png'
+render conduit.glb ['conduit_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cube
+19:03:30 | INFO: glTF import finished in 0.00s
+00:07.090  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/construction_cone_oblique.png'
+render construction_cone.glb ['construction_cone_oblique.png']
+19:03:30 | INFO: Data are loaded, start creating Blender stuff
+19:03:30 | INFO: Blender create Mesh node Cylinder
+19:03:30 | INFO: glTF import finished in 0.00s
+00:07.209  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/construction_fence_oblique.png'
+render construction_fence.glb ['construction_fence_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:07.319  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/crosswalk_stripe_oblique.png'
+render crosswalk_stripe.glb ['crosswalk_stripe_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:07.443  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/delivery_boxes_oblique.png'
+render delivery_boxes.glb ['delivery_boxes_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:07.562  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/delivery_ebike_oblique.png'
+render delivery_ebike.glb ['delivery_ebike_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:07.680  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/door_hardware_oblique.png'
+render door_hardware.glb ['door_hardware_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:07.796  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/drainpipe_oblique.png'
+render drainpipe.glb ['drainpipe_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:07.921  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/flower_box_oblique.png'
+render flower_box.glb ['flower_box_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:08.038  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/folding_chair_oblique.png'
+render folding_chair.glb ['folding_chair_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:08.155  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/folding_table_oblique.png'
+render folding_table.glb ['folding_table_oblique.png']
+19:03:31 | INFO: Data are loaded, start creating Blender stuff
+19:03:31 | INFO: Blender create Mesh node Cube
+19:03:31 | INFO: glTF import finished in 0.00s
+00:08.272  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/gas_meter_oblique.png'
+render gas_meter.glb ['gas_meter_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:08.390  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/hand_truck_oblique.png'
+render hand_truck.glb ['hand_truck_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:08.512  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/hatchback_oblique.png'
+render hatchback.glb ['hatchback_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:08.632  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/junction_box_oblique.png'
+render junction_box.glb ['junction_box_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:08.747  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/lane_marking_oblique.png'
+render lane_marking.glb ['lane_marking_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:08.866  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/menu_case_oblique.png'
+render menu_case.glb ['menu_case_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cylinder
+19:03:32 | INFO: glTF import finished in 0.00s
+00:08.987  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/merchandise_rack_oblique.png'
+render merchandise_rack.glb ['merchandise_rack_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:09.107  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/neon_open_oblique.png'
+render neon_open.glb ['neon_open_oblique.png']
+19:03:32 | INFO: Data are loaded, start creating Blender stuff
+19:03:32 | INFO: Blender create Mesh node Cube
+19:03:32 | INFO: glTF import finished in 0.00s
+00:09.230  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/newspaper_box_oblique.png'
+render newspaper_box.glb ['newspaper_box_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cylinder
+19:03:33 | INFO: glTF import finished in 0.00s
+00:09.342  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/one_way_sign_oblique.png'
+render one_way_sign.glb ['one_way_sign_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cube
+19:03:33 | INFO: glTF import finished in 0.00s
+00:09.464  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/outdoor_dining_rail_oblique.png'
+render outdoor_dining_rail.glb ['outdoor_dining_rail_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cylinder
+19:03:33 | INFO: glTF import finished in 0.00s
+00:09.580  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/parking_meter_oblique.png'
+render parking_meter.glb ['parking_meter_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cylinder
+19:03:33 | INFO: glTF import finished in 0.00s
+00:09.698  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/parking_sign_oblique.png'
+render parking_sign.glb ['parking_sign_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cylinder
+19:03:33 | INFO: glTF import finished in 0.00s
+00:09.818  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/pedestrian_signal_oblique.png'
+render pedestrian_signal.glb ['pedestrian_signal_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cube
+19:03:33 | INFO: glTF import finished in 0.00s
+00:09.947  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/planter_rect_oblique.png'
+render planter_rect.glb ['planter_rect_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cylinder
+19:03:33 | INFO: glTF import finished in 0.00s
+00:10.071  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/police_barricade_oblique.png'
+render police_barricade.glb ['police_barricade_oblique.png']
+19:03:33 | INFO: Data are loaded, start creating Blender stuff
+19:03:33 | INFO: Blender create Mesh node Cube
+19:03:33 | INFO: glTF import finished in 0.00s
+00:10.197  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/produce_stand_oblique.png'
+render produce_stand.glb ['produce_stand_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:10.320  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/public_seat_oblique.png'
+render public_seat.glb ['public_seat_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:10.444  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/roof_hatch_oblique.png'
+render roof_hatch.glb ['roof_hatch_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube.002
+19:03:34 | INFO: glTF import finished in 0.00s
+00:10.565  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/sandwich_board_oblique.png'
+render sandwich_board.glb ['sandwich_board_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Icosphere
+19:03:34 | INFO: glTF import finished in 0.00s
+00:10.680  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/satellite_dish_oblique.png'
+render satellite_dish.glb ['satellite_dish_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:10.798  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/scaffold_bay_oblique.png'
+render scaffold_bay.glb ['scaffold_bay_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:10.919  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/scooter_oblique.png'
+render scooter.glb ['scooter_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:11.035  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/security_camera_oblique.png'
+render security_camera.glb ['security_camera_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:11.160  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/security_gate_oblique.png'
+render security_gate.glb ['security_gate_oblique.png']
+19:03:34 | INFO: Data are loaded, start creating Blender stuff
+19:03:34 | INFO: Blender create Mesh node Cube
+19:03:34 | INFO: glTF import finished in 0.00s
+00:11.280  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/sedan_front.png'
+00:11.373  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/sedan_oblique.png'
+render sedan.glb ['sedan_front.png', 'sedan_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cube
+19:03:35 | INFO: glTF import finished in 0.00s
+00:11.493  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/sidewalk_shed_oblique.png'
+render sidewalk_shed.glb ['sidewalk_shed_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cube
+19:03:35 | INFO: glTF import finished in 0.00s
+00:11.613  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/suv_oblique.png'
+render suv.glb ['suv_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cube
+19:03:35 | INFO: glTF import finished in 0.00s
+00:11.735  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/taxi_front.png'
+00:11.827  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/taxi_oblique.png'
+render taxi.glb ['taxi_front.png', 'taxi_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cylinder
+19:03:35 | INFO: glTF import finished in 0.00s
+00:11.945  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/tree_guard_oblique.png'
+render tree_guard.glb ['tree_guard_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cylinder
+19:03:35 | INFO: glTF import finished in 0.00s
+00:12.062  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/umbrella_oblique.png'
+render umbrella.glb ['umbrella_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cube
+19:03:35 | INFO: glTF import finished in 0.00s
+00:12.175  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/vent_duct_oblique.png'
+render vent_duct.glb ['vent_duct_oblique.png']
+19:03:35 | INFO: Data are loaded, start creating Blender stuff
+19:03:35 | INFO: Blender create Mesh node Cube
+19:03:35 | INFO: glTF import finished in 0.00s
+00:12.293  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/vent_grate_oblique.png'
+render vent_grate.glb ['vent_grate_oblique.png']
+19:03:36 | INFO: Data are loaded, start creating Blender stuff
+19:03:36 | INFO: Blender create Mesh node Cylinder.008
+19:03:36 | INFO: glTF import finished in 0.00s
+00:12.407  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/water_tower_oblique.png'
+render water_tower.glb ['water_tower_oblique.png']
+19:03:36 | INFO: Data are loaded, start creating Blender stuff
+19:03:36 | INFO: Blender create Mesh node Cube
+19:03:36 | INFO: glTF import finished in 0.00s
+00:12.525  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/window_bars_oblique.png'
+render window_bars.glb ['window_bars_oblique.png']
+19:03:36 | INFO: Data are loaded, start creating Blender stuff
+19:03:36 | INFO: Blender create Mesh node Cube
+19:03:36 | INFO: glTF import finished in 0.00s
+00:12.649  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/window_blinds_oblique.png'
+render window_blinds.glb ['window_blinds_oblique.png']
+19:03:36 | INFO: Data are loaded, start creating Blender stuff
+19:03:36 | INFO: Blender create Mesh node Cube
+19:03:36 | INFO: glTF import finished in 0.00s
+00:12.773  render           | Saved: '/Users/admin/Dev/scammer-integration-m03/docs/integration/m03/contact_sheets/window_curtains_oblique.png'
+render window_curtains.glb ['window_curtains_oblique.png']
+CONTACT_SHEETS_DONE 81
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
+CONTACT_EXIT:0

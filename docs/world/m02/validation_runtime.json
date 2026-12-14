@@ -2,8 +2,8 @@
   "failed": 0,
   "results": [
     {
-      "actual_result": "path res://tests/game/test_environment.tscn y 0.000 error ",
-      "expected_result": "Main.tscn without --world still loads the fixture and the player rests",
+      "actual_result": "path res://world/lower_east_side/broome_orchard.tscn y 0.119 error ",
+      "expected_result": "Main.tscn without --world loads Broome and Orchard and the player rests",
       "status": "PASS",
       "test_id": "default_fixture"
     },
@@ -14,7 +14,7 @@
       "test_id": "world_launch"
     },
     {
-      "actual_result": "bodies 354 leaked 0 proxies 87 expected 87 bad_layer 0 greybox_hidden true",
+      "actual_result": "bodies 361 leaked 0 proxies 85 expected 85 bad_layer 0 greybox_hidden true",
       "expected_result": "Survey meshes trimesh; facades do not; every pole and trunk is one box on layer 1 mask 0",
       "status": "PASS",
       "test_id": "collision_split"
@@ -44,7 +44,7 @@
       "test_id": "building_collision"
     },
     {
-      "actual_result": "lukes accepted true dist 1.18 y 0.02 | bar_valentina accepted true dist 1.18 y 0.15 | sunday_to_sunday accepted true dist 1.18 y 0.15 | dudleys accepted true dist 1.18 y 0.15 | kallmeyer accepted true dist 1.18 y 0.15",
+      "actual_result": "lukes accepted true dist 1.18 y 0.11 | bar_valentina accepted true dist 1.18 y 0.15 | sunday_to_sunday accepted true dist 1.18 y 0.15 | dudleys accepted true dist 1.18 y 0.15 | kallmeyer accepted true dist 1.18 y 0.15",
       "expected_result": "Walk to each marker and emit that business_id once through Main",
       "status": "PASS",
       "test_id": "business_emit"

@@ -1,0 +1,177 @@
+{
+  "suite": "M03-C gameplay",
+  "engine": "4.8-stable (official)",
+  "display": "headless",
+  "renderer": "gl_compatibility",
+  "physics_ticks_per_second": 60,
+  "results": [
+    {
+      "test_id": "U01",
+      "status": "PASS",
+      "expected_result": "content valid; staff IDs luke,nate,kris,matan,andruw,kemal; exactly one active favor (draft replacement for The Lunch Run at sunday_to_sunday); five inactive drafts",
+      "actual_result": "valid=true staff=[\"luke\", \"nate\", \"kris\", \"matan\", \"andruw\", \"kemal\"] active=[\"luke_intro_favor\"] drafts=5 dest=sunday_to_sunday draft_flag=true errors=[]",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U02",
+      "status": "PASS",
+      "expected_result": "0→1→2→3 with exactly one stage_changed per transition; token granted then consumed; cash 20→25; luke 0→30",
+      "actual_result": "log=[[\"luke_intro_favor\", 0, 1], [\"luke_intro_favor\", 1, 2], [\"luke_intro_favor\", 2, 3]] cash=25 luke=30 token=0",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U03",
+      "status": "PASS",
+      "expected_result": "every illegal transition rejected, state unchanged, no extra emissions (only the 2 legal ones)",
+      "actual_result": "illegal_accepted=[] emits=2 unchanged=true/true/true last_error='unknown quest 'no_such_quest''",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U04",
+      "status": "PASS",
+      "expected_result": "reward granted exactly once even with repeated and re-entrant turn-in",
+      "actual_result": "first=true repeats=[false, false, false, false, false] reentrant=false rewards=1 cash=25 luke=30",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U05",
+      "status": "PASS",
+      "expected_result": "abandon from accepted and objective_complete resets to not_started and removes the token; retry completes; no softlock; turned_in is terminal",
+      "actual_result": "steps=[true, true, true, true, true, true, true, true, true, true, true] stage=3 cash=25 luke=30",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U06",
+      "status": "PASS",
+      "expected_result": "stable IDs, integer nonnegative quantities, all-or-nothing transactions, insufficient stock / unknown / zero / fractional / overflow rejected",
+      "actual_result": "checks=[true, true, true, true, true, true, true, true, true] final={ \"phone_charger\": 1 }",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U07",
+      "status": "PASS",
+      "expected_result": "starting cash 20 (draft); integer only; cannot go negative",
+      "actual_result": "checks=[true, true, true, true, true, true, true] cash=7",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U08",
+      "status": "PASS",
+      "expected_result": "per-staff reputation clamps to 0..100; unknown staff rejected; six tracked",
+      "actual_result": "hi=100 lo=0 unknown_accepted=false keys=[\"luke\", \"nate\", \"kris\", \"matan\", \"andruw\", \"kemal\"]",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U09",
+      "status": "PASS",
+      "expected_result": "unemployed→trial_unlocked only when all six ≥30 (one favor is not enough); trial_complete needs a trial task; hired only from trial_complete",
+      "actual_result": "failed_checks=[] final=hired",
+      "method": "unit (fixture reputations)",
+      "limitations": ""
+    },
+    {
+      "test_id": "U10",
+      "status": "PASS",
+      "expected_result": "versioned user:// JSON round-trips every stage, cash, reputation, items, employment; reload cannot duplicate rewards; non-user:// paths refused",
+      "actual_result": "failed=[] path=<user_data>/m03_test_saves/u10.json",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U11",
+      "status": "PASS",
+      "expected_result": "29 malformed/unsupported/out-of-range/unknown-ID/inconsistent saves rejected with state untouched; valid control loads; missing file reported as missing",
+      "actual_result": "cases=29 wrongly_accepted=[] state_mutated=[] control_ok=true missing=true",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U12",
+      "status": "PASS",
+      "expected_result": "atomic temp-write + rename; a partial temp file never corrupts the real save; unreadable saves are moved aside, never silently overwritten",
+      "actual_result": "failed=[]",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U13",
+      "status": "PASS",
+      "expected_result": "authored data drives speaker/text/options by quest stage; actions go through GameState; options gated by conditions; draft staff give a neutral no-favor line with no side effects",
+      "actual_result": "failed=[]",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "U14",
+      "status": "PASS",
+      "expected_result": "content loader rejects broken references, ranges and graphs with explicit errors",
+      "actual_result": "errors=7 missing_expected=[]",
+      "method": "unit",
+      "limitations": ""
+    },
+    {
+      "test_id": "I01",
+      "status": "PASS",
+      "expected_result": "gameplay inert in the M01 fixture; active in the gameplay fixture with 6 neutral NPCs placed from the lukes marker on the street side; blocked slot rejected; objective proxy on the street side of sunday_to_sunday; not interactable before acceptance",
+      "actual_result": "failed=[] npc_pos={ \"luke\": (-6.95, 0.15, -3.65), \"nate\": (-6.95, 0.15, -5.05), \"kris\": (-6.95, 0.15, -1.9), \"matan\": (-6.6, 0.15, -6.45), \"andruw\": (-6.95, 0.15, -0.5), \"kemal\": (-6.95, 0.15, -7.85) } objective=(6.95, 0.15, -12.35)",
+      "method": "runtime",
+      "limitations": ""
+    },
+    {
+      "test_id": "I02",
+      "status": "PASS",
+      "expected_result": "explicit F opens dialogue once; repeated F, movement, camera keys and zoom are ignored while open; Esc/Enter close; movement and camera (yaw/pitch/zoom) restored after close",
+      "actual_result": "failed=[] opens=2",
+      "method": "runtime (parsed key events + InputMap actions, real physics)",
+      "limitations": ""
+    },
+    {
+      "test_id": "I03",
+      "status": "PASS",
+      "expected_result": "complete favor playable end-to-end in the fixture: accept → travel → exterior pickup → return → reward + dialogue feedback; no pickup before accept; no repeat pickup or reward",
+      "actual_result": "failed=[] log=[\"luke_intro_favor:0>1\", \"luke_intro_favor:1>2\", \"luke_intro_favor:2>3\"] cash=25 luke=30 rewards=1 player_end=(-5.91, 0.15, -3.67)",
+      "method": "runtime (player walked by analog InputMap actions with real physics, F/1/Enter as parsed key events)",
+      "limitations": ""
+    },
+    {
+      "test_id": "I04",
+      "status": "PASS",
+      "expected_result": "F5/F9 save and load in game; progression (stage, token, cash, reputation) persists across a fresh Main instance; reload never duplicates the reward; corrupt save falls back safely",
+      "actual_result": "failed=[] save=user://m03_test_saves/i04.json",
+      "method": "runtime (parsed F5/F9 key events; isolated user://m03_test_saves)",
+      "limitations": ""
+    },
+    {
+      "test_id": "I05",
+      "status": "PASS",
+      "expected_result": "status shows objective/items/cash/six reputations/employment; Tab toggles; panel inside 1280x720",
+      "actual_result": "checks={ \"content\": true, \"tab_collapses\": true, \"tab_expands\": true, \"inside_1280x720\": true } rect=[P: (940.0, 10.0), S: (330.0, 242.0)]",
+      "method": "runtime (headless)",
+      "limitations": "Window resizing needs a display; see the Xvfb run for 1280x720 → 640x360."
+    },
+    {
+      "test_id": "W01",
+      "status": "PASS",
+      "expected_result": "optional adapter on the real broome_orchard world (unedited): 6 NPCs on walkable, unobstructed ground near the lukes marker; pickup proxy at sunday_to_sunday; favor completes through the real InteractionController; entry_requested intact",
+      "actual_result": "failed=[] npc_pos={ \"luke\": (-16.47, 0.15, 0.72), \"nate\": (-12.02, 0.15, 2.35), \"kris\": (-14.82, 0.15, 1.26), \"matan\": (-20.44, 0.15, -0.83), \"andruw\": (-13.19, 0.15, 2.03), \"kemal\": (-22.04, 0.15, -1.55) } spacing=1.40 objective=(2.03, 0.15, 13.08) rejected_candidates=2936",
+      "method": "runtime (teleport between points; real world collision)",
+      "limitations": ""
+    },
+    {
+      "test_id": "C01",
+      "status": "PASS",
+      "expected_result": "placeholder avatar and 4 slot mounts preserved; equip/replace/unequip contract with slot validation; animation adapter degrades gracefully with no AnimationPlayer or missing clips",
+      "actual_result": "failed=[]",
+      "method": "runtime (neutral box probes; no clothing art)",
+      "limitations": ""
+    }
+  ]
+}
