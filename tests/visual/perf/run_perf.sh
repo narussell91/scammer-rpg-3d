@@ -1,24 +1,33 @@
 #!/usr/bin/env bash
-# Bounded wrapper for tests/visual/perf/perf_route.gd.
+# Bounded wrapper for tests/visual/perf/perf_route.gd (macOS bash 3.2 and Linux).
 #   GODOT=... tests/visual/perf/run_perf.sh OUT_JSON [route|standing] [LABEL] [--pack=path/to/index.pck] [--duration=30]
 # Adds console error/warning counts from the Godot log and, when --pack is
 # given, the pack file size. Linux without $DISPLAY runs under xvfb-run.
 # PERF_TIMEOUT (default 180 s) bounds the run. Exit: 0 measured, 2 not run, 124 timeout.
 set -uo pipefail
 REPO=$(cd "$(dirname "$0")/../../.." && pwd)
+# shellcheck source=../lib/bounded.sh
+. "$REPO/tests/visual/lib/bounded.sh"
 GODOT=${GODOT:-godot}
 OUT=${1:?usage: run_perf.sh OUT_JSON [mode] [label] [--pack=..] [--duration=..]}
-MODE=${2:-route}; LABEL=${3:-perf}; shift $(( $# >= 3 ? 3 : $# ))
-PACK=""; EXTRA=()
-for a in "$@"; do case "$a" in --pack=*) PACK=${a#--pack=};; *) EXTRA+=("$a");; esac; done
+MODE=${2:-route}; LABEL=${3:-perf}
+if [ $# -ge 3 ]; then shift 3; else shift $#; fi
+PACK=""; EXTRA=""
+for a in "$@"; do case "$a" in --pack=*) PACK=${a#--pack=};; *) EXTRA="$EXTRA $a";; esac; done
 mkdir -p "$(dirname "$OUT")"; OUT=$(cd "$(dirname "$OUT")" && pwd)/$(basename "$OUT")
 LOG=${OUT%.json}.log
+rm -f "$OUT"
 COMMIT=$(git -C "$REPO" rev-parse HEAD 2>/dev/null || echo unknown)
 git -C "$REPO" diff --quiet HEAD -- world assets game player systems 2>/dev/null || COMMIT="$COMMIT+dirty"
-CMD=("$GODOT" --path "$REPO" -s res://tests/visual/perf/perf_route.gd -- --out="$OUT" --mode="$MODE" --label="$LABEL" --commit="$COMMIT" "${EXTRA[@]}")
-if [ "$(uname)" = "Linux" ] && [ -z "${DISPLAY:-}" ]; then CMD=(xvfb-run -a -s "-screen 0 1280x720x24" "${CMD[@]}"); fi
-timeout --kill-after=10 "${PERF_TIMEOUT:-180}" "${CMD[@]}" > "$LOG" 2>&1
-code=$?
+# EXTRA holds only --key=value tokens without spaces; word splitting is intended.
+# shellcheck disable=SC2086
+set -- "$GODOT" --path "$REPO" -s res://tests/visual/perf/perf_route.gd -- --out="$OUT" --mode="$MODE" --label="$LABEL" --commit="$COMMIT" $EXTRA
+if [ "$(uname)" = "Linux" ] && [ -z "${DISPLAY:-}" ]; then
+  command -v xvfb-run >/dev/null 2>&1 || { echo "[run_perf] Linux without DISPLAY needs xvfb-run" >&2; exit 1; }
+  set -- xvfb-run -a -s "-screen 0 1280x720x24" "$@"
+fi
+code=0
+run_bounded "${PERF_TIMEOUT:-180}" "$@" > "$LOG" 2>&1 || code=$?
 python3 - "$OUT" "$LOG" "$PACK" "$code" <<'PY'
 import json, os, re, sys
 out, log, pack, code = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])

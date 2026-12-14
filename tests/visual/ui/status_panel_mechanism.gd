@@ -45,7 +45,13 @@ func _run() -> void:
 	for i in 2:
 		await process_frame
 		_row("refresh + %d frame(s)" % (i + 1))
+	# Assertion: one frame after bind (before any explicit refresh) the panel
+	# must already equal its minimum height, i.e. no stale 1-px-wrap height.
+	var after_bind: Dictionary = log_rows[2]
+	var ok: bool = absf(after_bind.panel_height - after_bind.panel_min_height) <= 1.0 and after_bind.panel_height < 600.0
 	var doc := {
+		"status": "PASS" if ok else "FAIL",
+		"assertion": "panel height == minimum height one frame after bind, without refresh()",
 		"tool": "tests/visual/ui/status_panel_mechanism.gd",
 		"engine": Engine.get_version_info().string,
 		"display": DisplayServer.get_name(),
@@ -59,4 +65,5 @@ func _run() -> void:
 	var f := FileAccess.open(out, FileAccess.WRITE)
 	f.store_string(JSON.stringify(doc, "  "))
 	f.close()
-	quit(0)
+	print("[mechanism] %s" % doc.status)
+	quit(0 if ok else 1)

@@ -113,12 +113,6 @@
       "detail": "Commands in HANDOFF.md."
     },
     {
-      "id": "Q3.status_panel",
-      "status": "FINDING_REPRODUCED",
-      "detail": "boot_tall on every fresh boot/relaunch (4367/4667/6803 px, text off-screen); stale_tall after shrink-then-grow (126-140 px). Deterministic, world-independent; mechanism confirmed. Not patched (production file).",
-      "evidence": "docs/qa/m04/STATUS_PANEL_ANOMALY.md"
-    },
-    {
       "id": "Q3.save_isolation_nonduplicate",
       "status": "PASS",
       "detail": "Isolated user://m04_qa save; reward once; relaunch autoload restores stage 3/$25/Luke 30; no second reward; default save untouched (absent before and after in this environment).",
@@ -128,6 +122,69 @@
       "id": "Q4",
       "status": "PASS",
       "detail": "Committed and pushed feature/m04-visual-qa only; no merge."
+    },
+    {
+      "id": "Q3.status_panel",
+      "status": "FIXED",
+      "detail": "Fixed in systems/ui/status_panel.gd (owner-authorised). Regression PASS on real world and gameplay fixture (16/16 steps, 0 px slack, per-frame boot sampling); mechanism assertion fails on unfixed code.",
+      "evidence": "docs/qa/m04/evidence/status_panel/after_fix/"
     }
-  ]
+  ],
+  "followup": {
+    "portable_wrappers": {
+      "status": "PASS_LINUX",
+      "detail": "run_bounded: timeout / gtimeout / bash watchdog; tested GNU timeout and forced fallback on Linux; shellcheck clean; bash-3.2-safe syntax; macOS NOT executed"
+    },
+    "aggregate_exit": {
+      "status": "PASS",
+      "detail": "0/1/3 semantics verified with fake Godot binaries; end-to-end exit 0",
+      "evidence": "docs/qa/m04/evidence/followup/"
+    },
+    "import_gate": {
+      "status": "PASS",
+      "detail": "import exit!=0 or ERROR lines -> exit 3 before dependent steps"
+    },
+    "status_panel_fix": {
+      "status": "PASS",
+      "file": "systems/ui/status_panel.gd"
+    },
+    "gameplay_regressions": {
+      "m01_headless": {
+        "display": "headless",
+        "counts": {
+          "PASS": 16,
+          "NOT_RUN": 1
+        },
+        "non_pass": [
+          "G14"
+        ]
+      },
+      "m03_headless": {
+        "display": "headless",
+        "counts": {
+          "PASS": 21
+        },
+        "non_pass": []
+      },
+      "m01_xvfb": {
+        "display": "X11",
+        "counts": {
+          "PASS": 17
+        },
+        "non_pass": []
+      },
+      "m03_xvfb": {
+        "display": "X11",
+        "counts": {
+          "PASS": 21
+        },
+        "non_pass": []
+      }
+    },
+    "not_executed": [
+      "macOS",
+      "browser/WebGL",
+      "export pack size"
+    ]
+  }
 }

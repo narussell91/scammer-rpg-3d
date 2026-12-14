@@ -1,0 +1,33 @@
+{
+  "m01_headless": {
+    "display": "headless",
+    "counts": {
+      "PASS": 16,
+      "NOT_RUN": 1
+    },
+    "non_pass": [
+      "G14"
+    ]
+  },
+  "m03_headless": {
+    "display": "headless",
+    "counts": {
+      "PASS": 21
+    },
+    "non_pass": []
+  },
+  "m01_xvfb": {
+    "display": "X11",
+    "counts": {
+      "PASS": 17
+    },
+    "non_pass": []
+  },
+  "m03_xvfb": {
+    "display": "X11",
+    "counts": {
+      "PASS": 21
+    },
+    "non_pass": []
+  }
+}

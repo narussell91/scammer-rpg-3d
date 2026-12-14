@@ -42,7 +42,7 @@ Known at the M03 baseline: `boundary` shows open sky below the horizon past the 
 - [ ] Lighting direction and shadow softness match between views (compare `lighting_state` in `capture.json` when shadows differ).
 
 ## UI view (`ui_hud_spawn`, separate from art views)
-- [ ] The status panel shows text and does not cover the right side of the screen. **M03 baseline fails this check on a fresh boot**: see `STATUS_PANEL_ANOMALY.md`.
+- [ ] The status panel shows text and does not cover the right side of the screen. (The M03 baseline failed this on a fresh boot. Fixed in M04-QA: see `STATUS_PANEL_ANOMALY.md`.)
 - [ ] The debug HUD is legible and does not overlap the status panel.
 
 ## Recording results

@@ -18,6 +18,10 @@ var _toast_panel: PanelContainer
 var _toast: Label
 var _toast_left: float = 0.0
 var _last_scale: float = -1.0
+## Panel width in logical px (set by _layout) and a coalescing flag for _fit.
+var _width: float = 0.0
+var _fit_queued: bool = false
+const MARGIN := 10.0
 
 
 func _ready() -> void:
@@ -42,6 +46,12 @@ func _ready() -> void:
 	_label.name = "Text"
 	_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_panel.add_child(_label)
+	# The autowrap label's minimum height depends on its width, which is only
+	# known after the container sorts it (a frame after any text or font
+	# change). A Control grows to its minimum but never shrinks by itself, so
+	# re-fit the panel every time its minimum changes (M04-QA fix: the panel
+	# otherwise kept a 1-px-wide wrap height, e.g. 4367 px at boot).
+	_panel.minimum_size_changed.connect(_queue_fit)
 
 	_toast_panel = PanelContainer.new()
 	_toast_panel.name = "Toast"
@@ -150,10 +160,29 @@ func _layout() -> void:
 	_toast.add_theme_font_size_override(&"font_size", px + 2)
 	var vp := get_viewport().get_visible_rect().size
 	# Width tracks font size, but never more than 46% of the visible width.
-	var w := minf(px * 22.0, vp.x * 0.46)
-	_panel.custom_minimum_size = Vector2(w, 0)
-	_panel.size = Vector2(w, 0)
-	_panel.offset_left = _panel.offset_right - w
+	_width = minf(px * 22.0, vp.x * 0.46)
+	_panel.custom_minimum_size = Vector2(_width, 0)
+	_fit()
+	_queue_fit()
+
+
+func _queue_fit() -> void:
+	if not _fit_queued:
+		_fit_queued = true
+		_fit.call_deferred()
+
+
+## Sets the panel rect to exactly (width x current minimum height), anchored
+## to the top-right corner. Shrinks as well as grows.
+func _fit() -> void:
+	_fit_queued = false
+	if _panel == null:
+		return
+	var h := _panel.get_combined_minimum_size().y
+	_panel.offset_right = -MARGIN
+	_panel.offset_left = -MARGIN - _width
+	_panel.offset_top = MARGIN
+	_panel.offset_bottom = MARGIN + h
 
 
 func _box(c: Color) -> StyleBoxFlat:

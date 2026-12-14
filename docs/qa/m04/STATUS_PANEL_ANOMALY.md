@@ -1,6 +1,6 @@
-# Status-panel resize anomaly: reproduction and analysis (M04-QA)
+# Status-panel resize anomaly: reproduction, analysis and fix (M04-QA)
 
-**No production file was modified.** Everything here comes from external test scripts in `tests/visual/ui/`. The fix belongs to the owner of `systems/ui/status_panel.gd`, the gameplay track.
+**Status: FIXED in the M04-QA follow-up** (owner authorisation, item 4). `systems/ui/status_panel.gd` is the only production file changed on this branch. See "Fix and verification" at the end. The sections before it describe the defect as found on the M03 baseline (`c180876`).
 
 ## Summary
 
@@ -69,10 +69,28 @@ These are facts from the mechanism probe. Each row is one logged moment.
 
 `stale_tall` is consistent with the same grow-only behaviour. When the window grows, `_layout()` (triggered by the scale poll in `_process`) resets the size while the label still has its previous wider wrap and larger font metrics. The panel takes that stale minimum and does not shrink after the label re-sorts. This was inferred from the B/C/D/E rows, and was **not separately instrumented**.
 
-## Suggested fix (for the gameplay owner; not applied)
+## Fix and verification
 
-Re-clamp the panel after the container has sorted the label, not only at the moment the text changes. Two possible forms:
-- In `_layout()`, after setting the size, also call `_panel.reset_size.call_deferred()` (or set the size again deferred).
-- Or connect the panel's `minimum_size_changed` signal to a handler that sets `_panel.size = Vector2(_panel.size.x, 0)`.
+**Change** (`systems/ui/status_panel.gd`, layout only, with no gameplay, text or style changes):
+- The panel's `minimum_size_changed` signal is connected to a coalesced, deferred `_fit()`. This fires after the PanelContainer has sorted the label and its wrap height is known.
+- `_fit()` sets the panel rect explicitly to (panel width × *current* minimum height), anchored 10 px from the top-right corner. Because offsets are assigned directly, the panel now **shrinks** as well as grows.
+- `_layout()` (font scale and width) calls `_fit()` immediately and queues one more fit. The old one-shot `_panel.size = (w, 0)` clamp is gone.
 
-Regression tests should then measure **at boot, with no Tab, refresh or resize first**. Use step A1 of `status_panel_repro.gd`, or the `ui_hud_spawn` capture, whose `status_panel_rect` is recorded in `capture.json`. The current M03 I05 test cannot catch this because it toggles Tab before measuring.
+**Regression assertions** (`tests/visual/ui/status_panel_repro.gd`, exit 1 on any failure):
+- Every boot is sampled on **every rendered frame (45 frames, via `frame_post_draw`) before any Tab, refresh or resize**: fresh launch at 1280×720, save-autoload relaunch, and fresh launch at 640×360. Each frame must have |panel height − minimum height| ≤ 2 px.
+- Every one of the 16 steps must have: zero slack (≤ 2 px), text fully inside the panel and the view, the panel enclosed in the view, no overlap with the dialogue panel, and the top-right 10 px corner position.
+- The steps cover fresh launch (A1), status refresh (A3 Tab, C1 quest change, C2 F9 load), dialogue transitions (B1 open, B2 open at 640, B4 closed), shrink-and-grow (B3, C4, D3, E2), save autoload (D1) and small-window launch (E1). A missing step is also a failure.
+- `tests/visual/ui/status_panel_mechanism.gd` (headless) asserts that the panel equals its minimum height one frame after `bind()`, without `refresh()`.
+
+**Results:**
+
+| Check | Before fix (M03 code) | After fix |
+|---|---|---|
+| Mechanism probe | **FAIL**: panel 4367 px one frame after bind (negative control rerun on this branch) | PASS: 242 px |
+| Regression, real world (`broome_orchard.tscn`) | 9 of 16 steps anomalous | **16/16 PASS**, slack 0 px at every step. Boots: max panel height on any rendered frame 242 (fresh), 267 (autoload), 368 (640×360); max slack 0 px |
+| Regression, gameplay fixture | 9 of 16 steps anomalous | **16/16 PASS**, identical numbers |
+| `ui_hud_spawn` capture | `status_panel_rect` 330 × 4367 | 330 × 242 |
+| M01 gameplay suite (unchanged) | headless 16 PASS + G14 NOT_RUN, Xvfb 17/17 | headless 16 PASS + G14 NOT_RUN, Xvfb 17/17 |
+| M03 gameplay suite (unchanged, incl. I05 resize at 5 sizes) | 21/21 headless and Xvfb | 21/21 headless and Xvfb |
+
+Environment: Linux, Xvfb, llvmpipe, Godot 4.8.stable.official.6b1d9928d. **Not executed on macOS or in a browser.** The fix uses only engine-level Control behaviour, but that is an expectation, not a measurement. Evidence: `evidence/status_panel/`.

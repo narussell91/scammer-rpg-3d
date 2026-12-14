@@ -1,7 +1,14 @@
 extends SceneTree
-## M04-QA external reproduction of the M03 status-panel resize anomaly.
-## Production files are NOT modified. This script only instantiates
-## res://game/main.tscn and reads public node properties.
+## M04-QA status-panel layout regression (originally the reproduction of the
+## M03 resize anomaly; see docs/qa/m04/STATUS_PANEL_ANOMALY.md). It only
+## instantiates res://game/main.tscn and reads node properties.
+##
+## Coverage: fresh launch (A1 + every frame after boot, measured BEFORE any
+## Tab/refresh/resize), status refresh (A3 Tab, C1 quest change, C2 F9 load),
+## dialogue transitions (B1 open, B2 open at 640, B4 closed), shrink-and-grow
+## (B3, C4, D3, E2), save autoload relaunch (D1), small-window launch (E1).
+## Exit: 0 all assertions hold, 1 any anomaly, 2 headless (window resizes and
+## rendering are required).
 ##
 ## Recorded per step: window size, visible rect, StatusPanel PanelContainer
 ## rect, its Label size / minimum size / line count, font size, physical
@@ -17,6 +24,7 @@ var out_path := "user://m04_qa/status_panel_repro_result.json"
 var world_path := ""
 var shots_dir := ""
 var steps: Array = []
+var boot_samples: Array = []
 var main: Main
 var director: GameplayDirector
 
@@ -35,12 +43,15 @@ func _initialize() -> void:
 func _run() -> void:
 	var headless := DisplayServer.get_name() == "headless"
 	DirAccess.make_dir_recursive_absolute("user://m04_qa")
+	if headless:
+		_finish({"headless": true, "status": "NOT_RENDERED", "reason": "window resizing and rendering need a display"}, 2)
+		return
 	if FileAccess.file_exists(SAVE):
 		DirAccess.remove_absolute(SAVE)
 	DisplayServer.window_set_size(Vector2i(1280, 720))
 	await _boot(false)
 	if director == null or not director.active:
-		_finish({"error": "gameplay director inactive: %s" % (director.inactive_reason if director else "no director")}, 1)
+		_finish({"status": "FAIL", "error": "gameplay director inactive: %s" % (director.inactive_reason if director else "no director")}, 1)
 		return
 	await _measure("A1_boot_1280_no_resize")
 	# Same-size resize request (what ui_sizes.gd did first).
@@ -96,7 +107,12 @@ func _run() -> void:
 	await _settle()
 	await _measure("E2_grow_to_1280")
 	var anomalous := steps.filter(func(s): return not s.ok)
-	_finish({"headless": headless, "anomalous_steps": anomalous.map(func(s): return s.step)}, 0)
+	var bad_boots := boot_samples.filter(func(b): return b.max_abs_slack_px > 2.0)
+	var expected := ["A1_boot_1280_no_resize", "B1_dialogue_open_1280", "B2_dialogue_open_640", "B3_dialogue_open_back_1280", "B4_dialogue_closed_1280", "C1_quest_accepted_1280", "C2_after_F9_load_1280", "C4_after_load_back_1280", "D1_relaunch_autoload_1280", "E1_boot_at_640", "E2_grow_to_1280"]
+	var measured := steps.map(func(s): return s.step)
+	var missing := expected.filter(func(e): return not e in measured)
+	var passed := anomalous.is_empty() and bad_boots.is_empty() and missing.is_empty() and not headless
+	_finish({"headless": headless, "anomalous_steps": anomalous.map(func(s): return s.step), "boot_samples": boot_samples, "anomalous_boots": bad_boots, "missing_steps": missing, "status": "PASS" if passed else ("NOT_RENDERED" if headless else "FAIL")}, 0 if passed else 1)
 
 
 func _boot(autoload: bool) -> void:
@@ -115,6 +131,23 @@ func _boot(autoload: bool) -> void:
 		await physics_frame
 		if director.active or (director.inactive_reason != "not started" and not director.inactive_reason.is_empty()):
 			break
+	# Sample the panel on every rendered frame from the moment it exists,
+	# before any Tab, refresh or resize, so a transiently tall panel that is
+	# drawn even once is caught.
+	var worst := 0.0
+	var worst_h := 0.0
+	var frames := 0
+	for i in 45:
+		await RenderingServer.frame_post_draw
+		if director.status_panel == null:
+			continue
+		frames += 1
+		var panel := director.status_panel.get_node(^"Root/Status") as PanelContainer
+		var slack := panel.size.y - panel.get_combined_minimum_size().y
+		worst = maxf(worst, absf(slack))
+		worst_h = maxf(worst_h, panel.size.y)
+	boot_samples.append({"autoload": autoload, "window": [DisplayServer.window_get_size().x, DisplayServer.window_get_size().y], "frames_sampled": frames, "max_abs_slack_px": worst, "max_panel_height": worst_h})
+	print("[status_repro] boot sample autoload=%s frames=%d max_panel_h=%.0f max_abs_slack=%.1f" % [autoload, frames, worst_h, worst])
 	await _settle()
 
 
@@ -170,8 +203,10 @@ func _measure(step: String) -> void:
 	# Anomaly classes (diagnostic):
 	#   boot_tall   panel taller than the view (A1/D1/E1 pattern)
 	#   stale_tall  panel > 8 px taller than its text needs after a resize
-	rec.anomaly = "boot_tall" if srect.size.y > vr.size.y else ("stale_tall" if rec.slack_px > 8.0 else "")
-	rec.ok = rec.enclosed and not rec.overlaps_dialogue and rec.anomaly.is_empty() and rec.text_visible
+	rec.anomaly = "boot_tall" if srect.size.y > vr.size.y else ("stale_tall" if rec.slack_px > 2.0 else "")
+	# Panel must hug the top-right corner with the 10 px margin.
+	rec.corner_ok = absf(srect.position.y - 10.0) < 0.5 and absf(srect.end.x - (vr.size.x - 10.0)) < 0.5
+	rec.ok = rec.enclosed and not rec.overlaps_dialogue and rec.anomaly.is_empty() and rec.text_visible and rec.corner_ok
 	steps.append(rec)
 	print("[status_repro] %s ok=%s anomaly=%s panel=%s label=%s slack=%.0f text_visible=%s font=%d" % [step, rec.ok, rec.anomaly, rec.panel_rect, rec.label_global_rect, rec.slack_px, rec.text_visible, rec.font_px])
 	if not shots_dir.is_empty() and DisplayServer.get_name() != "headless":
@@ -203,4 +238,4 @@ func _finish(extra: Dictionary, code: int) -> void:
 	print("[status_repro] wrote %s anomalous=%s" % [out_path, extra.get("anomalous_steps", [])])
 	if is_instance_valid(main):
 		main.queue_free()
-	quit(2 if DisplayServer.get_name() == "headless" and code == 0 else code)
+	quit(2 if DisplayServer.get_name() == "headless" else code)
