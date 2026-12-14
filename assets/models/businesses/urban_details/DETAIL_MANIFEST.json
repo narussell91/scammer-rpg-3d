@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "asset_id": "orchard_broome_sign",
+      "path": "res://assets/models/businesses/urban_details/orchard_broome_sign.glb",
+      "category": "street_sign",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.94,
+        3.51,
+        0.94
+      ],
+      "triangle_count": 96,
+      "triangle_budget": 500,
+      "material_slots": 3,
+      "collision_policy": "pole",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "intercom_6",
+      "path": "res://assets/models/businesses/urban_details/intercom_6.glb",
+      "category": "facade",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.19,
+        0.418,
+        0.048
+      ],
+      "triangle_count": 732,
+      "triangle_budget": 1600,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "intercom_12",
+      "path": "res://assets/models/businesses/urban_details/intercom_12.glb",
+      "category": "facade",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.19,
+        0.526,
+        0.048
+      ],
+      "triangle_count": 972,
+      "triangle_budget": 1600,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "trash_bag",
+      "path": "res://assets/models/businesses/urban_details/trash_bag.glb",
+      "category": "sanitation",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.5561,
+        0.6346,
+        0.4302
+      ],
+      "triangle_count": 100,
+      "triangle_budget": 1200,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "trash_bag_cluster",
+      "path": "res://assets/models/businesses/urban_details/trash_bag_cluster.glb",
+      "category": "sanitation",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.9528,
+        0.6145,
+        0.5912
+      ],
+      "triangle_count": 300,
+      "triangle_budget": 1200,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "wire_trash_can",
+      "path": "res://assets/models/businesses/urban_details/wire_trash_can.glb",
+      "category": "sanitation",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.57,
+        0.835,
+        0.57
+      ],
+      "triangle_count": 528,
+      "triangle_budget": 1200,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "wheelie_bin",
+      "path": "res://assets/models/businesses/urban_details/wheelie_bin.glb",
+      "category": "sanitation",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.62,
+        0.985,
+        0.7
+      ],
+      "triangle_count": 108,
+      "triangle_budget": 1200,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "coffee_cup",
+      "path": "res://assets/models/businesses/urban_details/coffee_cup.glb",
+      "category": "litter",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.0989,
+        0.1425,
+        0.104
+      ],
+      "triangle_count": 72,
+      "triangle_budget": 600,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "crushed_can",
+      "path": "res://assets/models/businesses/urban_details/crushed_can.glb",
+      "category": "litter",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.115,
+        0.066,
+        0.066
+      ],
+      "triangle_count": 56,
+      "triangle_budget": 600,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "paper_litter",
+      "path": "res://assets/models/businesses/urban_details/paper_litter.glb",
+      "category": "litter",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.1578,
+        0.0549,
+        0.1159
+      ],
+      "triangle_count": 20,
+      "triangle_budget": 600,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "flattened_cardboard",
+      "path": "res://assets/models/businesses/urban_details/flattened_cardboard.glb",
+      "category": "litter",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.55,
+        0.0434,
+        0.3709
+      ],
+      "triangle_count": 36,
+      "triangle_budget": 600,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "milk_crate",
+      "path": "res://assets/models/businesses/urban_details/milk_crate.glb",
+      "category": "litter",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.375,
+        0.3075,
+        0.375
+      ],
+      "triangle_count": 204,
+      "triangle_budget": 600,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "garbage_pile",
+      "path": "res://assets/models/businesses/urban_details/garbage_pile.glb",
+      "category": "litter",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.8496,
+        0.4705,
+        0.5258
+      ],
+      "triangle_count": 112,
+      "triangle_budget": 600,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "manhole",
+      "path": "res://assets/models/businesses/urban_details/manhole.glb",
+      "category": "infrastructure",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.68,
+        0.03,
+        0.68
+      ],
+      "triangle_count": 392,
+      "triangle_budget": 900,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "storm_drain",
+      "path": "res://assets/models/businesses/urban_details/storm_drain.glb",
+      "category": "infrastructure",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.56,
+        0.038,
+        0.34
+      ],
+      "triangle_count": 144,
+      "triangle_budget": 900,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "utility_box",
+      "path": "res://assets/models/businesses/urban_details/utility_box.glb",
+      "category": "infrastructure",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.5,
+        1.12,
+        0.3675
+      ],
+      "triangle_count": 108,
+      "triangle_budget": 900,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "mailbox",
+      "path": "res://assets/models/businesses/urban_details/mailbox.glb",
+      "category": "infrastructure",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.53,
+        1.29,
+        0.4875
+      ],
+      "triangle_count": 116,
+      "triangle_budget": 900,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "street_tree_a",
+      "path": "res://assets/models/businesses/urban_details/street_tree_a.glb",
+      "category": "vegetation",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.566,
+        3.7536,
+        2.4643
+      ],
+      "triangle_count": 360,
+      "triangle_budget": 1200,
+      "material_slots": 4,
+      "collision_policy": "trunk",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "street_tree_b",
+      "path": "res://assets/models/businesses/urban_details/street_tree_b.glb",
+      "category": "vegetation",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.8536,
+        4.6089,
+        2.5944
+      ],
+      "triangle_count": 360,
+      "triangle_budget": 1200,
+      "material_slots": 4,
+      "collision_policy": "trunk",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    }
+  ],
+  "decals": {
+    "directory": "res://assets/textures/businesses/urban_details/",
+    "tags": 6,
+    "stickers": 6,
+    "source": "original fictional markings",
+    "placement": "bake or alpha-scissor planes; no collision"
+  }
+}

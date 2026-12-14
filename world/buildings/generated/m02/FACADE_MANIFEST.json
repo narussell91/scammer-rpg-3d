@@ -146,7 +146,7 @@
     },
     {
       "bin": "1005274",
-      "triangles": 5675,
+      "triangles": 5583,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
@@ -200,7 +200,7 @@
     },
     {
       "bin": "1005448",
-      "triangles": 12376,
+      "triangles": 12284,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
@@ -278,7 +278,7 @@
     },
     {
       "bin": "1005447",
-      "triangles": 12272,
+      "triangles": 11996,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
@@ -552,8 +552,13 @@
       },
       {
         "name": "bin_1005274",
-        "triangles": 5675,
-        "primitives": 9
+        "triangles": 5583,
+        "primitives": 8
+      },
+      {
+        "name": "storefront_sunday_to_sunday",
+        "triangles": 92,
+        "primitives": 4
       },
       {
         "name": "bin_1005298",
@@ -597,8 +602,13 @@
       },
       {
         "name": "bin_1005448",
-        "triangles": 12376,
-        "primitives": 9
+        "triangles": 12284,
+        "primitives": 8
+      },
+      {
+        "name": "storefront_kallmeyer",
+        "triangles": 92,
+        "primitives": 4
       },
       {
         "name": "bin_1005435",
@@ -662,8 +672,23 @@
       },
       {
         "name": "bin_1005447",
-        "triangles": 12272,
-        "primitives": 10
+        "triangles": 11996,
+        "primitives": 7
+      },
+      {
+        "name": "storefront_bar_valentina",
+        "triangles": 92,
+        "primitives": 4
+      },
+      {
+        "name": "storefront_dudleys",
+        "triangles": 92,
+        "primitives": 4
+      },
+      {
+        "name": "storefront_lukes",
+        "triangles": 92,
+        "primitives": 4
       },
       {
         "name": "bin_1005470",
@@ -791,8 +816,95 @@
         "primitives": 6
       }
     ],
-    "bytes": 21136748,
+    "bytes": 21146848,
     "triangles": 191085
   },
-  "material_count": 16
+  "material_count": 16,
+  "storefronts": [
+    {
+      "business_id": "sunday_to_sunday",
+      "bin": "1005274",
+      "anchor_xyz": [
+        3.3704,
+        0.0,
+        13.6259
+      ],
+      "yaw_y": -1.941325,
+      "width_m": 5.487,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_cream",
+      "node": "storefront_sunday_to_sunday",
+      "triangles": 92
+    },
+    {
+      "business_id": "kallmeyer",
+      "bin": "1005448",
+      "anchor_xyz": [
+        -22.6407,
+        0.0,
+        36.9474
+      ],
+      "yaw_y": 1.19915,
+      "width_m": 13.245,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_navy",
+      "node": "storefront_kallmeyer",
+      "triangles": 92
+    },
+    {
+      "business_id": "bar_valentina",
+      "bin": "1005447",
+      "anchor_xyz": [
+        -15.7645,
+        0.0,
+        19.3051
+      ],
+      "yaw_y": 1.199159,
+      "width_m": 17.515,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_burgundy",
+      "node": "storefront_bar_valentina",
+      "triangles": 92
+    },
+    {
+      "business_id": "dudleys",
+      "bin": "1005447",
+      "anchor_xyz": [
+        -11.3611,
+        0.0,
+        8.0068
+      ],
+      "yaw_y": 1.199159,
+      "width_m": 6.737,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_black",
+      "node": "storefront_dudleys",
+      "triangles": 92
+    },
+    {
+      "business_id": "lukes",
+      "bin": "1005447",
+      "anchor_xyz": [
+        -18.0865,
+        0.0,
+        1.2515
+      ],
+      "yaw_y": 2.769955,
+      "width_m": 12.774,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_green",
+      "node": "storefront_lukes",
+      "triangles": 92
+    }
+  ]
 }

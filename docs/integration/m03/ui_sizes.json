@@ -1,0 +1,67 @@
+{
+  "active": true,
+  "dialogue_open": true,
+  "sizes": {
+    "1280x720": {
+      "dialogue_font_phys": 18.0,
+      "dialogue_rect": [
+        102.399993896484,
+        473.0,
+        1075.19995117188,
+        231.0
+      ],
+      "enclosed": [
+        false,
+        true
+      ],
+      "ok": false,
+      "overlap": true,
+      "status_font_phys": 15.0,
+      "status_rect": [
+        940.0,
+        10.0,
+        330.0,
+        4367.0
+      ],
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        1280,
+        720
+      ]
+    },
+    "640x360": {
+      "dialogue_font_phys": 13.0,
+      "dialogue_rect": [
+        102.399993896484,
+        413.0,
+        1075.19995117188,
+        291.0
+      ],
+      "enclosed": [
+        true,
+        true
+      ],
+      "ok": true,
+      "overlap": false,
+      "status_font_phys": 13.0,
+      "status_rect": [
+        698.0,
+        10.0,
+        572.0,
+        368.0
+      ],
+      "view": [
+        1280.0,
+        720.0
+      ],
+      "window": [
+        640,
+        360
+      ]
+    }
+  },
+  "world": "res://world/lower_east_side/broome_orchard.tscn"
+}

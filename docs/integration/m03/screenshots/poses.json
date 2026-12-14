@@ -1,0 +1,298 @@
+{
+  "owner_visual_approval": false,
+  "renderer": "gl_compatibility",
+  "size": [
+    1280,
+    720
+  ],
+  "views": [
+    {
+      "fov": 50.0,
+      "height": 720,
+      "id": "01_overhead",
+      "origin": [
+        0.0,
+        220.0,
+        0.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/01_overhead_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 55.0,
+      "height": 720,
+      "id": "02_orchard_north",
+      "origin": [
+        5.80000019073486,
+        1.64999997615814,
+        -18.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/02_orchard_north_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 55.0,
+      "height": 720,
+      "id": "03_orchard_south",
+      "origin": [
+        -8.0,
+        1.64999997615814,
+        28.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/03_orchard_south_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 55.0,
+      "height": 720,
+      "id": "04_broome_east",
+      "origin": [
+        12.0,
+        1.64999997615814,
+        6.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/04_broome_east_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 55.0,
+      "height": 720,
+      "id": "05_broome_west",
+      "origin": [
+        -22.0,
+        1.64999997615814,
+        -8.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/05_broome_west_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 55.0,
+      "height": 720,
+      "id": "06_corner",
+      "origin": [
+        -4.0,
+        2.20000004768372,
+        8.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/06_corner_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 55.0,
+      "height": 720,
+      "id": "15_boundary",
+      "origin": [
+        96.0,
+        1.64999997615814,
+        94.0
+      ],
+      "path": "res://docs/integration/m03/screenshots/15_boundary_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_sunday_to_sunday_front",
+      "origin": [
+        -4.08668851852417,
+        1.60000002384186,
+        10.7290344238281
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_sunday_to_sunday_front_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_sunday_to_sunday_oblique",
+      "origin": [
+        -4.78403949737549,
+        1.70000004768372,
+        15.2857551574707
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_sunday_to_sunday_oblique_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_kallmeyer_front",
+      "origin": [
+        -15.1868534088135,
+        1.60000002384186,
+        39.852596282959
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_kallmeyer_front_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_kallmeyer_oblique",
+      "origin": [
+        -14.4844093322754,
+        1.70000004768372,
+        35.2966613769531
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_kallmeyer_oblique_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_bar_valentina_front",
+      "origin": [
+        -8.31062698364258,
+        1.60000002384186,
+        22.2102317810059
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_bar_valentina_front_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_bar_valentina_oblique",
+      "origin": [
+        -7.60822439193726,
+        1.70000004768372,
+        17.6542873382568
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_bar_valentina_oblique_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_dudleys_front",
+      "origin": [
+        -3.90722799301147,
+        1.60000002384186,
+        10.9119319915771
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_dudleys_front_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_dudleys_oblique",
+      "origin": [
+        -3.20482540130615,
+        1.70000004768372,
+        6.35598707199097
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_dudleys_oblique_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_lukes_front",
+      "origin": [
+        -15.1813659667969,
+        1.60000002384186,
+        -6.20237112045288
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_lukes_front_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 42.0,
+      "height": 720,
+      "id": "shop_lukes_oblique",
+      "origin": [
+        -19.7373104095459,
+        1.70000004768372,
+        -6.90477514266968
+      ],
+      "path": "res://docs/integration/m03/screenshots/shop_lukes_oblique_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 40.0,
+      "height": 720,
+      "id": "prop_orchard_broome_sign",
+      "origin": [
+        -3.06172657012939,
+        1.69999992847443,
+        6.08041381835938
+      ],
+      "path": "res://docs/integration/m03/screenshots/prop_orchard_broome_sign_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 40.0,
+      "height": 720,
+      "id": "prop_intercom_6",
+      "origin": [
+        -11.5634708404541,
+        2.88199996948242,
+        1.15383434295654
+      ],
+      "path": "res://docs/integration/m03/screenshots/prop_intercom_6_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 40.0,
+      "height": 720,
+      "id": "prop_sedan",
+      "origin": [
+        10.5413961410522,
+        1.5699999332428,
+        9.67949199676514
+      ],
+      "path": "res://docs/integration/m03/screenshots/prop_sedan_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 40.0,
+      "height": 720,
+      "id": "prop_street_tree_a",
+      "origin": [
+        -8.04476070404053,
+        1.68099999427795,
+        21.3801193237305
+      ],
+      "path": "res://docs/integration/m03/screenshots/prop_street_tree_a_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 40.0,
+      "height": 720,
+      "id": "prop_trash_bag_cluster",
+      "origin": [
+        -9.66688251495361,
+        1.69999992847443,
+        7.37818956375122
+      ],
+      "path": "res://docs/integration/m03/screenshots/prop_trash_bag_cluster_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 35.0,
+      "height": 720,
+      "id": "decal_fictional_tag_00",
+      "origin": [
+        -9.67614269256592,
+        1.25,
+        2.11516404151917
+      ],
+      "path": "res://docs/integration/m03/screenshots/decal_fictional_tag_00_godot.png",
+      "width": 1280
+    },
+    {
+      "fov": 65.0,
+      "height": 720,
+      "id": "10_spawn_player",
+      "origin": [
+        -16.346019744873,
+        2.47769331932068,
+        -0.493194103240967
+      ],
+      "path": "res://docs/integration/m03/screenshots/10_spawn_player_godot.png",
+      "width": 1280
+    }
+  ]
+}

@@ -1,0 +1,1036 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "asset_id": "cellar_double",
+      "path": "res://assets/models/businesses/urban_expansion/cellar_double.glb",
+      "category": "building",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.495,
+        0.172,
+        1.1
+      ],
+      "triangle_count": 116,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "cellar_single",
+      "path": "res://assets/models/businesses/urban_expansion/cellar_single.glb",
+      "category": "building",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.895,
+        0.172,
+        1.1
+      ],
+      "triangle_count": 76,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "water_tower",
+      "path": "res://assets/models/businesses/urban_expansion/water_tower.glb",
+      "category": "building",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.04,
+        3.9,
+        2.04
+      ],
+      "triangle_count": 644,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "sidewalk_shed",
+      "path": "res://assets/models/businesses/urban_expansion/sidewalk_shed.glb",
+      "category": "building",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.7,
+        3.2,
+        1.785
+      ],
+      "triangle_count": 248,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "scaffold_bay",
+      "path": "res://assets/models/businesses/urban_expansion/scaffold_bay.glb",
+      "category": "building",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.7,
+        2.98,
+        1.75
+      ],
+      "triangle_count": 292,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "conduit",
+      "path": "res://assets/models/businesses/urban_expansion/conduit.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.3345,
+        2.523,
+        0.0735
+      ],
+      "triangle_count": 92,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "drainpipe",
+      "path": "res://assets/models/businesses/urban_expansion/drainpipe.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.3975,
+        2.565,
+        0.1575
+      ],
+      "triangle_count": 92,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "gas_meter",
+      "path": "res://assets/models/businesses/urban_expansion/gas_meter.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.35,
+        2.5,
+        0.31
+      ],
+      "triangle_count": 116,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "security_camera",
+      "path": "res://assets/models/businesses/urban_expansion/security_camera.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.13,
+        0.1976,
+        0.46
+      ],
+      "triangle_count": 88,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "window_bars",
+      "path": "res://assets/models/businesses/urban_expansion/window_bars.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        1.05,
+        1.5,
+        0.11
+      ],
+      "triangle_count": 312,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "satellite_dish",
+      "path": "res://assets/models/businesses/urban_expansion/satellite_dish.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.6361,
+        0.9695,
+        0.563
+      ],
+      "triangle_count": 136,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "vent_duct",
+      "path": "res://assets/models/businesses/urban_expansion/vent_duct.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.52,
+        1.35,
+        0.8425
+      ],
+      "triangle_count": 108,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "roof_hatch",
+      "path": "res://assets/models/businesses/urban_expansion/roof_hatch.glb",
+      "category": "building",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.13,
+        0.635,
+        0.93
+      ],
+      "triangle_count": 52,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "window_blinds",
+      "path": "res://assets/models/businesses/urban_expansion/window_blinds.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        1.1,
+        1.4,
+        0.0625
+      ],
+      "triangle_count": 240,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "window_curtains",
+      "path": "res://assets/models/businesses/urban_expansion/window_curtains.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        1.1,
+        1.4,
+        0.1075
+      ],
+      "triangle_count": 252,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "flower_box",
+      "path": "res://assets/models/businesses/urban_expansion/flower_box.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.8441,
+        0.5226,
+        0.34
+      ],
+      "triangle_count": 112,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "door_hardware",
+      "path": "res://assets/models/businesses/urban_expansion/door_hardware.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.1434,
+        0.26,
+        0.102
+      ],
+      "triangle_count": 76,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "security_gate",
+      "path": "res://assets/models/businesses/urban_expansion/security_gate.glb",
+      "category": "building",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        2.805,
+        2.7,
+        0.12
+      ],
+      "triangle_count": 360,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "sedan",
+      "path": "res://assets/models/businesses/urban_expansion/sedan.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.8176,
+        1.45,
+        4.7
+      ],
+      "triangle_count": 342,
+      "triangle_budget": 3000,
+      "material_slots": 7,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "hatchback",
+      "path": "res://assets/models/businesses/urban_expansion/hatchback.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.7624,
+        1.52,
+        4.0
+      ],
+      "triangle_count": 342,
+      "triangle_budget": 3000,
+      "material_slots": 6,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "suv",
+      "path": "res://assets/models/businesses/urban_expansion/suv.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.9464,
+        1.8,
+        4.8
+      ],
+      "triangle_count": 342,
+      "triangle_budget": 3000,
+      "material_slots": 7,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "cargo_van",
+      "path": "res://assets/models/businesses/urban_expansion/cargo_van.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.9832,
+        2.28,
+        5.25
+      ],
+      "triangle_count": 356,
+      "triangle_budget": 3000,
+      "material_slots": 6,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "box_truck",
+      "path": "res://assets/models/businesses/urban_expansion/box_truck.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.1856,
+        2.85,
+        6.3
+      ],
+      "triangle_count": 356,
+      "triangle_budget": 3000,
+      "material_slots": 7,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "taxi",
+      "path": "res://assets/models/businesses/urban_expansion/taxi.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.9004,
+        1.61,
+        4.95
+      ],
+      "triangle_count": 354,
+      "triangle_budget": 3000,
+      "material_slots": 8,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "bicycle",
+      "path": "res://assets/models/businesses/urban_expansion/bicycle.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.894,
+        1.145,
+        0.54
+      ],
+      "triangle_count": 1152,
+      "triangle_budget": 3000,
+      "material_slots": 3,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "delivery_ebike",
+      "path": "res://assets/models/businesses/urban_expansion/delivery_ebike.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.894,
+        1.145,
+        0.54
+      ],
+      "triangle_count": 1164,
+      "triangle_budget": 3000,
+      "material_slots": 4,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "cargo_bike",
+      "path": "res://assets/models/businesses/urban_expansion/cargo_bike.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.274,
+        1.145,
+        0.54
+      ],
+      "triangle_count": 1164,
+      "triangle_budget": 3000,
+      "material_slots": 4,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "scooter",
+      "path": "res://assets/models/businesses/urban_expansion/scooter.glb",
+      "category": "vehicle",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.654,
+        1.145,
+        0.54
+      ],
+      "triangle_count": 1164,
+      "triangle_budget": 3000,
+      "material_slots": 4,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "bistro_table",
+      "path": "res://assets/models/businesses/urban_expansion/bistro_table.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.6467,
+        0.76,
+        0.68
+      ],
+      "triangle_count": 108,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "folding_table",
+      "path": "res://assets/models/businesses/urban_expansion/folding_table.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.25,
+        0.7675,
+        0.6
+      ],
+      "triangle_count": 124,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "bistro_chair",
+      "path": "res://assets/models/businesses/urban_expansion/bistro_chair.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.41,
+        0.8722,
+        0.4469
+      ],
+      "triangle_count": 192,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "folding_chair",
+      "path": "res://assets/models/businesses/urban_expansion/folding_chair.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.41,
+        0.8722,
+        0.4469
+      ],
+      "triangle_count": 192,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "sandwich_board",
+      "path": "res://assets/models/businesses/urban_expansion/sandwich_board.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.61,
+        0.9395,
+        0.6491
+      ],
+      "triangle_count": 196,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "produce_stand",
+      "path": "res://assets/models/businesses/urban_expansion/produce_stand.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.9,
+        1.35,
+        0.49
+      ],
+      "triangle_count": 448,
+      "triangle_budget": 1800,
+      "material_slots": 5,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "merchandise_rack",
+      "path": "res://assets/models/businesses/urban_expansion/merchandise_rack.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.89,
+        1.375,
+        0.49
+      ],
+      "triangle_count": 140,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "neon_open",
+      "path": "res://assets/models/businesses/urban_expansion/neon_open.glb",
+      "category": "commercial",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.5,
+        0.6,
+        0.07
+      ],
+      "triangle_count": 24,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "menu_case",
+      "path": "res://assets/models/businesses/urban_expansion/menu_case.glb",
+      "category": "commercial",
+      "anchor": "wall_baseline",
+      "front": "+Z",
+      "dimensions_m": [
+        0.5,
+        0.6,
+        0.079
+      ],
+      "triangle_count": 144,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "delivery_boxes",
+      "path": "res://assets/models/businesses/urban_expansion/delivery_boxes.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.76,
+        0.634,
+        0.37
+      ],
+      "triangle_count": 72,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "hand_truck",
+      "path": "res://assets/models/businesses/urban_expansion/hand_truck.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.41,
+        1.125,
+        0.495
+      ],
+      "triangle_count": 152,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "beer_keg",
+      "path": "res://assets/models/businesses/urban_expansion/beer_keg.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.4,
+        0.6,
+        0.4
+      ],
+      "triangle_count": 220,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "umbrella",
+      "path": "res://assets/models/businesses/urban_expansion/umbrella.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        2.1,
+        2.55,
+        2.1
+      ],
+      "triangle_count": 100,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "planter_rect",
+      "path": "res://assets/models/businesses/urban_expansion/planter_rect.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.8578,
+        0.9003,
+        0.36
+      ],
+      "triangle_count": 112,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "outdoor_dining_rail",
+      "path": "res://assets/models/businesses/urban_expansion/outdoor_dining_rail.glb",
+      "category": "commercial",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.23,
+        1.0,
+        0.07
+      ],
+      "triangle_count": 144,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "pedestrian_signal",
+      "path": "res://assets/models/businesses/urban_expansion/pedestrian_signal.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.32,
+        3.4,
+        0.36
+      ],
+      "triangle_count": 120,
+      "triangle_budget": 1800,
+      "material_slots": 4,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "one_way_sign",
+      "path": "res://assets/models/businesses/urban_expansion/one_way_sign.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.66,
+        2.9,
+        0.0925
+      ],
+      "triangle_count": 48,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "parking_sign",
+      "path": "res://assets/models/businesses/urban_expansion/parking_sign.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.66,
+        2.9,
+        0.0925
+      ],
+      "triangle_count": 48,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "parking_meter",
+      "path": "res://assets/models/businesses/urban_expansion/parking_meter.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.18,
+        1.52,
+        0.18
+      ],
+      "triangle_count": 60,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "crosswalk_stripe",
+      "path": "res://assets/models/businesses/urban_expansion/crosswalk_stripe.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.45,
+        0.004,
+        2.8
+      ],
+      "triangle_count": 12,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "lane_marking",
+      "path": "res://assets/models/businesses/urban_expansion/lane_marking.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.1,
+        0.004,
+        2.0
+      ],
+      "triangle_count": 12,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "tree_guard",
+      "path": "res://assets/models/businesses/urban_expansion/tree_guard.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.01,
+        0.72,
+        1.01
+      ],
+      "triangle_count": 336,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "vent_grate",
+      "path": "res://assets/models/businesses/urban_expansion/vent_grate.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.8,
+        0.049,
+        0.55
+      ],
+      "triangle_count": 156,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "construction_cone",
+      "path": "res://assets/models/businesses/urban_expansion/construction_cone.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.32,
+        0.53,
+        0.32
+      ],
+      "triangle_count": 92,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "police_barricade",
+      "path": "res://assets/models/businesses/urban_expansion/police_barricade.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.77,
+        1.15,
+        0.52
+      ],
+      "triangle_count": 476,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "construction_fence",
+      "path": "res://assets/models/businesses/urban_expansion/construction_fence.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.77,
+        1.15,
+        0.52
+      ],
+      "triangle_count": 756,
+      "triangle_budget": 1800,
+      "material_slots": 1,
+      "collision_policy": "proxy_review",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "newspaper_box",
+      "path": "res://assets/models/businesses/urban_expansion/newspaper_box.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.44,
+        0.94,
+        0.485
+      ],
+      "triangle_count": 36,
+      "triangle_budget": 1800,
+      "material_slots": 3,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "junction_box",
+      "path": "res://assets/models/businesses/urban_expansion/junction_box.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        0.32,
+        0.74,
+        0.2425
+      ],
+      "triangle_count": 36,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    },
+    {
+      "asset_id": "public_seat",
+      "path": "res://assets/models/businesses/urban_expansion/public_seat.glb",
+      "category": "municipal",
+      "anchor": "ground",
+      "front": "+Z",
+      "dimensions_m": [
+        1.2,
+        0.4975,
+        0.45
+      ],
+      "triangle_count": 60,
+      "triangle_budget": 1800,
+      "material_slots": 2,
+      "collision_policy": "none",
+      "source_status": "provisional_generic",
+      "verification_status": "generated_pending_visual_review"
+    }
+  ],
+  "decals": {
+    "directory": "res://assets/textures/businesses/urban_expansion/",
+    "count": 24,
+    "placement": "bake or alpha scissor, no collision"
+  }
+}

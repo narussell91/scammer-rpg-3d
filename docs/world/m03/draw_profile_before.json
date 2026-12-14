@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "draw_calls": 854,
+      "pose": "street",
+      "primitives": 91378,
+      "shadows": true
+    },
+    {
+      "draw_calls": 225,
+      "pose": "street",
+      "primitives": 91378,
+      "shadows": false
+    },
+    {
+      "draw_calls": 554,
+      "pose": "corner",
+      "primitives": 69428,
+      "shadows": true
+    },
+    {
+      "draw_calls": 139,
+      "pose": "corner",
+      "primitives": 69428,
+      "shadows": false
+    },
+    {
+      "draw_calls": 1353,
+      "pose": "overhead",
+      "primitives": 223591,
+      "shadows": true
+    },
+    {
+      "draw_calls": 552,
+      "pose": "overhead",
+      "primitives": 223591,
+      "shadows": false
+    }
+  ],
+  "surfaces": {
+    "facade_named_surfaces": 692,
+    "hidden_surfaces": 214,
+    "street_named_surfaces": 53,
+    "visible_surfaces": 531
+  },
+  "vsync_mode": 1
+}

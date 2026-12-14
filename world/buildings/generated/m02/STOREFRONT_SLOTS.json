@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "anchor": "frontage_midpoint_ground",
+  "front": "+Z",
+  "note": "Generic commercial intervals for the five business ids. Missing replacement assets leave these nodes visible. Tenant doors stay on the building mesh.",
+  "slots": [
+    {
+      "business_id": "sunday_to_sunday",
+      "bin": "1005274",
+      "anchor_xyz": [
+        3.3704,
+        0.0,
+        13.6259
+      ],
+      "yaw_y": -1.941325,
+      "width_m": 5.487,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_cream",
+      "node": "storefront_sunday_to_sunday",
+      "triangles": 92
+    },
+    {
+      "business_id": "kallmeyer",
+      "bin": "1005448",
+      "anchor_xyz": [
+        -22.6407,
+        0.0,
+        36.9474
+      ],
+      "yaw_y": 1.19915,
+      "width_m": 13.245,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_navy",
+      "node": "storefront_kallmeyer",
+      "triangles": 92
+    },
+    {
+      "business_id": "bar_valentina",
+      "bin": "1005447",
+      "anchor_xyz": [
+        -15.7645,
+        0.0,
+        19.3051
+      ],
+      "yaw_y": 1.199159,
+      "width_m": 17.515,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_burgundy",
+      "node": "storefront_bar_valentina",
+      "triangles": 92
+    },
+    {
+      "business_id": "dudleys",
+      "bin": "1005447",
+      "anchor_xyz": [
+        -11.3611,
+        0.0,
+        8.0068
+      ],
+      "yaw_y": 1.199159,
+      "width_m": 6.737,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_black",
+      "node": "storefront_dudleys",
+      "triangles": 92
+    },
+    {
+      "business_id": "lukes",
+      "bin": "1005447",
+      "anchor_xyz": [
+        -18.0865,
+        0.0,
+        1.2515
+      ],
+      "yaw_y": 2.769955,
+      "width_m": 12.774,
+      "height_m": 3.7,
+      "front": "+Z",
+      "anchor": "frontage_midpoint_ground",
+      "shop_material": "shop_green",
+      "node": "storefront_lukes",
+      "triangles": 92
+    }
+  ]
+}

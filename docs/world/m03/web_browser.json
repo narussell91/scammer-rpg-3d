@@ -1,0 +1,30 @@
+{
+  "url": "http://127.0.0.1:8765/index.html",
+  "headers": "Python SimpleHTTP, no Cross-Origin-Opener-Policy and no Cross-Origin-Embedder-Policy",
+  "threads": false,
+  "ensure_cross_origin_isolation_headers_in_tested_page": false,
+  "browser": "Chrome/158.0.8127.109 headless",
+  "gpu_api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "gl_compatibility",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "build": "Emscripten 6.0.12, single-threaded, no GDExtension support",
+  "viewport": [1280, 633],
+  "world": "res://world/lower_east_side/broome_orchard.tscn",
+  "spawn": [-18.704, 0.1524, -0.438],
+  "startup": "loaded",
+  "movement": "KeyW changed 20.2 percent of pixels against the startup frame",
+  "camera": "KeyE changed 80.7 percent of pixels against the post-move frame",
+  "entry_signals": ["lukes", "bar_valentina", "sunday_to_sunday", "dudleys", "kallmeyer"],
+  "fps_median": 59.8802395209581,
+  "frame_ms_p95": 16.8,
+  "frames": 182,
+  "sample_s": 3.0,
+  "bytes": {
+    "index.pck": 13398752,
+    "index.wasm": 32012415,
+    "index.js": 282807,
+    "index.html": 5523
+  },
+  "console": "docs/world/m03/browser_console.txt",
+  "note": "The five web signals use the same try_interact path as a player press, after the probe stands 1.2 m from each marker. Keyboard movement and the orbit key were sampled before that teleport. Desktop validate_m02 walks to each door."
+}

@@ -1,8 +1,10 @@
-[gd_scene load_steps=20 format=3]
+[gd_scene load_steps=22 format=3]
 
 [ext_resource type="Script" path="res://player/player.gd" id="1_player"]
 [ext_resource type="Script" path="res://player/camera_controller.gd" id="2_camera"]
 [ext_resource type="Script" path="res://player/interaction_controller.gd" id="3_interact"]
+[ext_resource type="Script" path="res://player/wardrobe_attachments.gd" id="4_wardrobe"]
+[ext_resource type="Script" path="res://player/animation_adapter.gd" id="5_anim"]
 
 [sub_resource type="CapsuleShape3D" id="Capsule_body"]
 radius = 0.32
@@ -117,7 +119,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.78, 0)
 mesh = SubResource("Mesh_antenna")
 
 [node name="Attachments" type="Node3D" parent="VisualRoot"]
-editor_description = "Reserved wardrobe/accessory attachment points (headwear, top, pants, shoes). Not used in M01. A future skeleton should replace these with BoneAttachment3D nodes using the same names."
+editor_description = "Wardrobe slot mounts (headwear, top, pants, shoes) behind the WardrobeAttachments contract. A future shared skeleton replaces these Marker3Ds with BoneAttachment3D nodes using the same names. No clothing art in M03."
+script = ExtResource("4_wardrobe")
 
 [node name="Headwear" type="Marker3D" parent="VisualRoot/Attachments"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.74, 0)
@@ -157,3 +160,7 @@ facing_reference = NodePath("../VisualRoot")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionArea"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("Shape_interaction")
+
+[node name="AnimationAdapter" type="Node" parent="."]
+script = ExtResource("5_anim")
+editor_description = "Optional locomotion->clip bridge. No-op until a rigged model with an AnimationPlayer replaces PlaceholderAndroid."

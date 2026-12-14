@@ -1,0 +1,27 @@
+0.006	version	{"protocolVersion": "1.3", "product": "Chrome/158.0.8127.109", "revision": "@6794c5eca2c577a2a8105e641fd90a474e3259ff", "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36", "jsVersion": "15.8.62.84"}
+0.153	log	Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+0.236	log	OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+0.372	log	Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+0.959	log	[Main] World 'res://world/lower_east_side/broome_orchard.tscn' loaded; player spawned at (-18.704, 0.1524, -0.438).
+0.971	log	[Gameplay] Save loaded
+1.003	log	[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://integration_m03/web_coffee.json
+1.016	log	[M03-PROBE] ready persistent true storefronts 5
+2.698	exception	Uncaught (in promise)
+9.179	log	[M03-PROBE] moved 3.41
+9.179	log	[M03-PROBE] boot stage 3 cash 25 luke 30 save user://integration_m03/web_coffee.json
+11.371	log	[Gameplay] dialogue open: luke node=after
+11.462	log	[Gameplay] dialogue closed: luke
+11.604	log	[M03-PROBE] reload walked true after true clean true stage 3 cash 25 luke 30
+12.396	log	[Main] entry_requested("lukes") — interiors are not implemented in M01.
+12.396	log	[M03-PROBE] interact lukes accepted true target lukes
+12.796	log	[Main] entry_requested("bar_valentina") — interiors are not implemented in M01.
+12.796	log	[M03-PROBE] interact bar_valentina accepted true target bar_valentina
+13.196	log	[Main] entry_requested("sunday_to_sunday") — interiors are not implemented in M01.
+13.197	log	[M03-PROBE] interact sunday_to_sunday accepted true target sunday_to_sunday
+13.595	log	[Main] entry_requested("dudleys") — interiors are not implemented in M01.
+13.596	log	[M03-PROBE] interact dudleys accepted true target dudleys
+13.996	log	[Main] entry_requested("kallmeyer") — interiors are not implemented in M01.
+13.996	log	[M03-PROBE] interact kallmeyer accepted true target kallmeyer
+13.996	log	[M03-PROBE] signals lukes,bar_valentina,sunday_to_sunday,dudleys,kallmeyer
+17.004	log	[M03-PROBE] fps_median 119.0 frames 362 p95_ms 9.3
+17.004	log	[M03-PROBE] done

@@ -1,0 +1,38 @@
+{
+  "baseline": "I0 integration baseline on the merged world, before new business assets.",
+  "budgets": {
+    "desktop_fps_target": 60,
+    "desktop_p95_frame_ms_target": 25,
+    "visible_draw_calls_review_threshold": 350,
+    "visible_draw_calls_target": 200,
+    "visible_triangles_target": 200000
+  },
+  "buffer_mem_bytes": 26087942,
+  "cpu": "Apple M5 Pro",
+  "directional_shadow_mode": "2_splits",
+  "draw_calls_median": 339,
+  "draw_calls_p95": 504,
+  "duration_s": 30.005123,
+  "facade_cell_m": 36,
+  "fps_median": 60.1033778098329,
+  "frame_ms_median": 16.638,
+  "frame_ms_p95": 17.258,
+  "frames": 1803,
+  "godot": "4.8-stable (official)",
+  "gpu": "Apple M5 Pro",
+  "gpu_api": "4.1 Metal - 90.5",
+  "node_count": 1283,
+  "os": "macOS 26.6.2",
+  "physics": "Jolt Physics",
+  "primitives_median": 123329,
+  "primitives_p95": 196841,
+  "renderer": "gl_compatibility",
+  "resolution": [
+    1280,
+    720
+  ],
+  "route": "street-level polyline around Broome/Orchard, eye height 1.65 m, FOV 65, looped for 30 s after 3 s warmup",
+  "static_mem_bytes": 120166379,
+  "texture_mem_bytes": 11361263,
+  "vsync_mode": 1
+}

@@ -1,0 +1,1042 @@
+{
+  "schema_version": "1.0",
+  "seed": 1005447,
+  "focus": "Broome and Orchard corner. The rest of the slice is left as the existing M02 dressing.",
+  "replaced_prop_ids": [
+    "tree_149",
+    "tree_174"
+  ],
+  "instances": [
+    {
+      "asset_id": "orchard_broome_sign",
+      "path": "res://assets/models/businesses/urban_details/orchard_broome_sign.glb",
+      "position_xyz": [
+        -9.118,
+        0.15,
+        3.72
+      ],
+      "rotation_y": 1.19916,
+      "mount": "ground",
+      "collision_policy": "pole",
+      "reason": "Corner of Broome and Orchard. Blades stay orthogonal because the measured street tangents are perpendicular. Pole position is a game-design estimate, not a surveyed sign.",
+      "seed": 1,
+      "clearance_m": 1.2,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "",
+      "size_m": [
+        0.94,
+        3.51,
+        0.94
+      ]
+    },
+    {
+      "asset_id": "intercom_6",
+      "path": "res://assets/models/businesses/urban_details/intercom_6.glb",
+      "position_xyz": [
+        -12.435,
+        1.332,
+        3.39
+      ],
+      "rotation_y": 2.76996,
+      "mount": "wall",
+      "collision_policy": "none",
+      "reason": "Tenant jamb beside the residential entry on BIN 1005447. Bottom of the plate is 1.18 m above the sidewalk. Not a surveyed intercom.",
+      "seed": 2,
+      "clearance_m": 0.4,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "lukes",
+      "size_m": [
+        0.19,
+        0.418,
+        0.048
+      ]
+    },
+    {
+      "asset_id": "intercom_12",
+      "path": "res://assets/models/businesses/urban_details/intercom_12.glb",
+      "position_xyz": [
+        -19.397,
+        1.332,
+        28.791
+      ],
+      "rotation_y": 1.19915,
+      "mount": "wall",
+      "collision_policy": "none",
+      "reason": "Tenant jamb beside the residential entry on BIN 1005448. Bottom of the plate is 1.18 m above the sidewalk. Not a surveyed intercom.",
+      "seed": 3,
+      "clearance_m": 0.4,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005448",
+      "business_id": "kallmeyer",
+      "size_m": [
+        0.19,
+        0.526,
+        0.048
+      ]
+    },
+    {
+      "asset_id": "sedan",
+      "path": "res://assets/models/businesses/urban_expansion/sedan.glb",
+      "position_xyz": [
+        14.736,
+        0.02,
+        11.309
+      ],
+      "rotation_y": -1.94133,
+      "mount": "road",
+      "collision_policy": "vehicle",
+      "reason": "Parked at the BROOME ST curb, wheels on the road. Fictional placement, not a surveyed stall.",
+      "seed": 4,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005274",
+      "business_id": "",
+      "size_m": [
+        1.8176,
+        1.45,
+        4.7
+      ]
+    },
+    {
+      "asset_id": "taxi",
+      "path": "res://assets/models/businesses/urban_expansion/taxi.glb",
+      "position_xyz": [
+        9.226,
+        0.02,
+        -13.986
+      ],
+      "rotation_y": 2.75886,
+      "mount": "road",
+      "collision_policy": "vehicle",
+      "reason": "Parked at the ORCHARD ST curb, wheels on the road. Fictional placement, not a surveyed stall.",
+      "seed": 5,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005298",
+      "business_id": "",
+      "size_m": [
+        1.9004,
+        1.61,
+        4.95
+      ]
+    },
+    {
+      "asset_id": "hatchback",
+      "path": "res://assets/models/businesses/urban_expansion/hatchback.glb",
+      "position_xyz": [
+        -12.395,
+        0.02,
+        23.878
+      ],
+      "rotation_y": 2.76996,
+      "mount": "road",
+      "collision_policy": "vehicle",
+      "reason": "Parked at the ORCHARD ST curb, wheels on the road. Fictional placement, not a surveyed stall.",
+      "seed": 6,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "",
+      "size_m": [
+        1.7624,
+        1.52,
+        4.0
+      ]
+    },
+    {
+      "asset_id": "suv",
+      "path": "res://assets/models/businesses/urban_expansion/suv.glb",
+      "position_xyz": [
+        28.545,
+        0.02,
+        16.674
+      ],
+      "rotation_y": 1.20022,
+      "mount": "road",
+      "collision_policy": "vehicle",
+      "reason": "Parked at the BROOME ST curb, wheels on the road. Fictional placement, not a surveyed stall.",
+      "seed": 7,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005275",
+      "business_id": "",
+      "size_m": [
+        1.9464,
+        1.8,
+        4.8
+      ]
+    },
+    {
+      "asset_id": "coffee_cup",
+      "path": "res://assets/models/businesses/urban_details/coffee_cup.glb",
+      "position_xyz": [
+        31.207,
+        0.15,
+        5.199
+      ],
+      "rotation_y": 0.0,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 100,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.0989,
+        0.1425,
+        0.104
+      ]
+    },
+    {
+      "asset_id": "crushed_can",
+      "path": "res://assets/models/businesses/urban_details/crushed_can.glb",
+      "position_xyz": [
+        31.422,
+        0.15,
+        5.415
+      ],
+      "rotation_y": 2.3,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 101,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.115,
+        0.066,
+        0.066
+      ]
+    },
+    {
+      "asset_id": "crushed_can",
+      "path": "res://assets/models/businesses/urban_details/crushed_can.glb",
+      "position_xyz": [
+        16.333,
+        0.15,
+        -24.006
+      ],
+      "rotation_y": 1.7,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 110,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.115,
+        0.066,
+        0.066
+      ]
+    },
+    {
+      "asset_id": "paper_litter",
+      "path": "res://assets/models/businesses/urban_details/paper_litter.glb",
+      "position_xyz": [
+        16.117,
+        0.15,
+        -23.791
+      ],
+      "rotation_y": 4.0,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 111,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.1578,
+        0.0549,
+        0.1159
+      ]
+    },
+    {
+      "asset_id": "flattened_cardboard",
+      "path": "res://assets/models/businesses/urban_details/flattened_cardboard.glb",
+      "position_xyz": [
+        15.901,
+        0.15,
+        -23.577
+      ],
+      "rotation_y": 0.01681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 112,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.55,
+        0.0434,
+        0.3709
+      ]
+    },
+    {
+      "asset_id": "paper_litter",
+      "path": "res://assets/models/businesses/urban_details/paper_litter.glb",
+      "position_xyz": [
+        14.199,
+        0.15,
+        -1.648
+      ],
+      "rotation_y": 3.4,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 120,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.1578,
+        0.0549,
+        0.1159
+      ]
+    },
+    {
+      "asset_id": "flattened_cardboard",
+      "path": "res://assets/models/businesses/urban_details/flattened_cardboard.glb",
+      "position_xyz": [
+        14.413,
+        0.15,
+        -1.432
+      ],
+      "rotation_y": 5.7,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 121,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.55,
+        0.0434,
+        0.3709
+      ]
+    },
+    {
+      "asset_id": "flattened_cardboard",
+      "path": "res://assets/models/businesses/urban_details/flattened_cardboard.glb",
+      "position_xyz": [
+        -12.266,
+        0.15,
+        13.496
+      ],
+      "rotation_y": 5.1,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 130,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.55,
+        0.0434,
+        0.3709
+      ]
+    },
+    {
+      "asset_id": "coffee_cup",
+      "path": "res://assets/models/businesses/urban_details/coffee_cup.glb",
+      "position_xyz": [
+        -12.053,
+        0.15,
+        13.279
+      ],
+      "rotation_y": 1.11681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 131,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.0989,
+        0.1425,
+        0.104
+      ]
+    },
+    {
+      "asset_id": "crushed_can",
+      "path": "res://assets/models/businesses/urban_details/crushed_can.glb",
+      "position_xyz": [
+        -11.839,
+        0.15,
+        13.062
+      ],
+      "rotation_y": 3.41681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 132,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.115,
+        0.066,
+        0.066
+      ]
+    },
+    {
+      "asset_id": "coffee_cup",
+      "path": "res://assets/models/businesses/urban_details/coffee_cup.glb",
+      "position_xyz": [
+        -1.504,
+        0.15,
+        -14.569
+      ],
+      "rotation_y": 0.51681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 140,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.0989,
+        0.1425,
+        0.104
+      ]
+    },
+    {
+      "asset_id": "crushed_can",
+      "path": "res://assets/models/businesses/urban_details/crushed_can.glb",
+      "position_xyz": [
+        -1.29,
+        0.15,
+        -14.786
+      ],
+      "rotation_y": 2.81681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 141,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.115,
+        0.066,
+        0.066
+      ]
+    },
+    {
+      "asset_id": "crushed_can",
+      "path": "res://assets/models/businesses/urban_details/crushed_can.glb",
+      "position_xyz": [
+        -28.745,
+        0.15,
+        -4.137
+      ],
+      "rotation_y": 2.21681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 150,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.115,
+        0.066,
+        0.066
+      ]
+    },
+    {
+      "asset_id": "paper_litter",
+      "path": "res://assets/models/businesses/urban_details/paper_litter.glb",
+      "position_xyz": [
+        -28.962,
+        0.15,
+        -4.35
+      ],
+      "rotation_y": 4.51681,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 151,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.1578,
+        0.0549,
+        0.1159
+      ]
+    },
+    {
+      "asset_id": "flattened_cardboard",
+      "path": "res://assets/models/businesses/urban_details/flattened_cardboard.glb",
+      "position_xyz": [
+        -29.179,
+        0.15,
+        -4.564
+      ],
+      "rotation_y": 0.53363,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Curb-side litter cluster. Deterministic, not a scatter across the sidewalk.",
+      "seed": 152,
+      "clearance_m": 0.3,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        0.55,
+        0.0434,
+        0.3709
+      ]
+    },
+    {
+      "asset_id": "street_tree_a",
+      "path": "res://assets/models/businesses/urban_details/street_tree_a.glb",
+      "position_xyz": [
+        -12.243,
+        0.131,
+        19.76
+      ],
+      "rotation_y": 1.2025,
+      "mount": "ground",
+      "collision_policy": "trunk",
+      "reason": "Replaces existing tree tree_149 at the same surveyed sidewalk point.",
+      "seed": 0,
+      "clearance_m": 1.0,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        2.566,
+        3.7536,
+        2.4643
+      ]
+    },
+    {
+      "asset_id": "street_tree_b",
+      "path": "res://assets/models/businesses/urban_details/street_tree_b.glb",
+      "position_xyz": [
+        -11.296,
+        0.124,
+        43.167
+      ],
+      "rotation_y": -1.5442,
+      "mount": "ground",
+      "collision_policy": "trunk",
+      "reason": "Replaces existing tree tree_174 at the same surveyed sidewalk point.",
+      "seed": 1,
+      "clearance_m": 1.0,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        2.8536,
+        4.6089,
+        2.5944
+      ]
+    },
+    {
+      "asset_id": "trash_bag_cluster",
+      "path": "res://assets/models/businesses/urban_details/trash_bag_cluster.glb",
+      "position_xyz": [
+        -11.301,
+        0.15,
+        11.571
+      ],
+      "rotation_y": 2.76996,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Service-edge trash, kept off the door approach. Does not duplicate a nearby can.",
+      "seed": 25,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "",
+      "size_m": [
+        0.9528,
+        0.6145,
+        0.5912
+      ]
+    },
+    {
+      "asset_id": "manhole",
+      "path": "res://assets/models/businesses/urban_details/manhole.glb",
+      "position_xyz": [
+        -16.502,
+        0.008,
+        -1.995
+      ],
+      "rotation_y": -1.94244,
+      "mount": "road",
+      "collision_policy": "none",
+      "reason": "Flush road fitting. Provisional, not a surveyed utility location. No collision hole.",
+      "seed": 26,
+      "clearance_m": 0.2,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "",
+      "size_m": [
+        0.68,
+        0.03,
+        0.68
+      ]
+    },
+    {
+      "asset_id": "cellar_single",
+      "path": "res://assets/models/businesses/urban_expansion/cellar_single.glb",
+      "position_xyz": [
+        -4.467,
+        0.15,
+        31.868
+      ],
+      "rotation_y": -1.94132,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Flat cellar door on a non-retail frontage. The walk line 2.3 m off the wall stays on the sidewalk. Fictional.",
+      "seed": 27,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005271",
+      "business_id": "",
+      "size_m": [
+        0.895,
+        0.172,
+        1.1
+      ]
+    },
+    {
+      "asset_id": "water_tower",
+      "path": "res://assets/models/businesses/urban_expansion/water_tower.glb",
+      "position_xyz": [
+        -21.229,
+        23.421,
+        14.414
+      ],
+      "rotation_y": 0.4,
+      "mount": "roof",
+      "collision_policy": "none",
+      "reason": "Sits on the registered roof elevation of BIN 1005447, inset at the footprint centroid. Not a claim the building has a tank.",
+      "seed": 28,
+      "clearance_m": 0.0,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "",
+      "size_m": [
+        2.04,
+        3.9,
+        2.04
+      ]
+    },
+    {
+      "asset_id": "bicycle",
+      "path": "res://assets/models/businesses/urban_expansion/bicycle.glb",
+      "position_xyz": [
+        25.628,
+        0.087,
+        5.131
+      ],
+      "rotation_y": -0.3762,
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Leaning by streetlight streetlight_025. Proxy only. Not a surveyed rack.",
+      "seed": 29,
+      "clearance_m": 0.6,
+      "source_confidence": "provisional_game_design",
+      "building_id": "",
+      "business_id": "",
+      "size_m": [
+        1.894,
+        1.145,
+        0.54
+      ]
+    },
+    {
+      "asset_id": "drainpipe",
+      "path": "res://assets/models/businesses/urban_expansion/drainpipe.glb",
+      "position_xyz": [
+        -23.259,
+        0.0,
+        -0.807
+      ],
+      "rotation_y": 2.76996,
+      "mount": "wall",
+      "collision_policy": "none",
+      "reason": "Vertical pipe at the end of the Broome frontage, off the storefront interval. Fictional.",
+      "seed": 30,
+      "clearance_m": 1.5,
+      "source_confidence": "provisional_game_design",
+      "building_id": "bin:1005447",
+      "business_id": "",
+      "size_m": [
+        0.3975,
+        2.565,
+        0.1575
+      ]
+    }
+  ],
+  "decals": [
+    {
+      "asset_id": "fictional_tag_00",
+      "path": "res://assets/textures/businesses/urban_details/fictional_tag_00.png",
+      "position_xyz": [
+        -10.475,
+        1.05,
+        4.165
+      ],
+      "normal_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "size_m": [
+        0.55,
+        0.32
+      ],
+      "mount": "wall",
+      "collision_policy": "none",
+      "reason": "Original fictional mark on a lower side wall, not on a named storefront sign.",
+      "seed": 400,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "fictional_tag_02",
+      "path": "res://assets/textures/businesses/urban_details/fictional_tag_02.png",
+      "position_xyz": [
+        -10.642,
+        1.43,
+        4.099
+      ],
+      "normal_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "size_m": [
+        0.55,
+        0.32
+      ],
+      "mount": "wall",
+      "collision_policy": "none",
+      "reason": "Original fictional mark on a lower side wall, not on a named storefront sign.",
+      "seed": 401,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "fictional_sticker_01",
+      "path": "res://assets/textures/businesses/urban_details/fictional_sticker_01.png",
+      "position_xyz": [
+        -10.81,
+        1.05,
+        4.034
+      ],
+      "normal_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "size_m": [
+        0.16,
+        0.16
+      ],
+      "mount": "wall",
+      "collision_policy": "none",
+      "reason": "Original fictional mark on a lower side wall, not on a named storefront sign.",
+      "seed": 402,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "gum_00",
+      "path": "res://assets/textures/businesses/urban_expansion/gum_00.png",
+      "position_xyz": [
+        -14.972,
+        0.012,
+        0.963
+      ],
+      "normal_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_m": [
+        0.18,
+        0.14
+      ],
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Sparse sidewalk wear or a road stain. Alpha scissor, no collision.",
+      "seed": 500,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "gum_02",
+      "path": "res://assets/textures/businesses/urban_expansion/gum_02.png",
+      "position_xyz": [
+        -21.926,
+        0.012,
+        -1.748
+      ],
+      "normal_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_m": [
+        0.18,
+        0.14
+      ],
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Sparse sidewalk wear or a road stain. Alpha scissor, no collision.",
+      "seed": 501,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "crack_01",
+      "path": "res://assets/textures/businesses/urban_expansion/crack_01.png",
+      "position_xyz": [
+        -15.745,
+        0.012,
+        23.109
+      ],
+      "normal_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_m": [
+        0.45,
+        0.45
+      ],
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Sparse sidewalk wear or a road stain. Alpha scissor, no collision.",
+      "seed": 502,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "curb_grime_00",
+      "path": "res://assets/textures/businesses/urban_expansion/curb_grime_00.png",
+      "position_xyz": [
+        -10.068,
+        0.012,
+        14.052
+      ],
+      "normal_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_m": [
+        0.45,
+        0.45
+      ],
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Sparse sidewalk wear or a road stain. Alpha scissor, no collision.",
+      "seed": 503,
+      "source_confidence": "provisional_game_design"
+    },
+    {
+      "asset_id": "oil_stain_01",
+      "path": "res://assets/textures/businesses/urban_expansion/oil_stain_01.png",
+      "position_xyz": [
+        -13.881,
+        0.012,
+        23.836
+      ],
+      "normal_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size_m": [
+        0.18,
+        0.14
+      ],
+      "mount": "ground",
+      "collision_policy": "none",
+      "reason": "Sparse sidewalk wear or a road stain. Alpha scissor, no collision.",
+      "seed": 504,
+      "source_confidence": "provisional_game_design"
+    }
+  ],
+  "npc_spawns": [
+    {
+      "id": "luke",
+      "position_xyz": [
+        -16.474,
+        0.152,
+        0.721
+      ],
+      "facing_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "reason": "Sidewalk outside Luke's. Staggered off one line. Override for NpcSpawnAdapter."
+    },
+    {
+      "id": "kris",
+      "position_xyz": [
+        -14.816,
+        0.152,
+        1.26
+      ],
+      "facing_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "reason": "Sidewalk outside Luke's. Staggered off one line. Override for NpcSpawnAdapter."
+    },
+    {
+      "id": "andruw",
+      "position_xyz": [
+        -13.186,
+        0.152,
+        2.034
+      ],
+      "facing_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "reason": "Sidewalk outside Luke's. Staggered off one line. Override for NpcSpawnAdapter."
+    },
+    {
+      "id": "nate",
+      "position_xyz": [
+        -12.021,
+        0.152,
+        2.349
+      ],
+      "facing_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "reason": "Sidewalk outside Luke's. Staggered off one line. Override for NpcSpawnAdapter."
+    },
+    {
+      "id": "matan",
+      "position_xyz": [
+        -20.443,
+        0.152,
+        -0.826
+      ],
+      "facing_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "reason": "Sidewalk outside Luke's. Staggered off one line. Override for NpcSpawnAdapter."
+    },
+    {
+      "id": "kemal",
+      "position_xyz": [
+        -22.037,
+        0.152,
+        -1.555
+      ],
+      "facing_xyz": [
+        0.3631,
+        0.0,
+        -0.9317
+      ],
+      "reason": "Sidewalk outside Luke's. Staggered off one line. Override for NpcSpawnAdapter."
+    }
+  ],
+  "objective_spawn": {
+    "id": "objective_luke_intro_favor",
+    "position_xyz": [
+      2.027,
+      0.152,
+      13.078
+    ],
+    "facing_xyz": [
+      -0.9321,
+      0.0,
+      -0.3621
+    ],
+    "reason": "Pickup on the sidewalk in front of Sunday to Sunday, clear of the door."
+  },
+  "rejected": [
+    {
+      "asset_id": "street_tree_a",
+      "reason": "fewer than four existing trees were far enough from doors to replace"
+    },
+    {
+      "asset_id": "trash_bag_cluster",
+      "reason": "no clear curb site on BROOME ST"
+    },
+    {
+      "asset_id": "storm_drain",
+      "reason": "edge shorter than the sample"
+    },
+    {
+      "asset_id": "manhole",
+      "reason": "sample was not on open road"
+    },
+    {
+      "asset_id": "storm_drain",
+      "reason": "sample was not on open road"
+    },
+    {
+      "asset_id": "sidewalk_shed",
+      "reason": "Sidewalk width at this corner does not keep a 1.5 m path under a shed with 2.1 m clearance. Omitted."
+    },
+    {
+      "asset_id": "scaffold_bay",
+      "reason": "A bay here would put a brace across the walking line. Omitted."
+    },
+    {
+      "asset_id": "bistro_table",
+      "reason": "M02 already found no sidewalk interval that cleared 4.5 m and stayed 6 m from a door. Still omitted."
+    },
+    {
+      "asset_id": "window_blinds",
+      "reason": "Upper glazing is an opaque material. A blind behind it would not read, so none were placed."
+    },
+    {
+      "asset_id": "one_way_sign",
+      "reason": "No surveyed lane direction in the centerlines. Omitted rather than invent a one-way."
+    },
+    {
+      "asset_id": "crosswalk_stripe",
+      "reason": "No surveyed crossing marking. Omitted."
+    },
+    {
+      "asset_id": "parking_sign",
+      "reason": "No surveyed parking regulation. Omitted."
+    }
+  ],
+  "notes": [
+    "Storefront modules are placed by the existing storefront adapter, not this register.",
+    "Road and wall Y values are first estimates. The runtime snaps ground and road mounts to the collision surface.",
+    "Owner visual approval is false."
+  ]
+}

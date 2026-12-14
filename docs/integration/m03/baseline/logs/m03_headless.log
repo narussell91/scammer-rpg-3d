@@ -1,0 +1,124 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[m03] display=headless renderer=gl_compatibility engine=4.8-stable (official)
+[U01] PASS — valid=true staff=["luke", "nate", "kris", "matan", "andruw", "kemal"] active=["luke_intro_favor"] drafts=5 dest=sunday_to_sunday draft_flag=true errors=[]
+[U02] PASS — log=[["luke_intro_favor", 0, 1], ["luke_intro_favor", 1, 2], ["luke_intro_favor", 2, 3]] cash=25 luke=30 token=0
+[U03] PASS — illegal_accepted=[] emits=2 unchanged=true/true/true last_error='unknown quest 'no_such_quest''
+[U04] PASS — first=true repeats=[false, false, false, false, false] reentrant=false rewards=1 cash=25 luke=30
+[U05] PASS — steps=[true, true, true, true, true, true, true, true, true, true, true] stage=3 cash=25 luke=30
+[U06] PASS — checks=[true, true, true, true, true, true, true, true, true] final={ "phone_charger": 1 }
+[U07] PASS — checks=[true, true, true, true, true, true, true] cash=7
+[U08] PASS — hi=100 lo=0 unknown_accepted=false keys=["luke", "nate", "kris", "matan", "andruw", "kemal"]
+[U09] PASS — failed_checks=[] final=hired
+[U10] PASS — failed=[] path=<user_data>/m03_test_saves/u10.json
+[U11] PASS — cases=29 wrongly_accepted=[] state_mutated=[] control_ok=true missing=true
+[U12] PASS — failed=[]
+[U13] PASS — failed=[]
+[U14] PASS — errors=7 missing_expected=[]
+[Main] World 'res://tests/game/test_environment.tscn' loaded; player spawned at (0.0, 0.0, 6.0).
+[Gameplay] inactive: world has no entrance for sunday_to_sunday
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i01.json
+[I01] PASS — failed=[] npc_pos={ "luke": (-6.95, 0.15, -3.65), "nate": (-6.95, 0.15, -5.05), "kris": (-6.95, 0.15, -1.9), "matan": (-6.6, 0.15, -6.45), "andruw": (-6.95, 0.15, -0.5), "kemal": (-6.95, 0.15, -7.85) } objective=(6.95, 0.15, -12.35)
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i02.json
+[Gameplay] dialogue open: nate node=start
+[Gameplay] dialogue closed: nate
+[Gameplay] dialogue open: nate node=start
+[Gameplay] dialogue closed: nate
+[I02] PASS — failed=[] opens=2
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i03.json
+[Main] entry_requested("sunday_to_sunday") — interiors are not implemented in M01.
+[Gameplay] dialogue open: luke node=offer
+[Gameplay] quest luke_intro_favor not_started -> accepted
+[Gameplay] Favor accepted: Coffee Run
+[Gameplay] dialogue node: accepted
+[Gameplay] dialogue closed: luke
+[Gameplay] quest luke_intro_favor accepted -> objective_complete
+[Gameplay] Picked up: Coffee token
+[Main] entry_requested("sunday_to_sunday") — interiors are not implemented in M01.
+[Gameplay] dialogue open: luke node=return
+[Gameplay] quest luke_intro_favor objective_complete -> turned_in
+[Gameplay] Favor complete: Coffee Run. +30 Luke reputation, +$5
+[Gameplay] dialogue node: rewarded
+[Gameplay] dialogue closed: luke
+[Gameplay] dialogue open: luke node=after
+[Gameplay] dialogue closed: luke
+[Gameplay] dialogue open: luke node=after
+[Gameplay] dialogue closed: luke
+[Gameplay] dialogue open: luke node=after
+[Gameplay] dialogue closed: luke
+[I03] PASS — failed=[] log=["luke_intro_favor:0>1", "luke_intro_favor:1>2", "luke_intro_favor:2>3"] cash=25 luke=30 rewards=1 player_end=(-5.91, 0.15, -3.67)
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i04.json
+[Gameplay] dialogue open: luke node=offer
+[Gameplay] quest luke_intro_favor not_started -> accepted
+[Gameplay] Favor accepted: Coffee Run
+[Gameplay] dialogue node: accepted
+[Gameplay] dialogue closed: luke
+[Gameplay] quest luke_intro_favor accepted -> objective_complete
+[Gameplay] Picked up: Coffee token
+[Gameplay] Game saved
+[Gameplay] dialogue open: luke node=return
+[Gameplay] quest luke_intro_favor objective_complete -> not_started
+[Gameplay] Favor dropped: Coffee Run (you can take it again)
+[Gameplay] dialogue node: abandoned
+[Gameplay] dialogue closed: luke
+[Gameplay] Game loaded
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] Save loaded
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i04.json
+[Gameplay] dialogue open: luke node=return
+[Gameplay] quest luke_intro_favor objective_complete -> turned_in
+[Gameplay] Favor complete: Coffee Run. +30 Luke reputation, +$5
+[Gameplay] dialogue node: rewarded
+[Gameplay] dialogue closed: luke
+[Gameplay] Game saved
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] Save loaded
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i04.json
+[Gameplay] dialogue open: luke node=after
+[Gameplay] dialogue closed: luke
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] Save could not be loaded (malformed JSON (line 0: Expected key)). New game started; old file kept as user://m03_test_saves/i04.json.rejected
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i04.json
+[I04] PASS — failed=[] save=user://m03_test_saves/i04.json
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/i05.json
+[I05] PASS — checks={ "content": true, "tab_collapses": true, "tab_expands": true, "inside_1280x720": true } rect=[P: (940.0, 10.0), S: (330.0, 242.0)]
+WARNING: [M03] business manifest missing at res://assets/models/businesses/MANIFEST.json; generic storefronts kept
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] apply (res://world/lower_east_side/storefront_adapter.gd:19)
+         [1] _add_facades (res://world/lower_east_side/m02_visuals.gd:43)
+         [2] _ready (res://world/lower_east_side/m02_visuals.gd:26)
+         [3] _ready (res://game/main.gd:46)
+         [4] _start (res://tests/game/m03/run_m03_tests.gd:132)
+[Main] World 'res://world/lower_east_side/broome_orchard.tscn' loaded; player spawned at (-18.704, 0.1524, -0.438).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/w01.json
+[Gameplay] dialogue open: luke node=offer
+[Gameplay] quest luke_intro_favor not_started -> accepted
+[Gameplay] Favor accepted: Coffee Run
+[Gameplay] dialogue node: accepted
+[Gameplay] dialogue closed: luke
+[Gameplay] quest luke_intro_favor accepted -> objective_complete
+[Gameplay] Picked up: Coffee token
+[Gameplay] dialogue open: luke node=return
+[Gameplay] quest luke_intro_favor objective_complete -> turned_in
+[Gameplay] Favor complete: Coffee Run. +30 Luke reputation, +$5
+[Gameplay] dialogue node: rewarded
+[Gameplay] dialogue closed: luke
+[Main] entry_requested("lukes") — interiors are not implemented in M01.
+[W01] PASS — failed=[] npc_pos={ "luke": (-15.54, 0.15, 1.38), "nate": (-14.14, 0.15, 1.73), "kris": (-20.09, 0.15, -0.72), "matan": (-12.74, 0.15, 2.08), "andruw": (-21.49, 0.15, -1.07), "kemal": (-11.34, 0.15, 2.78) } spacing=1.40 objective=(3.03, 0.11, 12.28) rejected_candidates=2934
+[Main] World 'res://tests/game/gameplay_fixture.tscn' loaded; player spawned at (-5.8, 0.15, 6.0).
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://m03_test_saves/c01.json
+[C01] PASS — failed=[]
+[m03] report: /Users/admin/Dev/scammer-integration-m03/docs/integration/m03/baseline/m03_headless.json
+[m03] done: 21 results, 0 FAIL, 0 NOT_RUN
+WARNING: 4 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 1 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+ERROR: 1 RID allocations of type 'N17RendererSceneCull8InstanceE' were leaked at exit.
+M03_EXIT:0

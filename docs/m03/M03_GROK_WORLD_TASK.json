@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M03-B",
+  "role": "Senior Godot rendering, geography and environment engineer",
+  "read": [
+    "docs/m03/M03_SHARED_CONTRACT.json",
+    "docs/m02/M02_ENVIRONMENT_CONTRACT.json",
+    "docs/world/m02/HANDOFF.md",
+    "docs/world/m02/performance.json",
+    "world/lower_east_side/m02_visuals.gd",
+    "world/lower_east_side/world_collision.gd",
+    "tools/art/m02/build_facades.py",
+    "tools/art/m02/meshlib.py",
+    "tools/art/m02/place_props.py"
+  ],
+  "packages": [
+    {
+      "id": "W0",
+      "goal": "Baseline reproduction",
+      "requirements": [
+        "Record git SHA and tool versions, inspect all 14 M02 frames, run existing geometry and runtime tests, repeat 30 s performance route at 1280x720 Compatibility; record VSync settings and hardware."
+      ]
+    },
+    {
+      "id": "W1",
+      "goal": "Ground continuity and bounds",
+      "requirements": [
+        "Compute uncovered planar regions using surveyed road, sidewalk and building polygons; distinguish actual courtyards, within-slice seams and outer boundary.",
+        "Fill only genuine unintended exposed ground with triangulated neutral ground; preserve original source data, curb elevations, building bases and entrances.",
+        "Avoid coplanar overlaps, visible sky strips and new walkable voids; validate coverage using polygon differences and player-height views.",
+        "At map limits provide unobtrusive barriers or a clear boundary cue with collision; do not fabricate additional city blocks."
+      ]
+    },
+    {
+      "id": "W2",
+      "goal": "Materials and light",
+      "requirements": [
+        "Inspect black storefronts and shadow contrast at player height; tune ambient and directional energy against same baseline camera positions.",
+        "Use repeated meter-scale UVs, mipmaps, restrained texture filtering, distinguish sidewalk and asphalt; avoid noisy over-scaled pavement.",
+        "Keep Compatibility and one principal directional shadow light; no expensive screen-space features or new postprocessing dependency.",
+        "Add road markings only when supported by reference or explicitly marked estimates; never claim survey verification."
+      ]
+    },
+    {
+      "id": "W3",
+      "goal": "Rendering optimization",
+      "requirements": [
+        "Preserve MultiMesh props already implemented. Profile facade material surfaces and shadow passes before changing architecture.",
+        "Prototype spatial batches by material with approximately 20-40m cells; retain per-BIN metadata and source build manifests; avoid a single city-wide mesh.",
+        "Keep original authoritative collision shell independent, no decorative trimeshes; preserve facade vertex positions, UVs and materials.",
+        "Target median <=350 draw calls, stretch <=200, visible triangles <=200000, texture memory <=64 MiB, p95 frame <=25ms, median FPS >=60 desktop on same route. Report tradeoffs; no false pass.",
+        "Measure before/after on identical route and inspect culling at street corners and overhead."
+      ]
+    },
+    {
+      "id": "W4",
+      "goal": "Business asset integration adapter",
+      "requirements": [
+        "Implement optional manifest reader matching shared contract. Missing file or invalid row must retain generic facade and log actionable warning.",
+        "Design replacement of only ground-floor commercial interval by business ID, preserve tenant doors, upper walls, adjacent shops and collision.",
+        "Do not require another branch's assets to run; validate with synthetic fixture, no actual business assets authored here."
+      ]
+    },
+    {
+      "id": "W5",
+      "goal": "Web export",
+      "requirements": [
+        "Create Web preset using available Godot export templates; export dynamic GLBs, placement JSON and textures explicitly; include no source Blender files or test evidence.",
+        "Use single-threaded compatible deployment if practical; document required hosting headers and actual browser test configuration.",
+        "Serve via local HTTP, not file URLs; verify startup, movement, camera, five entrance signals and resource loading; target median >=30 FPS on stated hardware; if browser or templates unavailable report NOT_RUN and exact blocker.",
+        "Do not independently edit project.godot; document required coordinated setting."
+      ]
+    },
+    {
+      "id": "W6",
+      "goal": "Regression and handoff",
+      "requirements": [
+        "Run existing geography and M02 tests and new coverage, boundary, batching and optional manifest tests.",
+        "Capture matched before/after street views, overhead, spawn, corner, seam and boundary screenshots. Record measurements, export bytes, browser console and outstanding flaws.",
+        "Commit and push own branch only."
+      ]
+    }
+  ],
+  "acceptance": [
+    "No changes to geography source hashes or entrance transforms",
+    "No fall-through or sky gaps on playable streets",
+    "No new collision or interaction regressions",
+    "Draw-call target evaluated with comparable metrics",
+    "Web export tested or explicit blocker",
+    "Owner visual approval remains pending"
+  ],
+  "branch": "feature/m03-world-refinement",
+  "base_sha": "4c32a71fea138e40d216142317a1b7eab52aa472",
+  "shared_contract": "docs/m03/M03_SHARED_CONTRACT.json",
+  "execution": [
+    "Read shared contract and assigned files before edits",
+    "Execute packages in order; maintain persistent progress notes",
+    "Record actual tests and blockers; do not claim completion solely from code",
+    "Push only assigned branch; no merge into main"
+  ]
+}

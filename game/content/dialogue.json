@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "policy": "Authored, editable, neutral fictional dialogue. No runtime text generation. '{npc}' is replaced by the speaking NPC's display name. Speaker '$npc' means the NPC being talked to.",
+  "conditions": "quest_stage: [quest_id, stage]; has_item: [item_id, count]",
+  "actions": "accept_quest | complete_objective | turn_in_quest | abandon_quest, each with 'quest'",
+  "dialogues": {
+    "luke_intro": {
+      "entries": [
+        {"when": {"quest_stage": ["luke_intro_favor", 0]}, "node": "offer"},
+        {"when": {"quest_stage": ["luke_intro_favor", 1]}, "node": "waiting"},
+        {"when": {"quest_stage": ["luke_intro_favor", 2]}, "node": "return"},
+        {"when": {"quest_stage": ["luke_intro_favor", 3]}, "node": "after"}
+      ],
+      "nodes": {
+        "offer": {
+          "speaker": "$npc",
+          "text": "Looking for work? Everyone here starts by helping out. Could you pick up a coffee token from Sunday to Sunday and bring it back?",
+          "options": [
+            {"text": "Sure, I'm on it.", "action": {"type": "accept_quest", "quest": "luke_intro_favor"}, "next": "accepted"},
+            {"text": "Not right now.", "next": null}
+          ]
+        },
+        "accepted": {
+          "speaker": "$npc",
+          "text": "Thanks. Sunday to Sunday is just up the street. Ask at the pickup window.",
+          "options": [{"text": "See you soon.", "next": null}]
+        },
+        "waiting": {
+          "speaker": "$npc",
+          "text": "Any luck at Sunday to Sunday?",
+          "options": [
+            {"text": "Still working on it.", "next": null},
+            {"text": "I can't do this one right now.", "action": {"type": "abandon_quest", "quest": "luke_intro_favor"}, "next": "abandoned"}
+          ]
+        },
+        "abandoned": {
+          "speaker": "$npc",
+          "text": "No problem. The offer stands if you change your mind.",
+          "options": [{"text": "Okay.", "next": null}]
+        },
+        "return": {
+          "speaker": "$npc",
+          "text": "Is that the coffee token?",
+          "options": [
+            {"text": "Here you go.", "when": {"has_item": ["coffee_token", 1]}, "action": {"type": "turn_in_quest", "quest": "luke_intro_favor"}, "next": "rewarded", "fail_next": "turn_in_failed"},
+            {"text": "Not yet.", "next": null},
+            {"text": "I can't do this one right now.", "action": {"type": "abandon_quest", "quest": "luke_intro_favor"}, "next": "abandoned"}
+          ]
+        },
+        "turn_in_failed": {
+          "speaker": "$npc",
+          "text": "Looks like you don't have it on you.",
+          "options": [{"text": "Right.", "next": null}]
+        },
+        "rewarded": {
+          "speaker": "$npc",
+          "text": "Perfect, thank you. That's a good start. The rest of the team will have favors once things are set up. (+30 reputation with Luke, +$5)",
+          "options": [{"text": "Happy to help.", "next": null}]
+        },
+        "after": {
+          "speaker": "$npc",
+          "text": "Thanks again for the coffee run.",
+          "options": [{"text": "Anytime.", "next": null}]
+        }
+      }
+    },
+    "staff_unavailable": {
+      "entries": [{"when": {}, "node": "start"}],
+      "nodes": {
+        "start": {
+          "speaker": "$npc",
+          "text": "Hey. I don't have anything for you yet. Check back later.",
+          "options": [{"text": "Okay.", "next": null}]
+        }
+      }
+    }
+  }
+}

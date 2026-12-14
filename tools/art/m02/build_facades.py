@@ -18,7 +18,7 @@ from shapely.geometry import Polygon
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from meshlib import TILE_M, UP, City, godot_from_en, length, unit, write_glb
+from meshlib import TILE_M, UP, City, godot_from_en, length, unit, write_glb, yaw_for_plus_z
 from textures import material_specs, write_textures
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -350,7 +350,7 @@ def _roof(city, node, rings, height, material):
         city.add_triangle(node, material, tri[0], tri[1], tri[2], uvs[0], uvs[1], uvs[2], UP)
 
 
-def build_building(city: City, spec: dict, rings: list, neighbors: list[Polygon]) -> dict:
+def build_building(city: City, spec: dict, rings: list, neighbors: list[Polygon], store_nodes: dict, slots: list) -> dict:
     node = city.add_node(f"bin_{spec['bin']}")
     brick = spec["brick"]
     ground_h = float(spec["ground_height_m"])
@@ -395,7 +395,9 @@ def build_building(city: City, spec: dict, rings: list, neighbors: list[Polygon]
                     holes.append({"u0": center - win_w * 0.5, "u1": center + win_w * 0.5, "y0": y0, "y1": y0 + win_h})
         ground_holes = []
         if kind == "street" and span >= 2.0:
-            ground_holes = _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, spec, full) or []
+            ground_holes = _ground_floor(
+                city, node, origin, tangent, outward, span, ground_h, edge, spec, full, store_nodes, slots
+            ) or []
         city.fill_with_holes(node, brick, origin, tangent, outward, 0.0, span, 0.0, height, holes + ground_holes, TILE_M)
         for hole in holes:
             _add_opening_depth(city, node, origin, tangent, outward, hole["u0"], hole["u1"], hole["y0"], hole["y1"], 0.12, "glass", "stone", full)
@@ -451,7 +453,25 @@ def build_building(city: City, spec: dict, rings: list, neighbors: list[Polygon]
     return {"bin": spec["bin"], "triangles": node.triangles, "archetype": archetype, "tier": tier}
 
 
-def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, spec, full):
+def _storefront_slot(spec, origin, tangent, outward, u0, u1, ground_h, shop, business_id) -> dict:
+    mid = _point(origin, tangent, outward, (u0 + u1) * 0.5, 0.0, 0.0)
+    facing = unit(outward)
+    yaw = yaw_for_plus_z(float(facing[0]), float(facing[2]))
+    return {
+        "business_id": business_id,
+        "bin": spec["bin"],
+        "anchor_xyz": [round(float(mid[0]), 4), 0.0, round(float(mid[2]), 4)],
+        "yaw_y": round(float(yaw), 6),
+        "width_m": round(float(u1 - u0), 3),
+        "height_m": round(float(ground_h), 3),
+        "front": "+Z",
+        "anchor": "frontage_midpoint_ground",
+        "shop_material": shop,
+        "node": f"storefront_{business_id}",
+    }
+
+
+def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, spec, full, store_nodes, slots):
     """Street-level doors and shops. Returned holes are cut out of the brick wall."""
     archetype = spec["archetype"]
     businesses = edge["businesses"]
@@ -492,17 +512,25 @@ def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, sp
         retail_span = (margin, span - margin)
     if retail_span[1] - retail_span[0] < 2.0:
         return holes
-    for u0, u1, shop in _intervals(retail_span, businesses, edge):
-        holes.extend(_shop_interval(city, node, origin, tangent, outward, u0, u1, ground_h, shop, 0 if full else 1))
+    for u0, u1, shop, business_id in _intervals(retail_span, businesses, edge):
+        target = node
+        if business_id:
+            target = store_nodes.get(business_id)
+            if target is None:
+                target = city.add_node(f"storefront_{business_id}")
+                store_nodes[business_id] = target
+            slots.append(_storefront_slot(spec, origin, tangent, outward, u0, u1, ground_h, shop, business_id))
+        holes.extend(_shop_interval(city, target, origin, tangent, outward, u0, u1, ground_h, shop, 0 if full else 1))
     return holes
 
 
 def _intervals(span, businesses, edge):
+    """Return (u0, u1, shop material, business id or None)."""
     u0, u1 = span
     if not businesses:
-        return [(u0, u1, edge.get("shop_fallback") or "shop_green")]
+        return [(u0, u1, edge.get("shop_fallback") or "shop_green", None)]
     if len(businesses) == 1:
-        return [(u0, u1, businesses[0]["shop"])]
+        return [(u0, u1, businesses[0]["shop"], businesses[0].get("id"))]
     ordered = sorted(businesses, key=lambda item: item["t"])
     # Split the frontage at the midpoints between marker parameters.
     cuts = [u0]
@@ -514,9 +542,9 @@ def _intervals(span, businesses, edge):
     intervals = []
     for item, a, b in zip(ordered, cuts, cuts[1:]):
         if b - a > 1.4:
-            intervals.append((a, b, item["shop"]))
+            intervals.append((a, b, item["shop"], item.get("id")))
     if not intervals:
-        intervals.append((u0, u1, ordered[0]["shop"]))
+        intervals.append((u0, u1, ordered[0]["shop"], ordered[0].get("id")))
     return intervals
 
 
@@ -542,6 +570,8 @@ def build(only: set[str] | None = None) -> dict:
     # Shop fallback color lives on the building. Copy it onto edges for intervals.
     city = City()
     stats = []
+    store_nodes: dict = {}
+    slots: list = []
     for spec in register["buildings"]:
         if only and spec["bin"] not in only:
             continue
@@ -553,7 +583,7 @@ def build(only: set[str] | None = None) -> dict:
             if not edge["draw_wall"] and edge.get("neighbor_bin") not in included:
                 edge["draw_wall"] = True
         neighbors = [shapes[other["bin"]] for other in register["buildings"] if other["bin"] != spec["bin"]]
-        stats.append(build_building(city, spec, _rings(features[spec["bin"]]), neighbors))
+        stats.append(build_building(city, spec, _rings(features[spec["bin"]]), neighbors, store_nodes, slots))
     STAGING.mkdir(parents=True, exist_ok=True)
     staged = STAGING / "facades.glb"
     summary = write_glb(staged, city, materials, images)
@@ -569,8 +599,20 @@ def build(only: set[str] | None = None) -> dict:
         "buildings": stats,
         "export": summary,
         "material_count": len({name for node in city.nodes for name in node.surfaces}),
+        "storefronts": [
+            {**slot, "triangles": store_nodes[slot["business_id"]].triangles}
+            for slot in slots
+        ],
     }
     (OUTPUT.parent / "FACADE_MANIFEST.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    slot_doc = {
+        "schema_version": "1.0",
+        "anchor": "frontage_midpoint_ground",
+        "front": "+Z",
+        "note": "Generic commercial intervals for the five business ids. Missing replacement assets leave these nodes visible. Tenant doors stay on the building mesh.",
+        "slots": manifest["storefronts"],
+    }
+    (OUTPUT.parent / "STOREFRONT_SLOTS.json").write_text(json.dumps(slot_doc, indent=2) + "\n")
     print(json.dumps({"buildings": len(stats), "triangles": summary["triangles"], "bytes": summary["bytes"]}, indent=2))
     return manifest
 

@@ -6,6 +6,10 @@ extends Node3D
 
 const FACADE_PATH := "res://world/buildings/generated/m02/facades.glb"
 const PLACEMENT_PATH := "res://world/buildings/generated/m02/PLACEMENT.json"
+const StorefrontAdapter := preload("res://world/lower_east_side/storefront_adapter.gd")
+
+## Spatial batches stay inside 20–40 m so a street corner can cull the next block.
+const CELL_M := 36.0
 
 ## Box size in the prop's local frame. The pole/trunk stands on the placement
 ## point, which is the asset origin (ground). Y is up in that same frame.
@@ -28,9 +32,112 @@ func _add_facades() -> void:
 	if packed == null:
 		push_error("[M02] facades.glb did not import")
 		return
-	var facades := packed.instantiate()
+	var source := packed.instantiate()
+	source.name = "FacadeSource"
+	add_child(source)
+	var facades := Node3D.new()
 	facades.name = "Facades"
 	add_child(facades)
+	_batch_facades(source, facades)
+	source.free()
+	StorefrontAdapter.apply(facades)
+
+
+func _batch_facades(source: Node, facades: Node3D) -> void:
+	var buckets := {}
+	var meshes: Array[MeshInstance3D] = []
+	_collect_meshes(source, meshes)
+	for mi in meshes:
+		var store_name := _storefront_name(mi)
+		if store_name != "":
+			var kept := mi.duplicate() as MeshInstance3D
+			kept.name = store_name
+			kept.transform = mi.global_transform
+			kept.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON
+			facades.add_child(kept)
+			continue
+		if mi.mesh == null:
+			continue
+		var center: Vector3 = mi.global_transform * mi.mesh.get_aabb().get_center()
+		var cx := int(floor(center.x / CELL_M))
+		var cz := int(floor(center.z / CELL_M))
+		var xf := mi.global_transform
+		var basis := xf.basis
+		for surface in mi.mesh.get_surface_count():
+			var mat := mi.get_active_material(surface)
+			var key := "%s|%d|%d" % [_material_name(mat), cx, cz]
+			if not buckets.has(key):
+				# Plain Arrays, not Packed*Arrays. A Packed array stored in a
+				# Dictionary is copied on read, so append would be discarded.
+				buckets[key] = {"mat": mat, "verts": [], "norms": [], "uvs": [], "idx": []}
+			var bucket: Dictionary = buckets[key]
+			var arrays: Array = mi.mesh.surface_get_arrays(surface)
+			var verts: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+			var norms: PackedVector3Array = arrays[Mesh.ARRAY_NORMAL]
+			var uvs: PackedVector2Array = arrays[Mesh.ARRAY_TEX_UV]
+			var indices: PackedInt32Array = arrays[Mesh.ARRAY_INDEX]
+			var base := (bucket["verts"] as Array).size()
+			var out_verts: Array = bucket["verts"]
+			var out_norms: Array = bucket["norms"]
+			var out_uvs: Array = bucket["uvs"]
+			var out_idx: Array = bucket["idx"]
+			for i in verts.size():
+				out_verts.append(xf * verts[i])
+				var normal := Vector3.UP
+				if norms != null and i < norms.size():
+					normal = (basis * norms[i]).normalized()
+				out_norms.append(normal)
+				if uvs != null and i < uvs.size():
+					out_uvs.append(uvs[i])
+				else:
+					out_uvs.append(Vector2.ZERO)
+			if indices == null or indices.is_empty():
+				for i in verts.size():
+					out_idx.append(base + i)
+			else:
+				for index in indices:
+					out_idx.append(base + int(index))
+	for key in buckets:
+		var bucket: Dictionary = buckets[key]
+		var merged: Array = []
+		merged.resize(Mesh.ARRAY_MAX)
+		merged[Mesh.ARRAY_VERTEX] = PackedVector3Array(bucket["verts"])
+		merged[Mesh.ARRAY_NORMAL] = PackedVector3Array(bucket["norms"])
+		merged[Mesh.ARRAY_TEX_UV] = PackedVector2Array(bucket["uvs"])
+		merged[Mesh.ARRAY_INDEX] = PackedInt32Array(bucket["idx"])
+		var mesh := ArrayMesh.new()
+		mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, merged)
+		mesh.surface_set_material(0, bucket["mat"])
+		var view := MeshInstance3D.new()
+		view.mesh = mesh
+		view.name = "batch_" + String(key).replace("|", "_")
+		view.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON
+		facades.add_child(view)
+
+
+func _collect_meshes(node: Node, into: Array[MeshInstance3D]) -> void:
+	if node is MeshInstance3D and (node as MeshInstance3D).mesh != null:
+		into.append(node)
+	for child in node.get_children():
+		_collect_meshes(child, into)
+
+
+func _storefront_name(node: Node) -> String:
+	var current: Node = node
+	while current != null and current != self:
+		var node_name := String(current.name)
+		if node_name.begins_with("storefront_"):
+			return node_name
+		current = current.get_parent()
+	return ""
+
+
+func _material_name(mat: Material) -> String:
+	if mat == null:
+		return "none"
+	if mat.resource_name != "":
+		return mat.resource_name
+	return "mat_%d" % mat.get_instance_id()
 
 
 func _add_props() -> void:
@@ -42,9 +149,12 @@ func _add_props() -> void:
 		push_error("[M02] placement manifest is not an object")
 		return
 	var props: Array = parsed.get("props", [])
+	var replaced := _replaced_ids()
 	var grouped := {}
 	for item in props:
 		if typeof(item) != TYPE_DICTIONARY:
+			continue
+		if replaced.has(String(item.get("instance_id", ""))):
 			continue
 		var path := String(item.get("path", ""))
 		if not grouped.has(path):
@@ -116,6 +226,19 @@ func _add_group(root: Node3D, path: String, items: Array) -> void:
 		shape_node.position = Vector3(0.0, size.y * 0.5, 0.0)
 		body.add_child(shape_node)
 		holder.add_child(body)
+
+
+func _replaced_ids() -> Dictionary:
+	var found := {}
+	var path := "res://world/buildings/generated/m03/URBAN_PLACEMENT.json"
+	if not FileAccess.file_exists(path):
+		return found
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return found
+	for id in (parsed as Dictionary).get("replaced_prop_ids", []):
+		found[String(id)] = true
+	return found
 
 
 func _transform(item: Dictionary) -> Transform3D:

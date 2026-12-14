@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[Main] World 'res://world/lower_east_side/broome_orchard.tscn' loaded; player spawned at (-18.704, 0.1524, -0.438).
+[Gameplay] Save loaded
+[Gameplay] active: 6 NPCs at 'lukes' (spacing 1.40 m), 1 objective proxies, save=user://integration_m03/desktop_probe_check.json
+[M03-PROBE] ready persistent true storefronts 5
+[M03-PROBE] moved 0.0
+[M03-PROBE] boot stage 3 cash 25 luke 30 save user://integration_m03/desktop_probe_check.json
+[Gameplay] dialogue open: luke node=after
+[Gameplay] dialogue closed: luke
+[M03-PROBE] reload walked true after true clean true stage 3 cash 25 luke 30
+[Main] entry_requested("lukes") — interiors are not implemented in M01.
+[M03-PROBE] interact lukes accepted true target lukes
+[Main] entry_requested("bar_valentina") — interiors are not implemented in M01.
+[M03-PROBE] interact bar_valentina accepted true target bar_valentina
+[Main] entry_requested("sunday_to_sunday") — interiors are not implemented in M01.
+[M03-PROBE] interact sunday_to_sunday accepted true target sunday_to_sunday
+[Main] entry_requested("dudleys") — interiors are not implemented in M01.
+[M03-PROBE] interact dudleys accepted true target dudleys
+[Main] entry_requested("kallmeyer") — interiors are not implemented in M01.
+[M03-PROBE] interact kallmeyer accepted true target kallmeyer
+[M03-PROBE] signals lukes,bar_valentina,sunday_to_sunday,dudleys,kallmeyer
+[M03-PROBE] fps_median 145.6 frames 437 p95_ms 9.274
+[M03-PROBE] done

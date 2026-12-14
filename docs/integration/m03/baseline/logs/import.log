@@ -1,0 +1,523 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (42 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | GameplayDirector[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | DebugHud[39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | Main[39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | AnimationAdapter[39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | CameraController[39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | InteractionController[39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | Player[39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | WardrobeAttachments[39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | DialoguePanel[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | DialogueRunner[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | GameContent[39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | GameState[39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | Inventory[39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | BusinessEntrance[39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | EntranceBinder[39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | Interactable[39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | NpcInteractable[39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | NpcSpawnAdapter[39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | ObjectiveInteractable[39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | SaveService[39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | StatusPanel[39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | UiScale[39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (84 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | awning.glb[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | bench.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | bike_rack.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | bodega_front.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | boutique_front.glb[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | corner_brown.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | corner_brown_corner_brown_brick.png[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | corner_red.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | corner_red_corner_red_brick.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | curb.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | outdoor_dining.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | restaurant_front.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | road_tile.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | road_tile_asphalt.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | rollup_shutter.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | sidewalk_tile.glb[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | sidewalk_tile_concrete.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | street_sign.glb[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | tenement_brown.glb[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | tenement_brown_tenement_brown_brick.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | tenement_dark.glb[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | tenement_dark_tenement_dark_brick.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | tenement_painted.glb[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | tenement_painted_tenement_painted_brick.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | tenement_red.glb[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | tenement_red_tenement_red_brick.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | tree.glb[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | window_ac.glb[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | bollard.glb[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | dumpster.glb[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | hydrant.glb[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | planter.glb[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | streetlight.glb[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | traffic_signal.glb[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | trash_can.glb[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | asphalt.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | brass.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | brick_brown.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | brick_buff.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | brick_dark.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | brick_red.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | concrete.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | corner_brown_brick.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | corner_red_brick.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | door.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | glass.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | iron.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | lot.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | roof.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | shop_black.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | shop_burgundy.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | shop_cream.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | shop_green.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | shop_navy.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | stone.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | tenement_brown_brick.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | tenement_dark_brick.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | tenement_painted_brick.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | tenement_red_brick.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | lukes_fixture.glb[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | lukes_fixture_shop_cream.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | facades.glb[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | facades_brass.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | facades_brick_brown.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | facades_brick_buff.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | facades_brick_dark.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | facades_brick_red.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | facades_concrete.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | facades_door.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | facades_glass.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | facades_iron.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | facades_roof.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | facades_shop_black.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | facades_shop_burgundy.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | facades_shop_cream.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | facades_shop_green.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | facades_shop_navy.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | facades_stone.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | buildings.glb[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | ground_fill.glb[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | ground_fill_asphalt.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | ground_fill_lot.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | streets.glb[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (84 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparing scenes for reload (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analyzing scene [empty][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparation done.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | tenement_red_brick.png[39m[0m
+[   1% ] [90m[1mreimport[22m | tenement_painted_brick.png[39m[0m
+[   2% ] [90m[1mreimport[22m | tenement_dark_brick.png[39m[0m
+[   3% ] [90m[1mreimport[22m | tenement_brown_brick.png[39m[0m
+[   4% ] [90m[1mreimport[22m | stone.png[39m[0m
+[   5% ] [90m[1mreimport[22m | shop_navy.png[39m[0m
+[   7% ] [90m[1mreimport[22m | shop_green.png[39m[0m
+[   8% ] [90m[1mreimport[22m | shop_cream.png[39m[0m
+[   9% ] [90m[1mreimport[22m | shop_burgundy.png[39m[0m
+[  10% ] [90m[1mreimport[22m | shop_black.png[39m[0m
+[  11% ] [90m[1mreimport[22m | roof.png[39m[0m
+[  12% ] [90m[1mreimport[22m | lot.png[39m[0m
+[  14% ] [90m[1mreimport[22m | iron.png[39m[0m
+[  15% ] [90m[1mreimport[22m | glass.png[39m[0m
+[  16% ] [90m[1mreimport[22m | door.png[39m[0m
+[  17% ] [90m[1mreimport[22m | corner_red_brick.png[39m[0m
+[  18% ] [90m[1mreimport[22m | corner_brown_brick.png[39m[0m
+[  20% ] [90m[1mreimport[22m | concrete.png[39m[0m
+[  21% ] [90m[1mreimport[22m | brick_red.png[39m[0m
+[  22% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  23% ] [90m[1mreimport[22m | ground_fill_lot.png[39m[0m
+[  24% ] [90m[1mreimport[22m | ground_fill_asphalt.png[39m[0m
+[  25% ] [90m[1mreimport[22m | facades_stone.png[39m[0m
+[  27% ] [90m[1mreimport[22m | facades_shop_navy.png[39m[0m
+[  28% ] [90m[1mreimport[22m | facades_shop_green.png[39m[0m
+[  29% ] [90m[1mreimport[22m | facades_shop_cream.png[39m[0m
+[  30% ] [90m[1mreimport[22m | facades_shop_burgundy.png[39m[0m
+[  31% ] [90m[1mreimport[22m | facades_shop_black.png[39m[0m
+[  32% ] [90m[1mreimport[22m | facades_roof.png[39m[0m
+[  34% ] [90m[1mreimport[22m | facades_iron.png[39m[0m
+[  35% ] [90m[1mreimport[22m | facades_glass.png[39m[0m
+[  36% ] [90m[1mreimport[22m | facades_door.png[39m[0m
+[  37% ] [90m[1mreimport[22m | facades_concrete.png[39m[0m
+[  38% ] [90m[1mreimport[22m | facades_brick_red.png[39m[0m
+[  40% ] [90m[1mreimport[22m | facades_brick_dark.png[39m[0m
+[  41% ] [90m[1mreimport[22m | facades_brick_buff.png[39m[0m
+[  42% ] [90m[1mreimport[22m | facades_brick_brown.png[39m[0m
+[  43% ] [90m[1mreimport[22m | facades_brass.png[39m[0m
+[  44% ] [90m[1mreimport[22m | lukes_fixture_shop_cream.png[39m[0m
+[  45% ] [90m[1mreimport[22m | road_tile_asphalt.png[39m[0m
+[  47% ] [90m[1mreimport[22m | sidewalk_tile_concrete.png[39m[0m
+[  48% ] [90m[1mreimport[22m | tenement_brown_tenement_brown_brick.png[39m[0m
+[  49% ] [90m[1mreimport[22m | corner_red_corner_red_brick.png[39m[0m
+[  50% ] [90m[1mreimport[22m | tenement_dark_tenement_dark_brick.png[39m[0m
+[  51% ] [90m[1mreimport[22m | tenement_painted_tenement_painted_brick.png[39m[0m
+[  52% ] [90m[1mreimport[22m | corner_brown_corner_brown_brick.png[39m[0m
+[  54% ] [90m[1mreimport[22m | tenement_red_tenement_red_brick.png[39m[0m
+[  55% ] [90m[1mreimport[22m | brick_dark.png[39m[0m
+[  56% ] [90m[1mreimport[22m | brick_buff.png[39m[0m
+[  57% ] [90m[1mreimport[22m | brick_brown.png[39m[0m
+[  58% ] [90m[1mreimport[22m | brass.png[39m[0m
+[  60% ] [90m[1mreimport[22m | asphalt.png[39m[0m
+[  61% ] [90m[1mreimport[22m | road_tile.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  62% ] [90m[1mreimport[22m | restaurant_front.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  63% ] [90m[1mreimport[22m | outdoor_dining.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  64% ] [90m[1mreimport[22m | curb.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  65% ] [90m[1mreimport[22m | corner_red.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  67% ] [90m[1mreimport[22m | awning.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  68% ] [90m[1mreimport[22m | streets.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  69% ] [90m[1mreimport[22m | bench.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  70% ] [90m[1mreimport[22m | corner_brown.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  71% ] [90m[1mreimport[22m | boutique_front.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  72% ] [90m[1mreimport[22m | bodega_front.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  74% ] [90m[1mreimport[22m | buildings.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  75% ] [90m[1mreimport[22m | ground_fill.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  76% ] [90m[1mreimport[22m | bike_rack.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  77% ] [90m[1mreimport[22m | trash_can.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  78% ] [90m[1mreimport[22m | traffic_signal.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  80% ] [90m[1mreimport[22m | streetlight.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  81% ] [90m[1mreimport[22m | planter.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  82% ] [90m[1mreimport[22m | hydrant.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  83% ] [90m[1mreimport[22m | dumpster.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  84% ] [90m[1mreimport[22m | bollard.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  85% ] [90m[1mreimport[22m | window_ac.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  87% ] [90m[1mreimport[22m | tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  88% ] [90m[1mreimport[22m | tenement_red.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  89% ] [90m[1mreimport[22m | tenement_painted.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  90% ] [90m[1mreimport[22m | tenement_dark.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  91% ] [90m[1mreimport[22m | lukes_fixture.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  92% ] [90m[1mreimport[22m | facades.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  94% ] [90m[1mreimport[22m | tenement_brown.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  95% ] [90m[1mreimport[22m | street_sign.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  96% ] [90m[1mreimport[22m | sidewalk_tile.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  97% ] [90m[1mreimport[22m | rollup_shutter.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  98% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (84 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+IMPORT_EXIT:0

@@ -31,7 +31,9 @@ func _initialize() -> void:
 
 func _run() -> void:
 	print("[tests] display=%s renderer=%s physics_tps=%d" % [DisplayServer.get_name(), RenderingServer.get_current_rendering_method(), Engine.physics_ticks_per_second])
-	await _start_main(null)
+	# The shipped default is Broome and Orchard. This suite still exercises the
+	# flat fixture, whose coordinates G02–G16 were written against.
+	await _start_main(load("res://tests/game/test_environment.tscn") as PackedScene)
 	await t_g02()
 	await t_g03()
 	await t_g04()

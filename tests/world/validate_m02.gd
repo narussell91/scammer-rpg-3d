@@ -52,11 +52,11 @@ func _fixture() -> Dictionary:
 	var error := main.startup_error
 	if main.player != null:
 		y = main.player.global_position.y
-	var ok := error == "" and path.ends_with("test_environment.tscn") and main.player != null and y > -0.5 and y < 2.0
+	var ok := error == "" and path.ends_with("broome_orchard.tscn") and main.player != null and y > -0.5 and y < 2.0
 	main.free()
 	for _i in 2:
 		await process_frame
-	return _row("default_fixture", ok, "Main.tscn without --world still loads the fixture and the player rests", "path %s y %.3f error %s" % [path, y, error])
+	return _row("default_fixture", ok, "Main.tscn without --world loads Broome and Orchard and the player rests", "path %s y %.3f error %s" % [path, y, error])
 
 
 func _startup(main: Main) -> Dictionary:
@@ -88,11 +88,17 @@ func _colliders(world: Node) -> Dictionary:
 	var visual := world.get_node_or_null("Buildings/BuildingVisual") as Node3D
 	var hidden: bool = visual != null and not visual.visible
 	var expected := 0
+	var replaced := {}
+	if FileAccess.file_exists("res://world/buildings/generated/m03/URBAN_PLACEMENT.json"):
+		var urban: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://world/buildings/generated/m03/URBAN_PLACEMENT.json"))
+		if typeof(urban) == TYPE_DICTIONARY:
+			for id in (urban as Dictionary).get("replaced_prop_ids", []):
+				replaced[String(id)] = true
 	var placement: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://world/buildings/generated/m02/PLACEMENT.json"))
 	if typeof(placement) == TYPE_DICTIONARY:
 		for prop in placement.get("props", []):
 			var policy := String(prop.get("collision_policy", ""))
-			if policy == "pole" or policy == "trunk":
+			if (policy == "pole" or policy == "trunk") and not replaced.has(String(prop.get("instance_id", ""))):
 				expected += 1
 	var ok := leaked == 0 and bad_layer == 0 and proxies == expected and expected > 0 and hidden
 	return _row("collision_split", ok, "Survey meshes trimesh; facades do not; every pole and trunk is one box on layer 1 mask 0", "bodies %d leaked %d proxies %d expected %d bad_layer %d greybox_hidden %s" % [bodies, leaked, proxies, expected, bad_layer, hidden])

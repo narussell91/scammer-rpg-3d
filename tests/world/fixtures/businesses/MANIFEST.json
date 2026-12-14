@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "business_id": "lukes",
+      "path": "res://tests/world/fixtures/businesses/lukes_fixture.glb",
+      "width_m": 4.0,
+      "height_m": 3.2,
+      "depth_m": 0.12,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": ["synthetic M03 adapter fixture, not a surveyed storefront"],
+      "triangle_count": null,
+      "verification_status": "generated"
+    },
+    {
+      "business_id": "dudleys",
+      "path": "res://tests/world/fixtures/businesses/missing_dudleys.glb",
+      "width_m": 4.0,
+      "height_m": 3.2,
+      "depth_m": 0.2,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [],
+      "triangle_count": null,
+      "verification_status": "generated"
+    },
+    {
+      "business_id": "bar_valentina",
+      "path": "res://tests/world/fixtures/businesses/lukes_fixture.glb",
+      "width_m": 4.0,
+      "height_m": 3.2,
+      "depth_m": 0.2,
+      "anchor": "sidewalk_center",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [],
+      "triangle_count": null,
+      "verification_status": "generated"
+    }
+  ]
+}

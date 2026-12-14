@@ -54,6 +54,8 @@ var current_distance_m: float = 4.5
 var is_orbiting: bool = false
 ## Cumulative signed yaw travelled, for diagnostics and orbit tests.
 var total_yaw_travel_deg: float = 0.0
+## False while modal UI owns input: no orbit, zoom or keyboard yaw.
+var input_enabled: bool = true
 
 
 func _ready() -> void:
@@ -80,6 +82,8 @@ func _find_body() -> CollisionObject3D:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if not input_enabled:
+		return
 	if event.is_action_pressed(&"release_mouse"):
 		_set_captured(false)
 		is_orbiting = false
@@ -117,7 +121,7 @@ func _notification(what: int) -> void:
 
 
 func _physics_process(delta: float) -> void:
-	var key_yaw := Input.get_axis(&"camera_right", &"camera_left")
+	var key_yaw := Input.get_axis(&"camera_right", &"camera_left") if input_enabled else 0.0
 	if key_yaw != 0.0:
 		rotate_by(key_yaw * keyboard_yaw_speed_deg_s * delta, 0.0)
 	_update_distance(delta)
@@ -164,6 +168,15 @@ func get_planar_right() -> Vector3:
 ## Actual pivot-to-camera distance this frame.
 func get_effective_distance() -> float:
 	return camera.global_position.distance_to(global_position)
+
+
+## Disabling stops orbiting and frees the cursor for UI. Yaw, pitch and
+## zoom are left untouched so enabling resumes exactly where play stopped.
+func set_input_enabled(enabled: bool) -> void:
+	input_enabled = enabled
+	if not enabled:
+		is_orbiting = false
+		_set_captured(false)
 
 
 func is_mouse_captured() -> bool:

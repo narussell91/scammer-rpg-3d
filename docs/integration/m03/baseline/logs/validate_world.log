@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+WARNING: [M03] business manifest missing at res://assets/models/businesses/MANIFEST.json; generic storefronts kept
+     at: push_warning (core/variant/variant_utility.cpp:1034)
+     GDScript backtrace (most recent call first):
+         [0] apply (res://world/lower_east_side/storefront_adapter.gd:19)
+         [1] _add_facades (res://world/lower_east_side/m02_visuals.gd:43)
+         [2] _ready (res://world/lower_east_side/m02_visuals.gd:26)
+scene_contractPASSroot Node3D direct_spawn true entrances 5
+ground_raysPASSorigin_y 0.000 spawn_y 0.082
+spawn_restPASSposition (-18.704, 0.1524, -0.438) ground_hit true
+street_crossingPASSorchard_north_8 travelled 22.2 remaining 0.5 y 0.04 arrived true | orchard_south_8 travelled 17.2 remaining 0.5 y 0.04 arrived true | broome_east_8 travelled 25.9 remaining 0.5 y 0.04 arrived true | broome_west_8 travelled 11.1 remaining 0.5 y 0.04 arrived true
+building_collisionPASSremaining 12.15 m, ray_hit true
+validate_world_EXIT:0

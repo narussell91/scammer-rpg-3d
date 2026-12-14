@@ -1,0 +1,90 @@
+{
+  "status": "PASS_TECHNICAL_PENDING_OWNER_VISUAL",
+  "owner_visual_approval": false,
+  "branch": "integration/godot-m03",
+  "head_sha": "Run git rev-parse HEAD after the final push. This file is inside that commit, so it cannot store the hash.",
+  "asset_counts": {
+    "expected_new_models": 81,
+    "generated": 81,
+    "validated": 5,
+    "validated_note": "Five storefronts are runtime_validated. The other 76 generated models were inspected as contact sheets and only the placed subset was checked in Godot.",
+    "placed_by_category": {
+      "storefronts": 5,
+      "street_furniture_and_vehicles": 15,
+      "litter": 15,
+      "decals": 8,
+      "rejected": 12
+    },
+    "decals_expected": 36,
+    "decals_generated": 36
+  },
+  "tests": "docs/integration/m03/tests.json",
+  "metrics": {
+    "baseline": {
+      "draws_median": 339,
+      "draws_p95": 504,
+      "triangles_median": 123329,
+      "triangles_p95": 196841,
+      "texture_bytes": 11361263,
+      "fps_median_this_session": 60.1,
+      "note": "Draw and triangle counts match the reported M03-B route. This session's vsync locked that baseline at 60.1 fps."
+    },
+    "combined": {
+      "draws_median": 396,
+      "draws_p95": 680,
+      "triangles_median": 126381,
+      "triangles_p95": 202785,
+      "fps_median": 85.07,
+      "frame_ms_median": 11.755,
+      "frame_ms_p95": 13.868,
+      "texture_bytes": 14791037,
+      "facade_batches": 255,
+      "source": "docs/integration/m03/performance.json"
+    },
+    "web": {
+      "chrome": "158.0.8127.109",
+      "webgl": "2.0",
+      "threads": false,
+      "fps_median": 119.0,
+      "frames": 362,
+      "p95_ms": 9.3,
+      "sample": "3 s standing probe after the entrance sweep, not the 30 s route",
+      "pck_bytes": 14474732,
+      "wasm_bytes": 32012415,
+      "js_bytes": 282807,
+      "storefronts_loaded": 5,
+      "missing_loader": false,
+      "keyboard_moved_m": 3.41,
+      "signals": ["lukes", "bar_valentina", "sunday_to_sunday", "dudleys", "kallmeyer"],
+      "save_persistent": true
+    }
+  },
+  "known_flaws": [
+    "Median draws 396 exceed the 350 review line. P95 draws 680. P95 triangles 202785. Stretch target 200 was already missed before integration.",
+    "One graffiti decal crosses the tenant door edge beside Luke's.",
+    "ui_sizes.json reports a 4367 px status height after a post-load 1280 resize. The 1280 reward screenshot shows a normal panel.",
+    "G14 mouse capture was NOT_RUN headless.",
+    "Web frame time is the 3 s probe, not a 30 s Chrome route.",
+    "Chrome logs one empty Uncaught (in promise) with no resource path.",
+    "Owner visual approval is false."
+  ],
+  "assumptions": [
+    "Geographic survey files were not edited. Assets use the existing anchors and yaws.",
+    "Storefront GLB textures are the PNGs Godot extracted beside the meshes. They have to be in the web pack or the signs load without a texture.",
+    "FileAccess.file_exists is false for a GLB inside an exported pack. ResourceLoader.exists is the check that matches load()."
+  ],
+  "blockers": [],
+  "screenshots": "docs/integration/m03/screenshots/poses.json",
+  "run_commands": [
+    "/Applications/Godot.app/Contents/MacOS/Godot --path .",
+    "/Applications/Godot.app/Contents/MacOS/Godot --path . -- --world=res://tests/game/test_environment.tscn"
+  ],
+  "source_hashes": "docs/integration/m03/baseline/geography_sha256.txt",
+  "integration_changes": [
+    "Default world is Broome and Orchard. M01 tests still load the flat fixture.",
+    "Five provisional storefronts replace generic intervals. Door error <= 0.001 m.",
+    "30 urban instances and 8 decals placed. 12 candidates rejected.",
+    "Coffee Run walked on the sidewalks on desktop and in Chrome.",
+    "Web pack includes dynamically loaded JSON, GLBs, and extracted storefront textures, and excludes the unused kit and the test fixture."
+  ]
+}

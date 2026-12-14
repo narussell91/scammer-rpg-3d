@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M03-INTEGRATION",
+  "project": "Scammer RPG II: Get a Job",
+  "repository": "narussell91/scammer-rpg-3d",
+  "branch": "integration/godot-m03",
+  "expected_base_short_sha": "a91c077",
+  "mode": "implementation, not planning",
+  "authority": [
+    "Latest explicit owner instructions",
+    "This integration contract",
+    "M03 shared and agent contracts",
+    "M02 environment contract and accepted v0.2.0 baseline"
+  ],
+  "objective": "Deliver a playable, visually coherent, geographically grounded, weathered Lower East Side vertical slice with five recognizable provisional storefronts, selectively integrated urban assets, first complete favor loop and validated desktop and browser builds. Do not merge main.",
+  "inputs": {
+    "world_head": "64c52571c3defa37f24bfadd95d95a30b83a290c",
+    "gameplay_head": "2780b8a",
+    "art_head": "ebe072e",
+    "main_baseline": "4c32a71",
+    "reported_world_metrics": {
+      "median_draw_calls": 339,
+      "p95_draw_calls": 504,
+      "median_triangles": 123329,
+      "desktop_median_fps": 159,
+      "desktop_p95_ms": 13.9,
+      "texture_mib": 10.8,
+      "chrome_median_fps": 59.9,
+      "pack_bytes": 13398752,
+      "wasm_bytes": 32012415
+    },
+    "reported_game_tests": {
+      "m03_headless": "21/21",
+      "m03_graphical": "21/21",
+      "m01_headless": "16 pass, G14 not run",
+      "m01_graphical": "17/17",
+      "graphical_reload": "not validated"
+    },
+    "read_first": [
+      "docs/m03/M03_SHARED_CONTRACT.json",
+      "docs/m03/M03_GROK_WORLD_TASK.json",
+      "docs/m03/M03_CLAUDE_GAMEPLAY_TASK.json",
+      "docs/m03/M03_CHATGPT_ASSET_TASK.json",
+      "docs/m02/M02_ENVIRONMENT_CONTRACT.json",
+      "docs/world/m03/HANDOFF.md",
+      "docs/game/m03/HANDOFF.json",
+      "docs/game/m03/CHARACTER_WARDROBE.md",
+      "docs/art/m03/HANDOFF.md",
+      "docs/art/m03/URBAN_DETAILS.md",
+      "docs/art/m03/URBAN_EXPANSION.md",
+      "world/geography/normalized/entrance_edges.json",
+      "world/buildings/generated/m02/BUILDING_STYLE_REGISTER.json",
+      "game/main.tscn",
+      "game/main.gd"
+    ]
+  },
+  "coordinate_contract": {
+    "crs": "EPSG:32118, NAD83 / New York Long Island meters",
+    "origin": {
+      "easting_m": 300825.093,
+      "northing_m": 61237.991,
+      "longitude": -73.9902347,
+      "latitude": 40.7181323
+    },
+    "godot_axes": {
+      "X": "east",
+      "Y": "up",
+      "Z": "south"
+    },
+    "blender_axes": {
+      "X": "east",
+      "Y": "north",
+      "Z": "up"
+    },
+    "transform": "Godot (x,y,z) = Blender (x,z,-y). Apply once; glTF Y-up exporter already performs this basis conversion. Validate with asymmetric test fixture.",
+    "local_asset_convention": "Meters; ground anchor at (0,0,0); Blender front -Y becomes glTF/Godot +Z; local facade width along +X. Do not confuse with Godot camera forward -Z.",
+    "extent": "Existing approximately 256.5 x 231.8 m slice; keep complete footprints; 71 registered buildings baseline; no expansion.",
+    "surface_heights": {
+      "building_base_y": 0,
+      "road_y": 0,
+      "sidewalk_nominal_y": 0.1524,
+      "note": "Use actual existing sampled ramp heights for prop placement; do not flatten sidewalk to a constant plane."
+    },
+    "tolerances_proposed": {
+      "footprint_boundary_m": 0.02,
+      "roof_height_m": 0.05,
+      "marker_position_m": 0.0001,
+      "marker_rotation_deg": 0.01,
+      "asset_mount_gap_m": 0.02,
+      "ground_contact_m": 0.02
+    },
+    "requirements": [
+      "Preserve holes, multipart geometry, concavity and shared party edges. No bounding-box substitutions.",
+      "Read actual geometry schema and coordinate order before transformation. Compare at least three known points and round-trip origin.",
+      "Use float coordinates; do not snap street geometry to world axes or grid.",
+      "Roof elevation derives from register height_m/roof_y_m. Floor count is an architectural inference unless sourced; fit floor heights to envelope, never the reverse.",
+      "Keep source data and attribution intact; record any geometry repair separately."
+    ]
+  },
+  "locations": {
+    "source_of_truth": "LOCATION_REGISTER.json and entrance_edges.json; existing marker transforms and metadata.",
+    "rules": [
+      "Treat address/PAD matches as evidence of footprint, not surveyed door. Existing estimated/medium labels remain unless new credible evidence justifies change.",
+      "Never invent logos, typography, names, entrances or exact real-world material claims. Blank fascia is preferable to invented branding.",
+      "If owner-approved photos or authorized references exist, record path/source/date and derive storefront composition; legacy RPG Maker art is reference only, not direct texture input.",
+      "Do not create out-of-scope businesses or expand world.",
+      "Keep visual door aligned with marker projected onto the assigned facade; preserve marker itself. If impossible, flag exception and keep interaction functional."
+    ],
+    "priority": [
+      {
+        "id": "lukes",
+        "bin": "1005447",
+        "address": "261 Broome",
+        "design": "Highest priority; Broome-facing retail interval, separate tenant entry where supported, awning/display proportions informed by owner reference. Do not fill entire building with Luke branding."
+      },
+      {
+        "id": "bar_valentina",
+        "bin": "1005447",
+        "address": "85 Orchard",
+        "design": "Independent Orchard-facing frontage; distinct from Dudleys; do not invent surveyed boundary."
+      },
+      {
+        "id": "dudleys",
+        "bin": "1005447",
+        "address": "85 Orchard",
+        "design": "Separate Orchard frontage interval on same shell; no duplicate building."
+      },
+      {
+        "id": "sunday_to_sunday",
+        "bin": "1005274",
+        "address": "88 Orchard",
+        "design": "Use existing marker and evidence; generic cafe if exact assets unavailable."
+      },
+      {
+        "id": "kallmeyer",
+        "bin": "1005448",
+        "address": "83 Orchard",
+        "design": "Use existing marker; generic boutique if exact assets unavailable."
+      }
+    ],
+    "out_of_scope": [
+      "scarrs",
+      "leisure_centre"
+    ]
+  },
+  "nonnegotiable": [
+    "No final character models, clothing, combat, actual interiors, geography expansion, new quest narrative or production deployment.",
+    "Preserve source geography hashes, all 71 footprints and roof elevations, five entrance IDs and marker transforms, player spawn and public gameplay interfaces. New NPC markers only as supported by actual gameplay code.",
+    "Do not use generated concept images as surveyed reference photographs. Owner accepted provisional concepts for game use, not exact storefront reconstruction. Preserve provenance and uncertainty.",
+    "Do not place rectangular building shells over surveyed geometry or overlay two coplanar storefronts. Do not move actual footprints to fit art.",
+    "Keep main and all three feature branches untouched. Commit only integration branch. No force push, no destructive git operations, no external deployment.",
+    "No blind sleeps, no fabricated tests or metrics; use bounded execution, short status polling and logs; report blockers explicitly."
+  ],
+  "work_packages": [
+    {
+      "id": "I0",
+      "title": "Preflight and baseline",
+      "requirements": [
+        "Check git status, git rev-parse HEAD, merge ancestry of all three heads. Expect clean a91c077 before contract commit; allow descendants containing only contract. Stop on unexplained divergence or dirty worktree; never reset owner work.",
+        "Read all referenced files and discover actual current test entrypoints, storefront adapter schema, NPC spawn logic, build dependencies and export preset. Do not guess file paths if repository differs.",
+        "Record Godot/Blender versions, renderer, hardware, browser, git SHA and geography SHA256. Capture baseline screenshots at actual M03-B poses, and reproduce 30 s route if possible before changes.",
+        "Create docs/integration/m03/PROGRESS.md, record completed gates, commands, failures, next action; update after each package so context compaction cannot lose decisions.",
+        "Keep existing fixture runnable by explicit --world override; check all current regression tests before modifying interfaces."
+      ],
+      "acceptance_gate": [
+        "All three feature heads are ancestors",
+        "Baseline status and commands recorded",
+        "Existing failures distinguished from new regressions"
+      ]
+    },
+    {
+      "id": "I1",
+      "title": "Build and verify 81 new art definitions",
+      "requirements": [
+        "Use Blender background factory startup and --python-exit-code 1, never an active artist session. Execute generate_storefronts.py, generate_urban_details.py, generate_urban_expansion.py in that order under tools/art/businesses/. Inspect source before running. Correct implementation defects, including import paths, material slots, winding, UVs, alpha, bounds, dimensions, origins, budget failures; do not simply raise budgets or suppress assertions.",
+        "Expected inventory: five storefronts, 19 urban details, 57 expansion models; 36 dedicated decal definitions, plus sign/display/frame textures. M02 27 kit models are already present. Validate 81 distinct new GLBs and 81 editable BLEND files, or explicitly enumerate failures; no manifest rows for missing files.",
+        "Validate actual GLB JSON/accessors and transformed geometry, not just file magic. Check finite vertices, valid indices, triangle counts, normals, material references, texture existence and alpha, positive dimensions, pivot, front orientation and no unexpected root transforms. Check asymmetric asset to detect mirrored signage and axis conversion errors.",
+        "Ground anchors min Y=0 within 0.02m; wall_baseline anchors must keep authored mount plane; do not normalize wall attachment heights as ground props. Cars front +Z; bicycles length X; verify sign text readable from intended sides. Save editable source before runtime joining; pack textures; avoid .blend1 backups and duplicate exports.",
+        "Storefront max 2500 triangles and six materials; vehicles max 3000; other expansion max 1800; detail-specific caps in scripts. Measure each. Keep source .blend under ignored tools directory; do not include in browser pack.",
+        "Render actual Blender contact sheets front and oblique with neutral light; inspect every model category, all five storefronts individually, and representative signs, intercoms, vehicles and decals. Fix obvious blocky vehicle silhouettes, inverted glass, unreadable signage, floating geometry, canopy seams, non-manifold issues affecting rendering. Low-poly early-2000s style, not photoreal or voxel.",
+        "Generate MANIFEST.json, DETAIL_MANIFEST.json, EXPANSION_MANIFEST.json with measured values and provisional source status. Verify paths relative to repo and res://; only publish after successful outputs. Commit source fixes and validated binaries in scoped commits."
+      ],
+      "acceptance_gate": [
+        "81 models generated or enumerated blocker",
+        "All successful assets pass structural validation",
+        "Actual renders reviewed, no claimed final visual approval"
+      ]
+    },
+    {
+      "id": "I2",
+      "title": "Pilot storefront integration",
+      "requirements": [
+        "Inspect the actual M03-B adapter and fixture test; use its schema rather than adding a competing replacement system. Preserve generic fallback on missing/invalid asset. Ensure real manifest is included in export.",
+        "For BIN 1005447, derive commercial intervals independently from actual footprint edges, style register, existing ground-floor holes and projected markers. Luke Broome-facing, Bar Valentina and Dudleys distinct Orchard intervals; no overlapping bays or invented exact boundary. Sunday to Sunday BIN1005274, Kallmeyer BIN1005448.",
+        "Compute local frame using outward normal and edge tangent; asset +Z outward, +Y up; ensure determinant positive and sign readable. Transform using actual ground elevation, midpoint and rotation; do not apply Blender conversion twice. Rebuild with spec overrides if frontage width/height/door fraction differs. Preserve fixed door width and human proportions rather than stretching entire GLB.",
+        "Visual door center should align to marker projected onto commercial interval, target <=0.25m lateral error where feasible; do not move marker to art. If impossible document exception and keep interaction usable. Preserve residential entries, upper facade, fire escapes, neighboring businesses and corner continuity.",
+        "Remove only superseded generic ground-floor commercial surfaces; no hidden facade visible behind windows, no coplanar panels, no holes into void. Preserve collision shells and original building envelope. Mount storefront relative to actual sidewalk; check curb/ramp variation and awning clearance >=2.1m where pedestrian path exists.",
+        "Pilot Luke first; capture front, oblique, player approach and adjacent corner. Inspect sign, entrance alignment, glass depth illusion, material readability in shadow, grime and seams. Run five entrance signal tests. Only expand after pilot passes.",
+        "Integrate remaining four businesses with same checks; verify three businesses sharing BIN1005447 remain separate and corner returns do not duplicate the building. Only use existing approved provisional branding; exact typography and facade dimensions not verified."
+      ],
+      "acceptance_gate": [
+        "Pilot passes before bulk placement",
+        "Five distinct commercial modules render with no overlap or blocking",
+        "All five entrance signals work",
+        "Visual approval remains owner-pending"
+      ]
+    },
+    {
+      "id": "I3",
+      "title": "Urban dressing with spatial constraints",
+      "requirements": [
+        "Create deterministic placement register for all new instances: asset_id, path, position_xyz, rotation_y or full transform, mount type, source confidence, seed, clearance, collision policy, reason, optional building_id/business_id. Do not change original survey files. Use actual road, sidewalk, frontage and roof polygons plus runtime surface sampling.",
+        "Place priority details first: intercoms, readable street names, garbage and litter, stickers/tags, varied trees, drains/manholes, cellar doors, parked vehicles and storefront accessories. Select subset of library; do not instantiate every model just because it exists.",
+        "Preserve target clear pedestrian corridor >=1.5m where geometry permits; keep existing narrow paths no worse; keep entry approaches and objective/NPC positions clear. Use geometry intersection checks and runtime capsule sweeps. Reject prop if no safe site; record rejection reason. No uniform random scattering.",
+        "Keep garbage/litter clustered near curb and service edges, away from doors and crossings; initial density 1\u20133 small litter pieces per chosen cluster, not every meter. Use low-poly bags, cardboard, cups and cans; vary yaw and deterministic seed. Replace existing bins/trees selectively rather than doubling them.",
+        "Intercoms mount to tenant jambs bottom 1.10\u20131.25m above local sidewalk, outward normal, no collision; door hardware at appropriate door height. Do not attach to glass or invent residential entry. Conduits/drainpipes follow wall, avoid windows and signage. Window blinds/curtains behind window plane, not on top of fire escape geometry.",
+        "Street signs use Broome/Orchard names and actual street tangents, not assumed right-angle roads. Rotate individual blades if necessary. Traffic and parking signs, lane directions and crosswalks require source evidence or explicit provisional game-design status; do not claim surveyed placement. Prefer omit unsupported direction arrows.",
+        "Parked cars align to curb tangent, wheels on road, not sidewalk; leave crossing and hydrant clearance; use sparse placement, no moving traffic. Verify no vehicle overlap or blocked route. Bikes near plausible racks/poles, not in path; simple proxies only if required. Treat all placements as fictional unless verified.",
+        "Manhole/drain/marking surfaces flush or 0.002\u20130.01m above road to avoid z-fighting, sample local surface. No collision holes. Cellar doors must fit actual clear frontage; no obstruction. Roof tanks use actual roof heights and area, avoid clipping parapets, no claim of surveyed presence.",
+        "Scaffolding is optional: only if enough clearance, no diagonal brace crossing pedestrian path, min clear height 2.1m, simple pole proxies. No fabricated actual construction claim. Commercial tables/chairs/umbrellas only where clear path remains; skip if not feasible. No merchandise clothing models.",
+        "Tree trunks grounded and clear of facades/awnings, canopy clearance checked; replace existing trees. Keep color and silhouette variation understated. Do not place dense identical geometric spheres.",
+        "Weathering: use original fictional tags/stickers sparingly on shutters, utility boxes, poles and lower walls; avoid implying actual named business vandalism. Add sidewalk cracks, gum, grime, oil, worn patches, torn posters in plausible clusters. Use alpha-scissor meshes or baked atlas, not Forward+-only decals. No obvious repeating checkerboard, floating decals or z-fighting. Avoid excessive grime on every surface.",
+        "Preserve early-2000s game art direction: natural muted brick, weathered paint, readable storefronts, restrained contrast and shadows. No photoreal textures pasted across whole facades, excessive neon, or invented fake storefront names. Make street feel lived in rather than a prop showroom."
+      ],
+      "acceptance_gate": [
+        "Placement manifest reproducible",
+        "No blocked routes/doors or duplicate props",
+        "Ground and wall attachments pass",
+        "Street-level visual review shows intentional variety"
+      ]
+    },
+    {
+      "id": "I4",
+      "title": "Gameplay composition and NPC positioning",
+      "requirements": [
+        "Set game/main.tscn world_scene to res://world/lower_east_side/broome_orchard.tscn; keep explicit fixture --world launch. Check browser export includes default scene and excludes no required runtime resource. Resolve missing fixture log from M03-B without breaking tests.",
+        "Inspect Claude gameplay adapter for optional NpcSpawns support; if absent implement minimal backward-compatible extension with existing fallback. Add intentional placements near Luke within safe sidewalk or approved exterior meeting points; do not line up six NPCs if avoidable, do not invent accessible interiors. Luke and coffee pickup must remain obvious and reachable.",
+        "Preserve six staff IDs, existing dialogue/quest data and draft coffee run. Do not activate remaining five favors or change rewards. Keep movement/camera freeze only while dialogue active, resume correctly, no overlapping interact prompts or duplicate signal binding.",
+        "Validate actual keyboard route from spawn to Luke, accept Coffee Run, walk to Sunday to Sunday pickup, return to Luke, receive +30 Luke reputation and +$5 once. Cash 20\u219225, objective inventory added then consumed according to actual quest spec, trial remains locked. Repeat interactions and invalid order tests.",
+        "Check F5 save/F9 load and automatic reload on relaunch using isolated test save directory, not owner save. Confirm cash/reputation/quest persistence, no second reward, corrupted save handled as documented. Test new-game and cancel behavior, UI resize 1280x720 and 640x360."
+      ],
+      "acceptance_gate": [
+        "Real world is default without missing-resource error",
+        "Full favor loop walked, not teleported",
+        "Save/relaunch graphical evidence or explicit blocker",
+        "Existing fixture and all baseline tests retained"
+      ]
+    },
+    {
+      "id": "I5",
+      "title": "Rendering and web packaging",
+      "requirements": [
+        "Preserve 36m facade batching and existing MultiMesh; spatially batch repeated props/materials and decals, keep collision separate. Avoid one mesh per sticker/litter item and one city-wide mesh; preserve culling. Reduce material variants/texture duplication where practical without degrading architecture.",
+        "Only package assets actually used by runtime plus necessary optional fallbacks. Explicitly include dynamically loaded manifest JSON/GLBs/textures and gameplay data; exclude unused kit, source BLEND, generator scripts, screenshots and test fixtures unless runtime dependency. Check actual PCK contents or resource loads. No production hosting changes.",
+        "Use Godot Compatibility single-threaded Web export; local HTTP server bounded, ensure port free, clean shutdown. Test Chrome via actual keyboard/mouse input, browser console, loading without --world override, all five business signals, complete coffee loop, save/reload within same origin. If browser storage unavailable report exact blocker. Do not claim desktop tests as web tests.",
+        "Repeat same 30s route at 1280x720, same camera poses, hardware, VSync and shadow settings; compare against reported M03-B 339 median draws, 504 p95, 123329 triangles, 159 FPS, 13.9ms p95, 10.8MiB textures and Chrome 59.9 FPS. Record actual before/after, median and p95, worst-case corner view, asset bytes, browser version and console errors.",
+        "Performance targets: median draws <=350 review, <=200 stretch, median visible triangles <=200000, texture memory <=64MiB, desktop median >=60fps and p95 <=25ms, web median >=30fps and p95 <=50ms. If new art exceeds review line, optimize batches/placement first; document exceptions with visual/performance rationale. Do not silently reduce visual quality or remove priority storefronts to hit targets.",
+        "Report pack/wasm sizes separately and compressed transfer size only if actually measured. Compare M03-B pack 13,398,752 bytes and wasm 32,012,415 bytes; avoid claiming network speed from raw file size."
+      ],
+      "acceptance_gate": [
+        "Desktop and browser measured on combined build",
+        "No missing runtime resources or shader failures",
+        "Targets evaluated, exceptions documented"
+      ]
+    },
+    {
+      "id": "I6",
+      "title": "Regression, evidence and delivery",
+      "requirements": [
+        "Run actual existing M01 and M03 gameplay suites headless and graphical if available, geography and M02 geometry checks, M03-B world tests, new asset/placement/manifest validation and combined quest tests. Discover exact commands from handoffs and repository. Keep existing tests unchanged unless necessary; explain any test edits.",
+        "Use bounded process timeouts and direct log/process inspection; never blind sleep minutes. Report pass/fail/not_run distinctly. Mouse capture requires display; no headless pass claim. Record failed attempts and subsequent fixes without conflating them with successful runs.",
+        "Capture actual Godot screenshots with pose metadata: overhead, all four arms, Luke straight and oblique, Bar Valentina, Dudleys, Sunday to Sunday, Kallmeyer, tenant intercom, curb clutter, parked vehicle, tree/sign, graffiti/decals, boundary, player spawn, NPC dialogue, quest accepted, pickup, reward/status, saved/reloaded, wide and narrow UI, browser default launch. Capture before/after matched views. No Blender renders presented as runtime screenshots.",
+        "Inspect screenshots for sky holes, floating props, clipping, mirrored signs, black glass, z-fighting, facade gaps, duplicated doors, inaccessible NPCs, excessive clutter and boundary artifacts. Fix blockers; record visual deficiencies and owner approval pending.",
+        "Write docs/integration/m03/HANDOFF.md and HANDOFF.json, tests.json, performance.json, placement manifest reference, screenshots/poses.json, asset contact sheets, exact build/run commands and known limitations. Use git rev-parse HEAD instruction rather than impossible self-referential commit SHA.",
+        "Commit in logical groups (asset build fixes, validated binaries, storefront integration, urban placement, gameplay composition, tests/evidence). Check git diff --check and clean status, push only integration/godot-m03. Do not merge main or tag. Final report includes branch, full HEAD, clean status, metrics, asset counts, placement counts, actual tests, remaining flaws and owner review instructions."
+      ],
+      "acceptance_gate": [
+        "No unexplained dirty worktree",
+        "Integration branch pushed",
+        "Technical status PASS/FAIL/PARTIAL based on actual evidence",
+        "owner_visual_approval=false until Nate explicitly approves"
+      ]
+    }
+  ],
+  "completion_schema": {
+    "status": "PASS_TECHNICAL_PENDING_OWNER_VISUAL | PARTIAL | FAIL",
+    "owner_visual_approval": false,
+    "branch": "integration/godot-m03",
+    "head_sha": "report actual final git rev-parse HEAD outside committed self-referential file",
+    "asset_counts": {
+      "expected_new_models": 81,
+      "generated": null,
+      "validated": null,
+      "placed_by_category": {},
+      "decals_expected": 36
+    },
+    "tests": [
+      {
+        "name": "",
+        "command": "",
+        "status": "PASS|FAIL|NOT_RUN",
+        "evidence_path": "",
+        "notes": ""
+      }
+    ],
+    "metrics": {
+      "baseline": {},
+      "combined": {},
+      "web": {}
+    },
+    "known_flaws": [],
+    "assumptions": [],
+    "blockers": [],
+    "screenshots": [],
+    "run_commands": [],
+    "source_hashes": {},
+    "integration_changes": []
+  }
+}

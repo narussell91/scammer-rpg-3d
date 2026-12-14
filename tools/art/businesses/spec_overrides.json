@@ -1,0 +1,7 @@
+{
+  "lukes": {"width": 12.774, "height": 3.7, "door": 0.3974, "bays": 4},
+  "bar_valentina": {"width": 17.515, "height": 3.7, "door": 0.6992, "bays": 5},
+  "dudleys": {"width": 6.737, "height": 3.7, "door": 0.8193, "bays": 3},
+  "sunday_to_sunday": {"width": 5.487, "height": 3.7, "door": 0.4955, "bays": 2},
+  "kallmeyer": {"width": 13.245, "height": 3.7, "door": 0.5577, "bays": 4}
+}
