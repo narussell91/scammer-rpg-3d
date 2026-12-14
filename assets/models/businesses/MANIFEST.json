@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "business_id": "lukes",
+      "path": "res://assets/models/businesses/lukes.glb",
+      "width_m": 12.774,
+      "height_m": 3.7,
+      "depth_m": 0.25,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [
+        "https://lukes.store/pages/about-luke",
+        "Owner accepted generated concept art for provisional game use; not a verified photo"
+      ],
+      "triangle_count": 276,
+      "material_slots": 5,
+      "verification_status": "runtime_validated",
+      "building_id": "bin:1005447",
+      "door_center_x_m": -1.311,
+      "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+    },
+    {
+      "business_id": "bar_valentina",
+      "path": "res://assets/models/businesses/bar_valentina.glb",
+      "width_m": 17.515,
+      "height_m": 3.7,
+      "depth_m": 0.84,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [
+        "https://barvalentinanyc.com/",
+        "Owner accepted generated concept art for provisional game use; not a verified photo"
+      ],
+      "triangle_count": 444,
+      "material_slots": 6,
+      "verification_status": "runtime_validated",
+      "building_id": "bin:1005447",
+      "door_center_x_m": 3.489,
+      "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+    },
+    {
+      "business_id": "dudleys",
+      "path": "res://assets/models/businesses/dudleys.glb",
+      "width_m": 6.737,
+      "height_m": 3.7,
+      "depth_m": 0.84,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [
+        "https://www.dudleysnyc.com/",
+        "Owner accepted generated concept art for provisional game use; not a verified photo"
+      ],
+      "triangle_count": 444,
+      "material_slots": 6,
+      "verification_status": "runtime_validated",
+      "building_id": "bin:1005447",
+      "door_center_x_m": 2.151,
+      "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+    },
+    {
+      "business_id": "sunday_to_sunday",
+      "path": "res://assets/models/businesses/sunday_to_sunday.glb",
+      "width_m": 5.487,
+      "height_m": 3.7,
+      "depth_m": 0.84,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [
+        "https://sundaytosundaynyc.com/",
+        "Owner accepted generated concept art for provisional game use; not a verified photo"
+      ],
+      "triangle_count": 252,
+      "material_slots": 6,
+      "verification_status": "runtime_validated",
+      "building_id": "bin:1005274",
+      "door_center_x_m": -0.025,
+      "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+    },
+    {
+      "business_id": "kallmeyer",
+      "path": "res://assets/models/businesses/kallmeyer.glb",
+      "width_m": 13.245,
+      "height_m": 3.7,
+      "depth_m": 0.25,
+      "anchor": "frontage_midpoint_ground",
+      "front": "+Z",
+      "source_status": "provisional",
+      "source_refs": [
+        "https://kallmeyer.nyc/shop",
+        "Owner accepted generated concept art for provisional game use; not a verified photo"
+      ],
+      "triangle_count": 324,
+      "material_slots": 5,
+      "verification_status": "runtime_validated",
+      "building_id": "bin:1005448",
+      "door_center_x_m": 0.764,
+      "placement_note": "Align with confirmed commercial interval, regenerate width/door ratio if required; do not cover tenant entrance. No decorative collision."
+    }
+  ]
+}
