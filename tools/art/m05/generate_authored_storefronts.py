@@ -273,7 +273,7 @@ def colbo():
 def leisure():
     w=5.25;h=3.75;room(w,3.45,2.5)
     ornament(-2.50,h,"black");pier(2.45,.28,h,"black")
-    box("Right recessed portal wall",(1.92,.02,1.83),(1.06,.28,3.66),"black","01_MASONRY")
+    box("Left portal jamb",(1.33,.02,1.83),(.25,.28,3.66),"black","01_MASONRY")
     box("Portal top",(1.92,.03,3.10),(1.08,.40,1.25),"black")
     # White scalloped overlapping shingle canopy, flat low-poly strips.
     profile("Sloped shingle canopy",-2.31,1.15,[(.04,2.91),(-.57,2.91),(-.08,3.69),(.04,3.69)],"cream")
@@ -340,22 +340,17 @@ def sunday():
     # Remove solid left return that would obscure the corner shop glazing.
     for o in list(C["05_DISPLAY"].objects):
         if o.name.startswith("Interior return") and o.location.x<0:bpy.data.objects.remove(o,do_unlink=True)
-    box("White brick upper mass",(0,d/2,4.73),(w,d,3.06),"white_brick","08_UPPER_FACADE",.96)
-    for z,hh in ((3.25,.22),(6.16,.19),(5.99,.10)):box("Front stone belt",(0,-.09,z),(w+.12,.28,hh),"stone","08_UPPER_FACADE")
+    # Keep the street-facing corner clipped rather than a perfectly square box.
+    outline=[(-w/2,.36),(-w/2+.36,0),(w/2,0),(w/2,d),(-w/2,d)]
+    vv=[(x,y,z) for z in (3.20,6.26) for x,y in outline]
+    ff=[(4,3,2,1,0),(5,6,7,8,9)]+[(i,(i+1)%5,(i+1)%5+5,i+5) for i in range(5)]
+    mesh("White brick clipped upper corner",vv,ff,"white_brick","08_UPPER_FACADE")
+    for z,hh in ((3.25,.22),(6.16,.19),(5.99,.10)):
+        box("Front stone belt",(.18,-.09,z),(w-.24,.28,hh),"stone","08_UPPER_FACADE")
+        box("Return stone belt",(-w/2-.05,2.18,z),(.28,3.70,hh),"stone","08_UPPER_FACADE")
+        o=box("Clipped corner belt",(-w/2+.18,.18,z),(.55,.22,hh),"stone","08_UPPER_FACADE");o.rotation_euler.z=-math.pi/4
     for x in (-2.00,.0,1.98):upper_window(x,4.65,1.06,1.62,False)
     ac(1.98,3.97)
-    # Rotate independent return components around the left front corner.
-    def turn_new(fn):
-        old={o.as_pointer() for o in S.objects};fn();bpy.context.view_layer.update()
-        from mathutils import Matrix
-        T=Matrix.Translation(Vector((-w/2,0,0)))@Matrix.Rotation(-math.pi/2,4,"Z")
-        # Local +X maps to -Y with -90; use +90 to run along rear +Y.
-        T=Matrix.Translation(Vector((-w/2,0,0)))@Matrix.Rotation(math.pi/2,4,"Z")
-        # Local outward -Y maps to +X with +90, which faces into building.
-        # Mirror local X before rotation so +X maps to +Y while front faces -X.
-        T=Matrix.Translation(Vector((-w/2,0,0)))@Matrix.Rotation(-math.pi/2,4,"Z")@Matrix.Diagonal((-1,1,1,1))
-        for o in S.objects:
-            if o.as_pointer() not in old:o.matrix_world=T@o.matrix_world
     # Use direct local front coordinates for return, x=-depth to 0, rotate -90.
     def return_parts():
         window(-3.80,-.30,.30,2.66,"cream",-.04,True,3)
