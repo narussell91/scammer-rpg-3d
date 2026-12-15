@@ -1,0 +1,75 @@
+{
+  "asset_specification": {
+    "style_id": "retro_low_poly_game_asset",
+    "version": "1.0.0",
+    "target_aesthetic": "Early-2000s PS2 / PC video game environment prop (GTA III, Vice City, Max Payne, KOTOR)",
+    "intended_use_case": "Modular 3D architectural asset recreation in Blender / retro game engines"
+  },
+  "geometry_constraints": {
+    "polygon_budget": {
+      "target_triangles": "800 - 2,500 tris",
+      "mesh_type": "Low-poly, chunky, faceted geometry",
+      "topology_rules": [
+        "Visible hard edges and triangulation",
+        "Flat geometric planes and extruded basic primitives (boxes, cylinders, wedges)",
+        "No smooth curves, sub-D, or high-density bevels",
+        "Alpha-tested 1-bit cutout planes for complex silhouettes (ladders, fire escapes, plant foliage)"
+      ]
+    },
+    "scale_and_bounding": {
+      "format": "Isolated modular architectural chunk / facade setpiece",
+      "ground_plane": "Chunky, flat polygonal sidewalk / curb base slab",
+      "back_and_roof_handling": "Flat, cut modular geometry bounds typical of game engine environment kits"
+    }
+  },
+  "texture_and_shading_profile": {
+    "resolution": "128x128 to 256x256 pixel diffuse texture sheets (crunchy, visible texels, pixelated)",
+    "color_and_lighting": {
+      "shading_model": "Flat-shaded / vertex-lit baked lighting",
+      "pbr": false,
+      "specular_maps": false,
+      "normal_maps": false,
+      "texture_style": "Hand-painted / low-res photo source with baked directional shading and ambient occlusion painted directly onto the diffuse map"
+    },
+    "artifacts": "Slight affine texture warping, low-bit color depth, visible polygon seams, retro texture stretching"
+  },
+  "viewport_environment": {
+    "canvas_type": "3D modeling viewport (Blender / Game Engine Asset Viewer)",
+    "background_color": "#D3D3D3 (Neutral light-gray, hex #D0D0D0)",
+    "ground_grid": {
+      "visible": true,
+      "type": "Orthogonal perspective grid lines (isometric / 3D editor floor grid)",
+      "origin_indicator": "RGB Transform Axis Gizmo (X: Red, Y: Green, Z: Blue in corner/origin)"
+    },
+    "camera_framing": {
+      "angle": "3/4 axonometric or slight elevated perspective view (35-45 degree angle)",
+      "framing": "Standalone isolated model asset centered on the grid floor"
+    }
+  },
+  "prompt_template": {
+    "base_template": "An authentic low-poly early-2000s 3D video game model asset of {subject_description}, viewed from a 3/4 perspective inside a 3D modeling viewport on a neutral light-gray 3D grid floor ready for Blender import. Stylized after the low-polygon, crunchy 2001–2003 PS2 / PC game aesthetic seen in retro game titles (low-res blocky geometry, visible polygonal facets, and heavily pixelated diffuse textures). The model is a standalone, modular environment setpiece on a flat concrete base slab: {architectural_features_and_geometry}. Features {signage_and_text} with low-resolution pixelated lettering. Includes {low_poly_props_and_npcs} rendered in angular, faceted early-3D game geometry with flat vertex shading. Displayed as an isolated 3D asset centered on a light-gray Blender viewport grid with subtle perspective ground lines and a small 3D RGB transform axis gizmo in the corner. Chunky, angular, faceted 3D geometry with 256x256 pixelated textures, zero modern shading, pure early-2000s retro game asset view.",
+    "variables": {
+      "subject_description": "Storefront, building facade, or architectural setpiece from target image",
+      "architectural_features_and_geometry": "Specific low-poly physical elements (awning, red brick, windows, air conditioner, fire escape, doorway)",
+      "signage_and_text": "Exact signage, storefront lettering, and decals verbatim",
+      "low_poly_props_and_npcs": "Faceted figures, potted plants, hydrants, trash cans, or interior shapes"
+    }
+  },
+  "replication_parameters": {
+    "aspect_ratio": "3:4 or 1:1 depending on building proportions",
+    "rendering_engine_emulation": "Blender Viewport / retro software editor",
+    "negative_guidance": "High-poly, photorealistic, 4K, modern PBR materials, smooth ray-traced lighting, cinematic depth of field, real-world photography, real street context, environment background, post-processing film grain"
+  },
+  "reproduction_examples": [
+    {
+      "source_reference": "lukes_storefront",
+      "geometry_features": "Boxy dark awning, left brick wall with blocky lamp, central recessed glass door with low-poly customer in red tracksuit, display window with blocky clothes and angular white sleeping dog",
+      "text": "Luke's BUY SELL TRADE · CLOTHIER · 261"
+    },
+    {
+      "source_reference": "bar_valentina",
+      "geometry_features": "Two-tier red brick facade, multi-segmented fire escape, box awning with '85', rounded canopy, blocky potted plants, low-poly hydrant, low-poly figure in doorway",
+      "text": "BAR VALENTINA"
+    }
+  ]
+}
