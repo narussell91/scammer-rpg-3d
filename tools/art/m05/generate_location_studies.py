@@ -283,7 +283,7 @@ def umbrella(x,y,r,m):
     rod("Umbrella pole",(x,y,0),(x,y,z+.38),.025,"black",c)
     n=8
     v=[(x,y,z+.34)]+[(x+r*math.cos(i*math.tau/n),y+r*math.sin(i*math.tau/n),z) for i in range(n)]
-    # two faces per panel via a thin folded lip; canopy is two-sided.
+    # Thin solidified fabric roof; valance is separate.
     faces=[(0,i+1,(i+1)%n+1) for i in range(n)]
     o=mesh("Faceted umbrella canopy",v,faces,m,c)
     mod=o.modifiers.new("Fabric thickness","SOLIDIFY");mod.thickness=.012
@@ -298,9 +298,9 @@ def seating(x,y,shade=None,red=False):
     rod("Table stem",(x,y,.06),(x,y,.70),.035,"black",c)
     for dx in (-1,1):
         rod("Table foot",(x-.18,y+dx*.18,.06),(x+.18,y-dx*.18,.06),.018,"black",c)
-    for xx in (x-.57,x+.57):
+    for xx,yy,ang in ((x-.57,y,-math.pi/2),(x+.57,y,math.pi/2),(x,y+.58,0)):
         old={ob.as_pointer() for ob in S.objects}
-        chair(xx,y,c)
+        transform_new(lambda:chair(0,0,c),(xx,yy,0),ang)
         if red:
             for ob in S.objects:
                 if ob.as_pointer() not in old and ob.type=="MESH":
@@ -311,9 +311,9 @@ def square_planter(x,y):
     c="09_STREET_PROPS"
     box("Rectangular planter",(x,y,.25),(.68,.55,.50),"black",c)
     box("Recess soil",(x,y,.51),(.56,.45,.025),"brown",c)
-    for j in range(5):
-        a=j*math.tau/5
-        ico("Angular foliage",(x+.17*math.cos(a),y+.13*math.sin(a),.70),(.22,.20,.27),"green" if j%2 else "leaf_light",c)
+    for j in range(8):
+        a=j*math.tau/8
+        ico("Angular foliage",(x+.17*math.cos(a),y+.13*math.sin(a),.70),(.23,.18,.32),"green" if j%2 else "leaf_light",c)
 
 def corner(blue):
     w,d=(8.4,6.6) if blue else (9.2,7.4)
@@ -344,6 +344,8 @@ def corner(blue):
         if not blue:awning(-length/2+.22,length/2-.22,3.08,.91,"wine_canvas",True)
     lower(w,1)
     transform_new(lambda:lower(d,2),(-w/2,d/2,0),-math.pi/2)
+    box("Corner fascia closure",(-w/2-.065,-.065,g-.31),(.26,.26,.61),frame,"01_MASONRY")
+    box("Corner column",(-w/2+.03,.03,1.50),(.25,.25,3.0),frame,"01_MASONRY")
     if blue:label("Editable fascia plaque","CORNER CAFE",0,-.225,g-.31,2.3,.24,"cream")
     else:label("Editable fascia plaque","RED TABLE",0,-.98,2.69,2.1,.13,"cream")
     box("Main counter",(w*.19,d*.60,.53),(w*.44,.77,1.06),"wood","05_DISPLAY")
@@ -373,10 +375,28 @@ def corner(blue):
                 box("Cornice dentil",(-length/2+.16+j*.34,-.18,h-.57),(.13,.14,.12),"stone",c)
         if escape:
             # Landings and ladders stop well above the walking area.
+            ex=length*.22;fw=1.16;depth=.86
+            for j in range(floors+1):
+                z=g+.10+j*step
+                box("Shared fire escape landing",(ex,-.48,z),(fw,depth,.075),"black",c)
+                for xx in (ex-fw/2,ex+fw/2):
+                    rod("Landing upright",(xx,-.91,z),(xx,-.91,z+.81),.016,"black",c,4)
+                    rod("Side rail",(xx,-.91,z+.81),(xx,-.06,z+.81),.018,"black",c,4)
+                rod("Front rail",(ex-fw/2,-.91,z+.81),(ex+fw/2,-.91,z+.81),.019,"black",c,4)
+                for i in range(4):
+                    xx=ex-fw/2+(i+1)*fw/5
+                    rod("Baluster",(xx,-.91,z),(xx,-.91,z+.81),.012,"black",c,4)
             for j in range(floors):
-                fire_escape(length*.22,g+.10+j*step,g+.10+(j+1)*step,1.16)
+                z=g+.10+j*step
+                for xx in (ex-.24,ex+.24):
+                    rod("Ladder side",(xx,-.84,z+.06),(xx,-.21,z+step+.06),.021,"black",c,4)
+                for i in range(10):
+                    t=(i+1)/11;yy=-.84+.63*t;zz=z+.06+step*t
+                    rod("Ladder rung",(ex-.24,yy,zz),(ex+.24,yy,zz),.015,"black",c,4)
     uppers(w,4,not blue)
     transform_new(lambda:uppers(d,3,True),(-w/2,d/2,0),-math.pi/2)
+    for z,hh in ((g+.07,.12),(g+floors*step-.12,.14),(h-.13,.18)):
+        box("Outer cornice corner cap",(-w/2-.10,-.10,z),(.24,.24,hh),"stone" if blue else "red_brick",c,1.0)
     # Rear and party-wall parapets keep the isolated upper study sealed.
     box("Back parapet",(0,d-.10,h-.19),(w,.20,.38),"red_brick",c,1.0)
     box("Party-wall parapet",(w/2-.10,d/2,h-.19),(.20,d,.38),"red_brick",c,1.0)
@@ -399,9 +419,9 @@ if is_corner:
 for j in range(1,round(w/1.1)):
     box("Preview paving seam",(-w/2+j*1.1,-1.55,.002),(.012,3.1,.003),"dark","90_PREVIEW_ONLY")
 def aim(o,t):o.rotation_euler=(Vector(t)-o.location).to_track_quat("-Z","Y").to_euler()
-target=(0,d*.25,h*.46)
-bpy.ops.object.camera_add(location=(-w*1.5,-max(w*1.75,9),h*1.32))
-cam=move(bpy.context.object,"91_REVIEW_CAMERA");aim(cam,target);cam.data.type="ORTHO";cam.data.ortho_scale=max(w*1.8,h*1.44);S.camera=cam
+target=((-1.1 if is_corner else 0),d*.18-.35,h*.43)
+bpy.ops.object.camera_add(location=(-w*1.65,-max(w*2.2,9),h*.90+3.0))
+cam=move(bpy.context.object,"91_REVIEW_CAMERA");aim(cam,target);cam.data.type="ORTHO";cam.data.ortho_scale=max(w*(2.07 if is_corner else 1.35),h*1.72);S.camera=cam
 for pos,power,size in (((3,-7,12),2200,7),((-7,-5,8),1250,6)):
     bpy.ops.object.light_add(type="AREA",location=pos);o=move(bpy.context.object,"91_REVIEW_CAMERA");o.data.energy=power;o.data.shape="DISK";o.data.size=size;aim(o,target)
 S.world=bpy.data.worlds.new("Neutral review");S.world.use_nodes=True
@@ -409,7 +429,7 @@ S.world.node_tree.nodes.get("Background").inputs[0].default_value=(.48,.48,.48,1
 S.world.node_tree.nodes.get("Background").inputs[1].default_value=.75
 try:S.render.engine="BLENDER_EEVEE"
 except TypeError:S.render.engine="BLENDER_EEVEE_NEXT"
-S.render.resolution_x=920;S.render.resolution_y=920;S.render.resolution_percentage=100;S.view_settings.view_transform="Standard"
+S.render.resolution_x=1000;S.render.resolution_y=1000;S.render.resolution_percentage=100;S.view_settings.view_transform="Standard"
 bpy.ops.object.select_all(action="DESELECT")
 def evaluated_stats(objects):
     dg=bpy.context.evaluated_depsgraph_get();tri=0;bounds=[]
@@ -422,7 +442,7 @@ def evaluated_stats(objects):
         ev.to_mesh_clear()
     return {"triangles":tri,"bounds_blender_m":{"min":[round(min(v[i] for v in bounds),3) for i in range(3)],"max":[round(max(v[i] for v in bounds),3) for i in range(3)]}} if bounds else {"triangles":0}
 groups={"ground":("01_MASONRY","02_FRAME","03_DOOR","04_SIGN","05_DISPLAY","06_FIXTURES"),"upper":("08_UPPER_FACADE",),"props":("09_STREET_PROPS",)}
-report={"asset":A.asset,"revision":A.revision,"source":"owner concept image; not survey","study_only":True,"production_integration":False,"owner_visual_approval":False,"axis":"Blender X right, -Y street, Z up; glTF +Z street, +Y up, origin center facade at ground level","concept_width_m":w,"concept_height_m":h,"concept_depth_m":d,"front_door_centers_x_m":doors,"groups":{},"notes":["Provisional dimensions; fit surveyed frontage; no automatic stretching.","Sidewalk and optional glass excluded from GLBs. Upper and props separate. No NPCs or collision meshes. Ground group is a shallow interior visual study, not a navigable real interior.","Fictional provisional signage. Artist finish and evaluated triangle optimization required."]}
+report={"return_door_centers_blender_m":[[-w/2, d/2-(-d/2+.27+2.5*(d-.54)/4),0]] if is_corner else [],"asset":A.asset,"revision":A.revision,"source":"owner concept image; not survey","study_only":True,"production_integration":False,"owner_visual_approval":False,"axis":"Blender X right, -Y street, Z up; glTF +Z street, +Y up, origin center facade at ground level","concept_width_m":w,"concept_height_m":h,"concept_depth_m":d,"front_door_centers_x_m":doors,"groups":{},"notes":["Provisional dimensions; fit surveyed frontage; no automatic stretching.","Sidewalk and optional glass excluded from GLBs. Upper and props separate. No NPCs or collision meshes. Ground group is a shallow interior visual study, not a navigable real interior.","Fictional provisional signage. Artist finish and evaluated triangle optimization required."]}
 for key,cols in groups.items():
     objs=[o for col in cols for o in C[col].objects if o.type in ("MESH","FONT")]
     report["groups"][key]=evaluated_stats(objs)
@@ -442,6 +462,6 @@ bpy.ops.wm.save_as_mainfile(filepath=str(BLEND))
 (OUT/(A.asset+"_"+A.revision+".json")).write_text(json.dumps(report,indent=2)+"\n")
 if A.render:
     if A.cpu_render:
-        S.render.engine="CYCLES";S.cycles.device="CPU";S.cycles.samples=12;S.cycles.use_denoising=True
+        S.render.engine="CYCLES";S.cycles.device="CPU";S.cycles.samples=32;S.cycles.use_denoising=False
     S.render.filepath=str(OUT/(A.asset+"_"+A.revision+".png"));bpy.ops.render.render(write_still=True)
 print(json.dumps(report,indent=2))
