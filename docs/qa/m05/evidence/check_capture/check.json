@@ -1,0 +1,969 @@
+{
+  "set": "linux_llvmpipe",
+  "meta": {
+    "label": "linux_llvmpipe",
+    "commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+    "status": "RENDERED",
+    "engine": "4.8-stable (official)",
+    "display_server": "X11",
+    "os": "Linux 24.04",
+    "renderer": "gl_compatibility",
+    "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+    "adapter_api": "4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+    "project_render_settings": {
+      "msaa_3d": 0,
+      "directional_shadow_size": 4096,
+      "stretch_mode": "canvas_items"
+    }
+  },
+  "images": {
+    "m05_xing_from_orchard_north": {
+      "path": "/tmp/m05/final/capture/m05_xing_from_orchard_north.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7e464d9e5ce0bfbda61ca11ce28986e4ab030d35467a639550294ab15282da18",
+      "mean_luma": 100.2,
+      "channel_std": [
+        48.78,
+        45.52,
+        40.69
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.23)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_xing_from_orchard_south": {
+      "path": "/tmp/m05/final/capture/m05_xing_from_orchard_south.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "694fde2939f9e60e50b7db64f236fc5ccdf540215eb88a3629bdc14d74b96837",
+      "mean_luma": 115.05,
+      "channel_std": [
+        55.76,
+        52.18,
+        45.42
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          178,
+          185,
+          187
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_xing_from_broome_east": {
+      "path": "/tmp/m05/final/capture/m05_xing_from_broome_east.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5dc0354135280a66c34c9b6934f3fd491445fe4d5f5400218724d27752b47770",
+      "mean_luma": 113.78,
+      "channel_std": [
+        61.64,
+        54.53,
+        45.3
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          178,
+          184,
+          187
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_xing_from_broome_west": {
+      "path": "/tmp/m05/final/capture/m05_xing_from_broome_west.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f84f35a01e9e55657b5a7df169712570cc3651ab8850cadb6999821989541491",
+      "mean_luma": 103.68,
+      "channel_std": [
+        52.7,
+        49.52,
+        43.13
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          178,
+          185,
+          187
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_ped_corner_ne": {
+      "path": "/tmp/m05/final/capture/m05_ped_corner_ne.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9c3362e604ef1688f84fb3befb73fd489b704b9e495aa989cb2035cd878552d8",
+      "mean_luma": 121.11,
+      "channel_std": [
+        42.27,
+        40.88,
+        39.15
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.07)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_ped_corner_nw": {
+      "path": "/tmp/m05/final/capture/m05_ped_corner_nw.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2a730730f1c0c164f16af08ddcd30a0ca7d00b7e2245fba28dd11c79c3cfc30d",
+      "mean_luma": 116.83,
+      "channel_std": [
+        36.13,
+        36.44,
+        36.15
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.15)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_ped_corner_se": {
+      "path": "/tmp/m05/final/capture/m05_ped_corner_se.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "bea4d75d30a1a9db545ff3b1d19e6ed17a2095e853c38b7e2026a7e74b83be95",
+      "mean_luma": 126.34,
+      "channel_std": [
+        62.16,
+        56.49,
+        48.95
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.16)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_ped_corner_sw": {
+      "path": "/tmp/m05/final/capture/m05_ped_corner_sw.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "bf3b57ad9f919448e31c6a020df82156ca3798778bb1987f7d08383024ab905c",
+      "mean_luma": 123.07,
+      "channel_std": [
+        54.91,
+        48.68,
+        40.7
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.09)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_sunday_to_sunday_front": {
+      "path": "/tmp/m05/final/capture/m05_shop_sunday_to_sunday_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "05fbaaa381bb9d97fa84aacdf482492c7b742cfa07e3c696f3eb601dafbfc0da",
+      "mean_luma": 81.75,
+      "channel_std": [
+        30.94,
+        27.53,
+        23.69
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_sunday_to_sunday_oblique": {
+      "path": "/tmp/m05/final/capture/m05_shop_sunday_to_sunday_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6ec703f73bb08805e4e19b7ea4ced0b57bd38d08ec186867bcb0ae09ae836989",
+      "mean_luma": 88.32,
+      "channel_std": [
+        45.42,
+        38.02,
+        30.69
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_kallmeyer_front": {
+      "path": "/tmp/m05/final/capture/m05_shop_kallmeyer_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ec1aeda4cbdd50073de12227e5f18a1d4c383c3081c787c1d2fc7cb281fc4a04",
+      "mean_luma": 125.54,
+      "channel_std": [
+        69.05,
+        60.81,
+        47.85
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_kallmeyer_oblique": {
+      "path": "/tmp/m05/final/capture/m05_shop_kallmeyer_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d8d914af2836f2f3f41d7148deee764fdef2470a6d1388f123dba47a3592f200",
+      "mean_luma": 126.74,
+      "channel_std": [
+        65.72,
+        57.53,
+        45.51
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.02)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_bar_valentina_front": {
+      "path": "/tmp/m05/final/capture/m05_shop_bar_valentina_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8df1bde97125b3f1be8422b421bd020850cb65dd60ad42aec661afc9e9ab1145",
+      "mean_luma": 95.48,
+      "channel_std": [
+        64.47,
+        56.67,
+        44.48
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_bar_valentina_oblique": {
+      "path": "/tmp/m05/final/capture/m05_shop_bar_valentina_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4ace4ef0c80bb35f6286f280ef682cb9fe255dafc43b86a2920fe9803c3dc8d0",
+      "mean_luma": 100.49,
+      "channel_std": [
+        63.21,
+        55.69,
+        44.22
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_dudleys_front": {
+      "path": "/tmp/m05/final/capture/m05_shop_dudleys_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4196bde73ac8e851ba0edb79d95fceb83a2e1577fd532f352a2c7ab6a16a6729",
+      "mean_luma": 115.91,
+      "channel_std": [
+        67.78,
+        61.08,
+        49.44
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.01)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_dudleys_oblique": {
+      "path": "/tmp/m05/final/capture/m05_shop_dudleys_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a66ec081bcc96d023bd70f3cf269ae7b26abdd1352a73e06ca47d9af3c3feff6",
+      "mean_luma": 110.66,
+      "channel_std": [
+        63.37,
+        56.82,
+        45.55
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_lukes_front": {
+      "path": "/tmp/m05/final/capture/m05_shop_lukes_front.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a00b1d4e3bec50e988ba75bcf1549525f8d2643d6b58eedf59e0f45bcc2174a6",
+      "mean_luma": 63.87,
+      "channel_std": [
+        17.7,
+        16.37,
+        14.03
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_shop_lukes_oblique": {
+      "path": "/tmp/m05/final/capture/m05_shop_lukes_oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "925c9040a86e08a905d844797adb5f1278a0c943409506797dcd04916631d58f",
+      "mean_luma": 67.45,
+      "channel_std": [
+        22.86,
+        21.12,
+        18.05
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_clear_lukes": {
+      "path": "/tmp/m05/final/capture/m05_clear_lukes.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "85d77729ea06d3aa6648208e965a7ec4524743de16e898178f20c7a004381592",
+      "mean_luma": 62.76,
+      "channel_std": [
+        23.79,
+        19.13,
+        17.32
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_plan_lukes": {
+      "path": "/tmp/m05/final/capture/m05_plan_lukes.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9038503ad08597c26421bff385c6ba6a93ca711a66c4586179adaa962030cd0a",
+      "mean_luma": 120.05,
+      "channel_std": [
+        40.89,
+        35.88,
+        27.5
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_clear_bar_valentina": {
+      "path": "/tmp/m05/final/capture/m05_clear_bar_valentina.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "162d802decab9896f3410f3c59455f31f702544bee0f2d2f16e34a1f2c8d28e4",
+      "mean_luma": 118.87,
+      "channel_std": [
+        78.46,
+        68.11,
+        54.73
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_plan_bar_valentina": {
+      "path": "/tmp/m05/final/capture/m05_plan_bar_valentina.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5d778887999c0cfc27f33067f9c21a9fd29c551ea064a7bf83f11a8565891092",
+      "mean_luma": 140.99,
+      "channel_std": [
+        50.1,
+        43.3,
+        33.93
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_clear_sunday_to_sunday": {
+      "path": "/tmp/m05/final/capture/m05_clear_sunday_to_sunday.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "57eef4d5d8a2c50c5ea91c7af81e8ec541ad0eb0263ef835821030aad7c9bee7",
+      "mean_luma": 76.69,
+      "channel_std": [
+        30.2,
+        26.44,
+        22.98
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_plan_sunday_to_sunday": {
+      "path": "/tmp/m05/final/capture/m05_plan_sunday_to_sunday.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9f91c27e218b5fc0c9884aad64a74b6f7cb8e59f0410c83cc280b2c6f612a797",
+      "mean_luma": 103.02,
+      "channel_std": [
+        27.82,
+        22.76,
+        15.91
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_clear_dudleys": {
+      "path": "/tmp/m05/final/capture/m05_clear_dudleys.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "10d20de2d76f59c21c9142fead6cea48b621b3d1490e24dad77787166a711120",
+      "mean_luma": 138.0,
+      "channel_std": [
+        71.72,
+        64.14,
+        51.8
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.03)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_plan_dudleys": {
+      "path": "/tmp/m05/final/capture/m05_plan_dudleys.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "96da69523a94e1b43b917867ec6aab00b07506bad32d33001fd8b94b64c151dc",
+      "mean_luma": 139.87,
+      "channel_std": [
+        45.77,
+        39.73,
+        30.53
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_clear_kallmeyer": {
+      "path": "/tmp/m05/final/capture/m05_clear_kallmeyer.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2e15586775c8574c4a76594538d34ea11e583152b6a59bf56ea783bbc5f7fa56",
+      "mean_luma": 138.95,
+      "channel_std": [
+        72.32,
+        63.55,
+        50.36
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_plan_kallmeyer": {
+      "path": "/tmp/m05/final/capture/m05_plan_kallmeyer.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "78a962af4b78c3926ff1b7042ae5e89e76c450eae46f893f3137f758cd52092c",
+      "mean_luma": 145.07,
+      "channel_std": [
+        54.31,
+        46.94,
+        35.76
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_party_1005447_1090650": {
+      "path": "/tmp/m05/final/capture/m05_party_1005447_1090650.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "25aa01443adf7fd13d2b015fcf2766d10ce6e85e3f9093a4c2d79840460cd9c4",
+      "mean_luma": 94.42,
+      "channel_std": [
+        29.94,
+        31.35,
+        32.12
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          178,
+          184,
+          187
+        ],
+        "floor_sky_fraction": 0.0018,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_roofline_1005447_1090650": {
+      "path": "/tmp/m05/final/capture/m05_roofline_1005447_1090650.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "498921b65ca9f962779f2e7292528dbaaf7b9c833ef0166b387d549dda9bdb5a",
+      "mean_luma": 93.07,
+      "channel_std": [
+        29.92,
+        27.59,
+        22.52
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_party_1005447_1005448": {
+      "path": "/tmp/m05/final/capture/m05_party_1005447_1005448.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "84d7635378dcb5ff7e7059aa1d4bcd87864f7b802d21537923034728d3069577",
+      "mean_luma": 97.63,
+      "channel_std": [
+        42.39,
+        33.19,
+        27.99
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.15)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_roofline_1005447_1005448": {
+      "path": "/tmp/m05/final/capture/m05_roofline_1005447_1005448.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1157d448428e5f95e1494a4e45c5644951cae574fdd465efd890286be04703af",
+      "mean_luma": 133.03,
+      "channel_std": [
+        53.39,
+        46.04,
+        36.95
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.04)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_party_1005448_1005449": {
+      "path": "/tmp/m05/final/capture/m05_party_1005448_1005449.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "47a4683574f38b64bd983569bfe586aaed736caad03e9b0963223278a2729b08",
+      "mean_luma": 116.04,
+      "channel_std": [
+        41.66,
+        30.4,
+        28.51
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          177,
+          184,
+          187
+        ],
+        "floor_sky_fraction": 0.0015,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_roofline_1005448_1005449": {
+      "path": "/tmp/m05/final/capture/m05_roofline_1005448_1005449.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6bfdb5814f6c50be9f005ffbaa316918b4ca8a15e824c941da19433042fafa71",
+      "mean_luma": 139.76,
+      "channel_std": [
+        50.66,
+        42.27,
+        34.07
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.16)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_party_1005274_1005273": {
+      "path": "/tmp/m05/final/capture/m05_party_1005274_1005273.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "eec2f9fc93a7ed619ed31817a3c7892bd03431f9c4b9e64a6fea9bca6dde7747",
+      "mean_luma": 111.21,
+      "channel_std": [
+        49.72,
+        48.2,
+        46.75
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          177,
+          184,
+          187
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_roofline_1005274_1005273": {
+      "path": "/tmp/m05/final/capture/m05_roofline_1005274_1005273.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f901b8affbd09ed0ab3679db37afd8306790986eb214c31687fd2eaea09050fc",
+      "mean_luma": 108.82,
+      "channel_std": [
+        38.05,
+        33.57,
+        26.61
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_party_1005274_1005275": {
+      "path": "/tmp/m05/final/capture/m05_party_1005274_1005275.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a9e12f8226485e70858de5fe93a28619b5fa116fa2895c7a00e8fc16d723eddb",
+      "mean_luma": 84.85,
+      "channel_std": [
+        32.82,
+        33.24,
+        33.3
+      ],
+      "sky_floor": {
+        "checked": true,
+        "sky_rgb": [
+          177,
+          184,
+          187
+        ],
+        "floor_sky_fraction": 0.0,
+        "warn": false
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_roofline_1005274_1005275": {
+      "path": "/tmp/m05/final/capture/m05_roofline_1005274_1005275.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6bed9d1f1a5914d0665cfc5b23c0853b2acf7caab75cdbd5579e0ccb54173a9e",
+      "mean_luma": 84.98,
+      "channel_std": [
+        20.42,
+        17.44,
+        14.01
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_party_1005298_1005284": {
+      "path": "/tmp/m05/final/capture/m05_party_1005298_1005284.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7352cdf2cb947441973053cb834d0a0a3bc4f32d4d0f48674b052909aabae310",
+      "mean_luma": 86.84,
+      "channel_std": [
+        25.38,
+        24.66,
+        24.06
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.24)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_roofline_1005298_1005284": {
+      "path": "/tmp/m05/final/capture/m05_roofline_1005298_1005284.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b2996f86dd0569840bb26c4dc33214bd10500b147ffe20153dc71c66d88ef762",
+      "mean_luma": 90.82,
+      "channel_std": [
+        19.15,
+        16.45,
+        13.04
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_pilot_plan": {
+      "path": "/tmp/m05/final/capture/m05_pilot_plan.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b12e90f66c0df29c2b06e49374fa5eb3e18574b81ece83c92af00304cdf3f998",
+      "mean_luma": 154.5,
+      "channel_std": [
+        37.9,
+        33.54,
+        25.76
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_corner_ne": {
+      "path": "/tmp/m05/final/capture/m05_tp_corner_ne.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1c518780fc9dc63766868adf8bcd9295c7f8dd3cdda3a2c19dd4077935b66d93",
+      "mean_luma": 95.42,
+      "channel_std": [
+        61.65,
+        50.4,
+        43.27
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [
+        "repeat capture of the same pose produced a different image (non-deterministic)"
+      ],
+      "status": "WARN"
+    },
+    "m05_tp_corner_nw": {
+      "path": "/tmp/m05/final/capture/m05_tp_corner_nw.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1c4560349afdce4e324a1f59e1ab40b9a5aa153461699ee162c17653d8538f79",
+      "mean_luma": 108.45,
+      "channel_std": [
+        32.09,
+        30.15,
+        25.04
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_corner_se": {
+      "path": "/tmp/m05/final/capture/m05_tp_corner_se.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d3a421d89e238e54da0fdb6261e7d2010966e89942bba3dcc7a013596dfba591",
+      "mean_luma": 66.44,
+      "channel_std": [
+        38.15,
+        47.05,
+        40.01
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.03)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_corner_sw": {
+      "path": "/tmp/m05/final/capture/m05_tp_corner_sw.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c89ea3c22e11150fc3384ae1fffff9d6f4fc24f6571c0c00bc13cced57a92061",
+      "mean_luma": 86.3,
+      "channel_std": [
+        51.4,
+        44.89,
+        37.58
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_entrance_lukes": {
+      "path": "/tmp/m05/final/capture/m05_tp_entrance_lukes.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1e8f82aab37814bc5ade9267c676f79db649c5bc4194de8ec87de9f3a8482187",
+      "mean_luma": 73.16,
+      "channel_std": [
+        30.84,
+        28.44,
+        24.17
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_entrance_bar_valentina": {
+      "path": "/tmp/m05/final/capture/m05_tp_entrance_bar_valentina.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2560bf4c129273431899ccaf952b843c00672da98cf33f6ab4cc553e6bdd3e7d",
+      "mean_luma": 110.32,
+      "channel_std": [
+        57.87,
+        51.47,
+        41.47
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_entrance_sunday_to_sunday": {
+      "path": "/tmp/m05/final/capture/m05_tp_entrance_sunday_to_sunday.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "eea4726e0b960213f89ff8490b0f53cfe74b85452b5f70d5f8d7339dc2f808ae",
+      "mean_luma": 77.12,
+      "channel_std": [
+        34.01,
+        28.76,
+        23.38
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.00)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_entrance_dudleys": {
+      "path": "/tmp/m05/final/capture/m05_tp_entrance_dudleys.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "77893d87f7fc0442754eaef2351abf759c402931574def3536dd96e81a9ecc2a",
+      "mean_luma": 120.75,
+      "channel_std": [
+        54.65,
+        48.48,
+        39.45
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.02)"
+      },
+      "warnings": [],
+      "status": "OK"
+    },
+    "m05_tp_entrance_kallmeyer": {
+      "path": "/tmp/m05/final/capture/m05_tp_entrance_kallmeyer.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a83f9f84311a5a684b895d1eadab58ba1f825d5d27260da47a530b6d9547dee9",
+      "mean_luma": 120.93,
+      "channel_std": [
+        61.37,
+        53.52,
+        41.63
+      ],
+      "sky_floor": {
+        "checked": false,
+        "reason": "sky not visible in top rows (0.01)"
+      },
+      "warnings": [],
+      "status": "OK"
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "m05_tp_corner_ne: repeat capture of the same pose produced a different image (non-deterministic)"
+  ]
+}

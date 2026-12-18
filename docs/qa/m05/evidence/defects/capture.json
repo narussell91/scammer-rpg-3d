@@ -1,0 +1,597 @@
+{
+  "tool": "m04-capture/1",
+  "status": "RENDERED",
+  "message": "",
+  "label": "linux_llvmpipe_defects",
+  "commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+  "poses": "/tmp/m05/final/defect_poses.json",
+  "pose_manifest_source_commit": "",
+  "engine": "4.8-stable (official)",
+  "display_server": "X11",
+  "os": "Linux 24.04",
+  "renderer": "gl_compatibility",
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "adapter_vendor": "Mesa",
+  "adapter_api": "4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+  "resolution_requested": [
+    1280,
+    720
+  ],
+  "window_size": [
+    1280,
+    720
+  ],
+  "vsync_mode": 0,
+  "physics_ticks_per_second": 60,
+  "fixed_fps_flag": 0,
+  "project_render_settings": {
+    "msaa_3d": 0,
+    "directional_shadow_size": 4096,
+    "stretch_mode": "canvas_items"
+  },
+  "lighting_state": {
+    "directional_lights": [
+      {
+        "path": "Environment/Sun",
+        "rotation_deg": [
+          -52.0,
+          28.0,
+          0.0
+        ],
+        "energy": 1.10000002384186,
+        "color": "f2e0c2ff",
+        "shadow": true,
+        "shadow_mode": 1
+      }
+    ],
+    "environments": [
+      {
+        "path": "Environment/WorldEnvironment",
+        "background_mode": 2,
+        "ambient_source": 2,
+        "ambient_energy": 0.620000004768372,
+        "tonemap": 0,
+        "fog": true,
+        "glow": false,
+        "ssao": false
+      }
+    ]
+  },
+  "elapsed_ms": 28286,
+  "errors": [],
+  "images": [
+    {
+      "id": "defect_facade_seam_crack-001",
+      "kind": "art",
+      "file": "defect_facade_seam_crack-001.png",
+      "sha256": "f73ae4dcb08a0efaf43511347f4a3a0bef635a8e453d09be5f6ef1dd3d00e4a4",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1449,
+      "frame": 45,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -12.12,
+          1.5,
+          -8.77
+        ],
+        "basis_x": [
+          0.93,
+          0.0,
+          0.3675
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.3675,
+          0.0,
+          0.93
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_facade_seam_crack-002",
+      "kind": "art",
+      "file": "defect_facade_seam_crack-002.png",
+      "sha256": "5341998a35e93e25e16b70cf769e3dd7b96c2423a8c5ab1c6e5ad1c56641ec7e",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1370,
+      "frame": 51,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          14.846,
+          1.5,
+          1.945
+        ],
+        "basis_x": [
+          0.9286,
+          0.0,
+          0.371
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.371,
+          0.0,
+          0.9286
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_facade_seam_crack-003",
+      "kind": "art",
+      "file": "defect_facade_seam_crack-003.png",
+      "sha256": "5f2e6bd47d2e9c37ae5118b361dc5aa48712f0a6654d2189d55af25c49797653",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1392,
+      "frame": 57,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          17.166,
+          1.5,
+          2.874
+        ],
+        "basis_x": [
+          0.9286,
+          0.0,
+          0.371
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.371,
+          0.0,
+          0.9286
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_floating_geometry-001",
+      "kind": "art",
+      "file": "defect_floating_geometry-001.png",
+      "sha256": "08cce16077cff2c994ccd08cb2724372d3bff5e10e7f039d9a4cc05f4a4c3e4a",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1343,
+      "frame": 63,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          0.31,
+          1.1,
+          -13.19
+        ],
+        "basis_x": [
+          0.7071,
+          0.0,
+          -0.7071
+        ],
+        "basis_y": [
+          -0.2638,
+          0.9278,
+          -0.2638
+        ],
+        "basis_z": [
+          0.656,
+          0.3731,
+          0.656
+        ],
+        "projection": "perspective",
+        "fov": 35.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_floating_geometry-002",
+      "kind": "art",
+      "file": "defect_floating_geometry-002.png",
+      "sha256": "e55b8842c6151855715ba64bea24b6077321c89e3a6591f19cc4d0e618bdd468",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1402,
+      "frame": 69,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          0.1,
+          1.1,
+          -12.97
+        ],
+        "basis_x": [
+          0.7071,
+          0.0,
+          -0.7071
+        ],
+        "basis_y": [
+          -0.2538,
+          0.9334,
+          -0.2538
+        ],
+        "basis_z": [
+          0.66,
+          0.3589,
+          0.66
+        ],
+        "projection": "perspective",
+        "fov": 35.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_floating_geometry-003",
+      "kind": "art",
+      "file": "defect_floating_geometry-003.png",
+      "sha256": "184e30a2a89145f7f11d447c87b53e8d53b30ddad0a5f88a045b8e32e6c9cd8d",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1299,
+      "frame": 75,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -27.36,
+          1.1,
+          -2.75
+        ],
+        "basis_x": [
+          0.7071,
+          0.0,
+          -0.7071
+        ],
+        "basis_y": [
+          -0.2638,
+          0.9278,
+          -0.2638
+        ],
+        "basis_z": [
+          0.656,
+          0.3731,
+          0.656
+        ],
+        "projection": "perspective",
+        "fov": 35.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_gap_or_alley-001",
+      "kind": "art",
+      "file": "defect_gap_or_alley-001.png",
+      "sha256": "4d60ef8170ee22615957aead487f0dbfdaa305c43f6b859d66ee193bddf2ac99",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1577,
+      "frame": 81,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          22.163,
+          1.5,
+          12.835
+        ],
+        "basis_x": [
+          -0.9287,
+          0.0,
+          -0.3707
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          0.3707,
+          0.0,
+          -0.9287
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_gap_or_alley-002",
+      "kind": "art",
+      "file": "defect_gap_or_alley-002.png",
+      "sha256": "c2e3c12dd9812975dc1fee9893d7909e1825588095d089c69dd919822b36689e",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1485,
+      "frame": 87,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -15.499,
+          1.5,
+          29.823
+        ],
+        "basis_x": [
+          0.3607,
+          0.0,
+          -0.9327
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          0.9327,
+          0.0,
+          0.3607
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_gap_or_alley-003",
+      "kind": "art",
+      "file": "defect_gap_or_alley-003.png",
+      "sha256": "ece43ab6621393176df35f2c345f16536e3d82288d36d6b2d39a8d31f3ac0732",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1482,
+      "frame": 93,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          15.995,
+          1.5,
+          -30.699
+        ],
+        "basis_x": [
+          -0.3647,
+          0.0,
+          0.9311
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.9311,
+          0.0,
+          -0.3647
+        ],
+        "projection": "perspective",
+        "fov": 40.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_intersecting_geometry-001",
+      "kind": "art",
+      "file": "defect_intersecting_geometry-001.png",
+      "sha256": "0c8470b3da1e7e3924a9fb30affe87229f07ced6e301c90fb6ff9b7b794b29a0",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1482,
+      "frame": 99,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -21.73,
+          1.78,
+          0.71
+        ],
+        "basis_x": [
+          0.7071,
+          0.0,
+          -0.7071
+        ],
+        "basis_y": [
+          -0.1526,
+          0.9764,
+          -0.1526
+        ],
+        "basis_z": [
+          0.6905,
+          0.2158,
+          0.6905
+        ],
+        "projection": "perspective",
+        "fov": 35.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_missing_face-001",
+      "kind": "art",
+      "file": "defect_missing_face-001.png",
+      "sha256": "793f6963cbeddeb3bfc8e8172eed8a6b5e12e66bda7b44e8b72b200d8479aca5",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1506,
+      "frame": 105,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          20.422,
+          9.2,
+          31.912
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9322
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.9322,
+          0.0,
+          -0.3621
+        ],
+        "projection": "perspective",
+        "fov": 50.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_missing_face-002",
+      "kind": "art",
+      "file": "defect_missing_face-002.png",
+      "sha256": "7bee814ea5a19665764cadc00caf10b26a87f1af529272757285b4a04118cbe0",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1550,
+      "frame": 111,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          22.312,
+          9.2,
+          27.052
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9322
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.9322,
+          0.0,
+          -0.3621
+        ],
+        "projection": "perspective",
+        "fov": 50.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    },
+    {
+      "id": "defect_missing_face-003",
+      "kind": "art",
+      "file": "defect_missing_face-003.png",
+      "sha256": "34b3d50f762dde0b31f4ed7ed6afff7e75046309a4ce42b833b3e181386876a6",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [],
+      "repeat_identical": true,
+      "capture_ms": 1398,
+      "frame": 117,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          22.722,
+          9.2,
+          30.072
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9322
+        ],
+        "basis_y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "basis_z": [
+          -0.9322,
+          0.0,
+          -0.3621
+        ],
+        "projection": "perspective",
+        "fov": 50.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9517
+    }
+  ]
+}

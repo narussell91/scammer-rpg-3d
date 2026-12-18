@@ -1,0 +1,20 @@
+{
+  "milestone": "M05 — Hero Block Visual and Runtime QA",
+  "role": "Independent Quality Assurance Engineer",
+  "repository": "narussell91/scammer-rpg-3d",
+  "branch": "feature/m05-location-qa",
+  "integration_target": "integration/m05-hero-block",
+  "objective": "Establish objective visual and runtime acceptance criteria for the individually authored Lower East Side environment.",
+  "tasks": [
+    {"id": "Q01", "task": "Review the M04 visual QA toolkit and existing gameplay regression suites. Reuse existing infrastructure wherever possible."},
+    {"id": "Q02", "task": "Capture baseline screenshots of the Broome and Orchard pilot area.",
+     "views": ["Intersection from all four directions", "Pedestrian eye level", "Third-person player perspective", "Storefront frontal views", "Storefront oblique views", "Building boundary and party-wall views", "Sidewalk and entrance clearance"]},
+    {"id": "Q03", "task": "Audit existing world defects.",
+     "checks": ["Missing building faces", "Unintended gaps and alleys", "Incorrect architectural proportions", "Excessive fog or haze", "Floating or intersecting geometry", "Duplicate facade meshes", "Inaccessible storefront entrances", "Collision mismatches"]},
+    {"id": "Q04", "task": "Create validation tests for authored location placement.",
+     "checks": ["Unique location IDs", "Valid asset resource paths", "Finite transforms", "Deterministic placement", "Persistence of manual overrides", "Correct replacement of procedural geometry", "Preservation of gameplay entrance markers"]},
+    {"id": "Q05", "task": "Establish a documented integration acceptance checklist for the final merged M05 environment."}
+  ],
+  "constraints": ["QA branch only", "Do not alter production gameplay code", "Do not alter production world geometry", "Do not author Blender assets", "Do not introduce hard browser performance limits", "Distinguish confirmed defects from subjective artistic observations", "Do not duplicate the entire M04 QA toolkit", "Do not merge into main"],
+  "deliverables": ["M05 baseline visual evidence", "Defect inventory with severity", "Automated placement validation", "Manual visual acceptance checklist", "Reproducible test commands", "Commit and push assigned branch"]
+}

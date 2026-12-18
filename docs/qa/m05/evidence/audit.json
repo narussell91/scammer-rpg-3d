@@ -1,0 +1,1884 @@
+{
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "blocking": [],
+  "display_server": "X11",
+  "engine": "4.8-stable (official)",
+  "fail_on": [],
+  "findings": [
+    {
+      "accepted": false,
+      "check": "curb_closer_than_survey",
+      "classification": "confirmed",
+      "id": "curb_closer_than_survey-001",
+      "severity": "S3",
+      "summary": "Walkable sidewalk in front of the entrance ends 1.9 m from the marker at runtime, but the source sidewalk polygon extends 2.8 m: the runtime curb sits 0.9 m closer to the door than the survey.",
+      "where": {
+        "approach_free_fraction": 1.0,
+        "business_id": "bar_valentina",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 1.45,
+        "ground_profile_outward_y": [
+          0.113,
+          0.113,
+          0.114,
+          0.114,
+          0.136,
+          0.139,
+          0.145,
+          0.151,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.144,
+          0.02
+        ],
+        "ground_y": 0.11,
+        "marker": [
+          -13.1465997695923,
+          0.152400001883507,
+          16.5811996459961
+        ],
+        "sidewalk_depth_from_marker_m": 1.9,
+        "source_sidewalk_depth_from_marker_m": 2.8,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_bar_valentina/bar_valentina",
+        "visual_sidewalk_depth_from_marker_m": 1.9,
+        "visual_surface_behind_m": 1.38
+      }
+    },
+    {
+      "accepted": false,
+      "check": "curb_closer_than_survey",
+      "classification": "confirmed",
+      "id": "curb_closer_than_survey-002",
+      "severity": "S3",
+      "summary": "Walkable sidewalk in front of the entrance ends 1.8 m from the marker at runtime, but the source sidewalk polygon extends 2.7 m: the runtime curb sits 0.9 m closer to the door than the survey.",
+      "where": {
+        "approach_free_fraction": 1.0,
+        "business_id": "dudleys",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 1.45,
+        "ground_profile_outward_y": [
+          0.149,
+          0.149,
+          0.15,
+          0.15,
+          0.15,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.151,
+          0.02
+        ],
+        "ground_y": 0.148,
+        "marker": [
+          -9.22900009155273,
+          0.152400001883507,
+          6.52939987182617
+        ],
+        "sidewalk_depth_from_marker_m": 1.8,
+        "source_sidewalk_depth_from_marker_m": 2.7,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_dudleys/dudleys",
+        "visual_sidewalk_depth_from_marker_m": 1.8,
+        "visual_surface_behind_m": 1.38
+      }
+    },
+    {
+      "accepted": false,
+      "check": "curb_closer_than_survey",
+      "classification": "confirmed",
+      "id": "curb_closer_than_survey-003",
+      "severity": "S3",
+      "summary": "Walkable sidewalk in front of the entrance ends 1.9 m from the marker at runtime, but the source sidewalk polygon extends 2.5 m: the runtime curb sits 0.6 m closer to the door than the survey.",
+      "where": {
+        "approach_free_fraction": 1.0,
+        "business_id": "kallmeyer",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 1.8,
+        "ground_profile_outward_y": [
+          0.114,
+          0.119,
+          0.125,
+          0.131,
+          0.137,
+          0.143,
+          0.149,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.147,
+          0.134,
+          0.12,
+          0.106,
+          0.02
+        ],
+        "ground_y": 0.108,
+        "marker": [
+          -20.6860008239746,
+          0.152400001883507,
+          36.8889999389648
+        ],
+        "sidewalk_depth_from_marker_m": 1.9,
+        "source_sidewalk_depth_from_marker_m": 2.5,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_kallmeyer/kallmeyer",
+        "visual_sidewalk_depth_from_marker_m": 1.9,
+        "visual_surface_behind_m": 1.73
+      }
+    },
+    {
+      "accepted": false,
+      "check": "curb_closer_than_survey",
+      "classification": "confirmed",
+      "id": "curb_closer_than_survey-004",
+      "severity": "S3",
+      "summary": "Walkable sidewalk in front of the entrance ends 0.6 m from the marker at runtime, but the source sidewalk polygon extends 1.4 m: the runtime curb sits 0.8 m closer to the door than the survey.",
+      "where": {
+        "approach_free_fraction": 1.0,
+        "business_id": "lukes",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 0.75,
+        "ground_profile_outward_y": [
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.141,
+          0.093,
+          0.02
+        ],
+        "ground_y": 0.152,
+        "marker": [
+          -16.5925998687744,
+          0.152400001883507,
+          1.02880001068115
+        ],
+        "sidewalk_depth_from_marker_m": 0.6,
+        "source_sidewalk_depth_from_marker_m": 1.4,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_lukes/lukes",
+        "visual_sidewalk_depth_from_marker_m": 0.6,
+        "visual_surface_behind_m": 0.67
+      }
+    },
+    {
+      "accepted": false,
+      "check": "curb_closer_than_survey",
+      "classification": "confirmed",
+      "id": "curb_closer_than_survey-005",
+      "severity": "S3",
+      "summary": "Walkable sidewalk in front of the entrance ends 2.0 m from the marker at runtime, but the source sidewalk polygon extends 2.9 m: the runtime curb sits 0.9 m closer to the door than the survey.",
+      "where": {
+        "approach_free_fraction": 1.0,
+        "business_id": "sunday_to_sunday",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 0.75,
+        "ground_profile_outward_y": [
+          0.118,
+          0.135,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.147,
+          0.075
+        ],
+        "ground_y": 0.101,
+        "marker": [
+          2.68020009994507,
+          0.152400001883507,
+          13.3315000534058
+        ],
+        "sidewalk_depth_from_marker_m": 2.0,
+        "source_sidewalk_depth_from_marker_m": 2.9,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_sunday_to_sunday/sunday_to_sunday",
+        "visual_sidewalk_depth_from_marker_m": 2.0,
+        "visual_surface_behind_m": 0.67
+      }
+    },
+    {
+      "accepted": false,
+      "check": "entrance_marker_yaw_mismatch",
+      "classification": "confirmed",
+      "id": "entrance_marker_yaw_mismatch-001",
+      "severity": "S3",
+      "summary": "No axis of these entrance markers points along LOCATION_REGISTER.entrance_facing; marker yaw is the register yaw with its sign flipped. Gameplay currently uses marker position only, so this is latent, but any door-facing use (camera, spawn-out, interior portal) would face the wrong way.",
+      "where": {
+        "detail": {
+          "bar_valentina": {
+            "angle_deg": 42.58,
+            "closest_axis": "+Z",
+            "marker_yaw_deg": 111.29,
+            "register_facing_yaw_deg": -111.29
+          },
+          "dudleys": {
+            "angle_deg": 42.58,
+            "closest_axis": "+Z",
+            "marker_yaw_deg": 111.29,
+            "register_facing_yaw_deg": -111.29
+          },
+          "kallmeyer": {
+            "angle_deg": 42.58,
+            "closest_axis": "+Z",
+            "marker_yaw_deg": 111.29,
+            "register_facing_yaw_deg": -111.29
+          },
+          "lukes": {
+            "angle_deg": 42.58,
+            "closest_axis": "-Z",
+            "marker_yaw_deg": 21.29,
+            "register_facing_yaw_deg": -21.29
+          },
+          "sunday_to_sunday": {
+            "angle_deg": 42.46,
+            "closest_axis": "+Z",
+            "marker_yaw_deg": -68.77,
+            "register_facing_yaw_deg": 68.77
+          }
+        },
+        "markers": [
+          "lukes",
+          "bar_valentina",
+          "sunday_to_sunday",
+          "dudleys",
+          "kallmeyer"
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-001",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          14.48,
+          14.51
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          -10.65,
+          -12.49
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-002",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          14.49,
+          14.52
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          16.33,
+          -1.77
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-003",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          16.99,
+          17.02
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          18.65,
+          -0.84
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-004",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          17.48,
+          17.51
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_south",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          0.87,
+          19.09
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-005",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          17.98,
+          18.01
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          -13.91,
+          -13.77
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-006",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          18.23,
+          18.26
+        ],
+        "depth_past_building_line_m": 6.7,
+        "leg": "broome_east",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          14.09,
+          13.92
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-007",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          18.47,
+          18.5
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          20.03,
+          -0.3
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-008",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.18 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          24.48,
+          24.65
+        ],
+        "depth_past_building_line_m": 0.04,
+        "leg": "broome_west",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.18,
+        "world_xz": [
+          -20.02,
+          -16.19
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-009",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          26.49,
+          26.52
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          21.76,
+          16.98
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-010",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.02 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          28.0,
+          28.02
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.02,
+        "world_xz": [
+          -28.88,
+          -3.13
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-011",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          28.98,
+          29.01
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          29.78,
+          3.6
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-012",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          32.73,
+          32.76
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          33.27,
+          4.99
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-013",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          35.22,
+          35.25
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_south",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          -5.53,
+          35.64
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-014",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.02 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          36.24,
+          36.26
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_north",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.02,
+        "world_xz": [
+          6.05,
+          -36.56
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-015",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          40.48,
+          40.51
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_north",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          7.6,
+          -40.51
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-016",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          42.23,
+          42.26
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_north",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          22.58,
+          -36.53
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-017",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.02 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          42.5,
+          42.52
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_south",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.02,
+        "world_xz": [
+          -22.51,
+          36.87
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-018",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          43.99,
+          44.02
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          38.01,
+          23.47
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-019",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          46.5,
+          46.53
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_north",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          9.79,
+          -46.12
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-020",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          47.49,
+          47.52
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          46.98,
+          10.47
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-021",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          50.24,
+          50.27
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_north",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          25.5,
+          -43.98
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-022",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.02 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          51.48,
+          51.5
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.02,
+        "world_xz": [
+          50.68,
+          11.94
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-023",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          51.74,
+          51.77
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": 1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          45.21,
+          26.34
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "facade_seam_crack",
+      "classification": "candidate",
+      "id": "facade_seam_crack-024",
+      "severity": "S4",
+      "summary": "A probe ray passes through a 0.03 m slit at a facade seam where the source footprints are contiguous (hollow building shell behind). Check the defect close-up before treating it as visible.",
+      "where": {
+        "along_m": [
+          9.48,
+          9.51
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": -1,
+        "source_footprints": "contiguous",
+        "width_m": 0.03,
+        "world_xz": [
+          11.67,
+          -3.63
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "floating_geometry",
+      "classification": "candidate",
+      "id": "floating_geometry-001",
+      "severity": "S4",
+      "summary": "Bottom of the object is 0.09 m above the surface below it and it touches no wall.",
+      "where": {
+        "aabb_bottom_y": 0.158,
+        "center": [
+          -1.28999996185303,
+          0.189999997615814,
+          -14.789999961853
+        ],
+        "gap_m": 0.094,
+        "item": "Dressing/@Node3D@230/@MultiMeshInstance3D@231[0] (@Node3D@230)",
+        "size": [
+          0.129999995231628,
+          0.0700000002980232,
+          0.0999999940395355
+        ],
+        "support_y": 0.064
+      }
+    },
+    {
+      "accepted": false,
+      "check": "floating_geometry",
+      "classification": "candidate",
+      "id": "floating_geometry-002",
+      "severity": "S4",
+      "summary": "Bottom of the object is 0.12 m above the surface below it and it touches no wall.",
+      "where": {
+        "aabb_bottom_y": 0.158,
+        "center": [
+          -1.5,
+          0.229999989271164,
+          -14.5699996948242
+        ],
+        "gap_m": 0.118,
+        "item": "Dressing/@Node3D@227/@MultiMeshInstance3D@228[0] (@Node3D@227)",
+        "size": [
+          0.140000000596046,
+          0.140000000596046,
+          0.140000000596046
+        ],
+        "support_y": 0.04
+      }
+    },
+    {
+      "accepted": false,
+      "check": "floating_geometry",
+      "classification": "candidate",
+      "id": "floating_geometry-003",
+      "severity": "S4",
+      "summary": "Bottom of the object is 0.14 m above the surface below it and it touches no wall.",
+      "where": {
+        "aabb_bottom_y": 0.158,
+        "center": [
+          -28.9599990844727,
+          0.189999997615814,
+          -4.34999990463257
+        ],
+        "gap_m": 0.138,
+        "item": "Dressing/@Node3D@233/@MultiMeshInstance3D@234[0] (@Node3D@233)",
+        "size": [
+          0.140000000596046,
+          0.0499999970197678,
+          0.179999992251396
+        ],
+        "support_y": 0.02
+      }
+    },
+    {
+      "accepted": false,
+      "check": "fog_haze",
+      "classification": "subjective",
+      "id": "fog_haze-001",
+      "severity": "S4",
+      "summary": "Exponential fog: 20% at 50 m, 36% at 100 m; sky fully fogged (sky_affect 1.00). Haze is an art-direction judgement, not a measured defect.",
+      "where": {
+        "aerial_perspective": 0.400000005960464,
+        "density": 0.0044999998062849,
+        "distance_to_50pct_fog_m": 154.0,
+        "fog_amount_at_distance_m": {
+          "100": 0.362,
+          "200": 0.593,
+          "25": 0.106,
+          "400": 0.835,
+          "50": 0.201
+        },
+        "fog_enabled": true,
+        "fog_mode": "exponential",
+        "height_density": 0.0,
+        "light_color": [
+          0.759999990463257,
+          0.759999990463257,
+          0.730000019073486
+        ],
+        "sky_affect": 1.0,
+        "volumetric": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-001",
+      "severity": "S3",
+      "summary": "Visible opening 1.46 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          24.61,
+          26.07
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_east",
+        "side": 1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 1.46,
+        "world_xz": [
+          20.68,
+          16.55
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-002",
+      "severity": "S3",
+      "summary": "Visible opening 1.36 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          32.73,
+          34.09
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_south",
+        "side": 1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 1.36,
+        "world_xz": [
+          -19.23,
+          28.38
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-003",
+      "severity": "S3",
+      "summary": "Visible opening 1.80 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          33.52,
+          35.32
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "orchard_north",
+        "side": 1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 1.8,
+        "world_xz": [
+          19.72,
+          -29.24
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-004",
+      "severity": "S3",
+      "summary": "Visible opening 0.80 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          33.95,
+          34.75
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": -1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 0.8,
+        "world_xz": [
+          -34.78,
+          -5.46
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-005",
+      "severity": "S3",
+      "summary": "Visible opening 0.56 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          34.44,
+          35.0
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": 1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 0.56,
+        "world_xz": [
+          -29.46,
+          -19.92
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-006",
+      "severity": "S3",
+      "summary": "Visible opening 0.75 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          52.5,
+          53.25
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": -1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 0.75,
+        "world_xz": [
+          -52.01,
+          -12.27
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "gap_or_alley",
+      "classification": "candidate",
+      "id": "gap_or_alley-007",
+      "severity": "S3",
+      "summary": "Visible opening 0.50 m wide that also exists in the source footprints; verify against street imagery whether it is a real alley/air shaft or a footprint-data artefact.",
+      "where": {
+        "along_m": [
+          52.75,
+          53.25
+        ],
+        "depth_past_building_line_m": 7.5,
+        "leg": "broome_west",
+        "side": 1,
+        "source_footprints": "gap_in_source_footprints",
+        "width_m": 0.5,
+        "world_xz": [
+          -46.46,
+          -26.64
+        ]
+      }
+    },
+    {
+      "accepted": false,
+      "check": "height_mismatch",
+      "classification": "candidate",
+      "id": "height_mismatch-001",
+      "severity": "S3",
+      "summary": "Facade mesh top differs from the surveyed roof height by 2.35 m (could be a deliberate bulkhead/parapet; confirm in the roofline captures).",
+      "where": {
+        "building_id": "bin:1005270",
+        "delta_m": 2.35,
+        "mesh_top_m": 19.13,
+        "register_roof_m": 16.78
+      }
+    },
+    {
+      "accepted": false,
+      "check": "height_mismatch",
+      "classification": "candidate",
+      "id": "height_mismatch-002",
+      "severity": "S3",
+      "summary": "Facade mesh top differs from the surveyed roof height by 2.35 m (could be a deliberate bulkhead/parapet; confirm in the roofline captures).",
+      "where": {
+        "building_id": "bin:1005275",
+        "delta_m": 2.35,
+        "mesh_top_m": 24.74,
+        "register_roof_m": 22.39
+      }
+    },
+    {
+      "accepted": false,
+      "check": "height_mismatch",
+      "classification": "candidate",
+      "id": "height_mismatch-003",
+      "severity": "S3",
+      "summary": "Facade mesh top differs from the surveyed roof height by 2.35 m (could be a deliberate bulkhead/parapet; confirm in the roofline captures).",
+      "where": {
+        "building_id": "bin:1005285",
+        "delta_m": 2.35,
+        "mesh_top_m": 19.8,
+        "register_roof_m": 17.45
+      }
+    },
+    {
+      "accepted": false,
+      "check": "height_mismatch",
+      "classification": "candidate",
+      "id": "height_mismatch-004",
+      "severity": "S3",
+      "summary": "Facade mesh top differs from the surveyed roof height by 2.35 m (could be a deliberate bulkhead/parapet; confirm in the roofline captures).",
+      "where": {
+        "building_id": "bin:1005475",
+        "delta_m": 2.35,
+        "mesh_top_m": 18.18,
+        "register_roof_m": 15.83
+      }
+    },
+    {
+      "accepted": false,
+      "check": "height_mismatch",
+      "classification": "candidate",
+      "id": "height_mismatch-005",
+      "severity": "S3",
+      "summary": "Facade mesh top differs from the surveyed roof height by 2.35 m (could be a deliberate bulkhead/parapet; confirm in the roofline captures).",
+      "where": {
+        "building_id": "bin:1090650",
+        "delta_m": 2.35,
+        "mesh_top_m": 26.73,
+        "register_roof_m": 24.38
+      }
+    },
+    {
+      "accepted": false,
+      "check": "intersecting_geometry",
+      "classification": "candidate",
+      "id": "intersecting_geometry-001",
+      "severity": "S3",
+      "summary": "Object bottom is 0.40 m below the surface it stands on (sunk into ground/curb or intersecting a surface).",
+      "where": {
+        "aabb_bottom_y": 0.0,
+        "center": [
+          -23.3299999237061,
+          1.27999997138977,
+          -0.889999985694885
+        ],
+        "gap_m": -0.405,
+        "item": "Dressing/drainpipe/@MultiMeshInstance3D@255[0] (drainpipe)",
+        "size": [
+          0.429999977350235,
+          2.5699999332428,
+          0.28999999165535
+        ],
+        "support_y": 0.405
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-001",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005276",
+        "edge_mid": [
+          28.81,
+          35.17
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 7.67,
+        "first_surface_source": "Architecture/Facades/batch_glass_1_1",
+        "height_m": 9.2,
+        "neighbour": "",
+        "outward": [
+          -0.932,
+          -0.362
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-002",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005276",
+        "edge_mid": [
+          30.7,
+          30.31
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 7.67,
+        "first_surface_source": "Architecture/Facades/batch_glass_1_1",
+        "height_m": 9.2,
+        "neighbour": "",
+        "outward": [
+          -0.932,
+          -0.362
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-003",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005276",
+        "edge_mid": [
+          31.11,
+          33.33
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 7.42,
+        "first_surface_source": "Architecture/Facades/batch_brick_brown_1_1",
+        "height_m": 9.2,
+        "neighbour": "",
+        "outward": [
+          -0.932,
+          -0.362
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-004",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005276",
+        "edge_mid": [
+          33.78,
+          37.11
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 7.83,
+        "first_surface_source": "Architecture/Facades/batch_brick_dark_0_0",
+        "height_m": 9.2,
+        "neighbour": "",
+        "outward": [
+          0.932,
+          0.362
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-005",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005276",
+        "edge_mid": [
+          35.63,
+          32.48
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 5.38,
+        "first_surface_source": "Architecture/Facades/batch_stone_0_0",
+        "height_m": 9.2,
+        "neighbour": "",
+        "outward": [
+          0.932,
+          0.362
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-006",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005475",
+        "edge_mid": [
+          -19.21,
+          -40.57
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 7.53,
+        "first_surface_source": "Architecture/Facades/batch_brick_buff_-1_-2",
+        "height_m": 14.63,
+        "neighbour": "",
+        "outward": [
+          -0.365,
+          0.931
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-007",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1005475",
+        "edge_mid": [
+          -19.21,
+          -40.57
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": 7.53,
+        "first_surface_source": "Architecture/Facades/batch_brick_buff_-1_-2",
+        "height_m": 7.92,
+        "neighbour": "",
+        "outward": [
+          -0.365,
+          0.931
+        ],
+        "street_facing": false
+      }
+    },
+    {
+      "accepted": false,
+      "check": "missing_face",
+      "classification": "confirmed",
+      "id": "missing_face-008",
+      "severity": "S3",
+      "summary": "No visible surface within 3 m outside / 2 m inside the footprint edge (see-through or set-back facade; first_surface_inside_m says where the view stops).",
+      "where": {
+        "building_id": "bin:1079706",
+        "edge_mid": [
+          -4.43,
+          -27.14
+        ],
+        "exposed_party_wall": false,
+        "first_surface_inside_m": null,
+        "first_surface_source": null,
+        "height_m": 9.21,
+        "neighbour": "",
+        "outward": [
+          -0.931,
+          -0.365
+        ],
+        "street_facing": false
+      }
+    }
+  ],
+  "pilot_buildings": [
+    "bin:1005269",
+    "bin:1005270",
+    "bin:1005271",
+    "bin:1005272",
+    "bin:1005273",
+    "bin:1005274",
+    "bin:1005275",
+    "bin:1005276",
+    "bin:1005284",
+    "bin:1005285",
+    "bin:1005294",
+    "bin:1005295",
+    "bin:1005296",
+    "bin:1005297",
+    "bin:1005298",
+    "bin:1005447",
+    "bin:1005448",
+    "bin:1005474",
+    "bin:1005475",
+    "bin:1005476",
+    "bin:1005477",
+    "bin:1005478",
+    "bin:1079706",
+    "bin:1079707",
+    "bin:1090650"
+  ],
+  "pilot_radius_m": 45.0,
+  "stats": {
+    "duplicates": 0,
+    "entrances": {
+      "bar_valentina": {
+        "approach_free_fraction": 1.0,
+        "business_id": "bar_valentina",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 1.45,
+        "ground_profile_outward_y": [
+          0.113,
+          0.113,
+          0.114,
+          0.114,
+          0.136,
+          0.139,
+          0.145,
+          0.151,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.144,
+          0.02
+        ],
+        "ground_y": 0.11,
+        "marker": [
+          -13.1465997695923,
+          0.152400001883507,
+          16.5811996459961
+        ],
+        "sidewalk_depth_from_marker_m": 1.9,
+        "source_sidewalk_depth_from_marker_m": 2.8,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_bar_valentina/bar_valentina",
+        "visual_sidewalk_depth_from_marker_m": 1.9,
+        "visual_surface_behind_m": 1.38
+      },
+      "dudleys": {
+        "approach_free_fraction": 1.0,
+        "business_id": "dudleys",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 1.45,
+        "ground_profile_outward_y": [
+          0.149,
+          0.149,
+          0.15,
+          0.15,
+          0.15,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.151,
+          0.02
+        ],
+        "ground_y": 0.148,
+        "marker": [
+          -9.22900009155273,
+          0.152400001883507,
+          6.52939987182617
+        ],
+        "sidewalk_depth_from_marker_m": 1.8,
+        "source_sidewalk_depth_from_marker_m": 2.7,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_dudleys/dudleys",
+        "visual_sidewalk_depth_from_marker_m": 1.8,
+        "visual_surface_behind_m": 1.38
+      },
+      "kallmeyer": {
+        "approach_free_fraction": 1.0,
+        "business_id": "kallmeyer",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 1.8,
+        "ground_profile_outward_y": [
+          0.114,
+          0.119,
+          0.125,
+          0.131,
+          0.137,
+          0.143,
+          0.149,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.147,
+          0.134,
+          0.12,
+          0.106,
+          0.02
+        ],
+        "ground_y": 0.108,
+        "marker": [
+          -20.6860008239746,
+          0.152400001883507,
+          36.8889999389648
+        ],
+        "sidewalk_depth_from_marker_m": 1.9,
+        "source_sidewalk_depth_from_marker_m": 2.5,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_kallmeyer/kallmeyer",
+        "visual_sidewalk_depth_from_marker_m": 1.9,
+        "visual_surface_behind_m": 1.73
+      },
+      "lukes": {
+        "approach_free_fraction": 1.0,
+        "business_id": "lukes",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 0.75,
+        "ground_profile_outward_y": [
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.141,
+          0.093,
+          0.02
+        ],
+        "ground_y": 0.152,
+        "marker": [
+          -16.5925998687744,
+          0.152400001883507,
+          1.02880001068115
+        ],
+        "sidewalk_depth_from_marker_m": 0.6,
+        "source_sidewalk_depth_from_marker_m": 1.4,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_lukes/lukes",
+        "visual_sidewalk_depth_from_marker_m": 0.6,
+        "visual_surface_behind_m": 0.67
+      },
+      "sunday_to_sunday": {
+        "approach_free_fraction": 1.0,
+        "business_id": "sunday_to_sunday",
+        "capsule_overlaps": 0,
+        "collision_behind_m": 0.75,
+        "ground_profile_outward_y": [
+          0.118,
+          0.135,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.152,
+          0.147,
+          0.075
+        ],
+        "ground_y": 0.101,
+        "marker": [
+          2.68020009994507,
+          0.152400001883507,
+          13.3315000534058
+        ],
+        "sidewalk_depth_from_marker_m": 2.0,
+        "source_sidewalk_depth_from_marker_m": 2.9,
+        "visual_behind_source": "Architecture/Facades/BusinessAsset_sunday_to_sunday/sunday_to_sunday",
+        "visual_sidewalk_depth_from_marker_m": 2.0,
+        "visual_surface_behind_m": 0.67
+      }
+    },
+    "faces": {
+      "back_face_hits": 0,
+      "collision_mismatches": 0,
+      "front_face_hits": 415,
+      "misses": 8,
+      "probes": 423
+    },
+    "fog": {
+      "aerial_perspective": 0.400000005960464,
+      "density": 0.0044999998062849,
+      "distance_to_50pct_fog_m": 154.0,
+      "fog_amount_at_distance_m": {
+        "100": 0.362,
+        "200": 0.593,
+        "25": 0.106,
+        "400": 0.835,
+        "50": 0.201
+      },
+      "fog_enabled": true,
+      "fog_mode": "exponential",
+      "height_density": 0.0,
+      "light_color": [
+        0.759999990463257,
+        0.759999990463257,
+        0.730000019073486
+      ],
+      "sky_affect": 1.0,
+      "volumetric": false
+    },
+    "frontage_openings": 31,
+    "marker_orientation": {
+      "bar_valentina": {
+        "angle_deg": 42.58,
+        "closest_axis": "+Z",
+        "marker_yaw_deg": 111.29,
+        "register_facing_yaw_deg": -111.29
+      },
+      "dudleys": {
+        "angle_deg": 42.58,
+        "closest_axis": "+Z",
+        "marker_yaw_deg": 111.29,
+        "register_facing_yaw_deg": -111.29
+      },
+      "kallmeyer": {
+        "angle_deg": 42.58,
+        "closest_axis": "+Z",
+        "marker_yaw_deg": 111.29,
+        "register_facing_yaw_deg": -111.29
+      },
+      "lukes": {
+        "angle_deg": 42.58,
+        "closest_axis": "-Z",
+        "marker_yaw_deg": 21.29,
+        "register_facing_yaw_deg": -21.29
+      },
+      "sunday_to_sunday": {
+        "angle_deg": 42.46,
+        "closest_axis": "+Z",
+        "marker_yaw_deg": -68.77,
+        "register_facing_yaw_deg": 68.77
+      }
+    },
+    "proportions": {
+      "buildings": [
+        {
+          "building_id": "bin:1005294",
+          "delta_m": 0.28,
+          "mesh_top_m": 21.22,
+          "register_roof_m": 20.94
+        },
+        {
+          "building_id": "bin:1005276",
+          "delta_m": 0.28,
+          "mesh_top_m": 18.69,
+          "register_roof_m": 18.41
+        },
+        {
+          "building_id": "bin:1005271",
+          "delta_m": 0.28,
+          "mesh_top_m": 12.47,
+          "register_roof_m": 12.19
+        },
+        {
+          "building_id": "bin:1005296",
+          "delta_m": 0.28,
+          "mesh_top_m": 21.43,
+          "register_roof_m": 21.15
+        },
+        {
+          "building_id": "bin:1005272",
+          "delta_m": 0.28,
+          "mesh_top_m": 12.76,
+          "register_roof_m": 12.48
+        },
+        {
+          "building_id": "bin:1005284",
+          "delta_m": 0.28,
+          "mesh_top_m": 17.69,
+          "register_roof_m": 17.41
+        },
+        {
+          "building_id": "bin:1005297",
+          "delta_m": 0.28,
+          "mesh_top_m": 21.13,
+          "register_roof_m": 20.85
+        },
+        {
+          "building_id": "bin:1079707",
+          "delta_m": 0.28,
+          "mesh_top_m": 18.69,
+          "register_roof_m": 18.41
+        },
+        {
+          "building_id": "bin:1005474",
+          "delta_m": 0.28,
+          "mesh_top_m": 17.15,
+          "register_roof_m": 16.87
+        },
+        {
+          "building_id": "bin:1005274",
+          "delta_m": 0.28,
+          "mesh_top_m": 18.19,
+          "register_roof_m": 17.91
+        },
+        {
+          "building_id": "bin:1005298",
+          "delta_m": 0.28,
+          "mesh_top_m": 21.52,
+          "register_roof_m": 21.24
+        },
+        {
+          "building_id": "bin:1005448",
+          "delta_m": 0.28,
+          "mesh_top_m": 19.59,
+          "register_roof_m": 19.32
+        },
+        {
+          "building_id": "bin:1005477",
+          "delta_m": 0.28,
+          "mesh_top_m": 18.39,
+          "register_roof_m": 18.11
+        },
+        {
+          "building_id": "bin:1005270",
+          "delta_m": 2.35,
+          "mesh_top_m": 19.13,
+          "register_roof_m": 16.78
+        },
+        {
+          "building_id": "bin:1005475",
+          "delta_m": 2.35,
+          "mesh_top_m": 18.18,
+          "register_roof_m": 15.83
+        },
+        {
+          "building_id": "bin:1005269",
+          "delta_m": 0.28,
+          "mesh_top_m": 17.07,
+          "register_roof_m": 16.79
+        },
+        {
+          "building_id": "bin:1005478",
+          "delta_m": 0.28,
+          "mesh_top_m": 17.04,
+          "register_roof_m": 16.76
+        },
+        {
+          "building_id": "bin:1005447",
+          "delta_m": 0.28,
+          "mesh_top_m": 23.7,
+          "register_roof_m": 23.42
+        },
+        {
+          "building_id": "bin:1079706",
+          "delta_m": 0.28,
+          "mesh_top_m": 18.69,
+          "register_roof_m": 18.41
+        },
+        {
+          "building_id": "bin:1005295",
+          "delta_m": 0.28,
+          "mesh_top_m": 21.28,
+          "register_roof_m": 21.0
+        },
+        {
+          "building_id": "bin:1005476",
+          "delta_m": 0.28,
+          "mesh_top_m": 18.24,
+          "register_roof_m": 17.96
+        },
+        {
+          "building_id": "bin:1005275",
+          "delta_m": 2.35,
+          "mesh_top_m": 24.74,
+          "register_roof_m": 22.39
+        },
+        {
+          "building_id": "bin:1005285",
+          "delta_m": 2.35,
+          "mesh_top_m": 19.8,
+          "register_roof_m": 17.45
+        },
+        {
+          "building_id": "bin:1005273",
+          "delta_m": 0.28,
+          "mesh_top_m": 11.27,
+          "register_roof_m": 10.99
+        },
+        {
+          "building_id": "bin:1090650",
+          "delta_m": 2.35,
+          "mesh_top_m": 26.73,
+          "register_roof_m": 24.38
+        }
+      ],
+      "storefronts": [
+        {
+          "asset_height_m": 3.7,
+          "asset_width_m": 5.49,
+          "business_id": "sunday_to_sunday",
+          "manifest_width_m": 5.487,
+          "slot_width_m": 5.487
+        },
+        {
+          "asset_height_m": 3.7,
+          "asset_width_m": 13.24,
+          "business_id": "kallmeyer",
+          "manifest_width_m": 13.245,
+          "slot_width_m": 13.245
+        },
+        {
+          "asset_height_m": 3.7,
+          "asset_width_m": 17.51,
+          "business_id": "bar_valentina",
+          "manifest_width_m": 17.515,
+          "slot_width_m": 17.515
+        },
+        {
+          "asset_height_m": 3.7,
+          "asset_width_m": 6.74,
+          "business_id": "dudleys",
+          "manifest_width_m": 6.737,
+          "slot_width_m": 6.737
+        },
+        {
+          "asset_height_m": 3.7,
+          "asset_width_m": 12.77,
+          "business_id": "lukes",
+          "manifest_width_m": 12.774,
+          "slot_width_m": 12.774
+        }
+      ]
+    },
+    "props": {
+      "buried": 1,
+      "checked": 65,
+      "floating": 3,
+      "multimesh_instances": "checked"
+    },
+    "visual_probe_bodies": 183
+  },
+  "summary": {
+    "by_check": {
+      "curb_closer_than_survey": 5,
+      "entrance_marker_yaw_mismatch": 1,
+      "facade_seam_crack": 24,
+      "floating_geometry": 3,
+      "fog_haze": 1,
+      "gap_or_alley": 7,
+      "height_mismatch": 5,
+      "intersecting_geometry": 1,
+      "missing_face": 8
+    },
+    "by_severity": {
+      "S3": 27,
+      "S4": 28
+    },
+    "total": 55
+  },
+  "tool": "tests/world/m05/world_audit.gd",
+  "world": "res://world/lower_east_side/broome_orchard.tscn"
+}

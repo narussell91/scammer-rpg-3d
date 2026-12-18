@@ -1,0 +1,193 @@
+{
+  "schema": "m05_defect_inventory/1",
+  "audited_commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+  "audited_branch": "integration/m05-hero-block",
+  "note": "Pre-M05 baseline. Evidence paths are relative to docs/qa/m05/evidence/. Severity: S1 gameplay-blocking, S2 major, S3 minor, S4 cosmetic/informational.",
+  "defects": [
+    {
+      "id": "M05-D01",
+      "severity": "S2",
+      "classification": "confirmed",
+      "check": "third_person_camera",
+      "summary": "At all four corner poses (player on the sidewalk 0.6 m from the building line, facing the intersection) the default third-person camera sits behind a storefront awning/canopy (decorative geometry, no collision) and the player is hidden or nearly hidden; tp_corner_ne also not repeat-identical. Entrance-approach poses unaffected.",
+      "evidence": [
+        "capture/m05_tp_corner_ne.png",
+        "capture/m05_tp_corner_nw.png",
+        "capture/m05_tp_corner_se.png",
+        "capture/m05_tp_corner_sw.png",
+        "contact_sheets/third_person.jpg"
+      ],
+      "audit_findings": [],
+      "suggested_owner": "gameplay camera / world awning collision policy"
+    },
+    {
+      "id": "M05-D02",
+      "severity": "S3",
+      "classification": "candidate",
+      "check": "gaps_and_alleys",
+      "summary": "Full-depth alleys visible at three pilot frontages where the source footprints also have gaps; hero block: 1.36 m between bin:1005447 and bin:1005448 on Orchard (west side). Others: 1005274/1005275 1.46 m (Broome), 1005298/1005284 1.80 m (Orchard north).",
+      "evidence": [
+        "capture/m05_party_1005447_1005448.png",
+        "defects/defect_gap_or_alley-002.png"
+      ],
+      "audit_findings": [
+        "gap_or_alley-001",
+        "gap_or_alley-002",
+        "gap_or_alley-003",
+        "gap_or_alley-004",
+        "gap_or_alley-005",
+        "gap_or_alley-006",
+        "gap_or_alley-007"
+      ],
+      "suggested_owner": "world (verify against street imagery; close or accept)"
+    },
+    {
+      "id": "M05-D03",
+      "severity": "S3",
+      "classification": "confirmed",
+      "check": "missing_faces",
+      "summary": "Rear/court facades missing or set back 5.4-7.8 m inside the footprint (bin:1005276, 1005475) or absent within 14 m (bin:1079706); 8/423 probes, 0 street-facing.",
+      "evidence": [
+        "defects/defect_missing_face-001.png"
+      ],
+      "audit_findings": [
+        "missing_face-001",
+        "missing_face-002",
+        "missing_face-003",
+        "missing_face-004",
+        "missing_face-005",
+        "missing_face-006",
+        "missing_face-007",
+        "missing_face-008"
+      ],
+      "suggested_owner": "world"
+    },
+    {
+      "id": "M05-D04",
+      "severity": "S3",
+      "classification": "confirmed",
+      "check": "entrance_clearance",
+      "summary": "Runtime curb 0.6-0.9 m closer to all 5 doors than the surveyed sidewalk polygon (visual and collision agree); Luke's has 0.6 m of sidewalk in front of the marker.",
+      "evidence": [
+        "capture/m05_plan_lukes.png",
+        "capture/m05_tp_entrance_lukes.png"
+      ],
+      "audit_findings": [
+        "curb_closer_than_survey-001",
+        "curb_closer_than_survey-002",
+        "curb_closer_than_survey-003",
+        "curb_closer_than_survey-004",
+        "curb_closer_than_survey-005"
+      ],
+      "suggested_owner": "world (confirm whether intended)"
+    },
+    {
+      "id": "M05-D05",
+      "severity": "S4",
+      "classification": "candidate",
+      "check": "proportions",
+      "summary": "Facade mesh top exactly 2.35 m above surveyed roof on 5 buildings (likely a deliberate bulkhead/parapet). Storefront widths 100% of interval.",
+      "evidence": [],
+      "audit_findings": [
+        "height_mismatch-001",
+        "height_mismatch-002",
+        "height_mismatch-003",
+        "height_mismatch-004",
+        "height_mismatch-005"
+      ],
+      "suggested_owner": "world"
+    },
+    {
+      "id": "M05-D06",
+      "severity": "S4",
+      "classification": "candidate",
+      "check": "seams",
+      "summary": "Ray-level 2-3 cm slits at 23 party-wall seams (+1 at 0.18 m); not visible in 4 m close-ups.",
+      "evidence": [
+        "defects/defect_facade_seam_crack-001.png"
+      ],
+      "audit_findings": [],
+      "suggested_owner": "world (only if visible after merge)"
+    },
+    {
+      "id": "M05-D07",
+      "severity": "S4",
+      "classification": "candidate",
+      "check": "floating_geometry",
+      "summary": "Three litter props 0.09-0.14 m above the surface beneath; close-ups ambiguous (curb edge / ramp).",
+      "evidence": [
+        "defects/defect_floating_geometry-001.png"
+      ],
+      "audit_findings": [
+        "floating_geometry-001",
+        "floating_geometry-002",
+        "floating_geometry-003"
+      ],
+      "suggested_owner": "world dressing"
+    },
+    {
+      "id": "M05-D08",
+      "severity": "S4",
+      "classification": "candidate",
+      "check": "intersecting_geometry",
+      "summary": "Drainpipe at Luke's west end extends 0.40 m below the surface beneath it; check the Luke's storefront / neighbour pier junction.",
+      "evidence": [
+        "defects/defect_intersecting_geometry-001.png"
+      ],
+      "audit_findings": [
+        "intersecting_geometry-001"
+      ],
+      "suggested_owner": "world / storefront placement"
+    },
+    {
+      "id": "M05-D09",
+      "severity": "S4",
+      "classification": "subjective",
+      "check": "fog_haze",
+      "summary": "Exponential fog 0.0045: 20% at 50 m, 36% at 100 m, sky fully fogged; not excessive within the block by measure; far haze is an art-direction call.",
+      "evidence": [
+        "capture/m05_xing_from_orchard_north.png",
+        "capture/m05_ped_corner_nw.png"
+      ],
+      "audit_findings": [
+        "fog_haze-001"
+      ],
+      "suggested_owner": "art direction"
+    },
+    {
+      "id": "M05-D10",
+      "severity": "S3",
+      "classification": "confirmed",
+      "check": "entrance_marker_data",
+      "summary": "Entrance marker yaw is the register entrance_facing yaw with the sign flipped (no marker axis points along the register facing); latent, gameplay uses position only.",
+      "evidence": [],
+      "audit_findings": [
+        "entrance_marker_yaw_mismatch-001"
+      ],
+      "suggested_owner": "world data"
+    },
+    {
+      "id": "M05-D11",
+      "severity": "S4",
+      "classification": "candidate",
+      "check": "proportions_visual",
+      "summary": "Court-facing window surrounds offset from window openings near bin:1005276 (not player-visible).",
+      "evidence": [
+        "defects/defect_missing_face-002.png"
+      ],
+      "audit_findings": [],
+      "suggested_owner": "world"
+    }
+  ],
+  "no_defect_checks": {
+    "street_facing_missing_faces": 0,
+    "backface_only_hits": 0,
+    "collision_mismatches_at_1_2m": 0,
+    "visual_vs_collision_curb_mismatch_at_entrances": 0,
+    "duplicate_meshes": 0,
+    "double_storefront": 0,
+    "duplicate_multimesh_instances": 0,
+    "blocked_or_obstructed_entrances": 0,
+    "unintended_gaps_ge_0_25m_where_footprints_contiguous": 0
+  }
+}

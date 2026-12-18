@@ -1,0 +1,2268 @@
+{
+  "tool": "m04-capture/1",
+  "status": "RENDERED",
+  "message": "",
+  "label": "linux_llvmpipe",
+  "commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+  "poses": "res://tests/visual/poses/m05_hero_block_poses.json",
+  "pose_manifest_source_commit": "",
+  "engine": "4.8-stable (official)",
+  "display_server": "X11",
+  "os": "Linux 24.04",
+  "renderer": "gl_compatibility",
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "adapter_vendor": "Mesa",
+  "adapter_api": "4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+  "resolution_requested": [
+    1280,
+    720
+  ],
+  "window_size": [
+    1280,
+    720
+  ],
+  "vsync_mode": 0,
+  "physics_ticks_per_second": 60,
+  "fixed_fps_flag": 0,
+  "project_render_settings": {
+    "msaa_3d": 0,
+    "directional_shadow_size": 4096,
+    "stretch_mode": "canvas_items"
+  },
+  "lighting_state": {
+    "directional_lights": [
+      {
+        "path": "Environment/Sun",
+        "rotation_deg": [
+          -52.0,
+          28.0,
+          0.0
+        ],
+        "energy": 1.10000002384186,
+        "color": "f2e0c2ff",
+        "shadow": true,
+        "shadow_mode": 1
+      }
+    ],
+    "environments": [
+      {
+        "path": "Environment/WorldEnvironment",
+        "background_mode": 2,
+        "ambient_source": 2,
+        "ambient_energy": 0.620000004768372,
+        "tonemap": 0,
+        "fog": true,
+        "glow": false,
+        "ssao": false
+      }
+    ]
+  },
+  "elapsed_ms": 864108,
+  "errors": [],
+  "images": [
+    {
+      "id": "m05_xing_from_orchard_north",
+      "kind": "art",
+      "file": "m05_xing_from_orchard_north.png",
+      "sha256": "7e464d9e5ce0bfbda61ca11ce28986e4ab030d35467a639550294ab15282da18",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "7e464d9e5ce0bfbda61ca11ce28986e4ab030d35467a639550294ab15282da18"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4910,
+      "frame": 51,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          9.482,
+          1.62,
+          -24.209
+        ],
+        "basis_x": [
+          -0.9311,
+          0.0,
+          -0.3647
+        ],
+        "basis_y": [
+          0.0332,
+          0.9958,
+          -0.0849
+        ],
+        "basis_z": [
+          0.3632,
+          -0.0912,
+          -0.9272
+        ],
+        "projection": "perspective",
+        "fov": 60.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_xing_from_orchard_south",
+      "kind": "art",
+      "file": "m05_xing_from_orchard_south.png",
+      "sha256": "694fde2939f9e60e50b7db64f236fc5ccdf540215eb88a3629bdc14d74b96837",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "694fde2939f9e60e50b7db64f236fc5ccdf540215eb88a3629bdc14d74b96837"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4906,
+      "frame": 63,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -9.377,
+          1.62,
+          24.25
+        ],
+        "basis_x": [
+          0.9327,
+          0.0,
+          0.3607
+        ],
+        "basis_y": [
+          -0.0329,
+          0.9958,
+          0.085
+        ],
+        "basis_z": [
+          -0.3592,
+          -0.0912,
+          0.9288
+        ],
+        "projection": "perspective",
+        "fov": 60.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_xing_from_broome_east",
+      "kind": "art",
+      "file": "m05_xing_from_broome_east.png",
+      "sha256": "5dc0354135280a66c34c9b6934f3fd491445fe4d5f5400218724d27752b47770",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "5dc0354135280a66c34c9b6934f3fd491445fe4d5f5400218724d27752b47770"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4094,
+      "frame": 75,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          24.146,
+          1.62,
+          9.641
+        ],
+        "basis_x": [
+          0.3708,
+          0.0,
+          -0.9287
+        ],
+        "basis_y": [
+          0.0847,
+          0.9958,
+          0.0338
+        ],
+        "basis_z": [
+          0.9248,
+          -0.0912,
+          0.3693
+        ],
+        "projection": "perspective",
+        "fov": 60.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_xing_from_broome_west",
+      "kind": "art",
+      "file": "m05_xing_from_broome_west.png",
+      "sha256": "f84f35a01e9e55657b5a7df169712570cc3651ab8850cadb6999821989541491",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "f84f35a01e9e55657b5a7df169712570cc3651ab8850cadb6999821989541491"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4259,
+      "frame": 87,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -24.181,
+          1.62,
+          -9.554
+        ],
+        "basis_x": [
+          -0.3675,
+          0.0,
+          0.93
+        ],
+        "basis_y": [
+          -0.0848,
+          0.9958,
+          -0.0335
+        ],
+        "basis_z": [
+          -0.9262,
+          -0.0912,
+          -0.3659
+        ],
+        "projection": "perspective",
+        "fov": 60.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_ped_corner_ne",
+      "kind": "art",
+      "file": "m05_ped_corner_ne.png",
+      "sha256": "9c3362e604ef1688f84fb3befb73fd489b704b9e495aa989cb2035cd878552d8",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "9c3362e604ef1688f84fb3befb73fd489b704b9e495aa989cb2035cd878552d8"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3899,
+      "frame": 99,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          7.233,
+          1.62,
+          -4.757
+        ],
+        "basis_x": [
+          -0.5495,
+          0.0,
+          -0.8355
+        ],
+        "basis_y": [
+          0.0472,
+          0.9984,
+          -0.0311
+        ],
+        "basis_z": [
+          0.8342,
+          -0.0565,
+          -0.5486
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_ped_corner_nw",
+      "kind": "art",
+      "file": "m05_ped_corner_nw.png",
+      "sha256": "2a730730f1c0c164f16af08ddcd30a0ca7d00b7e2245fba28dd11c79c3cfc30d",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "2a730730f1c0c164f16af08ddcd30a0ca7d00b7e2245fba28dd11c79c3cfc30d"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4071,
+      "frame": 111,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -2.054,
+          1.62,
+          -8.465
+        ],
+        "basis_x": [
+          -0.9718,
+          0.0,
+          0.2358
+        ],
+        "basis_y": [
+          -0.0132,
+          0.9984,
+          -0.0546
+        ],
+        "basis_z": [
+          -0.2354,
+          -0.0562,
+          -0.9703
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_ped_corner_se",
+      "kind": "art",
+      "file": "m05_ped_corner_se.png",
+      "sha256": "bea4d75d30a1a9db545ff3b1d19e6ed17a2095e853c38b7e2026a7e74b83be95",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "bea4d75d30a1a9db545ff3b1d19e6ed17a2095e853c38b7e2026a7e74b83be95"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4033,
+      "frame": 123,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          2.054,
+          1.62,
+          8.465
+        ],
+        "basis_x": [
+          0.9718,
+          0.0,
+          -0.2358
+        ],
+        "basis_y": [
+          0.0132,
+          0.9984,
+          0.0546
+        ],
+        "basis_z": [
+          0.2354,
+          -0.0562,
+          0.9703
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_ped_corner_sw",
+      "kind": "art",
+      "file": "m05_ped_corner_sw.png",
+      "sha256": "bf3b57ad9f919448e31c6a020df82156ca3798778bb1987f7d08383024ab905c",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "bf3b57ad9f919448e31c6a020df82156ca3798778bb1987f7d08383024ab905c"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4238,
+      "frame": 135,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -7.233,
+          1.62,
+          4.757
+        ],
+        "basis_x": [
+          0.5495,
+          0.0,
+          0.8355
+        ],
+        "basis_y": [
+          -0.0472,
+          0.9984,
+          0.0311
+        ],
+        "basis_z": [
+          -0.8342,
+          -0.0565,
+          0.5486
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_sunday_to_sunday_front",
+      "kind": "art",
+      "file": "m05_shop_sunday_to_sunday_front.png",
+      "sha256": "05fbaaa381bb9d97fa84aacdf482492c7b742cfa07e3c696f3eb601dafbfc0da",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "05fbaaa381bb9d97fa84aacdf482492c7b742cfa07e3c696f3eb601dafbfc0da"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3754,
+      "frame": 147,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -4.0867,
+          1.6,
+          10.729
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9321
+        ],
+        "basis_y": [
+          -0.0233,
+          0.9997,
+          -0.009
+        ],
+        "basis_z": [
+          -0.9318,
+          -0.025,
+          -0.362
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_sunday_to_sunday_oblique",
+      "kind": "art",
+      "file": "m05_shop_sunday_to_sunday_oblique.png",
+      "sha256": "6ec703f73bb08805e4e19b7ea4ced0b57bd38d08ec186867bcb0ae09ae836989",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "6ec703f73bb08805e4e19b7ea4ced0b57bd38d08ec186867bcb0ae09ae836989"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3652,
+      "frame": 159,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -4.784,
+          1.7,
+          15.2858
+        ],
+        "basis_x": [
+          0.1995,
+          0.0,
+          0.9799
+        ],
+        "basis_y": [
+          -0.0118,
+          0.9999,
+          0.0024
+        ],
+        "basis_z": [
+          -0.9798,
+          -0.012,
+          0.1994
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_kallmeyer_front",
+      "kind": "art",
+      "file": "m05_shop_kallmeyer_front.png",
+      "sha256": "ec1aeda4cbdd50073de12227e5f18a1d4c383c3081c787c1d2fc7cb281fc4a04",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "ec1aeda4cbdd50073de12227e5f18a1d4c383c3081c787c1d2fc7cb281fc4a04"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3174,
+      "frame": 171,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -15.1869,
+          1.6,
+          39.8526
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.0233,
+          0.9997,
+          0.0091
+        ],
+        "basis_z": [
+          0.9314,
+          -0.025,
+          0.363
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_kallmeyer_oblique",
+      "kind": "art",
+      "file": "m05_shop_kallmeyer_oblique.png",
+      "sha256": "d8d914af2836f2f3f41d7148deee764fdef2470a6d1388f123dba47a3592f200",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "d8d914af2836f2f3f41d7148deee764fdef2470a6d1388f123dba47a3592f200"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3437,
+      "frame": 183,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -14.4844,
+          1.7,
+          35.2967
+        ],
+        "basis_x": [
+          -0.1984,
+          0.0,
+          -0.9801
+        ],
+        "basis_y": [
+          0.0118,
+          0.9999,
+          -0.0024
+        ],
+        "basis_z": [
+          0.9801,
+          -0.012,
+          -0.1984
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_bar_valentina_front",
+      "kind": "art",
+      "file": "m05_shop_bar_valentina_front.png",
+      "sha256": "8df1bde97125b3f1be8422b421bd020850cb65dd60ad42aec661afc9e9ab1145",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "8df1bde97125b3f1be8422b421bd020850cb65dd60ad42aec661afc9e9ab1145"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3177,
+      "frame": 195,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -8.3106,
+          1.6,
+          22.2102
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.0233,
+          0.9997,
+          0.0091
+        ],
+        "basis_z": [
+          0.9314,
+          -0.025,
+          0.363
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_bar_valentina_oblique",
+      "kind": "art",
+      "file": "m05_shop_bar_valentina_oblique.png",
+      "sha256": "4ace4ef0c80bb35f6286f280ef682cb9fe255dafc43b86a2920fe9803c3dc8d0",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "4ace4ef0c80bb35f6286f280ef682cb9fe255dafc43b86a2920fe9803c3dc8d0"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3278,
+      "frame": 207,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -7.6082,
+          1.7,
+          17.6543
+        ],
+        "basis_x": [
+          -0.1984,
+          0.0,
+          -0.9801
+        ],
+        "basis_y": [
+          0.0118,
+          0.9999,
+          -0.0024
+        ],
+        "basis_z": [
+          0.9801,
+          -0.012,
+          -0.1984
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_dudleys_front",
+      "kind": "art",
+      "file": "m05_shop_dudleys_front.png",
+      "sha256": "4196bde73ac8e851ba0edb79d95fceb83a2e1577fd532f352a2c7ab6a16a6729",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "4196bde73ac8e851ba0edb79d95fceb83a2e1577fd532f352a2c7ab6a16a6729"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3244,
+      "frame": 219,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -3.9072,
+          1.6,
+          10.9119
+        ],
+        "basis_x": [
+          0.3631,
+          0.0,
+          -0.9317
+        ],
+        "basis_y": [
+          0.0233,
+          0.9997,
+          0.0091
+        ],
+        "basis_z": [
+          0.9314,
+          -0.025,
+          0.363
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_dudleys_oblique",
+      "kind": "art",
+      "file": "m05_shop_dudleys_oblique.png",
+      "sha256": "a66ec081bcc96d023bd70f3cf269ae7b26abdd1352a73e06ca47d9af3c3feff6",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "a66ec081bcc96d023bd70f3cf269ae7b26abdd1352a73e06ca47d9af3c3feff6"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3378,
+      "frame": 231,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -3.2048,
+          1.7,
+          6.356
+        ],
+        "basis_x": [
+          -0.1984,
+          0.0,
+          -0.9801
+        ],
+        "basis_y": [
+          0.0118,
+          0.9999,
+          -0.0024
+        ],
+        "basis_z": [
+          0.9801,
+          -0.012,
+          -0.1984
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_lukes_front",
+      "kind": "art",
+      "file": "m05_shop_lukes_front.png",
+      "sha256": "a00b1d4e3bec50e988ba75bcf1549525f8d2643d6b58eedf59e0f45bcc2174a6",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "a00b1d4e3bec50e988ba75bcf1549525f8d2643d6b58eedf59e0f45bcc2174a6"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3073,
+      "frame": 243,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -15.1814,
+          1.6,
+          -6.2024
+        ],
+        "basis_x": [
+          -0.9317,
+          0.0,
+          -0.3631
+        ],
+        "basis_y": [
+          0.0091,
+          0.9997,
+          -0.0233
+        ],
+        "basis_z": [
+          0.363,
+          -0.025,
+          -0.9314
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_shop_lukes_oblique",
+      "kind": "art",
+      "file": "m05_shop_lukes_oblique.png",
+      "sha256": "925c9040a86e08a905d844797adb5f1278a0c943409506797dcd04916631d58f",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "925c9040a86e08a905d844797adb5f1278a0c943409506797dcd04916631d58f"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3781,
+      "frame": 255,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -19.7373,
+          1.7,
+          -6.9048
+        ],
+        "basis_x": [
+          -0.9801,
+          0.0,
+          0.1984
+        ],
+        "basis_y": [
+          -0.0024,
+          0.9999,
+          -0.0118
+        ],
+        "basis_z": [
+          -0.1984,
+          -0.012,
+          -0.9801
+        ],
+        "projection": "perspective",
+        "fov": 42.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_clear_lukes",
+      "kind": "art",
+      "file": "m05_clear_lukes.png",
+      "sha256": "85d77729ea06d3aa6648208e965a7ec4524743de16e898178f20c7a004381592",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "85d77729ea06d3aa6648208e965a7ec4524743de16e898178f20c7a004381592"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3076,
+      "frame": 267,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -13.468,
+          1.7,
+          -2.583
+        ],
+        "basis_x": [
+          -0.7562,
+          0.0,
+          -0.6543
+        ],
+        "basis_y": [
+          -0.0816,
+          0.9922,
+          0.0943
+        ],
+        "basis_z": [
+          0.6492,
+          0.1246,
+          -0.7504
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_plan_lukes",
+      "kind": "art",
+      "file": "m05_plan_lukes.png",
+      "sha256": "9038503ad08597c26421bff385c6ba6a93ca711a66c4586179adaa962030cd0a",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "9038503ad08597c26421bff385c6ba6a93ca711a66c4586179adaa962030cd0a"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2375,
+      "frame": 279,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -16.593,
+          30.0,
+          1.029
+        ],
+        "basis_x": [
+          -0.9318,
+          0.0,
+          -0.3629
+        ],
+        "basis_y": [
+          -0.3629,
+          0.0,
+          0.9318
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_clear_bar_valentina",
+      "kind": "art",
+      "file": "m05_clear_bar_valentina.png",
+      "sha256": "162d802decab9896f3410f3c59455f31f702544bee0f2d2f16e34a1f2c8d28e4",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "162d802decab9896f3410f3c59455f31f702544bee0f2d2f16e34a1f2c8d28e4"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3665,
+      "frame": 291,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -9.535,
+          1.7,
+          19.706
+        ],
+        "basis_x": [
+          0.6543,
+          0.0,
+          -0.7562
+        ],
+        "basis_y": [
+          -0.0943,
+          0.9922,
+          -0.0816
+        ],
+        "basis_z": [
+          0.7504,
+          0.1246,
+          0.6492
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_plan_bar_valentina",
+      "kind": "art",
+      "file": "m05_plan_bar_valentina.png",
+      "sha256": "5d778887999c0cfc27f33067f9c21a9fd29c551ea064a7bf83f11a8565891092",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "5d778887999c0cfc27f33067f9c21a9fd29c551ea064a7bf83f11a8565891092"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2458,
+      "frame": 303,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -13.147,
+          30.0,
+          16.581
+        ],
+        "basis_x": [
+          0.3629,
+          0.0,
+          -0.9318
+        ],
+        "basis_y": [
+          -0.9318,
+          0.0,
+          -0.3629
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_clear_sunday_to_sunday",
+      "kind": "art",
+      "file": "m05_clear_sunday_to_sunday.png",
+      "sha256": "57eef4d5d8a2c50c5ea91c7af81e8ec541ad0eb0263ef835821030aad7c9bee7",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "57eef4d5d8a2c50c5ea91c7af81e8ec541ad0eb0263ef835821030aad7c9bee7"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3478,
+      "frame": 315,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -0.935,
+          1.7,
+          10.211
+        ],
+        "basis_x": [
+          -0.6535,
+          0.0,
+          0.7569
+        ],
+        "basis_y": [
+          0.0944,
+          0.9922,
+          0.0815
+        ],
+        "basis_z": [
+          -0.751,
+          0.1247,
+          -0.6484
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_plan_sunday_to_sunday",
+      "kind": "art",
+      "file": "m05_plan_sunday_to_sunday.png",
+      "sha256": "9f91c27e218b5fc0c9884aad64a74b6f7cb8e59f0410c83cc280b2c6f612a797",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "9f91c27e218b5fc0c9884aad64a74b6f7cb8e59f0410c83cc280b2c6f612a797"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2468,
+      "frame": 327,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          2.68,
+          30.0,
+          13.332
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9322
+        ],
+        "basis_y": [
+          0.9322,
+          0.0,
+          0.3621
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_clear_dudleys",
+      "kind": "art",
+      "file": "m05_clear_dudleys.png",
+      "sha256": "10d20de2d76f59c21c9142fead6cea48b621b3d1490e24dad77787166a711120",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "10d20de2d76f59c21c9142fead6cea48b621b3d1490e24dad77787166a711120"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3914,
+      "frame": 339,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -5.617,
+          1.7,
+          9.654
+        ],
+        "basis_x": [
+          0.6543,
+          0.0,
+          -0.7562
+        ],
+        "basis_y": [
+          -0.0943,
+          0.9922,
+          -0.0816
+        ],
+        "basis_z": [
+          0.7504,
+          0.1246,
+          0.6492
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_plan_dudleys",
+      "kind": "art",
+      "file": "m05_plan_dudleys.png",
+      "sha256": "96da69523a94e1b43b917867ec6aab00b07506bad32d33001fd8b94b64c151dc",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "96da69523a94e1b43b917867ec6aab00b07506bad32d33001fd8b94b64c151dc"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2436,
+      "frame": 351,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -9.229,
+          30.0,
+          6.529
+        ],
+        "basis_x": [
+          0.3629,
+          0.0,
+          -0.9318
+        ],
+        "basis_y": [
+          -0.9318,
+          0.0,
+          -0.3629
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_clear_kallmeyer",
+      "kind": "art",
+      "file": "m05_clear_kallmeyer.png",
+      "sha256": "2e15586775c8574c4a76594538d34ea11e583152b6a59bf56ea783bbc5f7fa56",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "2e15586775c8574c4a76594538d34ea11e583152b6a59bf56ea783bbc5f7fa56"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3593,
+      "frame": 363,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -17.074,
+          1.7,
+          40.014
+        ],
+        "basis_x": [
+          0.6543,
+          0.0,
+          -0.7562
+        ],
+        "basis_y": [
+          -0.0943,
+          0.9922,
+          -0.0816
+        ],
+        "basis_z": [
+          0.7504,
+          0.1246,
+          0.6492
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_plan_kallmeyer",
+      "kind": "art",
+      "file": "m05_plan_kallmeyer.png",
+      "sha256": "78a962af4b78c3926ff1b7042ae5e89e76c450eae46f893f3137f758cd52092c",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "78a962af4b78c3926ff1b7042ae5e89e76c450eae46f893f3137f758cd52092c"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 2390,
+      "frame": 375,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -20.686,
+          30.0,
+          36.889
+        ],
+        "basis_x": [
+          0.3629,
+          0.0,
+          -0.9318
+        ],
+        "basis_y": [
+          -0.9318,
+          0.0,
+          -0.3629
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_party_1005447_1090650",
+      "kind": "art",
+      "file": "m05_party_1005447_1090650.png",
+      "sha256": "25aa01443adf7fd13d2b015fcf2766d10ce6e85e3f9093a4c2d79840460cd9c4",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "25aa01443adf7fd13d2b015fcf2766d10ce6e85e3f9093a4c2d79840460cd9c4"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3661,
+      "frame": 387,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -23.414,
+          1.7,
+          -11.572
+        ],
+        "basis_x": [
+          -0.9964,
+          0.0,
+          -0.0848
+        ],
+        "basis_y": [
+          0.0384,
+          0.8917,
+          -0.4511
+        ],
+        "basis_z": [
+          0.0756,
+          -0.4527,
+          -0.8885
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_roofline_1005447_1090650",
+      "kind": "art",
+      "file": "m05_roofline_1005447_1090650.png",
+      "sha256": "498921b65ca9f962779f2e7292528dbaaf7b9c833ef0166b387d549dda9bdb5a",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "498921b65ca9f962779f2e7292528dbaaf7b9c833ef0166b387d549dda9bdb5a"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3161,
+      "frame": 399,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -20.257,
+          22.0,
+          -11.4
+        ],
+        "basis_x": [
+          -0.93,
+          0.0,
+          -0.3675
+        ],
+        "basis_y": [
+          -0.2709,
+          0.6757,
+          0.6856
+        ],
+        "basis_z": [
+          0.2483,
+          0.7372,
+          -0.6284
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_party_1005447_1005448",
+      "kind": "art",
+      "file": "m05_party_1005447_1005448.png",
+      "sha256": "84d7635378dcb5ff7e7059aa1d4bcd87864f7b802d21537923034728d3069577",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "84d7635378dcb5ff7e7059aa1d4bcd87864f7b802d21537923034728d3069577"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4133,
+      "frame": 411,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -11.049,
+          1.7,
+          34.766
+        ],
+        "basis_x": [
+          0.6134,
+          0.0,
+          -0.7898
+        ],
+        "basis_y": [
+          0.3575,
+          0.8917,
+          0.2777
+        ],
+        "basis_z": [
+          0.7042,
+          -0.4527,
+          0.547
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_roofline_1005447_1005448",
+      "kind": "art",
+      "file": "m05_roofline_1005447_1005448.png",
+      "sha256": "1157d448428e5f95e1494a4e45c5644951cae574fdd465efd890286be04703af",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "1157d448428e5f95e1494a4e45c5644951cae574fdd465efd890286be04703af"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3883,
+      "frame": 423,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -9.035,
+          22.0,
+          32.329
+        ],
+        "basis_x": [
+          0.3607,
+          0.0,
+          -0.9327
+        ],
+        "basis_y": [
+          -0.6876,
+          0.6757,
+          -0.2659
+        ],
+        "basis_z": [
+          0.6302,
+          0.7372,
+          0.2437
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_party_1005448_1005449",
+      "kind": "art",
+      "file": "m05_party_1005448_1005449.png",
+      "sha256": "47a4683574f38b64bd983569bfe586aaed736caad03e9b0963223278a2729b08",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "47a4683574f38b64bd983569bfe586aaed736caad03e9b0963223278a2729b08"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3771,
+      "frame": 435,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -16.902,
+          1.7,
+          49.784
+        ],
+        "basis_x": [
+          0.6135,
+          0.0,
+          -0.7897
+        ],
+        "basis_y": [
+          0.3575,
+          0.8917,
+          0.2777
+        ],
+        "basis_z": [
+          0.7042,
+          -0.4527,
+          0.547
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_roofline_1005448_1005449",
+      "kind": "art",
+      "file": "m05_roofline_1005448_1005449.png",
+      "sha256": "6bfdb5814f6c50be9f005ffbaa316918b4ca8a15e824c941da19433042fafa71",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "6bfdb5814f6c50be9f005ffbaa316918b4ca8a15e824c941da19433042fafa71"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3516,
+      "frame": 447,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -14.888,
+          22.0,
+          47.346
+        ],
+        "basis_x": [
+          0.3607,
+          0.0,
+          -0.9327
+        ],
+        "basis_y": [
+          -0.6876,
+          0.6757,
+          -0.2659
+        ],
+        "basis_z": [
+          0.6302,
+          0.7372,
+          0.2437
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_party_1005274_1005273",
+      "kind": "art",
+      "file": "m05_party_1005274_1005273.png",
+      "sha256": "eec2f9fc93a7ed619ed31817a3c7892bd03431f9c4b9e64a6fea9bca6dde7747",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "eec2f9fc93a7ed619ed31817a3c7892bd03431f9c4b9e64a6fea9bca6dde7747"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4029,
+      "frame": 459,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -8.134,
+          1.7,
+          15.636
+        ],
+        "basis_x": [
+          -0.0775,
+          0.0,
+          0.997
+        ],
+        "basis_y": [
+          -0.4513,
+          0.8917,
+          -0.0351
+        ],
+        "basis_z": [
+          -0.889,
+          -0.4527,
+          -0.0691
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_roofline_1005274_1005273",
+      "kind": "art",
+      "file": "m05_roofline_1005274_1005273.png",
+      "sha256": "f901b8affbd09ed0ab3679db37afd8306790986eb214c31687fd2eaea09050fc",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "f901b8affbd09ed0ab3679db37afd8306790986eb214c31687fd2eaea09050fc"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3994,
+      "frame": 471,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -7.984,
+          22.0,
+          12.477
+        ],
+        "basis_x": [
+          -0.3607,
+          0.0,
+          0.9327
+        ],
+        "basis_y": [
+          0.6875,
+          0.6757,
+          0.2659
+        ],
+        "basis_z": [
+          -0.6302,
+          0.7372,
+          -0.2438
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_party_1005274_1005275",
+      "kind": "art",
+      "file": "m05_party_1005274_1005275.png",
+      "sha256": "a9e12f8226485e70858de5fe93a28619b5fa116fa2895c7a00e8fc16d723eddb",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "a9e12f8226485e70858de5fe93a28619b5fa116fa2895c7a00e8fc16d723eddb"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4433,
+      "frame": 483,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          26.991,
+          1.7,
+          8.805
+        ],
+        "basis_x": [
+          -0.783,
+          0.0,
+          -0.622
+        ],
+        "basis_y": [
+          0.2816,
+          0.8917,
+          -0.3544
+        ],
+        "basis_z": [
+          0.5546,
+          -0.4527,
+          -0.6982
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_roofline_1005274_1005275",
+      "kind": "art",
+      "file": "m05_roofline_1005274_1005275.png",
+      "sha256": "6bed9d1f1a5914d0665cfc5b23c0853b2acf7caab75cdbd5579e0ccb54173a9e",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "6bed9d1f1a5914d0665cfc5b23c0853b2acf7caab75cdbd5579e0ccb54173a9e"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3824,
+      "frame": 495,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          24.576,
+          22.0,
+          6.764
+        ],
+        "basis_x": [
+          -0.9287,
+          0.0,
+          -0.3708
+        ],
+        "basis_y": [
+          -0.2733,
+          0.6757,
+          0.6846
+        ],
+        "basis_z": [
+          0.2506,
+          0.7371,
+          -0.6276
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_party_1005298_1005284",
+      "kind": "art",
+      "file": "m05_party_1005298_1005284.png",
+      "sha256": "7352cdf2cb947441973053cb834d0a0a3bc4f32d4d0f48674b052909aabae310",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "7352cdf2cb947441973053cb834d0a0a3bc4f32d4d0f48674b052909aabae310"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4621,
+      "frame": 507,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          11.472,
+          1.7,
+          -35.705
+        ],
+        "basis_x": [
+          -0.6169,
+          0.0,
+          0.787
+        ],
+        "basis_y": [
+          -0.3562,
+          0.8917,
+          -0.2793
+        ],
+        "basis_z": [
+          -0.7018,
+          -0.4527,
+          -0.5501
+        ],
+        "projection": "perspective",
+        "fov": 62.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_roofline_1005298_1005284",
+      "kind": "art",
+      "file": "m05_roofline_1005298_1005284.png",
+      "sha256": "b2996f86dd0569840bb26c4dc33214bd10500b147ffe20153dc71c66d88ef762",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "b2996f86dd0569840bb26c4dc33214bd10500b147ffe20153dc71c66d88ef762"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3546,
+      "frame": 519,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          9.447,
+          22.0,
+          -33.276
+        ],
+        "basis_x": [
+          -0.3647,
+          0.0,
+          0.9311
+        ],
+        "basis_y": [
+          0.6864,
+          0.6757,
+          0.2689
+        ],
+        "basis_z": [
+          -0.6292,
+          0.7372,
+          -0.2465
+        ],
+        "projection": "perspective",
+        "fov": 55.0,
+        "ortho_size": 12.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_pilot_plan",
+      "kind": "art",
+      "file": "m05_pilot_plan.png",
+      "sha256": "b12e90f66c0df29c2b06e49374fa5eb3e18574b81ece83c92af00304cdf3f998",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "b12e90f66c0df29c2b06e49374fa5eb3e18574b81ece83c92af00304cdf3f998"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4467,
+      "frame": 531,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          0.0,
+          60.0,
+          0.0
+        ],
+        "basis_x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "basis_y": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "basis_z": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "projection": "ortho",
+        "fov": 55.0,
+        "ortho_size": 90.0,
+        "near": 0.0500000007450581,
+        "far": 4000.0
+      },
+      "world_load_ms": 9760
+    },
+    {
+      "id": "m05_tp_corner_ne",
+      "kind": "third_person",
+      "file": "m05_tp_corner_ne.png",
+      "sha256": "1c518780fc9dc63766868adf8bcd9295c7f8dd3cdda3a2c19dd4077935b66d93",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "e232c8391d22f81cc6cddbe2da8fc18ba2d91049ff4321ca9870ec47a1aaad6f"
+      ],
+      "repeat_identical": false,
+      "capture_ms": 4283,
+      "frame": 812,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          10.4601,
+          3.0444,
+          -6.8762
+        ],
+        "basis_x": [
+          -0.5489,
+          0.0,
+          -0.8359
+        ],
+        "basis_y": [
+          -0.2859,
+          0.9397,
+          0.1877
+        ],
+        "basis_z": [
+          0.7855,
+          0.342,
+          -0.5158
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        7.233,
+        0.1392,
+        -4.757
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_corner_nw",
+      "kind": "third_person",
+      "file": "m05_tp_corner_nw.png",
+      "sha256": "1c4560349afdce4e324a1f59e1ab40b9a5aa153461699ee162c17653d8538f79",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "1c4560349afdce4e324a1f59e1ab40b9a5aa153461699ee162c17653d8538f79"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3935,
+      "frame": 1094,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -3.0517,
+          3.1911,
+          -12.5742
+        ],
+        "basis_x": [
+          -0.9718,
+          0.0,
+          0.2359
+        ],
+        "basis_y": [
+          0.0807,
+          0.9397,
+          0.3324
+        ],
+        "basis_z": [
+          -0.2217,
+          0.342,
+          -0.9132
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -2.054,
+        0.152,
+        -8.465
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_corner_se",
+      "kind": "third_person",
+      "file": "m05_tp_corner_se.png",
+      "sha256": "d3a421d89e238e54da0fdb6261e7d2010966e89942bba3dcc7a013596dfba591",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "d3a421d89e238e54da0fdb6261e7d2010966e89942bba3dcc7a013596dfba591"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3510,
+      "frame": 1376,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          3.0517,
+          3.0601,
+          12.5742
+        ],
+        "basis_x": [
+          0.9718,
+          0.0,
+          -0.2359
+        ],
+        "basis_y": [
+          -0.0807,
+          0.9397,
+          -0.3324
+        ],
+        "basis_z": [
+          0.2217,
+          0.342,
+          0.9132
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        2.054,
+        0.021,
+        8.465
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_corner_sw",
+      "kind": "third_person",
+      "file": "m05_tp_corner_sw.png",
+      "sha256": "c89ea3c22e11150fc3384ae1fffff9d6f4fc24f6571c0c00bc13cced57a92061",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "c89ea3c22e11150fc3384ae1fffff9d6f4fc24f6571c0c00bc13cced57a92061"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3769,
+      "frame": 1658,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -10.7676,
+          3.1911,
+          7.0782
+        ],
+        "basis_x": [
+          0.5489,
+          0.0,
+          0.8359
+        ],
+        "basis_y": [
+          0.2859,
+          0.9397,
+          -0.1877
+        ],
+        "basis_z": [
+          -0.7855,
+          0.342,
+          0.5158
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -7.233,
+        0.152,
+        4.757
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_entrance_lukes",
+      "kind": "third_person",
+      "file": "m05_tp_entrance_lukes.png",
+      "sha256": "1e8f82aab37814bc5ade9267c676f79db649c5bc4194de8ec87de9f3a8482187",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "1e8f82aab37814bc5ade9267c676f79db649c5bc4194de8ec87de9f3a8482187"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3151,
+      "frame": 1940,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -13.9683,
+          3.0395,
+          -5.7063
+        ],
+        "basis_x": [
+          -0.9318,
+          0.0,
+          -0.3629
+        ],
+        "basis_y": [
+          -0.1241,
+          0.9397,
+          0.3187
+        ],
+        "basis_z": [
+          0.341,
+          0.342,
+          -0.8756
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -15.503,
+        0.0004,
+        -1.766
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_entrance_bar_valentina",
+      "kind": "third_person",
+      "file": "m05_tp_entrance_bar_valentina.png",
+      "sha256": "2560bf4c129273431899ccaf952b843c00672da98cf33f6ab4cc553e6bdd3e7d",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "2560bf4c129273431899ccaf952b843c00672da98cf33f6ab4cc553e6bdd3e7d"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 4033,
+      "frame": 2222,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -6.4107,
+          3.0395,
+          19.2057
+        ],
+        "basis_x": [
+          0.3629,
+          0.0,
+          -0.9318
+        ],
+        "basis_y": [
+          -0.3187,
+          0.9397,
+          -0.1241
+        ],
+        "basis_z": [
+          0.8756,
+          0.342,
+          0.341
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -10.351,
+        0.0004,
+        17.671
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_entrance_sunday_to_sunday",
+      "kind": "third_person",
+      "file": "m05_tp_entrance_sunday_to_sunday.png",
+      "sha256": "eea4726e0b960213f89ff8490b0f53cfe74b85452b5f70d5f8d7339dc2f808ae",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "eea4726e0b960213f89ff8490b0f53cfe74b85452b5f70d5f8d7339dc2f808ae"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3661,
+      "frame": 2504,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -4.0577,
+          3.0584,
+          10.714
+        ],
+        "basis_x": [
+          -0.3621,
+          0.0,
+          0.9322
+        ],
+        "basis_y": [
+          0.3188,
+          0.9397,
+          0.1238
+        ],
+        "basis_z": [
+          -0.8759,
+          0.342,
+          -0.3402
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -0.116,
+        0.0193,
+        12.245
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_entrance_dudleys",
+      "kind": "third_person",
+      "file": "m05_tp_entrance_dudleys.png",
+      "sha256": "77893d87f7fc0442754eaef2351abf759c402931574def3536dd96e81a9ecc2a",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "77893d87f7fc0442754eaef2351abf759c402931574def3536dd96e81a9ecc2a"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3584,
+      "frame": 2786,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -2.4937,
+          3.0395,
+          9.1537
+        ],
+        "basis_x": [
+          0.3629,
+          0.0,
+          -0.9318
+        ],
+        "basis_y": [
+          -0.3187,
+          0.9397,
+          -0.1241
+        ],
+        "basis_z": [
+          0.8756,
+          0.342,
+          0.341
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -6.434,
+        0.0004,
+        7.619
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    },
+    {
+      "id": "m05_tp_entrance_kallmeyer",
+      "kind": "third_person",
+      "file": "m05_tp_entrance_kallmeyer.png",
+      "sha256": "a83f9f84311a5a684b895d1eadab58ba1f825d5d27260da47a530b6d9547dee9",
+      "width": 1280,
+      "height": 720,
+      "repeat_sha256": [
+        "a83f9f84311a5a684b895d1eadab58ba1f825d5d27260da47a530b6d9547dee9"
+      ],
+      "repeat_identical": true,
+      "capture_ms": 3410,
+      "frame": 3068,
+      "reference_images": {},
+      "camera": {
+        "origin": [
+          -13.9507,
+          3.0395,
+          39.5127
+        ],
+        "basis_x": [
+          0.3629,
+          0.0,
+          -0.9318
+        ],
+        "basis_y": [
+          -0.3187,
+          0.9397,
+          -0.1241
+        ],
+        "basis_z": [
+          0.8756,
+          0.342,
+          0.341
+        ],
+        "projection": "perspective",
+        "fov": 65.0,
+        "ortho_size": 1.0,
+        "near": 0.0500000007450581,
+        "far": 500.0
+      },
+      "player_position": [
+        -17.891,
+        0.0004,
+        37.978
+      ],
+      "player_settle_physics_frames": 180,
+      "player_post_physics_frames": 90
+    }
+  ]
+}

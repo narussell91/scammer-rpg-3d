@@ -1,0 +1,131 @@
+{
+  "tool": "tests/world/m05/run_m05_qa.sh",
+  "label": "linux_llvmpipe",
+  "commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "os": "Linux 6.18.44-fc-v2836",
+  "timeout_backend": "timeout",
+  "aggregate_exit_code": 0,
+  "aggregate_status": "PASS",
+  "abort_reason": null,
+  "failed_required": [],
+  "steps": [
+    {
+      "name": "import",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 4,
+      "log": "import.log"
+    },
+    {
+      "name": "poses_frozen",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 0,
+      "log": "poses_frozen.log"
+    },
+    {
+      "name": "capture",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 865,
+      "log": "capture.log"
+    },
+    {
+      "name": "capture:assert",
+      "status": "PASS",
+      "exit_code": "-",
+      "expected": "every M05 pose rendered",
+      "required": true,
+      "seconds": 0,
+      "log": "capture.log"
+    },
+    {
+      "name": "check_capture",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 3,
+      "log": "check_capture.log"
+    },
+    {
+      "name": "audit",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 2,
+      "log": "audit.log"
+    },
+    {
+      "name": "audit:assert",
+      "status": "PASS",
+      "exit_code": "-",
+      "expected": "audit ran windowed and completed",
+      "required": true,
+      "seconds": 0,
+      "log": "audit.log"
+    },
+    {
+      "name": "defect_poses",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": false,
+      "seconds": 0,
+      "log": "defect_poses.log"
+    },
+    {
+      "name": "defect_closeups",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": false,
+      "seconds": 29,
+      "log": "defect_closeups.log"
+    },
+    {
+      "name": "placement",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 5,
+      "log": "placement.log"
+    },
+    {
+      "name": "placement:assert",
+      "status": "PASS",
+      "exit_code": "-",
+      "expected": "every negative control caught",
+      "required": true,
+      "seconds": 0,
+      "log": "placement.log"
+    },
+    {
+      "name": "placement_rerun",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 2,
+      "log": "placement_rerun.log"
+    },
+    {
+      "name": "placement_rerun:assert",
+      "status": "PASS",
+      "exit_code": "-",
+      "expected": "placement signature identical across processes",
+      "required": true,
+      "seconds": 0,
+      "log": "placement_rerun.log"
+    }
+  ]
+}

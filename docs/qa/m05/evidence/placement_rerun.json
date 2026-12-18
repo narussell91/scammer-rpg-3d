@@ -1,0 +1,246 @@
+{
+  "checks": [
+    {
+      "details": [],
+      "id": "S1_unique_ids",
+      "measured": {
+        "counts": [
+          5,
+          5,
+          7
+        ],
+        "sources": [
+          "business_manifest.assets[].business_id",
+          "storefront_slots.slots[].business_id",
+          "location_register.locations[].business_id"
+        ]
+      },
+      "name": "Unique location IDs in every source",
+      "status": "PASS"
+    },
+    {
+      "details": [],
+      "id": "S2_asset_paths",
+      "measured": {
+        "paths_checked": 5
+      },
+      "name": "Valid asset resource paths that import and contain geometry",
+      "status": "PASS"
+    },
+    {
+      "details": [],
+      "id": "S3_finite_manifest_transforms",
+      "measured": {
+        "transforms_checked": 5
+      },
+      "name": "Finite, in-bounds manifest transforms",
+      "status": "PASS"
+    },
+    {
+      "details": [],
+      "id": "R1_unique_runtime_nodes",
+      "measured": {
+        "entrance_markers": 5,
+        "placement_nodes": 10
+      },
+      "name": "Unique runtime placement nodes and entrance markers",
+      "status": "PASS"
+    },
+    {
+      "details": [],
+      "id": "R2_finite_runtime_transforms",
+      "measured": {
+        "nodes_checked": 15
+      },
+      "name": "Finite, non-degenerate global transforms of placed geometry",
+      "status": "PASS"
+    },
+    {
+      "details": [],
+      "id": "R3_procedural_replacement",
+      "measured": {
+        "bar_valentina": {
+          "center_offset_across_m": 0.42,
+          "center_offset_along_m": 0.0,
+          "interval_visible": false,
+          "replacement": true,
+          "replacement_aabb": [
+            [
+              -18.944709777832,
+              0.0,
+              11.1454391479492
+            ],
+            [
+              7.1430778503418,
+              3.70000004768372,
+              16.6243591308594
+            ]
+          ],
+          "replacement_visible": true
+        },
+        "dudleys": {
+          "center_offset_across_m": 0.42,
+          "center_offset_along_m": 0.0,
+          "interval_visible": false,
+          "replacement": true,
+          "replacement_aabb": [
+            [
+              -12.5843420028687,
+              0.0,
+              4.86825370788574
+            ],
+            [
+              3.22914028167725,
+              3.70000004768372,
+              6.58213043212891
+            ]
+          ],
+          "replacement_visible": true
+        },
+        "kallmeyer": {
+          "center_offset_across_m": 0.125,
+          "center_offset_along_m": 0.0,
+          "interval_visible": false,
+          "replacement": true,
+          "replacement_aabb": [
+            [
+              -25.0456600189209,
+              0.0,
+              30.7770118713379
+            ],
+            [
+              5.04285430908203,
+              3.70000004768372,
+              12.4315605163574
+            ]
+          ],
+          "replacement_visible": true
+        },
+        "lukes": {
+          "center_offset_across_m": 0.125,
+          "center_offset_along_m": 0.0,
+          "interval_visible": false,
+          "replacement": true,
+          "replacement_aabb": [
+            [
+              -24.037483215332,
+              0.0,
+              -1.30082058906555
+            ],
+            [
+              11.9927520751953,
+              3.70000004768372,
+              4.87170791625977
+            ]
+          ],
+          "replacement_visible": true
+        },
+        "sunday_to_sunday": {
+          "center_offset_across_m": 0.42,
+          "center_offset_along_m": 0.0,
+          "interval_visible": false,
+          "replacement": true,
+          "replacement_aabb": [
+            [
+              1.59396171569824,
+              0.0,
+              10.7644138336182
+            ],
+            [
+              2.76988220214844,
+              3.70000004768372,
+              5.41880226135254
+            ]
+          ],
+          "replacement_visible": true
+        }
+      },
+      "name": "Authored geometry replaces the procedural interval: exactly one visible representation, no hole",
+      "status": "PASS"
+    },
+    {
+      "details": [
+        "no M05 placement manifest given (--manifest=); the M03 slot path has no override concept"
+      ],
+      "id": "R4_manual_override_persistence",
+      "measured": {},
+      "name": "Manual overrides are applied exactly at runtime",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "details": [],
+      "id": "R5_entrance_markers_preserved",
+      "measured": {
+        "bound": [
+          "lukes",
+          "bar_valentina",
+          "sunday_to_sunday",
+          "dudleys",
+          "kallmeyer"
+        ],
+        "markers": {
+          "bar_valentina": {
+            "capsule_overlaps": 0,
+            "capsule_overlaps_placed_visual": 0,
+            "ground_y": 0.11,
+            "moved_m": 0.0,
+            "yaw_delta_deg": 0.0
+          },
+          "dudleys": {
+            "capsule_overlaps": 0,
+            "capsule_overlaps_placed_visual": 0,
+            "ground_y": 0.148,
+            "moved_m": 0.0,
+            "yaw_delta_deg": 0.0
+          },
+          "kallmeyer": {
+            "capsule_overlaps": 0,
+            "capsule_overlaps_placed_visual": 0,
+            "ground_y": 0.108,
+            "moved_m": 0.0,
+            "yaw_delta_deg": 0.0
+          },
+          "lukes": {
+            "capsule_overlaps": 0,
+            "capsule_overlaps_placed_visual": 0,
+            "ground_y": 0.152,
+            "moved_m": 0.0,
+            "yaw_delta_deg": 0.0
+          },
+          "sunday_to_sunday": {
+            "capsule_overlaps": 0,
+            "capsule_overlaps_placed_visual": 0,
+            "ground_y": 0.101,
+            "moved_m": 0.0,
+            "yaw_delta_deg": 0.0
+          }
+        },
+        "visual_probe_bodies": 5
+      },
+      "name": "Gameplay entrance markers preserved, bindable and not obstructed by placed geometry",
+      "status": "PASS"
+    },
+    {
+      "details": [],
+      "id": "R6_deterministic_placement",
+      "measured": {
+        "nodes": 15,
+        "sha256": "1e86e5267440e430762badbc2df58f0a61e56696bd7fc705b098e0a30f6bce14"
+      },
+      "name": "Deterministic placement across independent world instances",
+      "status": "PASS"
+    }
+  ],
+  "engine": "4.8-stable (official)",
+  "failed_checks": [],
+  "m05_manifest": null,
+  "self_test": {
+    "controls": [],
+    "not_caught": [],
+    "ran": false
+  },
+  "signature_sha256": "1e86e5267440e430762badbc2df58f0a61e56696bd7fc705b098e0a30f6bce14",
+  "status": "PASS",
+  "tool": "tests/world/m05/placement_validation.gd",
+  "world": "res://world/lower_east_side/broome_orchard.tscn"
+}

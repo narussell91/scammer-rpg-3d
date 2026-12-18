@@ -1,0 +1,149 @@
+{
+  "tool": "tests/visual/run_all.sh",
+  "label": "m05_qa_branch",
+  "commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "os": "Linux 6.18.44-fc-v2836",
+  "timeout_backend": "timeout",
+  "aggregate_exit_code": 0,
+  "aggregate_status": "PASS",
+  "abort_reason": null,
+  "failed_required": [],
+  "steps": [
+    {
+      "name": "import",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 4,
+      "log": "import.log"
+    },
+    {
+      "name": "capture",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 269,
+      "log": "capture.log"
+    },
+    {
+      "name": "capture:assert",
+      "status": "PASS",
+      "exit_code": "-",
+      "expected": "33 rendered images, all repeat-identical",
+      "required": true,
+      "seconds": 0,
+      "log": "capture.log"
+    },
+    {
+      "name": "capture_headless_guard",
+      "status": "PASS",
+      "exit_code": "2",
+      "expected": "2",
+      "required": true,
+      "seconds": 0,
+      "log": "capture_headless_guard.log"
+    },
+    {
+      "name": "capture_headless_guard:assert",
+      "status": "PASS",
+      "exit_code": "-",
+      "expected": "headless reports NOT_RENDERED with 0 images",
+      "required": true,
+      "seconds": 0,
+      "log": "capture_headless_guard.log"
+    },
+    {
+      "name": "check_capture",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 2,
+      "log": "check_capture.log"
+    },
+    {
+      "name": "check_ref_integrated",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 2,
+      "log": "check_ref_integrated.log"
+    },
+    {
+      "name": "check_ref_i0",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 1,
+      "log": "check_ref_i0.log"
+    },
+    {
+      "name": "compare_ref_integrated",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 7,
+      "log": "compare_ref_integrated.log"
+    },
+    {
+      "name": "perf_route",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 36,
+      "log": "perf_route.log"
+    },
+    {
+      "name": "perf_standing",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 35,
+      "log": "perf_standing.log"
+    },
+    {
+      "name": "status_panel_regression",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 224,
+      "log": "status_panel_regression.log"
+    },
+    {
+      "name": "status_panel_regression_fixture",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 134,
+      "log": "status_panel_regression_fixture.log"
+    },
+    {
+      "name": "status_panel_mechanism",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 1,
+      "log": "status_panel_mechanism.log"
+    },
+    {
+      "name": "save_isolation",
+      "status": "PASS",
+      "exit_code": "0",
+      "expected": "0",
+      "required": true,
+      "seconds": 4,
+      "log": "save_isolation.log"
+    }
+  ]
+}

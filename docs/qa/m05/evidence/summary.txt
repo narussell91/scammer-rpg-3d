@@ -1,0 +1,11 @@
+engine: 4.8.stable.official.6b1d9928d  commit: 34b29f7ce0e399c25c9f48cffded4b13f7fbbda8  label: linux_llvmpipe  timeout: timeout
+import PASS (exit 0, expected 0, 4s)
+poses_frozen PASS (exit 0, expected 0, 0s)
+capture PASS (exit 0, expected 0, 865s)
+check_capture PASS (exit 0, expected 0, 3s)
+audit PASS (exit 0, expected 0, 2s)
+defect_poses PASS (exit 0, expected 0, 0s)
+defect_closeups PASS (exit 0, expected 0, 29s)
+placement PASS (exit 0, expected 0, 5s)
+placement_rerun PASS (exit 0, expected 0, 2s)
+aggregate: exit 0 -> /tmp/m05/final/results.json
