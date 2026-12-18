@@ -293,6 +293,7 @@ def umbrella(x,y,r,m):
         mesh("Canopy valance",[(u[0],u[1],z),(vv[0],vv[1],z),(vv[0],vv[1],z-.13),(u[0],u[1],z-.13)],[(0,1,2,3)],m,c)
 
 def seating(x,y,shade=None,red=False):
+    before={o.as_pointer() for o in S.objects}
     c="09_STREET_PROPS"
     cyl("Cafe round table",(x,y,.73),.33,.055,"red_iron" if red else "wood",c,10)
     rod("Table stem",(x,y,.06),(x,y,.70),.035,"black",c)
@@ -306,14 +307,19 @@ def seating(x,y,shade=None,red=False):
                 if ob.as_pointer() not in old and ob.type=="MESH":
                     ob.data.materials.clear();ob.data.materials.append(M["red_iron"])
     if shade:umbrella(x,y,1.0,shade)
+    for o in S.objects:
+        if o.as_pointer() not in before:o["m05_prop_group"]=f"seating_{x:.2f}_{y:.2f}"
 
 def square_planter(x,y):
+    before={o.as_pointer() for o in S.objects}
     c="09_STREET_PROPS"
     box("Rectangular planter",(x,y,.25),(.68,.55,.50),"black",c)
     box("Recess soil",(x,y,.51),(.56,.45,.025),"brown",c)
     for j in range(8):
         a=j*math.tau/8
         ico("Angular foliage",(x+.17*math.cos(a),y+.13*math.sin(a),.70),(.23,.18,.32),"green" if j%2 else "leaf_light",c)
+    for o in S.objects:
+        if o.as_pointer() not in before:o["m05_prop_group"]=f"planter_{x:.2f}_{y:.2f}"
 
 def corner(blue):
     w,d=(8.4,6.6) if blue else (9.2,7.4)
@@ -443,15 +449,65 @@ def evaluated_stats(objects):
     return {"triangles":tri,"bounds_blender_m":{"min":[round(min(v[i] for v in bounds),3) for i in range(3)],"max":[round(max(v[i] for v in bounds),3) for i in range(3)]}} if bounds else {"triangles":0}
 groups={"ground":("01_MASONRY","02_FRAME","03_DOOR","04_SIGN","05_DISPLAY","06_FIXTURES"),"upper":("08_UPPER_FACADE",),"props":("09_STREET_PROPS",)}
 report={"return_door_centers_blender_m":[[-w/2, d/2-(-d/2+.27+2.5*(d-.54)/4),0]] if is_corner else [],"asset":A.asset,"revision":A.revision,"source":"owner concept image; not survey","study_only":True,"production_integration":False,"owner_visual_approval":False,"axis":"Blender X right, -Y street, Z up; glTF +Z street, +Y up, origin center facade at ground level","concept_width_m":w,"concept_height_m":h,"concept_depth_m":d,"front_door_centers_x_m":doors,"groups":{},"notes":["Provisional dimensions; fit surveyed frontage; no automatic stretching.","Sidewalk and optional glass excluded from GLBs. Upper and props separate. No NPCs or collision meshes. Ground group is a shallow interior visual study, not a navigable real interior.","Fictional provisional signage. Artist finish and evaluated triangle optimization required."]}
+def export_batches(key,objs,glb):
+    # Evaluate and join temporary copies only. The .blend retains all original,
+    # individually editable objects, and prop clusters retain useful pivots.
+    dg=bpy.context.evaluated_depsgraph_get()
+    batches={}
+    for o in objs:
+        name=o.get("m05_prop_group","other_props") if key=="props" else key
+        batches.setdefault(name,[]).append(o)
+    outputs=[]
+    temp=bpy.data.collections.new("TEMP_EXPORT_ONLY");S.collection.children.link(temp)
+    try:
+        for name,items in batches.items():
+            copies=[]
+            # Use an existing group center in XY as placement pivot; Z=0.
+            pivot=Vector((0,0,0))
+            if key=="props":
+                pivot=sum((o.matrix_world.translation for o in items),Vector())/len(items)
+                pivot.z=0
+            for o in items:
+                ev=o.evaluated_get(dg)
+                me=bpy.data.meshes.new_from_object(ev,preserve_all_data_layers=True,depsgraph=dg)
+                me.transform(o.matrix_world)
+                for v in me.vertices:v.co-=pivot
+                ob=bpy.data.objects.new(name,me);temp.objects.link(ob);ob.location=pivot
+                copies.append(ob)
+            bpy.ops.object.select_all(action="DESELECT")
+            for ob in copies:ob.select_set(True)
+            bpy.context.view_layer.objects.active=copies[0]
+            if len(copies)>1:bpy.ops.object.join()
+            out=bpy.context.view_layer.objects.active;out.name=name;outputs.append(out)
+        bpy.ops.object.select_all(action="DESELECT")
+        for ob in outputs:ob.select_set(True)
+        bpy.context.view_layer.objects.active=outputs[0]
+        # Remove duplicate material slots introduced by joining. Godot imports
+        # one surface per material instead of one mesh per original primitive.
+        for ob in outputs:
+            mats=list(ob.data.materials)
+            unique=[];remap=[]
+            for mat in mats:
+                if mat not in unique:unique.append(mat)
+                remap.append(unique.index(mat))
+            indices=[remap[p.material_index] for p in ob.data.polygons]
+            ob.data.materials.clear()
+            for mat in unique:
+                if mat is None:raise RuntimeError("Missing material in export")
+                ob.data.materials.append(mat)
+            for poly,i in zip(ob.data.polygons,indices):poly.material_index=i
+        bpy.ops.export_scene.gltf(filepath=str(glb),export_format="GLB",use_selection=True,export_yup=True,export_apply=True)
+        return len(outputs)
+    finally:
+        for ob in list(temp.objects):bpy.data.objects.remove(ob,do_unlink=True)
+        bpy.data.collections.remove(temp)
+
 for key,cols in groups.items():
     objs=[o for col in cols for o in C[col].objects if o.type in ("MESH","FONT")]
     report["groups"][key]=evaluated_stats(objs)
     if A.export_study and objs:
-        bpy.ops.object.select_all(action="DESELECT")
-        for o in objs:o.select_set(True)
-        bpy.context.view_layer.objects.active=objs[0]
         glb=OUT/(A.asset+"_"+A.revision+"_"+key+".glb")
-        bpy.ops.export_scene.gltf(filepath=str(glb),export_format="GLB",use_selection=True,export_yup=True,export_apply=True)
+        report["groups"][key]["export_mesh_batches"]=export_batches(key,objs,glb)
         report["groups"][key]["glb"]=glb.name
 bpy.ops.object.select_all(action="DESELECT")
 for screen in bpy.data.screens:
