@@ -29,7 +29,46 @@ SHOPS = {
     "colbo": (4.45, 6, 3.65, 1.29, "colbo"),
     "leisure_centre": (5.25, 6, 3.75, 0.6, "leisure_centre"),
 }
-CORNERS = ("sunday_to_sunday", "corner_cafe_blue", "corner_restaurant_red", None)
+# The index names the street west or north of a block. +Z points south.
+AVENUES = {-1: "ALLEN ST", 0: "ORCHARD ST", 1: "LUDLOW ST", 2: "ESSEX ST"}
+CROSS = {
+    -1: "DELANCEY ST",
+    0: "BROOME ST",
+    1: "GRAND ST",
+    2: "HESTER ST",
+    3: "CANAL ST",
+}
+PITCH_X, PITCH_Z = WIDTH + STREET, LENGTH + STREET
+# Addresses document intended frontage, not surveyed offsets. A corner model
+# supplies its own left return. Faces 0,1,2,3 look south,east,north,west.
+CORNERS = {
+    (-1, 0, 2): "corner_restaurant_red",
+    (0, 0, 3): "sunday_to_sunday",
+    (1, 2, 0): "corner_cafe_blue",
+}
+# Ordered from the viewer's left. 'lead' reserves a run of ordinary lots.
+# None right-aligns the group against the next corner's return.
+FRONTS = {
+    (-1, 0, 2): (0, ["lukes"]),
+    (-1, 0, 1): (None, ["kallmeyer", "bar_valentina"]),
+    (-1, 1, 1): (8, ["colbo"]),
+    (-1, 2, 1): (32, ["scarrs"]),
+    (1, 2, 2): (None, ["leisure_centre"]),
+    (1, 2, 0): (0, ["narrow_bar"]),
+}
+ADDRESSES = {
+    "lukes": "261 Broome St",
+    "dudleys": "85 Orchard St",
+    "bar_valentina": "85 Orchard St",
+    "kallmeyer": "83 Orchard St",
+    "sunday_to_sunday": "88 Orchard St",
+    "scarrs": "35 Orchard St",
+    "colbo": "51 Orchard St",
+    "leisure_centre": "48 Hester St",
+    "corner_cafe": "37 Canal St",
+    "narrow_bar": "35 Canal St",
+}
+
 # Street direction as viewed from the sidewalk, from left to right.
 AXES = [(1, 0), (0, -1), (-1, 0), (0, 1)]
 BRICKS = ["brick_brown", "brick_red", "brick_buff", "brick_dark"]
@@ -117,7 +156,7 @@ def place(path, x, z, side, label):
 
 def run(block, side, x, z, length, corner, next_corner):
     dx, dz = AXES[side]
-    rng = random.Random(602 + block * 33 + side)
+    rng = random.Random(602 + block[0] * 101 + block[1] * 33 + side)
     cursor = 0
 
     def lot(w, d, style, turn=False, shop=None):
@@ -135,43 +174,67 @@ def run(block, side, x, z, length, corner, next_corner):
             )
             _, _, _, offset, business = SHOPS[shop]
             u = w / 2 + offset
-            markers[business] = (px + dx * u - dz * 0.55, pz + dz * u + dx * 0.55, side)
+            assert business not in markers
+            if business == "dudleys":
+                # The Orchard entrance is the third bay on the return.
+                markers[business] = (
+                    px + 0.55,
+                    pz + d - (0.27 + 2.5 * (d - 0.54) / 4),
+                    1,
+                )
+            else:
+                markers[business] = (
+                    px + dx * u - dz * 0.55,
+                    pz + dz * u + dx * 0.55,
+                    side,
+                )
         cursor += w
 
     if corner:
-        lot(*SHOPS[corner][:2], block + 1, True, corner)
+        lot(
+            *SHOPS[corner][:2],
+            {"sunday_to_sunday": 1, "corner_restaurant_red": 3, "corner_cafe_blue": 2}[
+                corner
+            ],
+            True,
+            corner,
+        )
     else:
         lot(7, 7, rng.randrange(6), True)
-    specials = {
-        (2, 2): ["lukes"],
-        (2, 1): [],
-        (0, 0): ["scarrs"],
-        (1, 1): ["colbo"],
-        (3, 3): ["leisure_centre"],
-    }
-    for shop in specials.get((block, side), []):
-        lot(*SHOPS[shop][:2], rng.randrange(6), shop=shop)
+
+    def fill(distance):
+        remaining = round(distance, 3)
+        while remaining > 10:
+            w = rng.choice([v for v in (6, 7, 8, 9) if remaining - v >= 4])
+            lot(w, 6, rng.randrange(6))
+            remaining = round(remaining - w, 3)
+        if remaining:
+            assert 4 <= remaining <= 10, (block, side, remaining)
+            lot(remaining, 6, rng.randrange(6))
+
     end = length - (SHOPS[next_corner][1] if next_corner else 7)
-    tail = ["bar_valentina", "narrow_bar"] if (block, side) == (2, 1) else []
-    gap = round(end - cursor - sum(SHOPS[k][0] for k in tail), 3)
-    if tail:
-        gap = round(gap - 4.9, 3)
-    while gap > 10:
-        w = rng.choice([v for v in (6, 7, 8, 9) if gap - v >= 5])
-        lot(w, 6, rng.randrange(6))
-        gap = round(gap - w, 3)
-    assert 4 <= gap <= 10, gap
-    lot(gap, 6, rng.randrange(6))
-    if tail:
-        lot(4.9, 6, 2, shop="kallmeyer")
-    for shop in tail:
-        lot(*SHOPS[shop][:2], 1, shop=shop)
+    lead, specials = FRONTS.get((*block, side), (0, []))
+    free = end - cursor - sum(SHOPS[k][0] for k in specials)
+    fill(free if lead is None else lead)
+    for shop in specials:
+        lot(
+            *SHOPS[shop][:2],
+            {
+                "lukes": 4,
+                "colbo": 1,
+                "leisure_centre": 2,
+                "kallmeyer": 2,
+                "bar_valentina": 1,
+                "narrow_bar": 1,
+            }.get(shop, 3),
+            shop=shop,
+        )
+    fill(end - cursor)
     assert abs(cursor - end) < 0.0001
 
 
 def block_at(i, cx, cz):
-    corners = [None] * 4
-    corners[i] = CORNERS[i]
+    corners = [CORNERS.get((*i, face)) for face in range(4)]
     for side, (dx, dz) in enumerate(AXES):
         length = WIDTH if dx else LENGTH
         x = cx - (dx + dz) * WIDTH / 2
@@ -196,25 +259,36 @@ def streets():
     def box(mat, x, y, z, w, h, d):
         city.add_box(mesh, mat, np.array([x, y, z]), *np.eye(3), w, h, d)
 
-    box("asphalt", 0, -0.24, 0, 106, 0.2, 238)
-    collision("Road", 0, -0.24, 0, 106, 0.2, 238)
-    for i, (sx, sz) in enumerate([(1, -1), (-1, -1), (-1, 1), (1, 1)]):
-        cx, cz = sx * (WIDTH + STREET) / 2, sz * (LENGTH + STREET) / 2
-        block_at(i, cx, cz)
-        collision(f"Block{i}", cx, 9, cz, WIDTH, 18, LENGTH)
-        collision(f"Walk{i}", cx, -0.10, cz, WIDTH + 2 * WALK, 0.2, LENGTH + 2 * WALK)
-        box("concrete", cx, -0.10, cz, WIDTH + 2 * WALK, 0.2, LENGTH + 2 * WALK)
-        for sign in (-1, 1):
-            x, z = cx + sign * 17.92, cz + sign * 50.92
-            box("stone", x, -0.06, cz, 0.16, 0.14, 102)
-            box("stone", cx, -0.06, z, 35.84, 0.14, 0.16)
-            for j in range(-42, 45, 21):
-                px, pz = x - sign * 0.42, cz + j
-                box("iron", px, 1.94, pz, 0.105, 3.88, 0.105)
-                box("iron", px + sign * 0.38, 3.86, pz, 0.88, 0.09, 0.11)
-                box("shop_cream", px + sign * 0.79, 3.77, pz, 0.45, 0.13, 0.29)
-    for a in (-44, 0, 44):
-        for b in (-110, 0, 110):
+    xmin, xmax = (
+        min(AVENUES) * PITCH_X - STREET / 2,
+        max(AVENUES) * PITCH_X + STREET / 2,
+    )
+    zmin, zmax = min(CROSS) * PITCH_Z - STREET / 2, max(CROSS) * PITCH_Z + STREET / 2
+    mx, mz = (xmin + xmax) / 2, (zmin + zmax) / 2
+    width, depth = xmax - xmin, zmax - zmin
+    box("asphalt", mx, -0.24, mz, width, 0.2, depth)
+    collision("Road", mx, -0.24, mz, width, 0.2, depth)
+    for col in range(min(AVENUES), max(AVENUES)):
+        for row in range(min(CROSS), max(CROSS)):
+            i = f"{col+1}_{row+1}"
+            cx, cz = (col + 0.5) * PITCH_X, (row + 0.5) * PITCH_Z
+            block_at((col, row), cx, cz)
+            collision(f"Block{i}", cx, 9, cz, WIDTH, 18, LENGTH)
+            collision(
+                f"Walk{i}", cx, -0.10, cz, WIDTH + 2 * WALK, 0.2, LENGTH + 2 * WALK
+            )
+            box("concrete", cx, -0.10, cz, WIDTH + 2 * WALK, 0.2, LENGTH + 2 * WALK)
+            for sign in (-1, 1):
+                x, z = cx + sign * 17.92, cz + sign * 50.92
+                box("stone", x, -0.06, cz, 0.16, 0.14, 102)
+                box("stone", cx, -0.06, z, 35.84, 0.14, 0.16)
+                for j in range(-42, 45, 21):
+                    px, pz = x - sign * 0.42, cz + j
+                    box("iron", px, 1.94, pz, 0.105, 3.88, 0.105)
+                    box("iron", px + sign * 0.38, 3.86, pz, 0.88, 0.09, 0.11)
+                    box("shop_cream", px + sign * 0.79, 3.77, pz, 0.45, 0.13, 0.29)
+    for a in [v * PITCH_X for v in AVENUES]:
+        for b in [v * PITCH_Z for v in CROSS]:
             for j in range(-4, 5):
                 for sign in (-1, 1):
                     box(
@@ -235,76 +309,87 @@ def streets():
                         0.01,
                         0.46,
                     )
+    # Continue the street wall beyond the last walkable pavement.
     for sign in (-1, 1):
-        collision("End" + str(sign + 1), 0, 2, sign * 117, 104, 5, 0.4)
-        collision("Edge" + str(sign + 1), sign * 51, 2, 0, 0.4, 5, 236)
-    # Terminate the four playable blocks against another row of facades.
-    # Backdrop rows sit behind the boundary colliders.
-    for sign in (-1, 1):
-        box("concrete", sign * 49.5, -0.1, 0, 3, 0.2, 234)
-        box("concrete", 0, -0.1, sign * 115.5, 96, 0.2, 3)
-        collision("OuterWalkX" + str(sign + 1), sign * 49.5, -0.1, 0, 3, 0.2, 234)
-        collision("OuterWalkZ" + str(sign + 1), 0, -0.1, sign * 115.5, 96, 0.2, 3)
-        for j in range(26):
+        x, z = mx + sign * width / 2, mz + sign * depth / 2
+        collision("End" + str(sign + 1), mx, 2, z, width + 2, 5, 0.4)
+        collision("Edge" + str(sign + 1), x, 2, mz, 0.4, 5, depth + 2)
+        box("concrete", x - sign * 1.5, -0.1, mz, 3, 0.2, depth)
+        box("concrete", mx, -0.1, z - sign * 1.5, width - 6, 0.2, 3)
+        collision("OuterWalkX" + str(sign + 1), x - sign * 1.5, -0.1, mz, 3, 0.2, depth)
+        collision(
+            "OuterWalkZ" + str(sign + 1), mx, -0.1, z - sign * 1.5, width - 6, 0.2, 3
+        )
+        for j in range(int(np.ceil(depth / 9))):
             key = kit(9, 6, (j * 5 + sign) % 6, False, None)
             place(
                 "kit/" + key,
-                51 * sign,
-                sign * (-117 + 9 * j),
+                x,
+                mz + sign * (-depth / 2 + 9 * j),
                 3 if sign > 0 else 1,
                 "Backdrop",
             )
-        for j in range(13):
+        for j in range(int(np.ceil(width / 8))):
             key = kit(8, 6, (j + sign) % 6, False, None)
             place(
                 "kit/" + key,
-                sign * (52 - 8 * j),
-                117 * sign,
+                mx + sign * (width / 2 - 8 * j),
+                z,
                 2 if sign > 0 else 0,
                 "Backdrop",
             )
-    # Metal street signs at the four corners, clear of the curb crossings.
-    for axis, title in enumerate(["BROOME ST", "ORCHARD ST"]):
-        image = Image.new("RGB", (256, 64), (35, 83, 54))
-        draw = ImageDraw.Draw(image)
-        draw.rectangle((2, 2, 253, 61), outline="white", width=2)
-        draw.text(
-            (128, 32),
-            title,
-            font=ImageFont.load_default(size=37),
-            anchor="mm",
-            fill="white",
-        )
-        data = io.BytesIO()
-        image.save(data, format="PNG")
-        name = "street_" + str(axis)
-        images[name] = data.getvalue()
-        materials[name] = dict(materials["shop_green"], texture=name)
-        for x in (-4.55, 4.55):
-            for z in (-4.55, 4.55):
-                if axis == 0:
-                    box("iron", x, 1.52, z, 0.065, 3.04, 0.065)
-                y = 2.55 + 0.33 * axis
-                box(
-                    "shop_green",
-                    x,
-                    y,
-                    z,
-                    0.04 if axis else 1.18,
-                    0.29,
-                    1.18 if axis else 0.04,
-                )
-                for sign in (-1, 1):
-                    normal = np.array([sign, 0, 0]) if axis else np.array([0, 0, sign])
-                    right = np.cross(f.UP, normal)
-                    center = np.array([x, y, z]) + normal * 0.023
-                    corners = [
-                        center + right * a * 0.58 + f.UP * b * 0.14
-                        for a, b in [(-1, -1), (1, -1), (1, 1), (-1, 1)]
-                    ]
-                    city.add_quad(
-                        mesh, name, corners, [(0, 1), (1, 1), (1, 0), (0, 0)], normal
+
+    # Bake each street name once, then use it on two opposite corners.
+    for axis, streets_by_index in enumerate([CROSS, AVENUES]):
+        for index, title in streets_by_index.items():
+            image = Image.new("RGB", (256, 64), (35, 83, 54))
+            draw = ImageDraw.Draw(image)
+            draw.rectangle((2, 2, 253, 61), outline="white", width=2)
+            draw.text(
+                (128, 32),
+                title,
+                font=ImageFont.load_default(size=32),
+                anchor="mm",
+                fill="white",
+            )
+            data = io.BytesIO()
+            image.save(data, format="PNG")
+            name = "street_" + str(axis) + "_" + str(index)
+            images[name] = data.getvalue()
+            materials[name] = dict(materials["shop_green"], texture=name)
+            for other in (CROSS if axis else AVENUES):
+                for shift in (-4.55, 4.55):
+                    x = (index if axis else other) * PITCH_X + shift
+                    z = (other if axis else index) * PITCH_Z + shift
+                    if axis == 0:
+                        box("iron", x, 1.52, z, 0.065, 3.04, 0.065)
+                    y = 2.55 + 0.33 * axis
+                    box(
+                        "shop_green",
+                        x,
+                        y,
+                        z,
+                        0.04 if axis else 1.18,
+                        0.29,
+                        1.18 if axis else 0.04,
                     )
+                    for sign in (-1, 1):
+                        normal = (
+                            np.array([sign, 0, 0]) if axis else np.array([0, 0, sign])
+                        )
+                        right = np.cross(f.UP, normal)
+                        center = np.array([x, y, z]) + normal * 0.023
+                        corners = [
+                            center + right * a * 0.58 + f.UP * b * 0.14
+                            for a, b in [(-1, -1), (1, -1), (1, 1), (-1, 1)]
+                        ]
+                        city.add_quad(
+                            mesh,
+                            name,
+                            corners,
+                            [(0, 1), (1, 1), (1, 0), (0, 0)],
+                            normal,
+                        )
     f.write_glb(OUT / "streets.glb", city, materials, images)
     place("streets", 0, 0, 0, "Street")
 
@@ -312,6 +397,7 @@ def streets():
 shapes = []
 if __name__ == "__main__":
     streets()
+    assert set(markers) == set(ADDRESSES)
     header = ["[gd_scene format=3]"]
     for path, idx in assets.items():
         resource = (
@@ -352,7 +438,7 @@ directional_shadow_max_distance = 72.0
         nodes.append(
             f'[node name="{name}" type="Marker3D" parent="Entrances"]\n'
             f"position = Vector3({x:.4f},0,{z:.4f})\nrotation_degrees = Vector3(0,{side*90},0)\n"
-            f'metadata/business_id = "{name}"\n'
+            f'metadata/address = "{ADDRESSES[name]}"\nmetadata/business_id = "{name}"\n'
         )
     x, z, _ = markers["lukes"]
     nodes.append(

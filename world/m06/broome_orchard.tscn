@@ -1,195 +1,269 @@
 [gd_scene format=3]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/sunday_to_sunday.glb" id="1"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_1.glb" id="1"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/sunday_to_sunday.glb" id="2"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_0.glb" id="2"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/scarrs.glb" id="3"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_4.glb" id="3"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/scarrs.glb" id="4"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_2.glb" id="4"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_2.glb" id="5"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_5.glb" id="5"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_580_4.glb" id="6"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_3.glb" id="6"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_1.glb" id="7"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_5.glb" id="7"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_3.glb" id="8"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_0.glb" id="8"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_4.glb" id="9"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_0.glb" id="9"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_5.glb" id="10"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_5.glb" id="10"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_3.glb" id="11"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_0.glb" id="11"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_5.glb" id="12"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_2.glb" id="12"]
 
 [ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_3.glb" id="13"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_5.glb" id="14"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_0.glb" id="14"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_0.glb" id="15"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_1.glb" id="15"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_1.glb" id="16"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_5.glb" id="16"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_0.glb" id="17"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_5.glb" id="17"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_500_5.glb" id="18"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_2.glb" id="18"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_0.glb" id="19"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_3.glb" id="19"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_2.glb" id="20"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_4.glb" id="20"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_4.glb" id="21"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_3.glb" id="21"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_0.glb" id="22"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_500_1.glb" id="22"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_4.glb" id="23"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_2.glb" id="23"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_0.glb" id="24"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_4.glb" id="24"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_3.glb" id="25"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_4.glb" id="25"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_2.glb" id="26"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_1.glb" id="26"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_4.glb" id="27"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_505_4.glb" id="27"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_2.glb" id="28"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/kallmeyer.glb" id="28"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_4.glb" id="29"]
+[ext_resource type="PackedScene" path="res://assets/models/businesses/fit_kallmeyer.glb" id="29"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_840_3.glb" id="30"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/bar_valentina.glb" id="30"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_cafe_blue.glb" id="31"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/bar_valentina.glb" id="31"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/corner_cafe_blue.glb" id="32"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_restaurant_red.glb" id="32"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/colbo.glb" id="33"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/corner_restaurant_red.glb" id="33"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/colbo.glb" id="34"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lukes.glb" id="34"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_1.glb" id="35"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/lukes.glb" id="35"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_2.glb" id="36"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_960_1.glb" id="36"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_5.glb" id="37"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_3.glb" id="37"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_915_4.glb" id="38"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_700_1.glb" id="38"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_3.glb" id="39"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/colbo.glb" id="39"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_1.glb" id="40"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/colbo.glb" id="40"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_5.glb" id="41"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_900_1.glb" id="41"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_2.glb" id="42"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_655_3.glb" id="42"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_3.glb" id="43"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_4.glb" id="43"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_925_3.glb" id="44"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_2.glb" id="44"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/kallmeyer.glb" id="45"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/scarrs.glb" id="45"]
 
-[ext_resource type="PackedScene" path="res://assets/models/businesses/fit_kallmeyer.glb" id="46"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/scarrs.glb" id="46"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/bar_valentina.glb" id="47"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_490_1.glb" id="47"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/bar_valentina.glb" id="48"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_600_2.glb" id="48"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/narrow_bar.glb" id="49"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_0.glb" id="49"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/narrow_bar.glb" id="50"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_500_5.glb" id="50"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_restaurant_red.glb" id="51"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_400_4.glb" id="51"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/corner_restaurant_red.glb" id="52"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_500_4.glb" id="52"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lukes.glb" id="53"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/sunday_to_sunday.glb" id="53"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/lukes.glb" id="54"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/sunday_to_sunday.glb" id="54"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_960_2.glb" id="55"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_790_1.glb" id="55"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/corner_700_4.glb" id="56"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_3.glb" id="56"]
 
 [ext_resource type="PackedScene" path="res://world/m06/kit/lot_1000_5.glb" id="57"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_800_1.glb" id="58"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/corner_cafe_blue.glb" id="58"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/leisure_centre.glb" id="59"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/corner_cafe_blue.glb" id="59"]
 
-[ext_resource type="PackedScene" path="res://world/m06/shops/leisure_centre.glb" id="60"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/narrow_bar.glb" id="60"]
 
-[ext_resource type="PackedScene" path="res://world/m06/kit/lot_775_2.glb" id="61"]
+[ext_resource type="PackedScene" path="res://world/m06/shops/narrow_bar.glb" id="61"]
 
-[ext_resource type="PackedScene" path="res://world/m06/streets.glb" id="62"]
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_780_0.glb" id="62"]
+
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_475_3.glb" id="63"]
+
+[ext_resource type="PackedScene" path="res://world/m06/kit/leisure_centre.glb" id="64"]
+
+[ext_resource type="PackedScene" path="res://world/m06/shops/leisure_centre.glb" id="65"]
+
+[ext_resource type="PackedScene" path="res://world/m06/kit/lot_940_3.glb" id="66"]
+
+[ext_resource type="PackedScene" path="res://world/m06/streets.glb" id="67"]
 
 [sub_resource type="BoxShape3D" id="Road"]
-size = Vector3(106,0.2,238)
+size = Vector3(146.0,0.2,454.0)
 
 
-[sub_resource type="BoxShape3D" id="Block0"]
+[sub_resource type="BoxShape3D" id="Block0_0"]
 size = Vector3(30,18,96)
 
 
-[sub_resource type="BoxShape3D" id="Walk0"]
+[sub_resource type="BoxShape3D" id="Walk0_0"]
 size = Vector3(36,0.2,102)
 
 
-[sub_resource type="BoxShape3D" id="Block1"]
+[sub_resource type="BoxShape3D" id="Block0_1"]
 size = Vector3(30,18,96)
 
 
-[sub_resource type="BoxShape3D" id="Walk1"]
+[sub_resource type="BoxShape3D" id="Walk0_1"]
 size = Vector3(36,0.2,102)
 
 
-[sub_resource type="BoxShape3D" id="Block2"]
+[sub_resource type="BoxShape3D" id="Block0_2"]
 size = Vector3(30,18,96)
 
 
-[sub_resource type="BoxShape3D" id="Walk2"]
+[sub_resource type="BoxShape3D" id="Walk0_2"]
 size = Vector3(36,0.2,102)
 
 
-[sub_resource type="BoxShape3D" id="Block3"]
+[sub_resource type="BoxShape3D" id="Block0_3"]
 size = Vector3(30,18,96)
 
 
-[sub_resource type="BoxShape3D" id="Walk3"]
+[sub_resource type="BoxShape3D" id="Walk0_3"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block1_0"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk1_0"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block1_1"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk1_1"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block1_2"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk1_2"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block1_3"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk1_3"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block2_0"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk2_0"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block2_1"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk2_1"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block2_2"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk2_2"]
+size = Vector3(36,0.2,102)
+
+
+[sub_resource type="BoxShape3D" id="Block2_3"]
+size = Vector3(30,18,96)
+
+
+[sub_resource type="BoxShape3D" id="Walk2_3"]
 size = Vector3(36,0.2,102)
 
 
 [sub_resource type="BoxShape3D" id="End0"]
-size = Vector3(104,5,0.4)
+size = Vector3(148.0,5,0.4)
 
 
 [sub_resource type="BoxShape3D" id="Edge0"]
-size = Vector3(0.4,5,236)
-
-
-[sub_resource type="BoxShape3D" id="End2"]
-size = Vector3(104,5,0.4)
-
-
-[sub_resource type="BoxShape3D" id="Edge2"]
-size = Vector3(0.4,5,236)
+size = Vector3(0.4,5,456.0)
 
 
 [sub_resource type="BoxShape3D" id="OuterWalkX0"]
-size = Vector3(3,0.2,234)
+size = Vector3(3,0.2,454.0)
 
 
 [sub_resource type="BoxShape3D" id="OuterWalkZ0"]
-size = Vector3(96,0.2,3)
+size = Vector3(140.0,0.2,3)
+
+
+[sub_resource type="BoxShape3D" id="End2"]
+size = Vector3(148.0,5,0.4)
+
+
+[sub_resource type="BoxShape3D" id="Edge2"]
+size = Vector3(0.4,5,456.0)
 
 
 [sub_resource type="BoxShape3D" id="OuterWalkX2"]
-size = Vector3(3,0.2,234)
+size = Vector3(3,0.2,454.0)
 
 
 [sub_resource type="BoxShape3D" id="OuterWalkZ2"]
-size = Vector3(96,0.2,3)
+size = Vector3(140.0,0.2,3)
 
 
 [sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
@@ -218,1192 +292,2807 @@ directional_shadow_max_distance = 72.0
 
 
 [node name="Road" type="CollisionShape3D" parent="Collision"]
-position = Vector3(0,-0.24,0)
+position = Vector3(22.0,-0.24,110.0)
 shape = SubResource("Road")
 
 
-[node name="sunday_to_sunday_1" parent="." instance=ExtResource("1")]
-position = Vector3(7.0000,0,-7.0000)
-rotation_degrees = Vector3(0,0,0)
-
-
-[node name="sunday_to_sunday_insert_2" parent="." instance=ExtResource("2")]
-position = Vector3(10.0500,0,-7.0000)
-rotation_degrees = Vector3(0,0,0)
-
-
-[node name="scarrs_3" parent="." instance=ExtResource("3")]
-position = Vector3(13.1000,0,-7.0000)
-rotation_degrees = Vector3(0,0,0)
-
-
-[node name="scarrs_insert_4" parent="." instance=ExtResource("4")]
-position = Vector3(15.6500,0,-7.0000)
-rotation_degrees = Vector3(0,0,0)
-
-
-[node name="lot_600_2_5" parent="." instance=ExtResource("5")]
-position = Vector3(18.2000,0,-7.0000)
-rotation_degrees = Vector3(0,0,0)
-
-
-[node name="lot_580_4_6" parent="." instance=ExtResource("6")]
-position = Vector3(24.2000,0,-7.0000)
-rotation_degrees = Vector3(0,0,0)
-
-
-[node name="corner_700_1_7" parent="." instance=ExtResource("7")]
-position = Vector3(37.0000,0,-7.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_800_3_8" parent="." instance=ExtResource("8")]
-position = Vector3(37.0000,0,-14.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_600_4_9" parent="." instance=ExtResource("9")]
-position = Vector3(37.0000,0,-22.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_600_5_10" parent="." instance=ExtResource("10")]
-position = Vector3(37.0000,0,-28.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_600_3_11" parent="." instance=ExtResource("11")]
-position = Vector3(37.0000,0,-34.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_600_4_12" parent="." instance=ExtResource("9")]
-position = Vector3(37.0000,0,-40.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_900_5_13" parent="." instance=ExtResource("12")]
-position = Vector3(37.0000,0,-46.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_700_3_14" parent="." instance=ExtResource("13")]
-position = Vector3(37.0000,0,-55.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_700_5_15" parent="." instance=ExtResource("14")]
-position = Vector3(37.0000,0,-62.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_800_0_16" parent="." instance=ExtResource("15")]
-position = Vector3(37.0000,0,-69.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_700_1_17" parent="." instance=ExtResource("16")]
-position = Vector3(37.0000,0,-77.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_700_0_18" parent="." instance=ExtResource("17")]
-position = Vector3(37.0000,0,-84.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_500_5_19" parent="." instance=ExtResource("18")]
-position = Vector3(37.0000,0,-91.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="corner_700_0_20" parent="." instance=ExtResource("19")]
-position = Vector3(37.0000,0,-103.0000)
-rotation_degrees = Vector3(0,180,0)
-
-
-[node name="lot_700_3_21" parent="." instance=ExtResource("13")]
-position = Vector3(30.0000,0,-103.0000)
-rotation_degrees = Vector3(0,180,0)
-
-
-[node name="lot_900_2_22" parent="." instance=ExtResource("20")]
-position = Vector3(23.0000,0,-103.0000)
-rotation_degrees = Vector3(0,180,0)
-
-
-[node name="corner_700_1_23" parent="." instance=ExtResource("7")]
-position = Vector3(7.0000,0,-103.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_900_4_24" parent="." instance=ExtResource("21")]
-position = Vector3(7.0000,0,-96.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_900_0_25" parent="." instance=ExtResource("22")]
-position = Vector3(7.0000,0,-87.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_600_2_26" parent="." instance=ExtResource("5")]
-position = Vector3(7.0000,0,-78.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_700_3_27" parent="." instance=ExtResource("13")]
-position = Vector3(7.0000,0,-72.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_700_4_28" parent="." instance=ExtResource("23")]
-position = Vector3(7.0000,0,-65.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_900_0_29" parent="." instance=ExtResource("22")]
-position = Vector3(7.0000,0,-58.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_600_3_30" parent="." instance=ExtResource("11")]
-position = Vector3(7.0000,0,-49.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_600_0_31" parent="." instance=ExtResource("24")]
-position = Vector3(7.0000,0,-43.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_900_3_32" parent="." instance=ExtResource("25")]
-position = Vector3(7.0000,0,-37.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_700_2_33" parent="." instance=ExtResource("26")]
-position = Vector3(7.0000,0,-28.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="lot_1000_4_34" parent="." instance=ExtResource("27")]
-position = Vector3(7.0000,0,-21.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="Block0" type="CollisionShape3D" parent="Collision"]
-position = Vector3(22.0,9,-55.0)
-shape = SubResource("Block0")
-
-
-[node name="Walk0" type="CollisionShape3D" parent="Collision"]
-position = Vector3(22.0,-0.1,-55.0)
-shape = SubResource("Walk0")
-
-
-[node name="corner_700_2_37" parent="." instance=ExtResource("28")]
+[node name="corner_700_1_1" parent="." instance=ExtResource("1")]
 position = Vector3(-37.0000,0,-7.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="lot_800_4_38" parent="." instance=ExtResource("29")]
+[node name="lot_900_0_2" parent="." instance=ExtResource("2")]
 position = Vector3(-30.0000,0,-7.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="lot_840_3_39" parent="." instance=ExtResource("30")]
-position = Vector3(-22.0000,0,-7.0000)
+[node name="lot_700_4_3" parent="." instance=ExtResource("3")]
+position = Vector3(-21.0000,0,-7.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="corner_cafe_blue_40" parent="." instance=ExtResource("31")]
+[node name="corner_700_2_4" parent="." instance=ExtResource("4")]
 position = Vector3(-7.0000,0,-7.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="corner_cafe_blue_insert_41" parent="." instance=ExtResource("32")]
-position = Vector3(-7.0000,0,-11.2000)
+[node name="lot_800_5_5" parent="." instance=ExtResource("5")]
+position = Vector3(-7.0000,0,-14.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="colbo_42" parent="." instance=ExtResource("33")]
-position = Vector3(-7.0000,0,-15.4000)
+[node name="lot_800_3_6" parent="." instance=ExtResource("6")]
+position = Vector3(-7.0000,0,-22.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="colbo_insert_43" parent="." instance=ExtResource("34")]
-position = Vector3(-7.0000,0,-17.6250)
+[node name="lot_900_5_7" parent="." instance=ExtResource("7")]
+position = Vector3(-7.0000,0,-30.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_600_1_44" parent="." instance=ExtResource("35")]
-position = Vector3(-7.0000,0,-19.8500)
+[node name="lot_600_0_8" parent="." instance=ExtResource("8")]
+position = Vector3(-7.0000,0,-39.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_900_3_45" parent="." instance=ExtResource("25")]
-position = Vector3(-7.0000,0,-25.8500)
+[node name="lot_800_0_9" parent="." instance=ExtResource("9")]
+position = Vector3(-7.0000,0,-45.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_2_46" parent="." instance=ExtResource("36")]
-position = Vector3(-7.0000,0,-34.8500)
+[node name="lot_700_5_10" parent="." instance=ExtResource("10")]
+position = Vector3(-7.0000,0,-53.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_900_4_47" parent="." instance=ExtResource("21")]
-position = Vector3(-7.0000,0,-42.8500)
+[node name="lot_700_0_11" parent="." instance=ExtResource("11")]
+position = Vector3(-7.0000,0,-60.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_5_48" parent="." instance=ExtResource("37")]
-position = Vector3(-7.0000,0,-51.8500)
+[node name="lot_600_0_12" parent="." instance=ExtResource("8")]
+position = Vector3(-7.0000,0,-67.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_600_2_49" parent="." instance=ExtResource("5")]
-position = Vector3(-7.0000,0,-59.8500)
+[node name="lot_700_2_13" parent="." instance=ExtResource("12")]
+position = Vector3(-7.0000,0,-73.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_600_5_50" parent="." instance=ExtResource("10")]
-position = Vector3(-7.0000,0,-65.8500)
+[node name="lot_900_5_14" parent="." instance=ExtResource("7")]
+position = Vector3(-7.0000,0,-80.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_1_51" parent="." instance=ExtResource("16")]
-position = Vector3(-7.0000,0,-71.8500)
+[node name="lot_700_3_15" parent="." instance=ExtResource("13")]
+position = Vector3(-7.0000,0,-89.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_0_52" parent="." instance=ExtResource("15")]
-position = Vector3(-7.0000,0,-78.8500)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="lot_915_4_53" parent="." instance=ExtResource("38")]
-position = Vector3(-7.0000,0,-86.8500)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="corner_700_3_54" parent="." instance=ExtResource("39")]
+[node name="corner_700_0_16" parent="." instance=ExtResource("14")]
 position = Vector3(-7.0000,0,-103.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lot_700_2_55" parent="." instance=ExtResource("26")]
+[node name="lot_800_1_17" parent="." instance=ExtResource("15")]
 position = Vector3(-14.0000,0,-103.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lot_900_1_56" parent="." instance=ExtResource("40")]
-position = Vector3(-21.0000,0,-103.0000)
+[node name="lot_800_1_18" parent="." instance=ExtResource("15")]
+position = Vector3(-22.0000,0,-103.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="corner_700_5_57" parent="." instance=ExtResource("41")]
+[node name="corner_700_5_19" parent="." instance=ExtResource("16")]
 position = Vector3(-37.0000,0,-103.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_3_58" parent="." instance=ExtResource("13")]
+[node name="lot_600_5_20" parent="." instance=ExtResource("17")]
 position = Vector3(-37.0000,0,-96.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_5_59" parent="." instance=ExtResource("37")]
-position = Vector3(-37.0000,0,-89.0000)
+[node name="lot_800_5_21" parent="." instance=ExtResource("5")]
+position = Vector3(-37.0000,0,-90.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_0_60" parent="." instance=ExtResource("22")]
-position = Vector3(-37.0000,0,-81.0000)
+[node name="lot_900_2_22" parent="." instance=ExtResource("18")]
+position = Vector3(-37.0000,0,-82.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_2_61" parent="." instance=ExtResource("26")]
-position = Vector3(-37.0000,0,-72.0000)
+[node name="lot_800_1_23" parent="." instance=ExtResource("15")]
+position = Vector3(-37.0000,0,-73.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_0_62" parent="." instance=ExtResource("15")]
+[node name="lot_800_5_24" parent="." instance=ExtResource("5")]
 position = Vector3(-37.0000,0,-65.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_4_63" parent="." instance=ExtResource("29")]
+[node name="lot_600_3_25" parent="." instance=ExtResource("19")]
 position = Vector3(-37.0000,0,-57.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_5_64" parent="." instance=ExtResource("14")]
-position = Vector3(-37.0000,0,-49.0000)
+[node name="lot_600_5_26" parent="." instance=ExtResource("17")]
+position = Vector3(-37.0000,0,-51.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_3_65" parent="." instance=ExtResource("25")]
-position = Vector3(-37.0000,0,-42.0000)
+[node name="lot_800_4_27" parent="." instance=ExtResource("20")]
+position = Vector3(-37.0000,0,-45.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_5_66" parent="." instance=ExtResource("12")]
-position = Vector3(-37.0000,0,-33.0000)
+[node name="lot_900_3_28" parent="." instance=ExtResource("21")]
+position = Vector3(-37.0000,0,-37.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_1000_2_67" parent="." instance=ExtResource("42")]
-position = Vector3(-37.0000,0,-24.0000)
+[node name="lot_900_3_29" parent="." instance=ExtResource("21")]
+position = Vector3(-37.0000,0,-28.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Block1" type="CollisionShape3D" parent="Collision"]
+[node name="lot_500_1_30" parent="." instance=ExtResource("22")]
+position = Vector3(-37.0000,0,-19.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block0_0" type="CollisionShape3D" parent="Collision"]
 position = Vector3(-22.0,9,-55.0)
-shape = SubResource("Block1")
+shape = SubResource("Block0_0")
 
 
-[node name="Walk1" type="CollisionShape3D" parent="Collision"]
+[node name="Walk0_0" type="CollisionShape3D" parent="Collision"]
 position = Vector3(-22.0,-0.1,-55.0)
-shape = SubResource("Walk1")
+shape = SubResource("Walk0_0")
 
 
-[node name="corner_700_3_70" parent="." instance=ExtResource("39")]
+[node name="corner_700_5_33" parent="." instance=ExtResource("16")]
 position = Vector3(-37.0000,0,103.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="lot_600_0_71" parent="." instance=ExtResource("24")]
+[node name="lot_800_5_34" parent="." instance=ExtResource("5")]
 position = Vector3(-30.0000,0,103.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="lot_1000_3_72" parent="." instance=ExtResource("43")]
-position = Vector3(-24.0000,0,103.0000)
+[node name="lot_800_2_35" parent="." instance=ExtResource("23")]
+position = Vector3(-22.0000,0,103.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="corner_700_2_73" parent="." instance=ExtResource("28")]
+[node name="corner_700_4_36" parent="." instance=ExtResource("24")]
 position = Vector3(-7.0000,0,103.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_900_5_74" parent="." instance=ExtResource("12")]
+[node name="lot_800_1_37" parent="." instance=ExtResource("15")]
 position = Vector3(-7.0000,0,96.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_2_75" parent="." instance=ExtResource("26")]
-position = Vector3(-7.0000,0,87.0000)
+[node name="lot_800_5_38" parent="." instance=ExtResource("5")]
+position = Vector3(-7.0000,0,88.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_2_76" parent="." instance=ExtResource("36")]
+[node name="lot_700_3_39" parent="." instance=ExtResource("13")]
 position = Vector3(-7.0000,0,80.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_4_77" parent="." instance=ExtResource("23")]
-position = Vector3(-7.0000,0,72.0000)
+[node name="lot_600_5_40" parent="." instance=ExtResource("17")]
+position = Vector3(-7.0000,0,73.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_900_2_78" parent="." instance=ExtResource("20")]
-position = Vector3(-7.0000,0,65.0000)
+[node name="lot_900_4_41" parent="." instance=ExtResource("25")]
+position = Vector3(-7.0000,0,67.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_2_79" parent="." instance=ExtResource("36")]
-position = Vector3(-7.0000,0,56.0000)
+[node name="lot_600_1_42" parent="." instance=ExtResource("26")]
+position = Vector3(-7.0000,0,58.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_4_80" parent="." instance=ExtResource("23")]
-position = Vector3(-7.0000,0,48.0000)
+[node name="lot_800_1_43" parent="." instance=ExtResource("15")]
+position = Vector3(-7.0000,0,52.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_925_3_81" parent="." instance=ExtResource("44")]
-position = Vector3(-7.0000,0,41.0000)
+[node name="lot_600_5_44" parent="." instance=ExtResource("17")]
+position = Vector3(-7.0000,0,44.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="kallmeyer_82" parent="." instance=ExtResource("45")]
-position = Vector3(-7.0000,0,31.7500)
+[node name="lot_800_5_45" parent="." instance=ExtResource("5")]
+position = Vector3(-7.0000,0,38.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="kallmeyer_insert_83" parent="." instance=ExtResource("46")]
-position = Vector3(-7.0000,0,29.3000)
+[node name="lot_505_4_46" parent="." instance=ExtResource("27")]
+position = Vector3(-7.0000,0,30.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="bar_valentina_84" parent="." instance=ExtResource("47")]
-position = Vector3(-7.0000,0,26.8500)
+[node name="kallmeyer_47" parent="." instance=ExtResource("28")]
+position = Vector3(-7.0000,0,24.9500)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="bar_valentina_insert_85" parent="." instance=ExtResource("48")]
-position = Vector3(-7.0000,0,24.0250)
+[node name="kallmeyer_insert_48" parent="." instance=ExtResource("29")]
+position = Vector3(-7.0000,0,22.5000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="narrow_bar_86" parent="." instance=ExtResource("49")]
-position = Vector3(-7.0000,0,21.2000)
+[node name="bar_valentina_49" parent="." instance=ExtResource("30")]
+position = Vector3(-7.0000,0,20.0500)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="narrow_bar_insert_87" parent="." instance=ExtResource("50")]
-position = Vector3(-7.0000,0,17.8000)
+[node name="bar_valentina_insert_50" parent="." instance=ExtResource("31")]
+position = Vector3(-7.0000,0,17.2250)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="corner_restaurant_red_88" parent="." instance=ExtResource("51")]
+[node name="corner_restaurant_red_51" parent="." instance=ExtResource("32")]
 position = Vector3(-7.0000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="corner_restaurant_red_insert_89" parent="." instance=ExtResource("52")]
+[node name="corner_restaurant_red_insert_52" parent="." instance=ExtResource("33")]
 position = Vector3(-11.6000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lukes_90" parent="." instance=ExtResource("53")]
+[node name="lukes_53" parent="." instance=ExtResource("34")]
 position = Vector3(-16.2000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lukes_insert_91" parent="." instance=ExtResource("54")]
+[node name="lukes_insert_54" parent="." instance=ExtResource("35")]
 position = Vector3(-18.3000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lot_960_2_92" parent="." instance=ExtResource("55")]
+[node name="lot_960_1_55" parent="." instance=ExtResource("36")]
 position = Vector3(-20.4000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="corner_700_4_93" parent="." instance=ExtResource("56")]
+[node name="corner_700_3_56" parent="." instance=ExtResource("37")]
 position = Vector3(-37.0000,0,7.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_3_94" parent="." instance=ExtResource("13")]
+[node name="lot_800_0_57" parent="." instance=ExtResource("9")]
 position = Vector3(-37.0000,0,14.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_3_95" parent="." instance=ExtResource("25")]
-position = Vector3(-37.0000,0,21.0000)
+[node name="lot_700_0_58" parent="." instance=ExtResource("11")]
+position = Vector3(-37.0000,0,22.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_0_96" parent="." instance=ExtResource("15")]
-position = Vector3(-37.0000,0,30.0000)
+[node name="lot_700_1_59" parent="." instance=ExtResource("38")]
+position = Vector3(-37.0000,0,29.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_0_97" parent="." instance=ExtResource("22")]
-position = Vector3(-37.0000,0,38.0000)
+[node name="lot_800_5_60" parent="." instance=ExtResource("5")]
+position = Vector3(-37.0000,0,36.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_600_0_98" parent="." instance=ExtResource("24")]
-position = Vector3(-37.0000,0,47.0000)
+[node name="lot_800_0_61" parent="." instance=ExtResource("9")]
+position = Vector3(-37.0000,0,44.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_4_99" parent="." instance=ExtResource("29")]
-position = Vector3(-37.0000,0,53.0000)
+[node name="lot_800_5_62" parent="." instance=ExtResource("5")]
+position = Vector3(-37.0000,0,52.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_3_100" parent="." instance=ExtResource("25")]
-position = Vector3(-37.0000,0,61.0000)
+[node name="lot_600_1_63" parent="." instance=ExtResource("26")]
+position = Vector3(-37.0000,0,60.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_2_101" parent="." instance=ExtResource("20")]
-position = Vector3(-37.0000,0,70.0000)
+[node name="lot_900_2_64" parent="." instance=ExtResource("18")]
+position = Vector3(-37.0000,0,66.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_1_102" parent="." instance=ExtResource("16")]
-position = Vector3(-37.0000,0,79.0000)
+[node name="lot_700_1_65" parent="." instance=ExtResource("38")]
+position = Vector3(-37.0000,0,75.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_1000_5_103" parent="." instance=ExtResource("57")]
-position = Vector3(-37.0000,0,86.0000)
+[node name="lot_600_3_66" parent="." instance=ExtResource("19")]
+position = Vector3(-37.0000,0,82.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Block2" type="CollisionShape3D" parent="Collision"]
+[node name="lot_800_0_67" parent="." instance=ExtResource("9")]
+position = Vector3(-37.0000,0,88.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block0_1" type="CollisionShape3D" parent="Collision"]
 position = Vector3(-22.0,9,55.0)
-shape = SubResource("Block2")
+shape = SubResource("Block0_1")
 
 
-[node name="Walk2" type="CollisionShape3D" parent="Collision"]
+[node name="Walk0_1" type="CollisionShape3D" parent="Collision"]
 position = Vector3(-22.0,-0.1,55.0)
-shape = SubResource("Walk2")
+shape = SubResource("Walk0_1")
 
 
-[node name="corner_700_5_106" parent="." instance=ExtResource("41")]
+[node name="corner_700_3_70" parent="." instance=ExtResource("37")]
+position = Vector3(-37.0000,0,213.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_700_3_71" parent="." instance=ExtResource("13")]
+position = Vector3(-30.0000,0,213.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_900_4_72" parent="." instance=ExtResource("25")]
+position = Vector3(-23.0000,0,213.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_1_73" parent="." instance=ExtResource("1")]
+position = Vector3(-7.0000,0,213.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_3_74" parent="." instance=ExtResource("6")]
+position = Vector3(-7.0000,0,206.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="colbo_75" parent="." instance=ExtResource("39")]
+position = Vector3(-7.0000,0,198.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="colbo_insert_76" parent="." instance=ExtResource("40")]
+position = Vector3(-7.0000,0,195.7750)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_77" parent="." instance=ExtResource("7")]
+position = Vector3(-7.0000,0,193.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_1_78" parent="." instance=ExtResource("41")]
+position = Vector3(-7.0000,0,184.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_1_79" parent="." instance=ExtResource("26")]
+position = Vector3(-7.0000,0,175.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_1_80" parent="." instance=ExtResource("26")]
+position = Vector3(-7.0000,0,169.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_4_81" parent="." instance=ExtResource("25")]
+position = Vector3(-7.0000,0,163.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_1_82" parent="." instance=ExtResource("41")]
+position = Vector3(-7.0000,0,154.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_1_83" parent="." instance=ExtResource("41")]
+position = Vector3(-7.0000,0,145.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_5_84" parent="." instance=ExtResource("17")]
+position = Vector3(-7.0000,0,136.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_655_3_85" parent="." instance=ExtResource("42")]
+position = Vector3(-7.0000,0,130.5500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_5_86" parent="." instance=ExtResource("16")]
+position = Vector3(-7.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_700_5_87" parent="." instance=ExtResource("10")]
+position = Vector3(-14.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_900_4_88" parent="." instance=ExtResource("25")]
+position = Vector3(-21.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_5_89" parent="." instance=ExtResource("16")]
+position = Vector3(-37.0000,0,117.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_1_90" parent="." instance=ExtResource("41")]
+position = Vector3(-37.0000,0,124.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_0_91" parent="." instance=ExtResource("11")]
+position = Vector3(-37.0000,0,133.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_4_92" parent="." instance=ExtResource("25")]
+position = Vector3(-37.0000,0,140.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_1_93" parent="." instance=ExtResource("41")]
+position = Vector3(-37.0000,0,149.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_2_94" parent="." instance=ExtResource("23")]
+position = Vector3(-37.0000,0,158.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_4_95" parent="." instance=ExtResource("43")]
+position = Vector3(-37.0000,0,166.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_3_96" parent="." instance=ExtResource("21")]
+position = Vector3(-37.0000,0,172.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_2_97" parent="." instance=ExtResource("18")]
+position = Vector3(-37.0000,0,181.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_0_98" parent="." instance=ExtResource("8")]
+position = Vector3(-37.0000,0,190.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_1000_2_99" parent="." instance=ExtResource("44")]
+position = Vector3(-37.0000,0,196.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block0_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-22.0,9,165.0)
+shape = SubResource("Block0_2")
+
+
+[node name="Walk0_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-22.0,-0.1,165.0)
+shape = SubResource("Walk0_2")
+
+
+[node name="corner_700_1_102" parent="." instance=ExtResource("1")]
+position = Vector3(-37.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_800_3_103" parent="." instance=ExtResource("6")]
+position = Vector3(-30.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_800_0_104" parent="." instance=ExtResource("9")]
+position = Vector3(-22.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_0_105" parent="." instance=ExtResource("14")]
+position = Vector3(-7.0000,0,323.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_4_106" parent="." instance=ExtResource("43")]
+position = Vector3(-7.0000,0,316.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_107" parent="." instance=ExtResource("7")]
+position = Vector3(-7.0000,0,310.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_3_108" parent="." instance=ExtResource("6")]
+position = Vector3(-7.0000,0,301.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_1_109" parent="." instance=ExtResource("41")]
+position = Vector3(-7.0000,0,293.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="scarrs_110" parent="." instance=ExtResource("45")]
+position = Vector3(-7.0000,0,284.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="scarrs_insert_111" parent="." instance=ExtResource("46")]
+position = Vector3(-7.0000,0,281.4500)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_3_112" parent="." instance=ExtResource("19")]
+position = Vector3(-7.0000,0,278.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_3_113" parent="." instance=ExtResource("6")]
+position = Vector3(-7.0000,0,272.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_2_114" parent="." instance=ExtResource("23")]
+position = Vector3(-7.0000,0,264.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_3_115" parent="." instance=ExtResource("19")]
+position = Vector3(-7.0000,0,256.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_0_116" parent="." instance=ExtResource("8")]
+position = Vector3(-7.0000,0,250.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_1_117" parent="." instance=ExtResource("26")]
+position = Vector3(-7.0000,0,244.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_490_1_118" parent="." instance=ExtResource("47")]
+position = Vector3(-7.0000,0,238.9000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_4_119" parent="." instance=ExtResource("24")]
+position = Vector3(-7.0000,0,227.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_600_2_120" parent="." instance=ExtResource("48")]
+position = Vector3(-14.0000,0,227.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_1000_0_121" parent="." instance=ExtResource("49")]
+position = Vector3(-20.0000,0,227.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_0_122" parent="." instance=ExtResource("14")]
+position = Vector3(-37.0000,0,227.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_0_123" parent="." instance=ExtResource("11")]
+position = Vector3(-37.0000,0,234.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_0_124" parent="." instance=ExtResource("9")]
+position = Vector3(-37.0000,0,241.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_2_125" parent="." instance=ExtResource("48")]
+position = Vector3(-37.0000,0,249.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_4_126" parent="." instance=ExtResource("20")]
+position = Vector3(-37.0000,0,255.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_1_127" parent="." instance=ExtResource("38")]
+position = Vector3(-37.0000,0,263.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_2_128" parent="." instance=ExtResource("23")]
+position = Vector3(-37.0000,0,270.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_3_129" parent="." instance=ExtResource("19")]
+position = Vector3(-37.0000,0,278.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_2_130" parent="." instance=ExtResource("48")]
+position = Vector3(-37.0000,0,284.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_5_131" parent="." instance=ExtResource("5")]
+position = Vector3(-37.0000,0,290.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_5_132" parent="." instance=ExtResource("17")]
+position = Vector3(-37.0000,0,298.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_2_133" parent="." instance=ExtResource("12")]
+position = Vector3(-37.0000,0,304.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_500_5_134" parent="." instance=ExtResource("50")]
+position = Vector3(-37.0000,0,311.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block0_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-22.0,9,275.0)
+shape = SubResource("Block0_3")
+
+
+[node name="Walk0_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-22.0,-0.1,275.0)
+shape = SubResource("Walk0_3")
+
+
+[node name="corner_700_4_137" parent="." instance=ExtResource("24")]
+position = Vector3(7.0000,0,-7.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_600_2_138" parent="." instance=ExtResource("48")]
+position = Vector3(14.0000,0,-7.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_1000_0_139" parent="." instance=ExtResource("49")]
+position = Vector3(20.0000,0,-7.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_0_140" parent="." instance=ExtResource("14")]
+position = Vector3(37.0000,0,-7.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_0_141" parent="." instance=ExtResource("11")]
+position = Vector3(37.0000,0,-14.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_0_142" parent="." instance=ExtResource("9")]
+position = Vector3(37.0000,0,-21.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_2_143" parent="." instance=ExtResource("48")]
+position = Vector3(37.0000,0,-29.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_4_144" parent="." instance=ExtResource("20")]
+position = Vector3(37.0000,0,-35.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_1_145" parent="." instance=ExtResource("38")]
+position = Vector3(37.0000,0,-43.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_2_146" parent="." instance=ExtResource("23")]
+position = Vector3(37.0000,0,-50.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_3_147" parent="." instance=ExtResource("19")]
+position = Vector3(37.0000,0,-58.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_2_148" parent="." instance=ExtResource("48")]
+position = Vector3(37.0000,0,-64.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_5_149" parent="." instance=ExtResource("5")]
+position = Vector3(37.0000,0,-70.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_5_150" parent="." instance=ExtResource("17")]
+position = Vector3(37.0000,0,-78.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_2_151" parent="." instance=ExtResource("12")]
+position = Vector3(37.0000,0,-84.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_500_5_152" parent="." instance=ExtResource("50")]
+position = Vector3(37.0000,0,-91.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_1_153" parent="." instance=ExtResource("1")]
+position = Vector3(37.0000,0,-103.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_800_0_154" parent="." instance=ExtResource("9")]
+position = Vector3(30.0000,0,-103.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_800_4_155" parent="." instance=ExtResource("20")]
+position = Vector3(22.0000,0,-103.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_1_156" parent="." instance=ExtResource("1")]
+position = Vector3(7.0000,0,-103.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_2_157" parent="." instance=ExtResource("18")]
+position = Vector3(7.0000,0,-96.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_4_158" parent="." instance=ExtResource("20")]
+position = Vector3(7.0000,0,-87.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_4_159" parent="." instance=ExtResource("20")]
+position = Vector3(7.0000,0,-79.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_5_160" parent="." instance=ExtResource("7")]
+position = Vector3(7.0000,0,-71.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_1_161" parent="." instance=ExtResource("26")]
+position = Vector3(7.0000,0,-62.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_1_162" parent="." instance=ExtResource("38")]
+position = Vector3(7.0000,0,-56.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_1_163" parent="." instance=ExtResource("38")]
+position = Vector3(7.0000,0,-49.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_5_164" parent="." instance=ExtResource("7")]
+position = Vector3(7.0000,0,-42.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_3_165" parent="." instance=ExtResource("6")]
+position = Vector3(7.0000,0,-33.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_1_166" parent="." instance=ExtResource("38")]
+position = Vector3(7.0000,0,-25.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_400_4_167" parent="." instance=ExtResource("51")]
+position = Vector3(7.0000,0,-18.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block1_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,9,-55.0)
+shape = SubResource("Block1_0")
+
+
+[node name="Walk1_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,-0.1,-55.0)
+shape = SubResource("Walk1_0")
+
+
+[node name="corner_700_3_170" parent="." instance=ExtResource("37")]
 position = Vector3(7.0000,0,103.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="lot_800_3_107" parent="." instance=ExtResource("8")]
+[node name="lot_700_2_171" parent="." instance=ExtResource("12")]
 position = Vector3(14.0000,0,103.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="lot_800_0_108" parent="." instance=ExtResource("15")]
-position = Vector3(22.0000,0,103.0000)
+[node name="lot_900_4_172" parent="." instance=ExtResource("25")]
+position = Vector3(21.0000,0,103.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="corner_700_0_109" parent="." instance=ExtResource("19")]
+[node name="corner_700_1_173" parent="." instance=ExtResource("1")]
 position = Vector3(37.0000,0,103.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_0_110" parent="." instance=ExtResource("17")]
+[node name="lot_800_3_174" parent="." instance=ExtResource("6")]
 position = Vector3(37.0000,0,96.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_1_111" parent="." instance=ExtResource("58")]
-position = Vector3(37.0000,0,89.0000)
+[node name="lot_600_4_175" parent="." instance=ExtResource("43")]
+position = Vector3(37.0000,0,88.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_3_112" parent="." instance=ExtResource("8")]
-position = Vector3(37.0000,0,81.0000)
+[node name="lot_600_5_176" parent="." instance=ExtResource("17")]
+position = Vector3(37.0000,0,82.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_900_0_113" parent="." instance=ExtResource("22")]
-position = Vector3(37.0000,0,73.0000)
+[node name="lot_600_3_177" parent="." instance=ExtResource("19")]
+position = Vector3(37.0000,0,76.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_800_1_114" parent="." instance=ExtResource("58")]
+[node name="lot_600_4_178" parent="." instance=ExtResource("43")]
+position = Vector3(37.0000,0,70.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_179" parent="." instance=ExtResource("7")]
 position = Vector3(37.0000,0,64.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_3_115" parent="." instance=ExtResource("13")]
-position = Vector3(37.0000,0,56.0000)
+[node name="lot_700_3_180" parent="." instance=ExtResource("13")]
+position = Vector3(37.0000,0,55.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_5_116" parent="." instance=ExtResource("14")]
-position = Vector3(37.0000,0,49.0000)
+[node name="lot_700_5_181" parent="." instance=ExtResource("10")]
+position = Vector3(37.0000,0,48.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_600_3_117" parent="." instance=ExtResource("11")]
-position = Vector3(37.0000,0,42.0000)
+[node name="lot_800_0_182" parent="." instance=ExtResource("9")]
+position = Vector3(37.0000,0,41.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_900_3_118" parent="." instance=ExtResource("25")]
-position = Vector3(37.0000,0,36.0000)
+[node name="lot_700_1_183" parent="." instance=ExtResource("38")]
+position = Vector3(37.0000,0,33.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_600_5_119" parent="." instance=ExtResource("10")]
-position = Vector3(37.0000,0,27.0000)
+[node name="lot_700_0_184" parent="." instance=ExtResource("11")]
+position = Vector3(37.0000,0,26.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="lot_700_0_120" parent="." instance=ExtResource("17")]
-position = Vector3(37.0000,0,21.0000)
+[node name="lot_500_5_185" parent="." instance=ExtResource("50")]
+position = Vector3(37.0000,0,19.0000)
 rotation_degrees = Vector3(0,90,0)
 
 
-[node name="corner_700_0_121" parent="." instance=ExtResource("19")]
+[node name="corner_700_0_186" parent="." instance=ExtResource("14")]
 position = Vector3(37.0000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lot_800_1_122" parent="." instance=ExtResource("58")]
+[node name="lot_700_3_187" parent="." instance=ExtResource("13")]
 position = Vector3(30.0000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="lot_800_3_123" parent="." instance=ExtResource("8")]
-position = Vector3(22.0000,0,7.0000)
+[node name="lot_700_5_188" parent="." instance=ExtResource("10")]
+position = Vector3(23.0000,0,7.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="corner_700_4_124" parent="." instance=ExtResource("56")]
+[node name="lot_500_4_189" parent="." instance=ExtResource("52")]
+position = Vector3(16.0000,0,7.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="sunday_to_sunday_190" parent="." instance=ExtResource("53")]
 position = Vector3(7.0000,0,7.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="leisure_centre_125" parent="." instance=ExtResource("59")]
-position = Vector3(7.0000,0,14.0000)
+[node name="sunday_to_sunday_insert_191" parent="." instance=ExtResource("54")]
+position = Vector3(7.0000,0,10.0500)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="leisure_centre_insert_126" parent="." instance=ExtResource("60")]
-position = Vector3(7.0000,0,16.6250)
+[node name="lot_700_4_192" parent="." instance=ExtResource("3")]
+position = Vector3(7.0000,0,13.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_3_127" parent="." instance=ExtResource("8")]
-position = Vector3(7.0000,0,19.2500)
+[node name="lot_900_4_193" parent="." instance=ExtResource("25")]
+position = Vector3(7.0000,0,20.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_1_128" parent="." instance=ExtResource("40")]
-position = Vector3(7.0000,0,27.2500)
+[node name="lot_900_0_194" parent="." instance=ExtResource("2")]
+position = Vector3(7.0000,0,29.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_3_129" parent="." instance=ExtResource("8")]
-position = Vector3(7.0000,0,36.2500)
+[node name="lot_600_2_195" parent="." instance=ExtResource("48")]
+position = Vector3(7.0000,0,38.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_800_1_130" parent="." instance=ExtResource("58")]
-position = Vector3(7.0000,0,44.2500)
+[node name="lot_700_3_196" parent="." instance=ExtResource("13")]
+position = Vector3(7.0000,0,44.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_2_131" parent="." instance=ExtResource("26")]
-position = Vector3(7.0000,0,52.2500)
+[node name="lot_700_4_197" parent="." instance=ExtResource("3")]
+position = Vector3(7.0000,0,51.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_600_0_132" parent="." instance=ExtResource("24")]
-position = Vector3(7.0000,0,59.2500)
+[node name="lot_900_0_198" parent="." instance=ExtResource("2")]
+position = Vector3(7.0000,0,58.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_0_133" parent="." instance=ExtResource("17")]
-position = Vector3(7.0000,0,65.2500)
+[node name="lot_600_3_199" parent="." instance=ExtResource("19")]
+position = Vector3(7.0000,0,67.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_900_2_134" parent="." instance=ExtResource("20")]
-position = Vector3(7.0000,0,72.2500)
+[node name="lot_600_0_200" parent="." instance=ExtResource("8")]
+position = Vector3(7.0000,0,73.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_700_1_135" parent="." instance=ExtResource("16")]
-position = Vector3(7.0000,0,81.2500)
+[node name="lot_900_3_201" parent="." instance=ExtResource("21")]
+position = Vector3(7.0000,0,79.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="lot_775_2_136" parent="." instance=ExtResource("61")]
-position = Vector3(7.0000,0,88.2500)
+[node name="lot_790_1_202" parent="." instance=ExtResource("55")]
+position = Vector3(7.0000,0,88.1000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Block3" type="CollisionShape3D" parent="Collision"]
+[node name="Block1_1" type="CollisionShape3D" parent="Collision"]
 position = Vector3(22.0,9,55.0)
-shape = SubResource("Block3")
+shape = SubResource("Block1_1")
 
 
-[node name="Walk3" type="CollisionShape3D" parent="Collision"]
+[node name="Walk1_1" type="CollisionShape3D" parent="Collision"]
 position = Vector3(22.0,-0.1,55.0)
-shape = SubResource("Walk3")
+shape = SubResource("Walk1_1")
 
 
-[node name="End0" type="CollisionShape3D" parent="Collision"]
-position = Vector3(0,2,-117)
-shape = SubResource("End0")
-
-
-[node name="Edge0" type="CollisionShape3D" parent="Collision"]
-position = Vector3(-51,2,0)
-shape = SubResource("Edge0")
-
-
-[node name="End2" type="CollisionShape3D" parent="Collision"]
-position = Vector3(0,2,117)
-shape = SubResource("End2")
-
-
-[node name="Edge2" type="CollisionShape3D" parent="Collision"]
-position = Vector3(51,2,0)
-shape = SubResource("Edge2")
-
-
-[node name="OuterWalkX0" type="CollisionShape3D" parent="Collision"]
-position = Vector3(-49.5,-0.1,0)
-shape = SubResource("OuterWalkX0")
-
-
-[node name="OuterWalkZ0" type="CollisionShape3D" parent="Collision"]
-position = Vector3(0,-0.1,-115.5)
-shape = SubResource("OuterWalkZ0")
-
-
-[node name="Backdrop_145" parent="." instance=ExtResource("12")]
-position = Vector3(-51.0000,0,117.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_146" parent="." instance=ExtResource("21")]
-position = Vector3(-51.0000,0,108.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_147" parent="." instance=ExtResource("25")]
-position = Vector3(-51.0000,0,99.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_148" parent="." instance=ExtResource("20")]
-position = Vector3(-51.0000,0,90.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_149" parent="." instance=ExtResource("40")]
-position = Vector3(-51.0000,0,81.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_150" parent="." instance=ExtResource("22")]
-position = Vector3(-51.0000,0,72.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_151" parent="." instance=ExtResource("12")]
-position = Vector3(-51.0000,0,63.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_152" parent="." instance=ExtResource("21")]
-position = Vector3(-51.0000,0,54.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_153" parent="." instance=ExtResource("25")]
-position = Vector3(-51.0000,0,45.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_154" parent="." instance=ExtResource("20")]
-position = Vector3(-51.0000,0,36.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_155" parent="." instance=ExtResource("40")]
-position = Vector3(-51.0000,0,27.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_156" parent="." instance=ExtResource("22")]
-position = Vector3(-51.0000,0,18.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_157" parent="." instance=ExtResource("12")]
-position = Vector3(-51.0000,0,9.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_158" parent="." instance=ExtResource("21")]
-position = Vector3(-51.0000,0,0.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_159" parent="." instance=ExtResource("25")]
-position = Vector3(-51.0000,0,-9.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_160" parent="." instance=ExtResource("20")]
-position = Vector3(-51.0000,0,-18.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_161" parent="." instance=ExtResource("40")]
-position = Vector3(-51.0000,0,-27.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_162" parent="." instance=ExtResource("22")]
-position = Vector3(-51.0000,0,-36.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_163" parent="." instance=ExtResource("12")]
-position = Vector3(-51.0000,0,-45.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_164" parent="." instance=ExtResource("21")]
-position = Vector3(-51.0000,0,-54.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_165" parent="." instance=ExtResource("25")]
-position = Vector3(-51.0000,0,-63.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_166" parent="." instance=ExtResource("20")]
-position = Vector3(-51.0000,0,-72.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_167" parent="." instance=ExtResource("40")]
-position = Vector3(-51.0000,0,-81.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_168" parent="." instance=ExtResource("22")]
-position = Vector3(-51.0000,0,-90.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_169" parent="." instance=ExtResource("12")]
-position = Vector3(-51.0000,0,-99.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_170" parent="." instance=ExtResource("21")]
-position = Vector3(-51.0000,0,-108.0000)
-rotation_degrees = Vector3(0,90,0)
-
-
-[node name="Backdrop_171" parent="." instance=ExtResource("37")]
-position = Vector3(-52.0000,0,-117.0000)
+[node name="corner_700_2_205" parent="." instance=ExtResource("4")]
+position = Vector3(7.0000,0,213.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="Backdrop_172" parent="." instance=ExtResource("15")]
-position = Vector3(-44.0000,0,-117.0000)
+[node name="lot_800_4_206" parent="." instance=ExtResource("20")]
+position = Vector3(14.0000,0,213.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="Backdrop_173" parent="." instance=ExtResource("58")]
-position = Vector3(-36.0000,0,-117.0000)
+[node name="lot_800_3_207" parent="." instance=ExtResource("6")]
+position = Vector3(22.0000,0,213.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="Backdrop_174" parent="." instance=ExtResource("36")]
-position = Vector3(-28.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="corner_700_1_208" parent="." instance=ExtResource("1")]
+position = Vector3(37.0000,0,213.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_175" parent="." instance=ExtResource("8")]
-position = Vector3(-20.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_600_1_209" parent="." instance=ExtResource("26")]
+position = Vector3(37.0000,0,206.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_176" parent="." instance=ExtResource("29")]
-position = Vector3(-12.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_900_3_210" parent="." instance=ExtResource("21")]
+position = Vector3(37.0000,0,200.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_177" parent="." instance=ExtResource("37")]
-position = Vector3(-4.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_800_2_211" parent="." instance=ExtResource("23")]
+position = Vector3(37.0000,0,191.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_178" parent="." instance=ExtResource("15")]
-position = Vector3(4.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_900_4_212" parent="." instance=ExtResource("25")]
+position = Vector3(37.0000,0,183.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_179" parent="." instance=ExtResource("58")]
-position = Vector3(12.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_800_5_213" parent="." instance=ExtResource("5")]
+position = Vector3(37.0000,0,174.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_180" parent="." instance=ExtResource("36")]
-position = Vector3(20.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_600_2_214" parent="." instance=ExtResource("48")]
+position = Vector3(37.0000,0,166.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_181" parent="." instance=ExtResource("8")]
-position = Vector3(28.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_600_5_215" parent="." instance=ExtResource("17")]
+position = Vector3(37.0000,0,160.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_182" parent="." instance=ExtResource("29")]
-position = Vector3(36.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_700_1_216" parent="." instance=ExtResource("38")]
+position = Vector3(37.0000,0,154.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_183" parent="." instance=ExtResource("37")]
-position = Vector3(44.0000,0,-117.0000)
-rotation_degrees = Vector3(0,0,0)
+[node name="lot_800_0_217" parent="." instance=ExtResource("9")]
+position = Vector3(37.0000,0,147.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="OuterWalkX2" type="CollisionShape3D" parent="Collision"]
-position = Vector3(49.5,-0.1,0)
-shape = SubResource("OuterWalkX2")
+[node name="lot_700_2_218" parent="." instance=ExtResource("12")]
+position = Vector3(37.0000,0,139.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="OuterWalkZ2" type="CollisionShape3D" parent="Collision"]
-position = Vector3(0,-0.1,115.5)
-shape = SubResource("OuterWalkZ2")
+[node name="lot_800_0_219" parent="." instance=ExtResource("9")]
+position = Vector3(37.0000,0,132.0000)
+rotation_degrees = Vector3(0,90,0)
 
 
-[node name="Backdrop_186" parent="." instance=ExtResource("40")]
-position = Vector3(51.0000,0,-117.0000)
+[node name="corner_700_3_220" parent="." instance=ExtResource("37")]
+position = Vector3(37.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_700_2_221" parent="." instance=ExtResource("12")]
+position = Vector3(30.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_900_1_222" parent="." instance=ExtResource("41")]
+position = Vector3(23.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_5_223" parent="." instance=ExtResource("16")]
+position = Vector3(7.0000,0,117.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_187" parent="." instance=ExtResource("22")]
-position = Vector3(51.0000,0,-108.0000)
+[node name="lot_700_3_224" parent="." instance=ExtResource("13")]
+position = Vector3(7.0000,0,124.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_188" parent="." instance=ExtResource("12")]
-position = Vector3(51.0000,0,-99.0000)
+[node name="lot_800_5_225" parent="." instance=ExtResource("5")]
+position = Vector3(7.0000,0,131.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_189" parent="." instance=ExtResource("21")]
-position = Vector3(51.0000,0,-90.0000)
+[node name="lot_900_0_226" parent="." instance=ExtResource("2")]
+position = Vector3(7.0000,0,139.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_190" parent="." instance=ExtResource("25")]
-position = Vector3(51.0000,0,-81.0000)
+[node name="lot_700_2_227" parent="." instance=ExtResource("12")]
+position = Vector3(7.0000,0,148.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_191" parent="." instance=ExtResource("20")]
-position = Vector3(51.0000,0,-72.0000)
+[node name="lot_800_0_228" parent="." instance=ExtResource("9")]
+position = Vector3(7.0000,0,155.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_192" parent="." instance=ExtResource("40")]
-position = Vector3(51.0000,0,-63.0000)
+[node name="lot_800_4_229" parent="." instance=ExtResource("20")]
+position = Vector3(7.0000,0,163.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_193" parent="." instance=ExtResource("22")]
-position = Vector3(51.0000,0,-54.0000)
+[node name="lot_700_5_230" parent="." instance=ExtResource("10")]
+position = Vector3(7.0000,0,171.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_194" parent="." instance=ExtResource("12")]
-position = Vector3(51.0000,0,-45.0000)
+[node name="lot_900_3_231" parent="." instance=ExtResource("21")]
+position = Vector3(7.0000,0,178.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_195" parent="." instance=ExtResource("21")]
+[node name="lot_900_5_232" parent="." instance=ExtResource("7")]
+position = Vector3(7.0000,0,187.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_1000_2_233" parent="." instance=ExtResource("44")]
+position = Vector3(7.0000,0,196.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block1_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,9,165.0)
+shape = SubResource("Block1_2")
+
+
+[node name="Walk1_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,-0.1,165.0)
+shape = SubResource("Walk1_2")
+
+
+[node name="corner_700_3_236" parent="." instance=ExtResource("37")]
+position = Vector3(7.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_600_0_237" parent="." instance=ExtResource("8")]
+position = Vector3(14.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_1000_3_238" parent="." instance=ExtResource("56")]
+position = Vector3(20.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_2_239" parent="." instance=ExtResource("4")]
+position = Vector3(37.0000,0,323.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_240" parent="." instance=ExtResource("7")]
+position = Vector3(37.0000,0,316.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_2_241" parent="." instance=ExtResource("12")]
+position = Vector3(37.0000,0,307.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_2_242" parent="." instance=ExtResource("23")]
+position = Vector3(37.0000,0,300.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_4_243" parent="." instance=ExtResource("3")]
+position = Vector3(37.0000,0,292.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_2_244" parent="." instance=ExtResource("18")]
+position = Vector3(37.0000,0,285.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_2_245" parent="." instance=ExtResource("23")]
+position = Vector3(37.0000,0,276.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_4_246" parent="." instance=ExtResource("3")]
+position = Vector3(37.0000,0,268.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_4_247" parent="." instance=ExtResource("25")]
+position = Vector3(37.0000,0,261.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_248" parent="." instance=ExtResource("7")]
+position = Vector3(37.0000,0,252.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_249" parent="." instance=ExtResource("7")]
+position = Vector3(37.0000,0,243.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_4_250" parent="." instance=ExtResource("24")]
+position = Vector3(37.0000,0,227.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_800_5_251" parent="." instance=ExtResource("5")]
+position = Vector3(30.0000,0,227.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_800_1_252" parent="." instance=ExtResource("15")]
+position = Vector3(22.0000,0,227.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_4_253" parent="." instance=ExtResource("24")]
+position = Vector3(7.0000,0,227.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_3_254" parent="." instance=ExtResource("13")]
+position = Vector3(7.0000,0,234.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_3_255" parent="." instance=ExtResource("21")]
+position = Vector3(7.0000,0,241.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_0_256" parent="." instance=ExtResource("9")]
+position = Vector3(7.0000,0,250.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_0_257" parent="." instance=ExtResource("2")]
+position = Vector3(7.0000,0,258.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_0_258" parent="." instance=ExtResource("8")]
+position = Vector3(7.0000,0,267.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_4_259" parent="." instance=ExtResource("20")]
+position = Vector3(7.0000,0,273.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_3_260" parent="." instance=ExtResource("21")]
+position = Vector3(7.0000,0,281.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_2_261" parent="." instance=ExtResource("18")]
+position = Vector3(7.0000,0,290.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_1_262" parent="." instance=ExtResource("38")]
+position = Vector3(7.0000,0,299.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_1000_5_263" parent="." instance=ExtResource("57")]
+position = Vector3(7.0000,0,306.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block1_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,9,275.0)
+shape = SubResource("Block1_3")
+
+
+[node name="Walk1_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,-0.1,275.0)
+shape = SubResource("Walk1_3")
+
+
+[node name="corner_700_4_266" parent="." instance=ExtResource("24")]
+position = Vector3(51.0000,0,-7.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_800_5_267" parent="." instance=ExtResource("5")]
+position = Vector3(58.0000,0,-7.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_800_1_268" parent="." instance=ExtResource("15")]
+position = Vector3(66.0000,0,-7.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_4_269" parent="." instance=ExtResource("24")]
+position = Vector3(81.0000,0,-7.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_3_270" parent="." instance=ExtResource("13")]
+position = Vector3(81.0000,0,-14.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_3_271" parent="." instance=ExtResource("21")]
+position = Vector3(81.0000,0,-21.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_0_272" parent="." instance=ExtResource("9")]
+position = Vector3(81.0000,0,-30.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_0_273" parent="." instance=ExtResource("2")]
+position = Vector3(81.0000,0,-38.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_0_274" parent="." instance=ExtResource("8")]
+position = Vector3(81.0000,0,-47.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_4_275" parent="." instance=ExtResource("20")]
+position = Vector3(81.0000,0,-53.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_3_276" parent="." instance=ExtResource("21")]
+position = Vector3(81.0000,0,-61.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_2_277" parent="." instance=ExtResource("18")]
+position = Vector3(81.0000,0,-70.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_1_278" parent="." instance=ExtResource("38")]
+position = Vector3(81.0000,0,-79.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_1000_5_279" parent="." instance=ExtResource("57")]
+position = Vector3(81.0000,0,-86.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_0_280" parent="." instance=ExtResource("14")]
+position = Vector3(81.0000,0,-103.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_600_1_281" parent="." instance=ExtResource("26")]
+position = Vector3(74.0000,0,-103.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_1000_5_282" parent="." instance=ExtResource("57")]
+position = Vector3(68.0000,0,-103.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_4_283" parent="." instance=ExtResource("24")]
+position = Vector3(51.0000,0,-103.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_3_284" parent="." instance=ExtResource("6")]
+position = Vector3(51.0000,0,-96.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_1_285" parent="." instance=ExtResource("41")]
+position = Vector3(51.0000,0,-88.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_2_286" parent="." instance=ExtResource("48")]
+position = Vector3(51.0000,0,-79.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_3_287" parent="." instance=ExtResource("6")]
+position = Vector3(51.0000,0,-73.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_1_288" parent="." instance=ExtResource("38")]
+position = Vector3(51.0000,0,-65.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_4_289" parent="." instance=ExtResource("3")]
+position = Vector3(51.0000,0,-58.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_5_290" parent="." instance=ExtResource("10")]
+position = Vector3(51.0000,0,-51.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_4_291" parent="." instance=ExtResource("20")]
+position = Vector3(51.0000,0,-44.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_1_292" parent="." instance=ExtResource("41")]
 position = Vector3(51.0000,0,-36.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_196" parent="." instance=ExtResource("25")]
+[node name="lot_600_1_293" parent="." instance=ExtResource("26")]
 position = Vector3(51.0000,0,-27.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_197" parent="." instance=ExtResource("20")]
-position = Vector3(51.0000,0,-18.0000)
+[node name="lot_700_3_294" parent="." instance=ExtResource("13")]
+position = Vector3(51.0000,0,-21.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_198" parent="." instance=ExtResource("40")]
-position = Vector3(51.0000,0,-9.0000)
+[node name="Block2_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,9,-55.0)
+shape = SubResource("Block2_0")
+
+
+[node name="Walk2_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,-0.1,-55.0)
+shape = SubResource("Walk2_0")
+
+
+[node name="corner_700_0_297" parent="." instance=ExtResource("14")]
+position = Vector3(51.0000,0,103.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_800_1_298" parent="." instance=ExtResource("15")]
+position = Vector3(58.0000,0,103.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_800_3_299" parent="." instance=ExtResource("6")]
+position = Vector3(66.0000,0,103.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_4_300" parent="." instance=ExtResource("24")]
+position = Vector3(81.0000,0,103.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_5_301" parent="." instance=ExtResource("5")]
+position = Vector3(81.0000,0,96.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_3_302" parent="." instance=ExtResource("6")]
+position = Vector3(81.0000,0,88.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_1_303" parent="." instance=ExtResource("41")]
+position = Vector3(81.0000,0,80.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_3_304" parent="." instance=ExtResource("6")]
+position = Vector3(81.0000,0,71.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_1_305" parent="." instance=ExtResource("15")]
+position = Vector3(81.0000,0,63.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_2_306" parent="." instance=ExtResource("12")]
+position = Vector3(81.0000,0,55.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_0_307" parent="." instance=ExtResource("8")]
+position = Vector3(81.0000,0,48.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_0_308" parent="." instance=ExtResource("11")]
+position = Vector3(81.0000,0,42.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_2_309" parent="." instance=ExtResource("18")]
+position = Vector3(81.0000,0,35.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_1_310" parent="." instance=ExtResource("26")]
+position = Vector3(81.0000,0,26.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_2_311" parent="." instance=ExtResource("48")]
+position = Vector3(81.0000,0,20.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_2_312" parent="." instance=ExtResource("4")]
+position = Vector3(81.0000,0,7.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_600_2_313" parent="." instance=ExtResource("48")]
+position = Vector3(74.0000,0,7.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_1000_2_314" parent="." instance=ExtResource("44")]
+position = Vector3(68.0000,0,7.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_4_315" parent="." instance=ExtResource("24")]
+position = Vector3(51.0000,0,7.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_199" parent="." instance=ExtResource("22")]
-position = Vector3(51.0000,0,0.0000)
+[node name="lot_800_5_316" parent="." instance=ExtResource("5")]
+position = Vector3(51.0000,0,14.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_200" parent="." instance=ExtResource("12")]
-position = Vector3(51.0000,0,9.0000)
+[node name="lot_900_0_317" parent="." instance=ExtResource("2")]
+position = Vector3(51.0000,0,22.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_201" parent="." instance=ExtResource("21")]
-position = Vector3(51.0000,0,18.0000)
+[node name="lot_900_0_318" parent="." instance=ExtResource("2")]
+position = Vector3(51.0000,0,31.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_202" parent="." instance=ExtResource("25")]
-position = Vector3(51.0000,0,27.0000)
+[node name="lot_800_2_319" parent="." instance=ExtResource("23")]
+position = Vector3(51.0000,0,40.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_203" parent="." instance=ExtResource("20")]
-position = Vector3(51.0000,0,36.0000)
+[node name="lot_800_1_320" parent="." instance=ExtResource("15")]
+position = Vector3(51.0000,0,48.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_204" parent="." instance=ExtResource("40")]
-position = Vector3(51.0000,0,45.0000)
+[node name="lot_700_1_321" parent="." instance=ExtResource("38")]
+position = Vector3(51.0000,0,56.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_205" parent="." instance=ExtResource("22")]
-position = Vector3(51.0000,0,54.0000)
-rotation_degrees = Vector3(0,270,0)
-
-
-[node name="Backdrop_206" parent="." instance=ExtResource("12")]
+[node name="lot_600_0_322" parent="." instance=ExtResource("8")]
 position = Vector3(51.0000,0,63.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_207" parent="." instance=ExtResource("21")]
-position = Vector3(51.0000,0,72.0000)
+[node name="lot_800_3_323" parent="." instance=ExtResource("6")]
+position = Vector3(51.0000,0,69.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_208" parent="." instance=ExtResource("25")]
-position = Vector3(51.0000,0,81.0000)
+[node name="lot_600_3_324" parent="." instance=ExtResource("19")]
+position = Vector3(51.0000,0,77.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_209" parent="." instance=ExtResource("20")]
-position = Vector3(51.0000,0,90.0000)
+[node name="lot_800_0_325" parent="." instance=ExtResource("9")]
+position = Vector3(51.0000,0,83.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_210" parent="." instance=ExtResource("40")]
-position = Vector3(51.0000,0,99.0000)
+[node name="lot_500_5_326" parent="." instance=ExtResource("50")]
+position = Vector3(51.0000,0,91.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_211" parent="." instance=ExtResource("22")]
-position = Vector3(51.0000,0,108.0000)
+[node name="Block2_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,9,55.0)
+shape = SubResource("Block2_1")
+
+
+[node name="Walk2_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,-0.1,55.0)
+shape = SubResource("Walk2_1")
+
+
+[node name="corner_700_2_329" parent="." instance=ExtResource("4")]
+position = Vector3(51.0000,0,213.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_600_0_330" parent="." instance=ExtResource("8")]
+position = Vector3(58.0000,0,213.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_1000_0_331" parent="." instance=ExtResource("49")]
+position = Vector3(64.0000,0,213.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_0_332" parent="." instance=ExtResource("14")]
+position = Vector3(81.0000,0,213.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_0_333" parent="." instance=ExtResource("11")]
+position = Vector3(81.0000,0,206.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_1_334" parent="." instance=ExtResource("38")]
+position = Vector3(81.0000,0,199.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_5_335" parent="." instance=ExtResource("5")]
+position = Vector3(81.0000,0,192.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_4_336" parent="." instance=ExtResource("20")]
+position = Vector3(81.0000,0,184.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_0_337" parent="." instance=ExtResource("2")]
+position = Vector3(81.0000,0,176.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_2_338" parent="." instance=ExtResource("48")]
+position = Vector3(81.0000,0,167.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_1_339" parent="." instance=ExtResource("41")]
+position = Vector3(81.0000,0,161.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_3_340" parent="." instance=ExtResource("13")]
+position = Vector3(81.0000,0,152.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_1_341" parent="." instance=ExtResource("38")]
+position = Vector3(81.0000,0,145.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_1_342" parent="." instance=ExtResource("38")]
+position = Vector3(81.0000,0,138.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_3_343" parent="." instance=ExtResource("13")]
+position = Vector3(81.0000,0,131.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_1_344" parent="." instance=ExtResource("1")]
+position = Vector3(81.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_600_2_345" parent="." instance=ExtResource("48")]
+position = Vector3(74.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="lot_1000_5_346" parent="." instance=ExtResource("57")]
+position = Vector3(68.0000,0,117.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="corner_700_1_347" parent="." instance=ExtResource("1")]
+position = Vector3(51.0000,0,117.0000)
 rotation_degrees = Vector3(0,270,0)
 
 
-[node name="Backdrop_212" parent="." instance=ExtResource("58")]
-position = Vector3(52.0000,0,117.0000)
+[node name="lot_800_3_348" parent="." instance=ExtResource("6")]
+position = Vector3(51.0000,0,124.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_5_349" parent="." instance=ExtResource("10")]
+position = Vector3(51.0000,0,132.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_0_350" parent="." instance=ExtResource("11")]
+position = Vector3(51.0000,0,139.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_3_351" parent="." instance=ExtResource("19")]
+position = Vector3(51.0000,0,146.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_1_352" parent="." instance=ExtResource("41")]
+position = Vector3(51.0000,0,152.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_5_353" parent="." instance=ExtResource("10")]
+position = Vector3(51.0000,0,161.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_5_354" parent="." instance=ExtResource("7")]
+position = Vector3(51.0000,0,168.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_2_355" parent="." instance=ExtResource("23")]
+position = Vector3(51.0000,0,177.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_4_356" parent="." instance=ExtResource("20")]
+position = Vector3(51.0000,0,185.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_5_357" parent="." instance=ExtResource("17")]
+position = Vector3(51.0000,0,193.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_5_358" parent="." instance=ExtResource("10")]
+position = Vector3(51.0000,0,199.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block2_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,9,165.0)
+shape = SubResource("Block2_2")
+
+
+[node name="Walk2_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,-0.1,165.0)
+shape = SubResource("Walk2_2")
+
+
+[node name="corner_cafe_blue_361" parent="." instance=ExtResource("58")]
+position = Vector3(51.0000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_cafe_blue_insert_362" parent="." instance=ExtResource("59")]
+position = Vector3(55.2000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="narrow_bar_363" parent="." instance=ExtResource("60")]
+position = Vector3(59.4000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="narrow_bar_insert_364" parent="." instance=ExtResource("61")]
+position = Vector3(62.8000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="lot_780_0_365" parent="." instance=ExtResource("62")]
+position = Vector3(66.2000,0,323.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="corner_700_3_366" parent="." instance=ExtResource("37")]
+position = Vector3(81.0000,0,323.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_3_367" parent="." instance=ExtResource("13")]
+position = Vector3(81.0000,0,316.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_5_368" parent="." instance=ExtResource("10")]
+position = Vector3(81.0000,0,309.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_2_369" parent="." instance=ExtResource("48")]
+position = Vector3(81.0000,0,302.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_4_370" parent="." instance=ExtResource("43")]
+position = Vector3(81.0000,0,296.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_3_371" parent="." instance=ExtResource("13")]
+position = Vector3(81.0000,0,290.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_900_5_372" parent="." instance=ExtResource("7")]
+position = Vector3(81.0000,0,283.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_3_373" parent="." instance=ExtResource("6")]
+position = Vector3(81.0000,0,274.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_800_5_374" parent="." instance=ExtResource("5")]
+position = Vector3(81.0000,0,266.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_5_375" parent="." instance=ExtResource("10")]
+position = Vector3(81.0000,0,258.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_600_0_376" parent="." instance=ExtResource("8")]
+position = Vector3(81.0000,0,251.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_700_1_377" parent="." instance=ExtResource("38")]
+position = Vector3(81.0000,0,245.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="lot_400_4_378" parent="." instance=ExtResource("51")]
+position = Vector3(81.0000,0,238.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="corner_700_3_379" parent="." instance=ExtResource("37")]
+position = Vector3(81.0000,0,227.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_213" parent="." instance=ExtResource("36")]
-position = Vector3(44.0000,0,117.0000)
+[node name="lot_600_1_380" parent="." instance=ExtResource("26")]
+position = Vector3(74.0000,0,227.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_214" parent="." instance=ExtResource("8")]
-position = Vector3(36.0000,0,117.0000)
+[node name="lot_475_3_381" parent="." instance=ExtResource("63")]
+position = Vector3(68.0000,0,227.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_215" parent="." instance=ExtResource("29")]
-position = Vector3(28.0000,0,117.0000)
+[node name="leisure_centre_382" parent="." instance=ExtResource("64")]
+position = Vector3(63.2500,0,227.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_216" parent="." instance=ExtResource("37")]
-position = Vector3(20.0000,0,117.0000)
+[node name="leisure_centre_insert_383" parent="." instance=ExtResource("65")]
+position = Vector3(60.6250,0,227.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_217" parent="." instance=ExtResource("15")]
-position = Vector3(12.0000,0,117.0000)
+[node name="corner_700_0_384" parent="." instance=ExtResource("14")]
+position = Vector3(51.0000,0,227.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_5_385" parent="." instance=ExtResource("5")]
+position = Vector3(51.0000,0,234.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_1_386" parent="." instance=ExtResource("26")]
+position = Vector3(51.0000,0,242.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_2_387" parent="." instance=ExtResource("12")]
+position = Vector3(51.0000,0,248.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_900_2_388" parent="." instance=ExtResource("18")]
+position = Vector3(51.0000,0,255.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_1_389" parent="." instance=ExtResource("26")]
+position = Vector3(51.0000,0,264.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_600_2_390" parent="." instance=ExtResource("48")]
+position = Vector3(51.0000,0,270.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_5_391" parent="." instance=ExtResource("5")]
+position = Vector3(51.0000,0,276.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_700_3_392" parent="." instance=ExtResource("13")]
+position = Vector3(51.0000,0,284.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_0_393" parent="." instance=ExtResource("9")]
+position = Vector3(51.0000,0,291.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_800_1_394" parent="." instance=ExtResource("15")]
+position = Vector3(51.0000,0,299.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="lot_940_3_395" parent="." instance=ExtResource("66")]
+position = Vector3(51.0000,0,307.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Block2_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,9,275.0)
+shape = SubResource("Block2_3")
+
+
+[node name="Walk2_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(66.0,-0.1,275.0)
+shape = SubResource("Walk2_3")
+
+
+[node name="End0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,2,-117.0)
+shape = SubResource("End0")
+
+
+[node name="Edge0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-51.0,2,110.0)
+shape = SubResource("Edge0")
+
+
+[node name="OuterWalkX0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-49.5,-0.1,110.0)
+shape = SubResource("OuterWalkX0")
+
+
+[node name="OuterWalkZ0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,-0.1,-115.5)
+shape = SubResource("OuterWalkZ0")
+
+
+[node name="Backdrop_402" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,337.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_403" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,328.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_404" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,319.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_405" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,310.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_406" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,301.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_407" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,292.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_408" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,283.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_409" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,274.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_410" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,265.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_411" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,256.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_412" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,247.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_413" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,238.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_414" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,229.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_415" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,220.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_416" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,211.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_417" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,202.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_418" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,193.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_419" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,184.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_420" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,175.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_421" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,166.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_422" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,157.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_423" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,148.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_424" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,139.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_425" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,130.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_426" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,121.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_427" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,112.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_428" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,103.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_429" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,94.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_430" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,85.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_431" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,76.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_432" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,67.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_433" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,58.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_434" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,49.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_435" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,40.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_436" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,31.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_437" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,22.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_438" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,13.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_439" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,4.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_440" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,-5.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_441" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,-14.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_442" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,-23.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_443" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,-32.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_444" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,-41.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_445" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,-50.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_446" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,-59.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_447" parent="." instance=ExtResource("18")]
+position = Vector3(-51.0000,0,-68.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_448" parent="." instance=ExtResource("41")]
+position = Vector3(-51.0000,0,-77.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_449" parent="." instance=ExtResource("2")]
+position = Vector3(-51.0000,0,-86.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_450" parent="." instance=ExtResource("7")]
+position = Vector3(-51.0000,0,-95.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_451" parent="." instance=ExtResource("25")]
+position = Vector3(-51.0000,0,-104.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_452" parent="." instance=ExtResource("21")]
+position = Vector3(-51.0000,0,-113.0000)
+rotation_degrees = Vector3(0,90,0)
+
+
+[node name="Backdrop_453" parent="." instance=ExtResource("5")]
+position = Vector3(-51.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_454" parent="." instance=ExtResource("9")]
+position = Vector3(-43.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_455" parent="." instance=ExtResource("15")]
+position = Vector3(-35.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_456" parent="." instance=ExtResource("23")]
+position = Vector3(-27.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_457" parent="." instance=ExtResource("6")]
+position = Vector3(-19.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_458" parent="." instance=ExtResource("20")]
+position = Vector3(-11.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_459" parent="." instance=ExtResource("5")]
+position = Vector3(-3.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_460" parent="." instance=ExtResource("9")]
+position = Vector3(5.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_461" parent="." instance=ExtResource("15")]
+position = Vector3(13.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_462" parent="." instance=ExtResource("23")]
+position = Vector3(21.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_463" parent="." instance=ExtResource("6")]
+position = Vector3(29.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_464" parent="." instance=ExtResource("20")]
+position = Vector3(37.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_465" parent="." instance=ExtResource("5")]
+position = Vector3(45.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_466" parent="." instance=ExtResource("9")]
+position = Vector3(53.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_467" parent="." instance=ExtResource("15")]
+position = Vector3(61.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_468" parent="." instance=ExtResource("23")]
+position = Vector3(69.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_469" parent="." instance=ExtResource("6")]
+position = Vector3(77.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_470" parent="." instance=ExtResource("20")]
+position = Vector3(85.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="Backdrop_471" parent="." instance=ExtResource("5")]
+position = Vector3(93.0000,0,-117.0000)
+rotation_degrees = Vector3(0,0,0)
+
+
+[node name="End2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,2,337.0)
+shape = SubResource("End2")
+
+
+[node name="Edge2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(95.0,2,110.0)
+shape = SubResource("Edge2")
+
+
+[node name="OuterWalkX2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(93.5,-0.1,110.0)
+shape = SubResource("OuterWalkX2")
+
+
+[node name="OuterWalkZ2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(22.0,-0.1,335.5)
+shape = SubResource("OuterWalkZ2")
+
+
+[node name="Backdrop_476" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,-117.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_477" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,-108.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_478" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,-99.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_479" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,-90.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_480" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,-81.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_481" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,-72.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_482" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,-63.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_483" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,-54.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_484" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,-45.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_485" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,-36.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_486" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,-27.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_487" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,-18.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_488" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,-9.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_489" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,0.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_490" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,9.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_491" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,18.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_492" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,27.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_493" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,36.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_494" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,45.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_495" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,54.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_496" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,63.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_497" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,72.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_498" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,81.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_499" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,90.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_500" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,99.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_501" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,108.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_502" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,117.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_503" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,126.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_504" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,135.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_505" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,144.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_506" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,153.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_507" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,162.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_508" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,171.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_509" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,180.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_510" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,189.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_511" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,198.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_512" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,207.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_513" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,216.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_514" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,225.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_515" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,234.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_516" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,243.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_517" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,252.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_518" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,261.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_519" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,270.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_520" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,279.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_521" parent="." instance=ExtResource("25")]
+position = Vector3(95.0000,0,288.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_522" parent="." instance=ExtResource("21")]
+position = Vector3(95.0000,0,297.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_523" parent="." instance=ExtResource("18")]
+position = Vector3(95.0000,0,306.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_524" parent="." instance=ExtResource("41")]
+position = Vector3(95.0000,0,315.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_525" parent="." instance=ExtResource("2")]
+position = Vector3(95.0000,0,324.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_526" parent="." instance=ExtResource("7")]
+position = Vector3(95.0000,0,333.0000)
+rotation_degrees = Vector3(0,270,0)
+
+
+[node name="Backdrop_527" parent="." instance=ExtResource("15")]
+position = Vector3(95.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_218" parent="." instance=ExtResource("58")]
-position = Vector3(4.0000,0,117.0000)
+[node name="Backdrop_528" parent="." instance=ExtResource("23")]
+position = Vector3(87.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_219" parent="." instance=ExtResource("36")]
-position = Vector3(-4.0000,0,117.0000)
+[node name="Backdrop_529" parent="." instance=ExtResource("6")]
+position = Vector3(79.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_220" parent="." instance=ExtResource("8")]
-position = Vector3(-12.0000,0,117.0000)
+[node name="Backdrop_530" parent="." instance=ExtResource("20")]
+position = Vector3(71.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_221" parent="." instance=ExtResource("29")]
-position = Vector3(-20.0000,0,117.0000)
+[node name="Backdrop_531" parent="." instance=ExtResource("5")]
+position = Vector3(63.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_222" parent="." instance=ExtResource("37")]
-position = Vector3(-28.0000,0,117.0000)
+[node name="Backdrop_532" parent="." instance=ExtResource("9")]
+position = Vector3(55.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_223" parent="." instance=ExtResource("15")]
-position = Vector3(-36.0000,0,117.0000)
+[node name="Backdrop_533" parent="." instance=ExtResource("15")]
+position = Vector3(47.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Backdrop_224" parent="." instance=ExtResource("58")]
-position = Vector3(-44.0000,0,117.0000)
+[node name="Backdrop_534" parent="." instance=ExtResource("23")]
+position = Vector3(39.0000,0,337.0000)
 rotation_degrees = Vector3(0,180,0)
 
 
-[node name="Street_225" parent="." instance=ExtResource("62")]
+[node name="Backdrop_535" parent="." instance=ExtResource("6")]
+position = Vector3(31.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_536" parent="." instance=ExtResource("20")]
+position = Vector3(23.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_537" parent="." instance=ExtResource("5")]
+position = Vector3(15.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_538" parent="." instance=ExtResource("9")]
+position = Vector3(7.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_539" parent="." instance=ExtResource("15")]
+position = Vector3(-1.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_540" parent="." instance=ExtResource("23")]
+position = Vector3(-9.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_541" parent="." instance=ExtResource("6")]
+position = Vector3(-17.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_542" parent="." instance=ExtResource("20")]
+position = Vector3(-25.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_543" parent="." instance=ExtResource("5")]
+position = Vector3(-33.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_544" parent="." instance=ExtResource("9")]
+position = Vector3(-41.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Backdrop_545" parent="." instance=ExtResource("15")]
+position = Vector3(-49.0000,0,337.0000)
+rotation_degrees = Vector3(0,180,0)
+
+
+[node name="Street_546" parent="." instance=ExtResource("67")]
 position = Vector3(0.0000,0,0.0000)
 rotation_degrees = Vector3(0,0,0)
 
 
-[node name="sunday_to_sunday" type="Marker3D" parent="Entrances"]
-position = Vector3(8.3300,0,-6.4500)
-rotation_degrees = Vector3(0,0,0)
-metadata/business_id = "sunday_to_sunday"
-
-
-[node name="scarrs" type="Marker3D" parent="Entrances"]
-position = Vector3(14.3900,0,-6.4500)
-rotation_degrees = Vector3(0,0,0)
-metadata/business_id = "scarrs"
-
-
-[node name="corner_cafe" type="Marker3D" parent="Entrances"]
-position = Vector3(-6.4500,0,-10.2175)
-rotation_degrees = Vector3(0,90,0)
-metadata/business_id = "corner_cafe"
-
-
-[node name="colbo" type="Marker3D" parent="Entrances"]
-position = Vector3(-6.4500,0,-18.9150)
-rotation_degrees = Vector3(0,90,0)
-metadata/business_id = "colbo"
-
-
 [node name="kallmeyer" type="Marker3D" parent="Entrances"]
-position = Vector3(-6.4500,0,28.7500)
+position = Vector3(-6.4500,0,21.9500)
 rotation_degrees = Vector3(0,90,0)
+metadata/address = "83 Orchard St"
 metadata/business_id = "kallmeyer"
 
 
 [node name="bar_valentina" type="Marker3D" parent="Entrances"]
-position = Vector3(-6.4500,0,22.2250)
+position = Vector3(-6.4500,0,15.4250)
 rotation_degrees = Vector3(0,90,0)
+metadata/address = "85 Orchard St"
 metadata/business_id = "bar_valentina"
 
 
-[node name="narrow_bar" type="Marker3D" parent="Entrances"]
-position = Vector3(-6.4500,0,17.8000)
-rotation_degrees = Vector3(0,90,0)
-metadata/business_id = "narrow_bar"
-
-
 [node name="dudleys" type="Marker3D" parent="Entrances"]
-position = Vector3(-10.5175,0,6.4500)
-rotation_degrees = Vector3(0,180,0)
+position = Vector3(-6.4500,0,9.8425)
+rotation_degrees = Vector3(0,90,0)
+metadata/address = "85 Orchard St"
 metadata/business_id = "dudleys"
 
 
 [node name="lukes" type="Marker3D" parent="Entrances"]
 position = Vector3(-17.4800,0,6.4500)
 rotation_degrees = Vector3(0,180,0)
+metadata/address = "261 Broome St"
 metadata/business_id = "lukes"
 
 
-[node name="leisure_centre" type="Marker3D" parent="Entrances"]
-position = Vector3(6.4500,0,17.2250)
+[node name="colbo" type="Marker3D" parent="Entrances"]
+position = Vector3(-6.4500,0,194.4850)
+rotation_degrees = Vector3(0,90,0)
+metadata/address = "51 Orchard St"
+metadata/business_id = "colbo"
+
+
+[node name="scarrs" type="Marker3D" parent="Entrances"]
+position = Vector3(-6.4500,0,282.7100)
+rotation_degrees = Vector3(0,90,0)
+metadata/address = "35 Orchard St"
+metadata/business_id = "scarrs"
+
+
+[node name="sunday_to_sunday" type="Marker3D" parent="Entrances"]
+position = Vector3(6.4500,0,8.3300)
 rotation_degrees = Vector3(0,270,0)
+metadata/address = "88 Orchard St"
+metadata/business_id = "sunday_to_sunday"
+
+
+[node name="corner_cafe" type="Marker3D" parent="Entrances"]
+position = Vector3(54.2175,0,323.5500)
+rotation_degrees = Vector3(0,0,0)
+metadata/address = "37 Canal St"
+metadata/business_id = "corner_cafe"
+
+
+[node name="narrow_bar" type="Marker3D" parent="Entrances"]
+position = Vector3(62.8000,0,323.5500)
+rotation_degrees = Vector3(0,0,0)
+metadata/address = "35 Canal St"
+metadata/business_id = "narrow_bar"
+
+
+[node name="leisure_centre" type="Marker3D" parent="Entrances"]
+position = Vector3(60.0250,0,226.4500)
+rotation_degrees = Vector3(0,180,0)
+metadata/address = "48 Hester St"
 metadata/business_id = "leisure_centre"
 
 
