@@ -10,6 +10,10 @@ Decorative geometry is visual only. Collision stays on the surveyed meshes.
 from __future__ import annotations
 
 import json
+import math
+import random
+import io
+from PIL import Image, ImageDraw, ImageFont
 import sys
 from pathlib import Path
 
@@ -136,11 +140,11 @@ def _add_opening_depth(city, node, origin, tangent, outward, u0, u1, y0, y1, rec
     ]
     for hint, corners in faces:
         city.add_quad(node, stone, corners, [(0, 0), (1, 0), (1, 1), (0, 1)], hint)
-    glass_n = -recess + 0.012
+    glass_n = -recess
     city.add_quad(
         node,
         glass,
-        [corner(u0 + 0.03, y0 + 0.03, glass_n), corner(u1 - 0.03, y0 + 0.03, glass_n), corner(u1 - 0.03, y1 - 0.03, glass_n), corner(u0 + 0.03, y1 - 0.03, glass_n)],
+        [corner(u0, y0, glass_n), corner(u1, y0, glass_n), corner(u1, y1, glass_n), corner(u0, y1, glass_n)],
         [(0, 0), (1, 0), (1, 1), (0, 1)],
         outward,
     )
@@ -180,11 +184,11 @@ def _tenant_entry(city, node, origin, tangent, outward, u0, u1, ground_h):
         city.add_box(node, "stone", corner(u, transom_top * 0.5, 0.04), tangent, UP, outward, 0.14, transom_top, 0.16)
 
 
-def _shop_interval(city, node, origin, tangent, outward, u0, u1, ground_h, shop, tier):
+def _shop_interval(city, node, origin, tangent, outward, u0, u1, ground_h, shop, tier, business_id=None, variant=0):
     """Return wall holes, then draw the storefront into them. Door is off-center."""
     sign_y = max(2.5, ground_h - 0.52)
     door_w = 1.08 if u1 - u0 > 4.2 else 0.96
-    door_c = u0 + (u1 - u0) * 0.36
+    door_c = (u0 + u1) / 2 + FIT[business_id][1] if business_id in FIT else u0 + (u1 - u0) * (.32, .64, .5, .31)[variant]
     door_c = min(max(door_c, u0 + door_w * 0.5 + 0.28), u1 - door_w * 0.5 - 0.28)
     holes = [{"u0": door_c - door_w * 0.5, "u1": door_c + door_w * 0.5, "y0": 0.02, "y1": sign_y - 0.08, "kind": "door"}]
     if holes[0]["u0"] - u0 > 0.9:
@@ -218,7 +222,26 @@ def _shop_interval(city, node, origin, tangent, outward, u0, u1, ground_h, shop,
             0.24,
             0.26,
         )
-    if tier == 0 and u1 - u0 > 2.4 and ground_h > 3.15:
+    # A human-scale door, continuous transom and individually framed displays.
+    def trim(x, y, width, height, material, depth=.045):
+        city.add_box(node, material, _point(origin, tangent, outward, x, y, depth),
+                     tangent, UP, outward, width, height, .055)
+    rail = "shop_cream" if business_id == "lukes" else shop
+    for hole in holes:
+        a, b = hole["u0"], hole["u1"]
+        for x in (a, b):
+            trim(x, sign_y/2, .085, sign_y, rail)
+        trim((a+b)/2, 2.33, b-a, .085, rail)
+        if hole["kind"] == "glass":
+            count = max(1, math.ceil((b-a)/(1.8 if variant == 2 else 1.24)))
+            for i in range(1, count):
+                trim(a+(b-a)*i/count, (sign_y+.30)/2, .052, sign_y-.54, rail)
+            trim((a+b)/2, .33, b-a+.08, .32, shop, .14)
+            if variant == 1:
+                trim((a+b)/2, 1.15, b-a, .07, "brass")
+    trim(door_c+.34, 1.14, .045, .34, "brass", .09)
+    awning = variant in (0, 1) or business_id in ("lukes", "bar_valentina", "dudleys")
+    if awning and u1 - u0 > 2.4 and ground_h > 3.15:
         awn_y = sign_y - 0.02
         inner = _point(origin, tangent, outward, (u0 + u1) * 0.5, awn_y, 0.05)
         outer = _point(origin, tangent, outward, (u0 + u1) * 0.5, awn_y - 0.22, 0.82)
@@ -236,6 +259,14 @@ def _shop_interval(city, node, origin, tangent, outward, u0, u1, ground_h, shop,
             0.22,
             0.04,
         )
+    title = business_id or ("books", "coffee", "studio", "market")[variant]
+    z = .848 if awning and ground_h > 3.15 else .071
+    y = sign_y-.40 if z > .1 else (sign_y+ground_h)/2
+    width = min(u1-u0-.26, 4.0 if business_id else 2.1)
+    mid = (u0+u1)/2
+    corners = [_point(origin,tangent,outward,mid+x*width/2,y+dy,z)
+               for x,dy in ((-1,-.105),(1,-.105),(1,.105),(-1,.105))]
+    city.add_quad(node, "letter_"+title, corners, [(0,1),(1,1),(1,0),(0,0)], outward)
     return holes
 
 
@@ -387,6 +418,18 @@ def build_building(city: City, spec: dict, rings: list, neighbors: list[Polygon]
             win_w, win_h, sill = _window_size(archetype, floor_h)
             max_n = 3 if archetype == "narrow_tenement" or span < 7.5 else 8
             centers, win_w = layout_windows(span, win_w, 0.48, max_n, archetype != "exception")
+            if kind == "street" and span >= 11:
+                # Group upper windows by structural bays, independent of lease lines.
+                centers = []
+                for left, right, profile in bays(0, span, int(spec["bin"])+edge_index, 7.7):
+                    local, _ = layout_windows(right-left, win_w, .46, 5, profile % 2 == 0)
+                    centers.extend(left+x for x in local)
+                    if left > 0:
+                        city.add_box(node, brick, _point(origin,tangent,outward,left,(height+ground_h)/2,.065),
+                                     tangent, UP, outward, .25, height-ground_h, .15)
+                    city.add_box(node, "stone" if profile % 2 else brick,
+                                 _point(origin,tangent,outward,(left+right)/2,height-.32,.09),
+                                 tangent, UP, outward, right-left, .12+.09*profile, .23)
             for floor in range(floors):
                 y0 = ground_h + floor * floor_h + sill
                 if y0 + win_h > height - 0.25:
@@ -429,7 +472,7 @@ def build_building(city: City, spec: dict, rings: list, neighbors: list[Polygon]
             if full and edge_index == spec.get("fire_escape_edge") and len(centers) >= 2 and floors >= 2:
                 levels = [ground_h + floor * floor_h + max(0.35, sill * 0.45) for floor in range(floors)]
                 group0 = max(0.3, min(centers) - win_w)
-                group1 = min(span - 0.3, max(centers) + win_w)
+                group1 = min(span - 0.3, max(centers) + win_w, group0 + 5.4)
                 _fire_escape(
                     city,
                     node,
@@ -476,8 +519,8 @@ def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, sp
     archetype = spec["archetype"]
     businesses = edge["businesses"]
     retail = archetype in {"midblock_mixed_use", "corner_mixed_use", "commercial_loft", "narrow_tenement"} and span >= 4.2
-    if archetype == "narrow_tenement" and span < 5.5:
-        retail = False
+    if archetype == "narrow_tenement" and span >= 3.3:
+        retail = True
     if archetype in {"residential_tenement", "exception"}:
         retail = False
     margin = 0.28
@@ -499,7 +542,7 @@ def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, sp
             door_w = 1.0
             add_entry((span - door_w) * 0.5, (span + door_w) * 0.5, min(ground_h, 3.2))
         return holes
-    if len(businesses) < 2 and span >= 8.2 and archetype != "commercial_loft":
+    if len(businesses) < 2 and span >= (8.2 if businesses else 6.0) and archetype != "commercial_loft":
         door_w = 1.45
         if int(spec["bin"]) % 2 == 0:
             entry = (span - margin - door_w, span - margin)
@@ -512,7 +555,8 @@ def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, sp
         retail_span = (margin, span - margin)
     if retail_span[1] - retail_span[0] < 2.0:
         return holes
-    for u0, u1, shop, business_id in _intervals(retail_span, businesses, edge):
+    seed = int(spec["bin"]) + round(span*100)
+    for u0, u1, shop, business_id, variant in _intervals(retail_span, businesses, edge, seed):
         target = node
         if business_id:
             target = store_nodes.get(business_id)
@@ -520,32 +564,89 @@ def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, sp
                 target = city.add_node(f"storefront_{business_id}")
                 store_nodes[business_id] = target
             slots.append(_storefront_slot(spec, origin, tangent, outward, u0, u1, ground_h, shop, business_id))
-        holes.extend(_shop_interval(city, target, origin, tangent, outward, u0, u1, ground_h, shop, 0 if full else 1))
+        holes.extend(_shop_interval(city, target, origin, tangent, outward, u0, u1, ground_h, shop, 0 if full else 1, business_id, variant))
     return holes
 
 
-def _intervals(span, businesses, edge):
-    """Return (u0, u1, shop material, business id or None)."""
-    u0, u1 = span
-    if not businesses:
-        return [(u0, u1, edge.get("shop_fallback") or "shop_green", None)]
-    if len(businesses) == 1:
-        return [(u0, u1, businesses[0]["shop"], businesses[0].get("id"))]
-    ordered = sorted(businesses, key=lambda item: item["t"])
-    # Split the frontage at the midpoints between marker parameters.
-    cuts = [u0]
-    length = u1 - u0
-    ts = [item["t"] for item in ordered]
-    for left, right in zip(ts, ts[1:]):
-        cuts.append(u0 + length * ((left + right) * 0.5))
-    cuts.append(u1)
-    intervals = []
-    for item, a, b in zip(ordered, cuts, cuts[1:]):
-        if b - a > 1.4:
-            intervals.append((a, b, item["shop"], item.get("id")))
-    if not intervals:
-        intervals.append((u0, u1, ordered[0]["shop"], ordered[0].get("id")))
-    return intervals
+# Width and door offset in metres, photo-guided art direction. Door anchors
+# come from the projected gameplay markers on the untrimmed footprint edge.
+FIT = {"lukes": (4.2,-.88), "bar_valentina": (5.65,1.80),
+       "dudleys": (6.737,2.151), "sunday_to_sunday": (5.487,-.025),
+       "kallmeyer": (4.9,.55)}
+PALETTE = ("shop_green", "shop_burgundy", "shop_navy", "shop_black", "shop_cream")
+TITLES = {"lukes":"Luke's   BUY SELL TRADE   CLOTHIER   261", "bar_valentina":"BAR VALENTINA",
+          "dudleys":"DUDLEY'S", "sunday_to_sunday":"SUNDAY TO SUNDAY", "kallmeyer":"KALLMEYER",
+          "books":"PAPERBACKS", "coffee":"DAILY COFFEE", "studio":"STUDIO", "market":"DELI   GROCERY"}
+
+
+def bays(a, b, seed, target=4.65):
+    rng = random.Random(seed)
+    n = max(1, round((b-a)/target))
+    cuts = [a] + [a+(b-a)*(i+rng.uniform(-.102,.102))/n for i in range(1,n)] + [b]
+    for i,(left,right) in enumerate(zip(cuts,cuts[1:])):
+        yield left,right,(seed+i)%4
+
+
+def _intervals(span, businesses, edge, seed=0):
+    a,b = span
+    result = []
+
+    def fill(left,right):
+        if right-left < 1.96:
+            return  # masonry reveal, never a tiny shop
+        for lo,hi,style in bays(left,right,seed+round(left*100)):
+            result.append((lo,hi,PALETTE[(seed+style)%5],None,style))
+
+    cursor = a
+    for item in sorted(businesses,key=lambda x:x["t"]):
+        key = item["id"]
+        width,offset = FIT[key]
+        door = item["t"]*edge["length_m"]
+        lo = max(a,min(b-width,door-offset-width/2))
+        hi = lo+width
+        if lo < cursor-.001 or hi > b+.001 or abs((lo+hi)/2+offset-door) > .025:
+            raise ValueError(f"Check frontage and entrance for {key}")
+        fill(cursor,lo)
+        result.append((lo,hi,"shop_black" if key in ("lukes","bar_valentina") else item["shop"],key,2))
+        cursor = hi
+    fill(cursor,b)
+    return result
+
+
+def lettering(images,materials):
+    for key,title in TITLES.items():
+        im = Image.new("RGB",(256,32),(35,34,33))
+        draw = ImageDraw.Draw(im)
+        font = ImageFont.load_default(size=12 if key=="lukes" else 21)
+        draw.text((128,16),title,font=font,anchor="mm",fill=(133,211,238) if key=="lukes" else (243,230,198))
+        buf = io.BytesIO()
+        im.save(buf,format="PNG")
+        name = "letter_"+key
+        images[name] = buf.getvalue()
+        materials[name] = dict(materials["shop_black"], texture=name)
+
+
+def export_inserts(slots, nodes, materials, images):
+    directory = ROOT/"assets/models/businesses"
+    path = directory/"MANIFEST.json"
+    data = json.loads(path.read_text())
+    for slot in slots:
+        key = slot["business_id"]
+        row = next(r for r in data["assets"] if r["business_id"]==key)
+        city = City()
+        local = city.add_node("insert_"+key)
+        a = slot["yaw_y"]
+        rot = np.array([[math.cos(a),0,math.sin(a)],[0,1,0],[-math.sin(a),0,math.cos(a)]])
+        for mat,surf in nodes[key].surfaces.items():
+            dst = local.surface(mat)
+            dst.positions = (np.asarray(surf.positions)-slot["anchor_xyz"]) @ rot
+            dst.normals = np.asarray(surf.normals) @ rot
+            dst.indices, dst.uvs = surf.indices,surf.uvs
+        out = directory/("fit_"+key+".glb")
+        write_glb(out,city,materials,images)
+        row.update(width_m=slot["width_m"],door_center_x_m=FIT[key][1],path="res://"+out.relative_to(ROOT).as_posix(),
+                   depth_m=1.1,triangle_count=local.triangles,material_slots=len(local.surfaces),verification_status="generated")
+    path.write_text(json.dumps(data,indent=2)+"\n")
 
 
 def _rings(feature) -> list[list[tuple[float, float]]]:
@@ -565,8 +666,9 @@ def build(only: set[str] | None = None) -> dict:
     for bin_id, feature in features.items():
         rings = _rings(feature)
         shapes[bin_id] = Polygon(rings[0], rings[1:])
-    images = write_textures()
+    images = write_textures(STAGING / "textures")
     materials = material_specs()
+    lettering(images,materials)
     # Shop fallback color lives on the building. Copy it onto edges for intervals.
     city = City()
     stats = []
@@ -588,6 +690,8 @@ def build(only: set[str] | None = None) -> dict:
     staged = STAGING / "facades.glb"
     summary = write_glb(staged, city, materials, images)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    if not only:
+        export_inserts(slots,store_nodes,materials,images)
     OUTPUT.write_bytes(staged.read_bytes())
     manifest = {
         "asset_id": "m02_facades",

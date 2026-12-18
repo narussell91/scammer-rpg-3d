@@ -19,49 +19,49 @@
       "anchor": "frontage_midpoint_ground",
       "shop_material": "shop_cream",
       "node": "storefront_sunday_to_sunday",
-      "triangles": 92
+      "triangles": 238
     },
     {
       "business_id": "kallmeyer",
       "bin": "1005448",
       "anchor_xyz": [
-        -22.6407,
+        -22.563,
         0.0,
-        36.9474
+        36.748
       ],
       "yaw_y": 1.19915,
-      "width_m": 13.245,
+      "width_m": 4.9,
       "height_m": 3.7,
       "front": "+Z",
       "anchor": "frontage_midpoint_ground",
       "shop_material": "shop_navy",
       "node": "storefront_kallmeyer",
-      "triangles": 92
+      "triangles": 226
     },
     {
       "business_id": "bar_valentina",
       "bin": "1005447",
       "anchor_xyz": [
-        -15.7645,
+        -15.1517,
         0.0,
-        19.3051
+        17.7326
       ],
       "yaw_y": 1.199159,
-      "width_m": 17.515,
+      "width_m": 5.65,
       "height_m": 3.7,
       "front": "+Z",
       "anchor": "frontage_midpoint_ground",
-      "shop_material": "shop_burgundy",
+      "shop_material": "shop_black",
       "node": "storefront_bar_valentina",
-      "triangles": 92
+      "triangles": 192
     },
     {
       "business_id": "dudleys",
       "bin": "1005447",
       "anchor_xyz": [
-        -11.3611,
+        -11.3615,
         0.0,
-        8.0068
+        8.0078
       ],
       "yaw_y": 1.199159,
       "width_m": 6.737,
@@ -70,24 +70,24 @@
       "anchor": "frontage_midpoint_ground",
       "shop_material": "shop_black",
       "node": "storefront_dudleys",
-      "triangles": 92
+      "triangles": 192
     },
     {
       "business_id": "lukes",
       "bin": "1005447",
       "anchor_xyz": [
-        -18.0865,
+        -17.6842,
         0.0,
-        1.2515
+        1.4083
       ],
       "yaw_y": 2.769955,
-      "width_m": 12.774,
+      "width_m": 4.2,
       "height_m": 3.7,
       "front": "+Z",
       "anchor": "frontage_midpoint_ground",
-      "shop_material": "shop_green",
+      "shop_material": "shop_black",
       "node": "storefront_lukes",
-      "triangles": 92
+      "triangles": 180
     }
   ]
 }

@@ -1,14 +1,14 @@
 [gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://world/lower_east_side/authored_placement.gd" id="1_place"]
-[ext_resource type="PackedScene" path="res://assets/models/businesses/lukes.glb" id="2_lukes"]
+[ext_resource type="PackedScene" path="res://assets/models/businesses/fit_lukes.glb" id="2_lukes"]
 [ext_resource type="PackedScene" path="res://assets/models/street/planter.glb" id="3_planter"]
 [ext_resource type="PackedScene" path="res://world/lower_east_side/authored/corner_roof_tower.tscn" id="4_roof"]
 
 [node name="AuthoredPlacements" type="Node3D"]
 
 [node name="lukes_storefront" type="Node3D" parent="."]
-transform = Transform3D(-0.931734, 0, 0.363142, 0, 1, 0, -0.363142, 0, -0.931734, -18.0865, 0, 1.2515)
+transform = Transform3D(-0.931734, 0, 0.363142, 0, 1, 0, -0.363142, 0, -0.931734, -17.6842, 0, 1.4083)
 script = ExtResource("1_place")
 location_id = "lukes"
 building_id = "bin:1005447"

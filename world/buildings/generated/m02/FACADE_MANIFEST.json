@@ -8,61 +8,61 @@
   "buildings": [
     {
       "bin": "1005449",
-      "triangles": 2721,
+      "triangles": 4047,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005450",
-      "triangles": 893,
+      "triangles": 1453,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005289",
-      "triangles": 1262,
+      "triangles": 3580,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005473",
-      "triangles": 805,
+      "triangles": 1365,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005294",
-      "triangles": 1785,
+      "triangles": 1955,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005290",
-      "triangles": 1232,
+      "triangles": 1560,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005266",
-      "triangles": 473,
+      "triangles": 813,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005291",
-      "triangles": 1331,
+      "triangles": 1611,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005276",
-      "triangles": 5862,
+      "triangles": 6046,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1090849",
-      "triangles": 2316,
+      "triangles": 2268,
       "archetype": "exception",
       "tier": 1
     },
@@ -74,13 +74,13 @@
     },
     {
       "bin": "1005296",
-      "triangles": 8573,
+      "triangles": 8539,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005472",
-      "triangles": 1576,
+      "triangles": 2232,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
@@ -92,13 +92,13 @@
     },
     {
       "bin": "1088619",
-      "triangles": 1648,
+      "triangles": 1540,
       "archetype": "exception",
       "tier": 1
     },
     {
       "bin": "1005462",
-      "triangles": 649,
+      "triangles": 929,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
@@ -110,7 +110,7 @@
     },
     {
       "bin": "1005284",
-      "triangles": 4463,
+      "triangles": 4633,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
@@ -122,43 +122,43 @@
     },
     {
       "bin": "1005297",
-      "triangles": 6732,
+      "triangles": 6926,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1079707",
-      "triangles": 2645,
+      "triangles": 2901,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005292",
-      "triangles": 1101,
+      "triangles": 1417,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005474",
-      "triangles": 3822,
+      "triangles": 4188,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005274",
-      "triangles": 5583,
+      "triangles": 5193,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005298",
-      "triangles": 10585,
+      "triangles": 10009,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005286",
-      "triangles": 559,
+      "triangles": 839,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
@@ -170,265 +170,265 @@
     },
     {
       "bin": "1084894",
-      "triangles": 299,
+      "triangles": 615,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005451",
-      "triangles": 2387,
+      "triangles": 6669,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005461",
-      "triangles": 906,
+      "triangles": 1186,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005293",
-      "triangles": 1806,
+      "triangles": 3516,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1079689",
-      "triangles": 2403,
+      "triangles": 3167,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005448",
-      "triangles": 12284,
+      "triangles": 12490,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005435",
-      "triangles": 2429,
+      "triangles": 2843,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005477",
-      "triangles": 1394,
+      "triangles": 1626,
       "archetype": "narrow_tenement",
       "tier": 0
     },
     {
       "bin": "1005270",
-      "triangles": 3266,
+      "triangles": 3498,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005475",
-      "triangles": 3092,
+      "triangles": 3274,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005277",
-      "triangles": 1013,
+      "triangles": 1293,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005268",
-      "triangles": 381,
+      "triangles": 685,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005269",
-      "triangles": 512,
+      "triangles": 704,
       "archetype": "narrow_tenement",
       "tier": 1
     },
     {
       "bin": "1005478",
-      "triangles": 5623,
+      "triangles": 5935,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005464",
-      "triangles": 874,
+      "triangles": 2234,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1088496",
-      "triangles": 863,
+      "triangles": 1167,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005280",
-      "triangles": 972,
+      "triangles": 1300,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005278",
-      "triangles": 1145,
+      "triangles": 2593,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005447",
-      "triangles": 11996,
+      "triangles": 13208,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005470",
-      "triangles": 2514,
+      "triangles": 3390,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005471",
-      "triangles": 2875,
+      "triangles": 4211,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1079706",
-      "triangles": 5863,
+      "triangles": 6019,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005267",
-      "triangles": 546,
+      "triangles": 850,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005288",
-      "triangles": 1258,
+      "triangles": 3710,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005287",
-      "triangles": 817,
+      "triangles": 1097,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1082501",
-      "triangles": 951,
+      "triangles": 1255,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005436",
-      "triangles": 2006,
+      "triangles": 3986,
       "archetype": "corner_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005460",
-      "triangles": 1481,
+      "triangles": 1785,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1089450",
-      "triangles": 5918,
+      "triangles": 7934,
       "archetype": "exception",
       "tier": 1
     },
     {
       "bin": "1005438",
-      "triangles": 544,
+      "triangles": 848,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005463",
-      "triangles": 711,
+      "triangles": 867,
       "archetype": "narrow_tenement",
       "tier": 1
     },
     {
       "bin": "1005295",
-      "triangles": 8317,
+      "triangles": 8379,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005476",
-      "triangles": 2029,
+      "triangles": 2199,
       "archetype": "narrow_tenement",
       "tier": 0
     },
     {
       "bin": "1005275",
-      "triangles": 10723,
+      "triangles": 10309,
       "archetype": "midblock_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005279",
-      "triangles": 906,
+      "triangles": 1186,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005285",
-      "triangles": 674,
+      "triangles": 1014,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005273",
-      "triangles": 1034,
+      "triangles": 1558,
       "archetype": "corner_mixed_use",
       "tier": 0
     },
     {
       "bin": "1005283",
-      "triangles": 9786,
+      "triangles": 16230,
       "archetype": "exception",
       "tier": 1
     },
     {
       "bin": "1081942",
-      "triangles": 1042,
+      "triangles": 1272,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1090650",
-      "triangles": 1683,
+      "triangles": 2079,
       "archetype": "exception",
       "tier": 0
     },
     {
       "bin": "1091629",
-      "triangles": 1358,
+      "triangles": 1274,
       "archetype": "exception",
       "tier": 1
     },
     {
       "bin": "1005439",
-      "triangles": 1639,
+      "triangles": 1919,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005437",
-      "triangles": 1088,
+      "triangles": 1368,
       "archetype": "midblock_mixed_use",
       "tier": 1
     },
     {
       "bin": "1005465",
-      "triangles": 385,
+      "triangles": 639,
       "archetype": "narrow_tenement",
       "tier": 1
     }
@@ -437,52 +437,52 @@
     "nodes": [
       {
         "name": "bin_1005449",
-        "triangles": 2721,
-        "primitives": 7
+        "triangles": 4047,
+        "primitives": 14
       },
       {
         "name": "bin_1005450",
-        "triangles": 893,
-        "primitives": 7
+        "triangles": 1453,
+        "primitives": 9
       },
       {
         "name": "bin_1005289",
-        "triangles": 1262,
-        "primitives": 7
+        "triangles": 3580,
+        "primitives": 15
       },
       {
         "name": "bin_1005473",
-        "triangles": 805,
-        "primitives": 6
-      },
-      {
-        "name": "bin_1005294",
-        "triangles": 1785,
-        "primitives": 7
-      },
-      {
-        "name": "bin_1005290",
-        "triangles": 1232,
+        "triangles": 1365,
         "primitives": 8
       },
       {
+        "name": "bin_1005294",
+        "triangles": 1955,
+        "primitives": 8
+      },
+      {
+        "name": "bin_1005290",
+        "triangles": 1560,
+        "primitives": 11
+      },
+      {
         "name": "bin_1005266",
-        "triangles": 473,
-        "primitives": 6
+        "triangles": 813,
+        "primitives": 8
       },
       {
         "name": "bin_1005291",
-        "triangles": 1331,
-        "primitives": 6
+        "triangles": 1611,
+        "primitives": 8
       },
       {
         "name": "bin_1005276",
-        "triangles": 5862,
-        "primitives": 7
+        "triangles": 6046,
+        "primitives": 9
       },
       {
         "name": "bin_1090849",
-        "triangles": 2316,
+        "triangles": 2268,
         "primitives": 6
       },
       {
@@ -492,13 +492,13 @@
       },
       {
         "name": "bin_1005296",
-        "triangles": 8573,
-        "primitives": 8
+        "triangles": 8539,
+        "primitives": 9
       },
       {
         "name": "bin_1005472",
-        "triangles": 1576,
-        "primitives": 6
+        "triangles": 2232,
+        "primitives": 8
       },
       {
         "name": "bin_1081943",
@@ -507,13 +507,13 @@
       },
       {
         "name": "bin_1088619",
-        "triangles": 1648,
+        "triangles": 1540,
         "primitives": 6
       },
       {
         "name": "bin_1005462",
-        "triangles": 649,
-        "primitives": 6
+        "triangles": 929,
+        "primitives": 8
       },
       {
         "name": "bin_1005272",
@@ -522,8 +522,8 @@
       },
       {
         "name": "bin_1005284",
-        "triangles": 4463,
-        "primitives": 6
+        "triangles": 4633,
+        "primitives": 8
       },
       {
         "name": "bin_1081938",
@@ -532,43 +532,43 @@
       },
       {
         "name": "bin_1005297",
-        "triangles": 6732,
-        "primitives": 7
+        "triangles": 6926,
+        "primitives": 8
       },
       {
         "name": "bin_1079707",
-        "triangles": 2645,
-        "primitives": 7
+        "triangles": 2901,
+        "primitives": 9
       },
       {
         "name": "bin_1005292",
-        "triangles": 1101,
-        "primitives": 6
+        "triangles": 1417,
+        "primitives": 8
       },
       {
         "name": "bin_1005474",
-        "triangles": 3822,
-        "primitives": 8
+        "triangles": 4188,
+        "primitives": 11
       },
       {
         "name": "bin_1005274",
-        "triangles": 5583,
-        "primitives": 8
+        "triangles": 5193,
+        "primitives": 13
       },
       {
         "name": "storefront_sunday_to_sunday",
-        "triangles": 92,
-        "primitives": 4
+        "triangles": 238,
+        "primitives": 6
       },
       {
         "name": "bin_1005298",
-        "triangles": 10585,
-        "primitives": 8
+        "triangles": 10009,
+        "primitives": 16
       },
       {
         "name": "bin_1005286",
-        "triangles": 559,
-        "primitives": 6
+        "triangles": 839,
+        "primitives": 8
       },
       {
         "name": "bin_1081944",
@@ -577,249 +577,249 @@
       },
       {
         "name": "bin_1084894",
-        "triangles": 299,
-        "primitives": 6
+        "triangles": 615,
+        "primitives": 8
       },
       {
         "name": "bin_1005451",
-        "triangles": 2387,
-        "primitives": 7
+        "triangles": 6669,
+        "primitives": 15
       },
       {
         "name": "bin_1005461",
-        "triangles": 906,
-        "primitives": 6
+        "triangles": 1186,
+        "primitives": 8
       },
       {
         "name": "bin_1005293",
-        "triangles": 1806,
-        "primitives": 7
+        "triangles": 3516,
+        "primitives": 14
       },
       {
         "name": "bin_1079689",
-        "triangles": 2403,
-        "primitives": 7
+        "triangles": 3167,
+        "primitives": 11
       },
       {
         "name": "bin_1005448",
-        "triangles": 12284,
-        "primitives": 8
+        "triangles": 12490,
+        "primitives": 15
       },
       {
         "name": "storefront_kallmeyer",
-        "triangles": 92,
-        "primitives": 4
+        "triangles": 226,
+        "primitives": 6
       },
       {
         "name": "bin_1005435",
-        "triangles": 2429,
-        "primitives": 8
+        "triangles": 2843,
+        "primitives": 11
       },
       {
         "name": "bin_1005477",
-        "triangles": 1394,
-        "primitives": 6
+        "triangles": 1626,
+        "primitives": 8
       },
       {
         "name": "bin_1005270",
-        "triangles": 3266,
-        "primitives": 7
+        "triangles": 3498,
+        "primitives": 9
       },
       {
         "name": "bin_1005475",
-        "triangles": 3092,
-        "primitives": 8
+        "triangles": 3274,
+        "primitives": 9
       },
       {
         "name": "bin_1005277",
-        "triangles": 1013,
-        "primitives": 6
+        "triangles": 1293,
+        "primitives": 8
       },
       {
         "name": "bin_1005268",
-        "triangles": 381,
-        "primitives": 6
+        "triangles": 685,
+        "primitives": 8
       },
       {
         "name": "bin_1005269",
-        "triangles": 512,
-        "primitives": 6
+        "triangles": 704,
+        "primitives": 8
       },
       {
         "name": "bin_1005478",
-        "triangles": 5623,
-        "primitives": 8
+        "triangles": 5935,
+        "primitives": 14
       },
       {
         "name": "bin_1005464",
-        "triangles": 874,
-        "primitives": 7
+        "triangles": 2234,
+        "primitives": 14
       },
       {
         "name": "bin_1088496",
-        "triangles": 863,
-        "primitives": 6
+        "triangles": 1167,
+        "primitives": 8
       },
       {
         "name": "bin_1005280",
-        "triangles": 972,
-        "primitives": 7
+        "triangles": 1300,
+        "primitives": 9
       },
       {
         "name": "bin_1005278",
-        "triangles": 1145,
-        "primitives": 7
+        "triangles": 2593,
+        "primitives": 14
       },
       {
         "name": "bin_1005447",
-        "triangles": 11996,
-        "primitives": 7
+        "triangles": 13208,
+        "primitives": 15
       },
       {
         "name": "storefront_bar_valentina",
-        "triangles": 92,
-        "primitives": 4
+        "triangles": 192,
+        "primitives": 6
       },
       {
         "name": "storefront_dudleys",
-        "triangles": 92,
-        "primitives": 4
+        "triangles": 192,
+        "primitives": 6
       },
       {
         "name": "storefront_lukes",
-        "triangles": 92,
-        "primitives": 4
+        "triangles": 180,
+        "primitives": 7
       },
       {
         "name": "bin_1005470",
-        "triangles": 2514,
-        "primitives": 8
+        "triangles": 3390,
+        "primitives": 14
       },
       {
         "name": "bin_1005471",
-        "triangles": 2875,
-        "primitives": 8
+        "triangles": 4211,
+        "primitives": 15
       },
       {
         "name": "bin_1079706",
-        "triangles": 5863,
-        "primitives": 8
+        "triangles": 6019,
+        "primitives": 14
       },
       {
         "name": "bin_1005267",
-        "triangles": 546,
-        "primitives": 6
+        "triangles": 850,
+        "primitives": 8
       },
       {
         "name": "bin_1005288",
-        "triangles": 1258,
-        "primitives": 7
+        "triangles": 3710,
+        "primitives": 15
       },
       {
         "name": "bin_1005287",
-        "triangles": 817,
-        "primitives": 6
+        "triangles": 1097,
+        "primitives": 8
       },
       {
         "name": "bin_1082501",
-        "triangles": 951,
-        "primitives": 6
+        "triangles": 1255,
+        "primitives": 8
       },
       {
         "name": "bin_1005436",
-        "triangles": 2006,
-        "primitives": 7
+        "triangles": 3986,
+        "primitives": 14
       },
       {
         "name": "bin_1005460",
-        "triangles": 1481,
-        "primitives": 7
+        "triangles": 1785,
+        "primitives": 9
       },
       {
         "name": "bin_1089450",
-        "triangles": 5918,
+        "triangles": 7934,
         "primitives": 7
       },
       {
         "name": "bin_1005438",
-        "triangles": 544,
-        "primitives": 6
+        "triangles": 848,
+        "primitives": 8
       },
       {
         "name": "bin_1005463",
-        "triangles": 711,
-        "primitives": 6
+        "triangles": 867,
+        "primitives": 8
       },
       {
         "name": "bin_1005295",
-        "triangles": 8317,
-        "primitives": 8
+        "triangles": 8379,
+        "primitives": 11
       },
       {
         "name": "bin_1005476",
-        "triangles": 2029,
-        "primitives": 6
-      },
-      {
-        "name": "bin_1005275",
-        "triangles": 10723,
+        "triangles": 2199,
         "primitives": 8
       },
       {
+        "name": "bin_1005275",
+        "triangles": 10309,
+        "primitives": 11
+      },
+      {
         "name": "bin_1005279",
-        "triangles": 906,
-        "primitives": 6
+        "triangles": 1186,
+        "primitives": 8
       },
       {
         "name": "bin_1005285",
-        "triangles": 674,
-        "primitives": 7
+        "triangles": 1014,
+        "primitives": 9
       },
       {
         "name": "bin_1005273",
-        "triangles": 1034,
-        "primitives": 6
+        "triangles": 1558,
+        "primitives": 9
       },
       {
         "name": "bin_1005283",
-        "triangles": 9786,
+        "triangles": 16230,
         "primitives": 6
       },
       {
         "name": "bin_1081942",
-        "triangles": 1042,
-        "primitives": 7
+        "triangles": 1272,
+        "primitives": 8
       },
       {
         "name": "bin_1090650",
-        "triangles": 1683,
+        "triangles": 2079,
         "primitives": 7
       },
       {
         "name": "bin_1091629",
-        "triangles": 1358,
+        "triangles": 1274,
         "primitives": 6
       },
       {
         "name": "bin_1005439",
-        "triangles": 1639,
-        "primitives": 6
+        "triangles": 1919,
+        "primitives": 8
       },
       {
         "name": "bin_1005437",
-        "triangles": 1088,
-        "primitives": 6
+        "triangles": 1368,
+        "primitives": 8
       },
       {
         "name": "bin_1005465",
-        "triangles": 385,
-        "primitives": 6
+        "triangles": 639,
+        "primitives": 8
       }
     ],
-    "bytes": 21273772,
-    "triangles": 191085
+    "bytes": 25981056,
+    "triangles": 232669
   },
-  "material_count": 16,
+  "material_count": 25,
   "storefronts": [
     {
       "business_id": "sunday_to_sunday",
@@ -836,49 +836,49 @@
       "anchor": "frontage_midpoint_ground",
       "shop_material": "shop_cream",
       "node": "storefront_sunday_to_sunday",
-      "triangles": 92
+      "triangles": 238
     },
     {
       "business_id": "kallmeyer",
       "bin": "1005448",
       "anchor_xyz": [
-        -22.6407,
+        -22.563,
         0.0,
-        36.9474
+        36.748
       ],
       "yaw_y": 1.19915,
-      "width_m": 13.245,
+      "width_m": 4.9,
       "height_m": 3.7,
       "front": "+Z",
       "anchor": "frontage_midpoint_ground",
       "shop_material": "shop_navy",
       "node": "storefront_kallmeyer",
-      "triangles": 92
+      "triangles": 226
     },
     {
       "business_id": "bar_valentina",
       "bin": "1005447",
       "anchor_xyz": [
-        -15.7645,
+        -15.1517,
         0.0,
-        19.3051
+        17.7326
       ],
       "yaw_y": 1.199159,
-      "width_m": 17.515,
+      "width_m": 5.65,
       "height_m": 3.7,
       "front": "+Z",
       "anchor": "frontage_midpoint_ground",
-      "shop_material": "shop_burgundy",
+      "shop_material": "shop_black",
       "node": "storefront_bar_valentina",
-      "triangles": 92
+      "triangles": 192
     },
     {
       "business_id": "dudleys",
       "bin": "1005447",
       "anchor_xyz": [
-        -11.3611,
+        -11.3615,
         0.0,
-        8.0068
+        8.0078
       ],
       "yaw_y": 1.199159,
       "width_m": 6.737,
@@ -887,24 +887,24 @@
       "anchor": "frontage_midpoint_ground",
       "shop_material": "shop_black",
       "node": "storefront_dudleys",
-      "triangles": 92
+      "triangles": 192
     },
     {
       "business_id": "lukes",
       "bin": "1005447",
       "anchor_xyz": [
-        -18.0865,
+        -17.6842,
         0.0,
-        1.2515
+        1.4083
       ],
       "yaw_y": 2.769955,
-      "width_m": 12.774,
+      "width_m": 4.2,
       "height_m": 3.7,
       "front": "+Z",
       "anchor": "frontage_midpoint_ground",
-      "shop_material": "shop_green",
+      "shop_material": "shop_black",
       "node": "storefront_lukes",
-      "triangles": 92
+      "triangles": 180
     }
   ]
 }
