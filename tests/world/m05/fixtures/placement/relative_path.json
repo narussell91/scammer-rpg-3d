@@ -1,0 +1,48 @@
+{
+  "schema": "m05_location_placement/1",
+  "locations": [
+    {
+      "location_id": "lukes",
+      "business_id": "lukes",
+      "assets": [
+        {
+          "group": "masonry",
+          "path": "res://assets/models/businesses/lukes.glb"
+        }
+      ],
+      "position": [
+        -18.0884,
+        0.0,
+        1.2539
+      ],
+      "yaw_deg": -21.2909,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "placement_source": "manual",
+      "replaces": [
+        "storefront_lukes"
+      ],
+      "runtime_node": "Location_lukes"
+    },
+    {
+      "location_id": "dudleys",
+      "business_id": "dudleys",
+      "asset_path": "assets/models/businesses/dudleys.glb",
+      "position": [
+        -11.3611,
+        0.0,
+        8.0068
+      ],
+      "yaw_deg": 68.7068,
+      "placement_source": "generated",
+      "replaces": [
+        "storefront_dudleys"
+      ]
+    }
+  ],
+  "expect_fail": "S2_asset_paths",
+  "fixture_note": "Path is not res://."
+}

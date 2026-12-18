@@ -1,0 +1,6 @@
+{
+  "schema": "m05_accepted_findings/1",
+  "note": "Audit findings the owner has explicitly accepted for the M05 merge. Each entry matches a finding by check name plus a subset of its 'where' fields (exact JSON equality). Only the owner adds entries; QA never pre-accepts. An accepted finding stays in the report (accepted: true) but no longer fails --fail-on.",
+  "example": {"check": "gap_or_alley", "where_match": {"leg": "orchard_south", "side": 1}, "reason": "Real alley between 85 and 87 Orchard, confirmed on street imagery (owner, date)", "accepted_by": "Nate"},
+  "accepted": []
+}

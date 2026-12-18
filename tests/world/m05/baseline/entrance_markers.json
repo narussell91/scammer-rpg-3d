@@ -1,0 +1,88 @@
+{
+  "schema": "m05_entrance_baseline/1",
+  "frozen_from_commit": "34b29f7ce0e399c25c9f48cffded4b13f7fbbda8",
+  "frozen_from": "world/geography/LOCATION_REGISTER.json and world/lower_east_side/broome_orchard.tscn Entrances/* (identical at this commit)",
+  "note": "Gameplay entrance markers the merged M05 world must preserve: position within 0.02 m, marker yaw (global basis euler Y) within 1 deg, business_id metadata, and EntranceBinder binding. marker_yaw_deg is the marker as authored at the frozen commit. register_facing is LOCATION_REGISTER.entrance_facing for reference only: at this commit no marker axis points along it (yaw sign mirrored; see docs/qa/m05/DEFECT_INVENTORY.md M05-D-ENT-YAW). Change only with an owner-approved gameplay change.",
+  "markers": [
+    {
+      "business_id": "lukes",
+      "building_id": "bin:1005447",
+      "position": [
+        -16.5926,
+        0.1524,
+        1.0288
+      ],
+      "verification_status": "estimated",
+      "marker_yaw_deg": 21.292,
+      "register_facing": [
+        0.3631,
+        0.0,
+        -0.9317
+      ]
+    },
+    {
+      "business_id": "bar_valentina",
+      "building_id": "bin:1005447",
+      "position": [
+        -13.1466,
+        0.1524,
+        16.5812
+      ],
+      "verification_status": "estimated",
+      "marker_yaw_deg": 111.292,
+      "register_facing": [
+        0.9317,
+        0.0,
+        0.3631
+      ]
+    },
+    {
+      "business_id": "sunday_to_sunday",
+      "building_id": "bin:1005274",
+      "position": [
+        2.6802,
+        0.1524,
+        13.3315
+      ],
+      "verification_status": "estimated",
+      "marker_yaw_deg": -68.77,
+      "register_facing": [
+        -0.9321,
+        0.0,
+        -0.3621
+      ]
+    },
+    {
+      "business_id": "dudleys",
+      "building_id": "bin:1005447",
+      "position": [
+        -9.229,
+        0.1524,
+        6.5294
+      ],
+      "verification_status": "estimated",
+      "marker_yaw_deg": 111.292,
+      "register_facing": [
+        0.9317,
+        0.0,
+        0.3631
+      ]
+    },
+    {
+      "business_id": "kallmeyer",
+      "building_id": "bin:1005448",
+      "position": [
+        -20.686,
+        0.1524,
+        36.889
+      ],
+      "verification_status": "estimated",
+      "marker_yaw_deg": 111.292,
+      "register_facing": [
+        0.9317,
+        0.0,
+        0.3631
+      ]
+    }
+  ]
+}
