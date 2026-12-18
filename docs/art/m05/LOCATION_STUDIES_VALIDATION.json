@@ -1,0 +1,343 @@
+{
+  "blender_version": "4.3.2",
+  "render_review_revision": "v002",
+  "export_revision": "v003",
+  "source_geometry_unchanged_by_batching": true,
+  "import_exit_code": 0,
+  "asset_check_exit_code": 0,
+  "geometry_equivalence": {
+    "triangle_counts_equal": true,
+    "max_bounds_difference_tolerance_m": 0.005
+  },
+  "mesh_instances_before": 1439,
+  "mesh_instances_after": 19,
+  "godot": {
+    "failures": [],
+    "godot_version": "4.8-stable (official)",
+    "isolated_import": true,
+    "results": [
+      {
+        "file": "corner_cafe_blue_v003_ground.glb",
+        "max": [
+          4.20000076293945,
+          3.55000019073486,
+          0.224999904632568
+        ],
+        "meshes": 1,
+        "min": [
+          -4.40999984741211,
+          0.0,
+          -6.59999990463257
+        ],
+        "surfaces": 10,
+        "triangles": 2343
+      },
+      {
+        "file": "corner_cafe_blue_v003_props.glb",
+        "max": [
+          4.21571683883667,
+          2.66000008583069,
+          2.83311605453491
+        ],
+        "meshes": 7,
+        "min": [
+          -7.1257176399231,
+          0.0,
+          -6.43311548233032
+        ],
+        "surfaces": 28,
+        "triangles": 2936
+      },
+      {
+        "file": "corner_cafe_blue_v003_upper.glb",
+        "max": [
+          4.20000028610229,
+          7.3289999961853,
+          0.559999942779541
+        ],
+        "meshes": 1,
+        "min": [
+          -5.12900018692017,
+          3.54999995231628,
+          -6.59999990463257
+        ],
+        "surfaces": 6,
+        "triangles": 2652
+      },
+      {
+        "file": "corner_restaurant_red_v003_ground.glb",
+        "max": [
+          4.60000038146973,
+          3.55000019073486,
+          0.980000972747803
+        ],
+        "meshes": 1,
+        "min": [
+          -5.53400039672852,
+          0.0,
+          -7.40000009536743
+        ],
+        "surfaces": 10,
+        "triangles": 2521
+      },
+      {
+        "file": "corner_restaurant_red_v003_props.glb",
+        "max": [
+          4.61571788787842,
+          1.01999998092651,
+          2.83311557769775
+        ],
+        "meshes": 7,
+        "min": [
+          -7.52571773529053,
+          0.0,
+          -7.23311519622803
+        ],
+        "surfaces": 20,
+        "triangles": 2664
+      },
+      {
+        "file": "corner_restaurant_red_v003_upper.glb",
+        "max": [
+          4.59999942779541,
+          13.0289993286133,
+          0.929000377655029
+        ],
+        "meshes": 1,
+        "min": [
+          -5.5290002822876,
+          3.54999971389771,
+          -7.40000009536743
+        ],
+        "surfaces": 6,
+        "triangles": 5028
+      },
+      {
+        "file": "narrow_bar_v003_ground.glb",
+        "max": [
+          3.40000009536743,
+          3.54999995231628,
+          0.454999923706055
+        ],
+        "meshes": 1,
+        "min": [
+          -3.40000009536743,
+          0.0,
+          -2.55999994277954
+        ],
+        "surfaces": 9,
+        "triangles": 855
+      }
+    ]
+  },
+  "reports": [
+    {
+      "return_door_centers_blender_m": [
+        [
+          -4.2,
+          2.5425,
+          0
+        ]
+      ],
+      "asset": "corner_cafe_blue",
+      "revision": "v003",
+      "source": "owner concept image; not survey",
+      "study_only": true,
+      "production_integration": false,
+      "owner_visual_approval": false,
+      "axis": "Blender X right, -Y street, Z up; glTF +Z street, +Y up, origin center facade at ground level",
+      "concept_width_m": 8.4,
+      "concept_height_m": 6.78,
+      "concept_depth_m": 6.6,
+      "front_door_centers_x_m": [
+        -0.9824999999999999
+      ],
+      "groups": {
+        "ground": {
+          "triangles": 2343,
+          "bounds_blender_m": {
+            "min": [
+              -4.41,
+              -0.225,
+              0.0
+            ],
+            "max": [
+              4.2,
+              6.6,
+              3.55
+            ]
+          },
+          "export_mesh_batches": 1,
+          "glb": "corner_cafe_blue_v003_ground.glb"
+        },
+        "upper": {
+          "triangles": 2652,
+          "bounds_blender_m": {
+            "min": [
+              -5.129,
+              -0.56,
+              3.55
+            ],
+            "max": [
+              4.2,
+              6.6,
+              7.329
+            ]
+          },
+          "export_mesh_batches": 1,
+          "glb": "corner_cafe_blue_v003_upper.glb"
+        },
+        "props": {
+          "triangles": 2936,
+          "bounds_blender_m": {
+            "min": [
+              -7.126,
+              -2.833,
+              0.0
+            ],
+            "max": [
+              4.216,
+              6.433,
+              2.66
+            ]
+          },
+          "export_mesh_batches": 7,
+          "glb": "corner_cafe_blue_v003_props.glb"
+        }
+      },
+      "notes": [
+        "Provisional dimensions; fit surveyed frontage; no automatic stretching.",
+        "Sidewalk and optional glass excluded from GLBs. Upper and props separate. No NPCs or collision meshes. Ground group is a shallow interior visual study, not a navigable real interior.",
+        "Fictional provisional signage. Artist finish and evaluated triangle optimization required."
+      ]
+    },
+    {
+      "return_door_centers_blender_m": [
+        [
+          -4.6,
+          2.8425,
+          0
+        ]
+      ],
+      "asset": "corner_restaurant_red",
+      "revision": "v003",
+      "source": "owner concept image; not survey",
+      "study_only": true,
+      "production_integration": false,
+      "owner_visual_approval": false,
+      "axis": "Blender X right, -Y street, Z up; glTF +Z street, +Y up, origin center facade at ground level",
+      "concept_width_m": 9.2,
+      "concept_height_m": 12.480000000000002,
+      "concept_depth_m": 7.4,
+      "front_door_centers_x_m": [
+        -1.0825
+      ],
+      "groups": {
+        "ground": {
+          "triangles": 2521,
+          "bounds_blender_m": {
+            "min": [
+              -5.534,
+              -0.98,
+              0.0
+            ],
+            "max": [
+              4.6,
+              7.4,
+              3.55
+            ]
+          },
+          "export_mesh_batches": 1,
+          "glb": "corner_restaurant_red_v003_ground.glb"
+        },
+        "upper": {
+          "triangles": 5028,
+          "bounds_blender_m": {
+            "min": [
+              -5.529,
+              -0.929,
+              3.55
+            ],
+            "max": [
+              4.6,
+              7.4,
+              13.029
+            ]
+          },
+          "export_mesh_batches": 1,
+          "glb": "corner_restaurant_red_v003_upper.glb"
+        },
+        "props": {
+          "triangles": 2664,
+          "bounds_blender_m": {
+            "min": [
+              -7.526,
+              -2.833,
+              0.0
+            ],
+            "max": [
+              4.616,
+              7.233,
+              1.02
+            ]
+          },
+          "export_mesh_batches": 7,
+          "glb": "corner_restaurant_red_v003_props.glb"
+        }
+      },
+      "notes": [
+        "Provisional dimensions; fit surveyed frontage; no automatic stretching.",
+        "Sidewalk and optional glass excluded from GLBs. Upper and props separate. No NPCs or collision meshes. Ground group is a shallow interior visual study, not a navigable real interior.",
+        "Fictional provisional signage. Artist finish and evaluated triangle optimization required."
+      ]
+    },
+    {
+      "return_door_centers_blender_m": [],
+      "asset": "narrow_bar",
+      "revision": "v003",
+      "source": "owner concept image; not survey",
+      "study_only": true,
+      "production_integration": false,
+      "owner_visual_approval": false,
+      "axis": "Blender X right, -Y street, Z up; glTF +Z street, +Y up, origin center facade at ground level",
+      "concept_width_m": 6.8,
+      "concept_height_m": 3.55,
+      "concept_depth_m": 2.5,
+      "front_door_centers_x_m": [
+        0.0
+      ],
+      "groups": {
+        "ground": {
+          "triangles": 855,
+          "bounds_blender_m": {
+            "min": [
+              -3.4,
+              -0.455,
+              0.0
+            ],
+            "max": [
+              3.4,
+              2.56,
+              3.55
+            ]
+          },
+          "export_mesh_batches": 1,
+          "glb": "narrow_bar_v003_ground.glb"
+        },
+        "upper": {
+          "triangles": 0
+        },
+        "props": {
+          "triangles": 0
+        }
+      },
+      "notes": [
+        "Provisional dimensions; fit surveyed frontage; no automatic stretching.",
+        "Sidewalk and optional glass excluded from GLBs. Upper and props separate. No NPCs or collision meshes. Ground group is a shallow interior visual study, not a navigable real interior.",
+        "Fictional provisional signage. Artist finish and evaluated triangle optimization required."
+      ]
+    }
+  ],
+  "production_runtime_tested": false,
+  "owner_visual_approval": false
+}
