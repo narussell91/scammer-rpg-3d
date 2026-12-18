@@ -517,6 +517,9 @@ def _storefront_slot(spec, origin, tangent, outward, u0, u1, ground_h, shop, bus
 def _ground_floor(city, node, origin, tangent, outward, span, ground_h, edge, spec, full, store_nodes, slots):
     """Street-level doors and shops. Returned holes are cut out of the brick wall."""
     archetype = spec["archetype"]
+    if "inlay_height" in edge:
+        # The separate authored model owns this opening, including the returns.
+        return [dict(u0=0., u1=span, y0=0., y1=edge["inlay_height"])]
     businesses = edge["businesses"]
     retail = archetype in {"midblock_mixed_use", "corner_mixed_use", "commercial_loft", "narrow_tenement"} and span >= 4.2
     if archetype == "narrow_tenement" and span >= 3.3:

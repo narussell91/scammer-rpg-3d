@@ -1,21 +1,18 @@
-# Godot 4+ specific ignores
+# Local Godot data and exports
 .godot/
 /android/
-# Godot
-.godot/
 /export/
 
-# Blender
+# DCC backups and machine-local files
 *.blend1
 *.blend2
-
-# macOS
 .DS_Store
 
-# Local environments and bytecode
+# Python tools
 .venv/
 __pycache__/
 *.pyc
 
-# Intermediate facade export. The runtime file is facades.glb beside this folder.
-world/buildings/generated/m02/staging/
+# Intermediate exports and local review runs
+/world/buildings/generated/m02/staging/
+/.local-review/

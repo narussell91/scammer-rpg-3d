@@ -1,14 +1,14 @@
 [gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://game/main.gd" id="1_main"]
-[ext_resource type="PackedScene" path="res://world/lower_east_side/broome_orchard.tscn" id="2_world"]
+[ext_resource type="PackedScene" path="res://world/m06/broome_orchard.tscn" id="2_world"]
 [ext_resource type="Script" path="res://game/debug_hud.gd" id="3_hud"]
 [ext_resource type="Script" path="res://game/gameplay/gameplay_director.gd" id="4_gameplay"]
 
 [node name="Main" type="Node3D"]
 script = ExtResource("1_main")
 world_scene = ExtResource("2_world")
-entrance_markers_path = NodePath("EntranceMarkers")
+entrance_markers_path = NodePath("Entrances")
 
 [node name="DebugHud" type="CanvasLayer" parent="."]
 script = ExtResource("3_hud")
@@ -16,3 +16,4 @@ script = ExtResource("3_hud")
 [node name="Gameplay" type="Node" parent="."]
 script = ExtResource("4_gameplay")
 editor_description = "M03 favor loop. Activates only when the world exposes entrances for lukes and every active quest destination."
+
