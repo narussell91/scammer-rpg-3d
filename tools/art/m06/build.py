@@ -14,7 +14,7 @@ import build_facades as f
 
 OUT = ROOT / "world/m06"
 # A new street grid requires new paving, perimeter and crossing measurements.
-WIDTH, LENGTH, STREET, WALK = 30, 96, 14, 3
+WIDTH, LENGTH, WALK = 30, 96, 3
 assert 3 <= LENGTH / WIDTH <= 3.4
 # Width, depth, top of opening, local entry X and gameplay ID.
 SHOPS = {
@@ -38,7 +38,40 @@ CROSS = {
     2: "HESTER ST",
     3: "CANAL ST",
 }
-PITCH_X, PITCH_Z = WIDTH + STREET, LENGTH + STREET
+# Road widths are curb-to-curb game dimensions, not a survey.
+# Direction is signed along X (east) or Z (south); 0 denotes two-way.
+ROAD = {
+    "ALLEN ST": (16, 0),
+    "ORCHARD ST": (8, -1),
+    "LUDLOW ST": (8, 1),
+    "ESSEX ST": (14, 0),
+    "DELANCEY ST": (16, 0),
+    "BROOME ST": (8, 1),
+    "GRAND ST": (12, 0),
+    "HESTER ST": (8, -1),
+    "CANAL ST": (14, 0),
+}
+
+
+def half(name):
+    return ROAD[name][0] / 2
+
+
+def centres(names, block):
+    # Keep Broome and Orchard fixed at (0, 0).
+    result = {0: 0.0}
+    for i in sorted(names, key=abs):
+        if i == 0:
+            continue
+        step = 1 if i > 0 else -1
+        prev = i - step
+        result[i] = result[prev] + step * (
+            half(names[prev]) + 2 * WALK + block + half(names[i])
+        )
+    return result
+
+
+X, Z = centres(AVENUES, WIDTH), centres(CROSS, LENGTH)
 # Addresses document intended frontage, not surveyed offsets. A corner model
 # supplies its own left return. Faces 0,1,2,3 look south,east,north,west.
 CORNERS = {
@@ -82,6 +115,11 @@ f.lettering(images, materials)
 def kit(w, d, style, corner, shop):
     key = shop or f'{"corner" if corner else "lot"}_{round(w*100)}_{style}'
     if key in built:
+        return key
+    if "--streets-only" in sys.argv:
+        if not (OUT / "kit" / (key + ".glb")).is_file():
+            raise FileNotFoundError(f"Missing building module {key}; run full build.")
+        built.add(key)
         return key
     city = f.City()
     ring = [(0, 0), (w, 0), (w, d), (0, d)]
@@ -259,11 +297,10 @@ def streets():
     def box(mat, x, y, z, w, h, d):
         city.add_box(mesh, mat, np.array([x, y, z]), *np.eye(3), w, h, d)
 
-    xmin, xmax = (
-        min(AVENUES) * PITCH_X - STREET / 2,
-        max(AVENUES) * PITCH_X + STREET / 2,
-    )
-    zmin, zmax = min(CROSS) * PITCH_Z - STREET / 2, max(CROSS) * PITCH_Z + STREET / 2
+    xmin = X[min(X)] - half(AVENUES[min(X)]) - WALK
+    xmax = X[max(X)] + half(AVENUES[max(X)]) + WALK
+    zmin = Z[min(Z)] - half(CROSS[min(Z)]) - WALK
+    zmax = Z[max(Z)] + half(CROSS[max(Z)]) + WALK
     mx, mz = (xmin + xmax) / 2, (zmin + zmax) / 2
     width, depth = xmax - xmin, zmax - zmin
     box("asphalt", mx, -0.24, mz, width, 0.2, depth)
@@ -271,7 +308,8 @@ def streets():
     for col in range(min(AVENUES), max(AVENUES)):
         for row in range(min(CROSS), max(CROSS)):
             i = f"{col+1}_{row+1}"
-            cx, cz = (col + 0.5) * PITCH_X, (row + 0.5) * PITCH_Z
+            cx = X[col] + half(AVENUES[col]) + WALK + WIDTH / 2
+            cz = Z[row] + half(CROSS[row]) + WALK + LENGTH / 2
             block_at((col, row), cx, cz)
             collision(f"Block{i}", cx, 9, cz, WIDTH, 18, LENGTH)
             collision(
@@ -287,28 +325,87 @@ def streets():
                     box("iron", px, 1.94, pz, 0.105, 3.88, 0.105)
                     box("iron", px + sign * 0.38, 3.86, pz, 0.88, 0.09, 0.11)
                     box("shop_cream", px + sign * 0.79, 3.77, pz, 0.45, 0.13, 0.29)
-    for a in [v * PITCH_X for v in AVENUES]:
-        for b in [v * PITCH_Z for v in CROSS]:
-            for j in range(-4, 5):
-                for sign in (-1, 1):
-                    box(
-                        "shop_cream",
-                        a + j * 0.87,
-                        -0.135,
-                        b + sign * 5,
-                        0.46,
-                        0.01,
-                        1.8,
-                    )
-                    box(
-                        "shop_cream",
-                        a + sign * 5,
-                        -0.135,
-                        b + j * 0.87,
-                        1.8,
-                        0.01,
-                        0.46,
-                    )
+    # Markings are flat quads just above the asphalt. Stop lines and
+    # centre lines terminate before crosswalks.
+    for name, color in [
+        ("traffic_white", (228, 225, 211)),
+        ("traffic_yellow", (223, 170, 54)),
+    ]:
+        buf = io.BytesIO()
+        Image.new("RGB", (8, 8), color).save(buf, format="PNG")
+        images[name] = buf.getvalue()
+        materials[name] = dict(materials["shop_cream"], texture=name)
+
+    def paint(cx, cz, w, d, material="traffic_white"):
+        pts = [
+            np.array([cx + i * w / 2, -0.133, cz + j * d / 2])
+            for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))
+        ]
+        city.add_quad(mesh, material, pts, [(0, 0), (1, 0), (1, 1), (0, 1)], f.UP)
+
+    for col, a in X.items():
+        for row, b in Z.items():
+            hx, hz = half(AVENUES[col]), half(CROSS[row])
+            for sign in (-1, 1):
+                for j in range(int(2 * hx)):
+                    paint(a - hx + j + 0.5, b + sign * (hz + 1.25), 0.52, 2)
+                for j in range(int(2 * hz)):
+                    paint(a + sign * (hx + 1.25), b - hz + j + 0.5, 2, 0.52)
+
+    def segment(vertical, name, lateral, start, end):
+        length = end - start
+        mid = (start + end) / 2
+        direction = ROAD[name][1]
+
+        def point(u, v):
+            return (lateral + v, u) if vertical else (u, lateral + v)
+
+        def stripe(u, v, span, thick, material="traffic_white"):
+            paint(
+                *point(u, v), *((thick, span) if vertical else (span, thick)), material
+            )
+
+        if direction == 0:
+            for sign in (-1, 1):
+                stripe(mid, sign * 0.12, length, 0.105, "traffic_yellow")
+                if ROAD[name][0] >= 14:
+                    for j in range(int(length // 6)):
+                        stripe(start + 3 + 6 * j, sign * 3.15, 2.7, 0.105)
+        else:
+            tip = mid + direction * 1.6
+            stripe(mid - direction * 0.55, 0, 2.1, 0.25)
+            verts = [
+                point(tip, 0),
+                point(tip - direction * 1.1, 0.68),
+                point(tip - direction * 1.1, -0.68),
+            ]
+            pos = [np.array([x, -0.133, z]) for x, z in verts]
+            city.add_triangle(mesh, "traffic_white", *pos, (0, 0), (1, 0), (1, 1), f.UP)
+        for sign in (-1, 1):
+            if direction and sign != direction:
+                continue
+            width = half(name) - 0.3 if direction == 0 else 3.4
+            offset = 0 if direction else sign * (-1 if vertical else 1) * half(name) / 2
+            stripe(mid + sign * (length / 2 - 0.28), offset, 0.25, width)
+
+    for col, x in X.items():
+        for row in range(min(CROSS), max(CROSS)):
+            segment(
+                True,
+                AVENUES[col],
+                x,
+                Z[row] + half(CROSS[row]) + 2.75,
+                Z[row + 1] - half(CROSS[row + 1]) - 2.75,
+            )
+    for row, z in Z.items():
+        for col in range(min(AVENUES), max(AVENUES)):
+            segment(
+                False,
+                CROSS[row],
+                z,
+                X[col] + half(AVENUES[col]) + 2.75,
+                X[col + 1] - half(AVENUES[col + 1]) - 2.75,
+            )
     # Continue the street wall beyond the last walkable pavement.
     for sign in (-1, 1):
         x, z = mx + sign * width / 2, mz + sign * depth / 2
@@ -358,9 +455,10 @@ def streets():
             images[name] = data.getvalue()
             materials[name] = dict(materials["shop_green"], texture=name)
             for other in (CROSS if axis else AVENUES):
-                for shift in (-4.55, 4.55):
-                    x = (index if axis else other) * PITCH_X + shift
-                    z = (other if axis else index) * PITCH_Z + shift
+                for shift in (-1, 1):
+                    col, row = (index, other) if axis else (other, index)
+                    x = X[col] + shift * (half(AVENUES[col]) + 0.55)
+                    z = Z[row] + shift * (half(CROSS[row]) + 0.55)
                     if axis == 0:
                         box("iron", x, 1.52, z, 0.065, 3.04, 0.065)
                     y = 2.55 + 0.33 * axis

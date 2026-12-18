@@ -1,5 +1,5 @@
 extends SceneTree
-## Run with --fixed-fps 60 and --new-game. Test the route without teleporting.
+## M08 coordinates account for variable road widths. Run with --fixed-fps 60 and --new-game. Test the route without teleporting.
 
 var failed := false
 
@@ -27,16 +27,16 @@ func run() -> void:
 	var expected := {
 		"lukes": Vector2(-17.48,6.45), "dudleys": Vector2(-6.45,9.84),
 		"bar_valentina": Vector2(-6.45,15.43), "kallmeyer": Vector2(-6.45,21.95),
-		"sunday_to_sunday": Vector2(6.45,8.33), "colbo": Vector2(-6.45,194.49),
-		"scarrs": Vector2(-6.45,282.71), "leisure_centre": Vector2(60.03,226.45),
-		"corner_cafe": Vector2(54.22,323.55), "narrow_bar": Vector2(62.8,323.55)
+		"sunday_to_sunday": Vector2(6.45,8.33), "colbo": Vector2(-6.45,198.49),
+		"scarrs": Vector2(-6.45,286.71), "leisure_centre": Vector2(60.03,230.45),
+		"corner_cafe": Vector2(54.22,327.55), "narrow_bar": Vector2(62.8,327.55)
 	}
 	for id in expected:
 		var m := markers.get_node_or_null(NodePath(id)) as Marker3D
 		check(m != null and Vector2(m.position.x,m.position.z).distance_to(expected[id]) < 0.02, id)
 	check(main.world.get_node("Collision").find_children("Block*", "CollisionShape3D", false, false).size() == 12, "Block count")
 	Input.action_press("sprint")
-	for dest: Vector2 in [Vector2(-5.55,4.4), Vector2(-5.55,324.55), Vector2(62.8,324.55)]:
+	for dest: Vector2 in [Vector2(-5.55,4.4), Vector2(-5.55,328.55), Vector2(62.8,328.55), Vector2(62.8,345.5)]:
 		Input.action_press("move_forward")
 		for i in 4000:
 			var delta := dest - Vector2(p.position.x,p.position.z)
@@ -55,3 +55,4 @@ func run() -> void:
 	main.queue_free()
 	await process_frame
 	quit(1 if failed else 0)
+
