@@ -1,0 +1,60 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "actual_result": "front (0.363142, 0.0, -0.931734) scale (1.0, 1.0, 1.0) asset true tower_scene true",
+      "expected_result": "Luke's, the planter, and the roof scene are placed, and Luke's +Z faces the street",
+      "status": "PASS",
+      "test_id": "authored_nodes"
+    },
+    {
+      "actual_result": "luke_generated false luke_adapter false others 4 props 1 urban 1",
+      "expected_result": "Luke's generated interval is gone, the other four shops stay, and one prop plus one roof instance are suppressed",
+      "status": "PASS",
+      "test_id": "replacement_scope"
+    },
+    {
+      "actual_result": "[\"ground\", \"props\", \"upper\"]",
+      "expected_result": "Ground, upper, and props each have an authored placement",
+      "status": "PASS",
+      "test_id": "asset_groups"
+    },
+    {
+      "actual_result": "worst_m 0.0000 missing ",
+      "expected_result": "The five gameplay entrance markers stay on their surveyed points",
+      "status": "PASS",
+      "test_id": "entrances"
+    },
+    {
+      "actual_result": "density 0.0024 aerial 0.22",
+      "expected_result": "Daylight fog stays on and lighter than the 0.0045 lock",
+      "status": "PASS",
+      "test_id": "fog"
+    },
+    {
+      "actual_result": "walls 2 apron true",
+      "expected_result": "Pilot crack walls and the Orchard sidewalk apron exist and are visual only",
+      "status": "PASS",
+      "test_id": "closures"
+    },
+    {
+      "actual_result": "kept 1 verts_above 0",
+      "expected_result": "An upper override keeps the ground triangle and drops the triangle above the band",
+      "status": "PASS",
+      "test_id": "upper_filter"
+    },
+    {
+      "actual_result": "leaked 0",
+      "expected_result": "Authored visuals, closures, and facade batches do not add collision bodies",
+      "status": "PASS",
+      "test_id": "collision_scope"
+    },
+    {
+      "actual_result": "y 0.119",
+      "expected_result": "The player still rests on the sidewalk at the surveyed spawn",
+      "status": "PASS",
+      "test_id": "player_rest"
+    }
+  ],
+  "suite": "validate_m05"
+}

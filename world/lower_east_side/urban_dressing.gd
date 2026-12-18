@@ -8,8 +8,10 @@ extends Node3D
 
 const PLACEMENT_PATH := "res://world/buildings/generated/m03/URBAN_PLACEMENT.json"
 const CELL_M := 36.0
+const AuthoredOverrides := preload("res://world/lower_east_side/authored_overrides.gd")
 
 var _retained: Array = []
+var suppressed_urban_count := 0
 
 
 func _ready() -> void:
@@ -21,17 +23,23 @@ func _ready() -> void:
 		push_error("[M03] urban placement is not an object")
 		return
 	var doc: Dictionary = parsed
-	_place_instances(doc.get("instances", []))
+	var skip: Dictionary = AuthoredOverrides.from_world(get_parent()).get("props", {})
+	_place_instances(doc.get("instances", []), skip)
 	_place_decals(doc.get("decals", []))
 	_place_markers(doc.get("npc_spawns", []), doc.get("objective_spawn", {}))
 
 
-func _place_instances(items: Array) -> void:
+func _place_instances(items: Array, skip: Dictionary) -> void:
 	var groups := {}
 	for item in items:
 		if typeof(item) != TYPE_DICTIONARY:
 			continue
 		var row: Dictionary = (item as Dictionary).duplicate(true)
+		var seed_key := "urban_seed:%d" % int(row.get("seed", -1))
+		var instance_key := String(row.get("instance_id", ""))
+		if skip.has(seed_key) or (instance_key != "" and skip.has(instance_key)):
+			suppressed_urban_count += 1
+			continue
 		var p: Array = row["position_xyz"]
 		var x := float(p[0])
 		var y := float(p[1])

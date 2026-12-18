@@ -11,7 +11,7 @@ const SOURCE_STATES: Array[String] = ["reference_verified", "provisional"]
 const VERIFY_STATES: Array[String] = ["generated", "runtime_validated", "owner_approved"]
 
 
-static func apply(facades: Node, manifest_path: String = DEFAULT_MANIFEST) -> void:
+static func apply(facades: Node, manifest_path: String = DEFAULT_MANIFEST, skip_ids: Dictionary = {}) -> void:
 	if facades == null:
 		push_warning("[M03] storefront adapter has no facade root")
 		return
@@ -36,6 +36,8 @@ static func apply(facades: Node, manifest_path: String = DEFAULT_MANIFEST) -> vo
 			continue
 		if not slots.has(business_id):
 			push_warning("[M03] business asset '%s' has no surveyed storefront interval; generic facade kept" % business_id)
+			continue
+		if skip_ids.has(business_id) or skip_ids.has("storefront_" + business_id):
 			continue
 		var interval := facades.find_child("storefront_" + business_id, true, false)
 		if interval == null:

@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Visual only. Surveyed collision footprints are unchanged.",
+  "crack_max_m": 0.38,
+  "alley_min_m": 0.7,
+  "sidewalk_y": 0.156,
+  "walls": [
+    {
+      "bins": [
+        "1090650",
+        "1005448"
+      ],
+      "edges": [
+        2
+      ],
+      "separation_m": 0.094,
+      "overlap_m": 7.26,
+      "height_m": 19.315,
+      "brick": "brick_buff",
+      "draw_wall": true,
+      "bottom": [
+        [
+          -40.8304,
+          0.02,
+          20.6542
+        ],
+        [
+          -34.0333,
+          0.02,
+          23.205
+        ],
+        [
+          -34.3284,
+          0.02,
+          23.2349
+        ],
+        [
+          -40.5646,
+          0.02,
+          20.8043
+        ]
+      ],
+      "top": [
+        [
+          -40.8304,
+          19.315,
+          20.6542
+        ],
+        [
+          -34.0333,
+          19.315,
+          23.205
+        ],
+        [
+          -34.3284,
+          19.315,
+          23.2349
+        ],
+        [
+          -40.5646,
+          19.315,
+          20.8043
+        ]
+      ]
+    },
+    {
+      "bins": [
+        "1005271",
+        "1005275"
+      ],
+      "edges": [
+        4
+      ],
+      "separation_m": 0.078,
+      "overlap_m": 4.18,
+      "height_m": 12.192,
+      "brick": "brick_dark",
+      "draw_wall": false,
+      "bottom": [
+        [
+          12.5199,
+          0.02,
+          39.3327
+        ],
+        [
+          14.0335,
+          0.02,
+          35.4363
+        ],
+        [
+          14.1058,
+          0.02,
+          35.4644
+        ],
+        [
+          12.7206,
+          0.02,
+          39.0296
+        ]
+      ],
+      "top": [
+        [
+          12.5199,
+          12.192,
+          39.3327
+        ],
+        [
+          14.0335,
+          12.192,
+          35.4363
+        ],
+        [
+          14.1058,
+          12.192,
+          35.4644
+        ],
+        [
+          12.7206,
+          12.192,
+          39.0296
+        ]
+      ]
+    },
+    {
+      "bins": [
+        "1005274",
+        "1005273"
+      ],
+      "edges": [
+        9
+      ],
+      "separation_m": 0.212,
+      "overlap_m": 0.44,
+      "height_m": 10.994,
+      "brick": "brick_buff",
+      "draw_wall": true,
+      "bottom": [
+        [
+          6.5874,
+          0.02,
+          18.0709
+        ],
+        [
+          6.9757,
+          0.02,
+          17.8639
+        ],
+        [
+          6.8385,
+          0.02,
+          18.2172
+        ],
+        [
+          6.571,
+          0.02,
+          18.1133
+        ]
+      ],
+      "top": [
+        [
+          6.5874,
+          10.994,
+          18.0709
+        ],
+        [
+          6.9757,
+          10.994,
+          17.8639
+        ],
+        [
+          6.8385,
+          10.994,
+          18.2172
+        ],
+        [
+          6.571,
+          10.994,
+          18.1133
+        ]
+      ]
+    }
+  ],
+  "aprons": [
+    {
+      "bin": "1005274",
+      "street": "ORCHARD ST",
+      "edge": 7,
+      "quads": [
+        {
+          "s0_m": 0.2,
+          "s1_m": 5.6,
+          "width_start_m": 0.05,
+          "width_end_m": 0.3,
+          "corners": [
+            [
+              4.3555,
+              0.156,
+              10.9795
+            ],
+            [
+              2.4001,
+              0.156,
+              16.0131
+            ],
+            [
+              2.1857,
+              0.156,
+              15.9298
+            ],
+            [
+              4.2809,
+              0.156,
+              10.9506
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "bin": "1005447",
+      "street": "ORCHARD ST",
+      "edge": 3,
+      "quads": [
+        {
+          "s0_m": 0.2,
+          "s1_m": 23.6,
+          "width_start_m": 1.45,
+          "width_end_m": 1.0,
+          "corners": [
+            [
+              -18.9365,
+              0.156,
+              27.5537
+            ],
+            [
+              -10.439,
+              0.156,
+              5.7511
+            ],
+            [
+              -9.5725,
+              0.156,
+              6.0888
+            ],
+            [
+              -17.6507,
+              0.156,
+              28.0548
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "bin": "1005448",
+      "street": "ORCHARD ST",
+      "edge": 7,
+      "quads": [
+        {
+          "s0_m": 0.2,
+          "s1_m": 15.05,
+          "width_start_m": 1.65,
+          "width_end_m": 1.5,
+          "corners": [
+            [
+              -25.0374,
+              0.156,
+              43.2069
+            ],
+            [
+              -19.6447,
+              0.156,
+              29.3707
+            ],
+            [
+              -18.3123,
+              0.156,
+              29.89
+            ],
+            [
+              -23.5653,
+              0.156,
+              43.7807
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "preserved": [
+    {
+      "bin": "1005274",
+      "edge": 0,
+      "neighbor_bin": "1005273",
+      "class": "exposed",
+      "length_m": 1.525,
+      "separation_m": 1.05,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005274",
+      "edge": 1,
+      "neighbor_bin": "1005275",
+      "class": "exposed",
+      "length_m": 3.339,
+      "separation_m": 1.474,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005274",
+      "edge": 2,
+      "neighbor_bin": "1005275",
+      "class": "exposed",
+      "length_m": 2.761,
+      "separation_m": 1.474,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005274",
+      "edge": 10,
+      "neighbor_bin": "1005273",
+      "class": "exposed",
+      "length_m": 5.233,
+      "separation_m": 0.985,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 3,
+      "neighbor_bin": "1005449",
+      "class": "exposed",
+      "length_m": 3.892,
+      "separation_m": 2.26,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 4,
+      "neighbor_bin": "1005449",
+      "class": "exposed",
+      "length_m": 9.347,
+      "separation_m": 4.578,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 5,
+      "neighbor_bin": "1005449",
+      "class": "exposed",
+      "length_m": 3.946,
+      "separation_m": 2.346,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 8,
+      "neighbor_bin": "1005447",
+      "class": "exposed",
+      "length_m": 6.442,
+      "separation_m": 1.366,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 9,
+      "neighbor_bin": "1005447",
+      "class": "exposed",
+      "length_m": 4.21,
+      "separation_m": 3.406,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 10,
+      "neighbor_bin": "1090650",
+      "class": "exposed",
+      "length_m": 9.427,
+      "separation_m": 5.575,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005448",
+      "edge": 11,
+      "neighbor_bin": "1090650",
+      "class": "exposed",
+      "length_m": 4.21,
+      "separation_m": 2.521,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005447",
+      "edge": 0,
+      "neighbor_bin": "1090650",
+      "class": "exposed",
+      "length_m": 7.775,
+      "separation_m": 3.519,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005447",
+      "edge": 1,
+      "neighbor_bin": "1005448",
+      "class": "exposed",
+      "length_m": 1.546,
+      "separation_m": 2.484,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005447",
+      "edge": 2,
+      "neighbor_bin": "1005448",
+      "class": "exposed",
+      "length_m": 7.612,
+      "separation_m": 1.366,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005275",
+      "edge": 1,
+      "neighbor_bin": "1005274",
+      "class": "exposed",
+      "length_m": 5.412,
+      "separation_m": 1.474,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005275",
+      "edge": 2,
+      "neighbor_bin": "1005274",
+      "class": "exposed",
+      "length_m": 2.866,
+      "separation_m": 2.853,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005275",
+      "edge": 3,
+      "neighbor_bin": "1005274",
+      "class": "exposed",
+      "length_m": 1.396,
+      "separation_m": 4.34,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005275",
+      "edge": 5,
+      "neighbor_bin": "1005274",
+      "class": "exposed",
+      "length_m": 2.498,
+      "separation_m": 4.185,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005275",
+      "edge": 8,
+      "neighbor_bin": "1005274",
+      "class": "exposed",
+      "length_m": 1.475,
+      "separation_m": 5.748,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1005273",
+      "edge": 3,
+      "neighbor_bin": "1005274",
+      "class": "exposed",
+      "length_m": 6.585,
+      "separation_m": 1.973,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1090650",
+      "edge": 1,
+      "neighbor_bin": "1005448",
+      "class": "exposed",
+      "length_m": 3.381,
+      "separation_m": 2.253,
+      "reason": "open_passage_at_or_above_0.70m"
+    },
+    {
+      "bin": "1090650",
+      "edge": 3,
+      "neighbor_bin": "1005447",
+      "class": "exposed",
+      "length_m": 2.46,
+      "separation_m": 1.096,
+      "reason": "open_passage_at_or_above_0.70m"
+    }
+  ]
+}

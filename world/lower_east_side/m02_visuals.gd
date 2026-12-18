@@ -7,6 +7,7 @@ extends Node3D
 const FACADE_PATH := "res://world/buildings/generated/m02/facades.glb"
 const PLACEMENT_PATH := "res://world/buildings/generated/m02/PLACEMENT.json"
 const StorefrontAdapter := preload("res://world/lower_east_side/storefront_adapter.gd")
+const AuthoredOverrides := preload("res://world/lower_east_side/authored_overrides.gd")
 const BRICK_SHADER := preload("res://world/lower_east_side/facade_surface.gdshader")
 
 ## Spatial batches stay inside 20–40 m so a street corner can cull the next block.
@@ -21,6 +22,7 @@ const PROXY_SIZE := {
 }
 
 var _retained: Array = []
+var suppressed_prop_count := 0
 
 
 func _ready() -> void:
@@ -39,18 +41,23 @@ func _add_facades() -> void:
 	var facades := Node3D.new()
 	facades.name = "Facades"
 	add_child(facades)
-	_batch_facades(source, facades)
+	var overrides: Dictionary = AuthoredOverrides.from_world(get_parent())
+	_batch_facades(source, facades, overrides)
 	source.free()
-	StorefrontAdapter.apply(facades)
+	StorefrontAdapter.apply(facades, StorefrontAdapter.DEFAULT_MANIFEST, overrides["storefronts"])
 
 
-func _batch_facades(source: Node, facades: Node3D) -> void:
+func _batch_facades(source: Node, facades: Node3D, overrides: Dictionary = {}) -> void:
 	var buckets := {}
 	var meshes: Array[MeshInstance3D] = []
 	_collect_meshes(source, meshes)
+	var hidden_stores: Dictionary = overrides.get("storefronts", {})
+	var uppers: Dictionary = overrides.get("uppers", {})
 	for mi in meshes:
 		var store_name := _storefront_name(mi)
 		if store_name != "":
+			if hidden_stores.has(store_name):
+				continue
 			var kept := mi.duplicate() as MeshInstance3D
 			kept.name = store_name
 			kept.transform = mi.global_transform
@@ -59,14 +66,23 @@ func _batch_facades(source: Node, facades: Node3D) -> void:
 			continue
 		if mi.mesh == null:
 			continue
+		var mesh_to_batch: Mesh = mi.mesh
+		var bin_name := _bin_name(mi)
+		if uppers.has(bin_name):
+			var filtered := filter_upper_mesh(mi.mesh, mi.global_transform, float(uppers[bin_name]))
+			if filtered.get_surface_count() == 0:
+				continue
+			mesh_to_batch = filtered
 		var building_tint := _building_tint(mi)
-		var center: Vector3 = mi.global_transform * mi.mesh.get_aabb().get_center()
+		var center: Vector3 = mi.global_transform * mesh_to_batch.get_aabb().get_center()
 		var cx := int(floor(center.x / CELL_M))
 		var cz := int(floor(center.z / CELL_M))
 		var xf := mi.global_transform
 		var basis := xf.basis
-		for surface in mi.mesh.get_surface_count():
-			var mat := mi.get_active_material(surface)
+		for surface in mesh_to_batch.get_surface_count():
+			var mat := mesh_to_batch.surface_get_material(surface)
+			if mat == null:
+				mat = mi.get_active_material(surface)
 			var brick := _material_name(mat).begins_with("brick_")
 			if brick:
 				mat = _brick_material(mat)
@@ -78,7 +94,7 @@ func _batch_facades(source: Node, facades: Node3D) -> void:
 				# Dictionary is copied on read, so append would be discarded.
 				buckets[key] = {"mat": mat, "verts": [], "norms": [], "uvs": [], "colors": [], "idx": []}
 			var bucket: Dictionary = buckets[key]
-			var arrays: Array = mi.mesh.surface_get_arrays(surface)
+			var arrays: Array = mesh_to_batch.surface_get_arrays(surface)
 			var verts: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
 			var norms: PackedVector3Array = arrays[Mesh.ARRAY_NORMAL]
 			var uvs: PackedVector2Array = arrays[Mesh.ARRAY_TEX_UV]
@@ -185,11 +201,16 @@ func _add_props() -> void:
 		return
 	var props: Array = parsed.get("props", [])
 	var replaced := _replaced_ids()
+	var authored: Dictionary = AuthoredOverrides.from_world(get_parent()).get("props", {})
+	for prop_id in authored:
+		replaced[String(prop_id)] = true
 	var grouped := {}
 	for item in props:
 		if typeof(item) != TYPE_DICTIONARY:
 			continue
 		if replaced.has(String(item.get("instance_id", ""))):
+			if authored.has(String(item.get("instance_id", ""))):
+				suppressed_prop_count += 1
 			continue
 		var path := String(item.get("path", ""))
 		if not grouped.has(path):
@@ -280,6 +301,114 @@ func _transform(item: Dictionary) -> Transform3D:
 	var p: Array = item["position_xyz"]
 	var yaw := float(item.get("rotation_y", 0.0))
 	return Transform3D(Basis(Vector3.UP, yaw), Vector3(float(p[0]), float(p[1]), float(p[2])))
+
+
+func _bin_name(node: Node) -> String:
+	var current: Node = node
+	while current != null and current != self:
+		var node_name := String(current.name)
+		if node_name.begins_with("bin_"):
+			return node_name
+		current = current.get_parent()
+	return ""
+
+
+## Keep triangles at or below ground_y. Upper-facade overrides use this so the
+## storefront band stays when only the floors above it are replaced.
+func filter_upper_mesh(mesh: Mesh, xf: Transform3D, ground_y: float) -> ArrayMesh:
+	var inverse := xf.affine_inverse()
+	var out := ArrayMesh.new()
+	var limit := ground_y + 0.02
+	for surface in mesh.get_surface_count():
+		var arrays: Array = mesh.surface_get_arrays(surface)
+		var verts: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+		var norms := PackedVector3Array()
+		var uvs := PackedVector2Array()
+		var indices := PackedInt32Array()
+		if arrays[Mesh.ARRAY_NORMAL] != null:
+			norms = arrays[Mesh.ARRAY_NORMAL]
+		if arrays[Mesh.ARRAY_TEX_UV] != null:
+			uvs = arrays[Mesh.ARRAY_TEX_UV]
+		if arrays[Mesh.ARRAY_INDEX] != null:
+			indices = arrays[Mesh.ARRAY_INDEX]
+		if indices.is_empty():
+			indices = PackedInt32Array()
+			indices.resize(verts.size())
+			for i in verts.size():
+				indices[i] = i
+		var new_verts: Array = []
+		var new_norms: Array = []
+		var new_uvs: Array = []
+		var new_idx: Array = []
+		var cursor := 0
+		while cursor + 2 < indices.size():
+			var ids := [int(indices[cursor]), int(indices[cursor + 1]), int(indices[cursor + 2])]
+			cursor += 3
+			var local: Array[Vector3] = [verts[ids[0]], verts[ids[1]], verts[ids[2]]]
+			var world: Array[Vector3] = [xf * local[0], xf * local[1], xf * local[2]]
+			var above: Array[bool] = [world[0].y > limit, world[1].y > limit, world[2].y > limit]
+			var count := int(above[0]) + int(above[1]) + int(above[2])
+			var uv: Array[Vector2] = []
+			var normal: Array[Vector3] = []
+			for k in 3:
+				if uvs != null and ids[k] < uvs.size():
+					uv.append(uvs[ids[k]])
+				else:
+					uv.append(Vector2.ZERO)
+				if norms != null and ids[k] < norms.size():
+					normal.append(norms[ids[k]])
+				else:
+					normal.append(Vector3.UP)
+			if count == 3:
+				continue
+			if count == 0:
+				_push_tri(new_verts, new_norms, new_uvs, new_idx, local, normal, uv)
+				continue
+			var poly_l: Array[Vector3] = []
+			var poly_n: Array[Vector3] = []
+			var poly_u: Array[Vector2] = []
+			for i in 3:
+				var j := (i + 1) % 3
+				if not above[i]:
+					poly_l.append(local[i])
+					poly_n.append(normal[i])
+					poly_u.append(uv[i])
+				if above[i] != above[j]:
+					var dy := world[j].y - world[i].y
+					var t := 0.0 if absf(dy) < 1e-6 else (limit - world[i].y) / dy
+					t = clampf(t, 0.0, 1.0)
+					poly_l.append(inverse * world[i].lerp(world[j], t))
+					poly_n.append(normal[i].lerp(normal[j], t).normalized())
+					poly_u.append(uv[i].lerp(uv[j], t))
+			if poly_l.size() < 3:
+				continue
+			for k in range(1, poly_l.size() - 1):
+				_push_tri(
+					new_verts, new_norms, new_uvs, new_idx,
+					[poly_l[0], poly_l[k], poly_l[k + 1]],
+					[poly_n[0], poly_n[k], poly_n[k + 1]],
+					[poly_u[0], poly_u[k], poly_u[k + 1]]
+				)
+		if new_verts.is_empty():
+			continue
+		var merged: Array = []
+		merged.resize(Mesh.ARRAY_MAX)
+		merged[Mesh.ARRAY_VERTEX] = PackedVector3Array(new_verts)
+		merged[Mesh.ARRAY_NORMAL] = PackedVector3Array(new_norms)
+		merged[Mesh.ARRAY_TEX_UV] = PackedVector2Array(new_uvs)
+		merged[Mesh.ARRAY_INDEX] = PackedInt32Array(new_idx)
+		out.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, merged)
+		out.surface_set_material(out.get_surface_count() - 1, mesh.surface_get_material(surface))
+	return out
+
+
+func _push_tri(verts: Array, norms: Array, uvs: Array, indices: Array, points: Array, normals: Array, tex: Array) -> void:
+	var base := verts.size()
+	for i in 3:
+		verts.append(points[i])
+		norms.append(normals[i])
+		uvs.append(tex[i])
+		indices.append(base + i)
 
 
 func _collect(node: Node, into: Array[Dictionary], asset_root: Node3D) -> void:
