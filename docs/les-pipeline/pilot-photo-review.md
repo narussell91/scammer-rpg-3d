@@ -14,3 +14,7 @@ Six unique thumbnails from run 50902079199 were downloaded, with attribution and
 Verdict: zero of the five east-Orchard frontage buildings can be verified from the six fetched frames. The near-54m rank is a warning for wrong-street visibility. These photos may inform a separate, correctly identified Allen Street study, not the five pilot BINs. No facade or fire escape may be labeled observed based on this pack.
 
 The next probe checks all nearby Mapillary metadata (including frames rejected for heading) and keyless public KartaView coverage. A final generation run requires correct building identity, visually useful frames, attribution and derivative licensing review. Paid image model calls remain gated.
+
+## Same-street follow-up
+
+Run [50902440884](https://github.com/narussell91/scammer-rpg-3d/actions/runs/50902440884) succeeded. Mapillary returned zero frames within 25 m of any of the five targets with compass filtering disabled, and reported no result truncation. KartaView returned five nearby metadata records, including ID 336350165 near the Broome/Orchard intersection (40.71808, -73.990264), which has not been visually inspected. No image or full-facade coverage is confirmed. Recommend ranking all surveyed frontages by same-street coverage before selecting the image-generation pilot, and retain Orchard massings as survey-only. No Gemini calls or new textured assets.
