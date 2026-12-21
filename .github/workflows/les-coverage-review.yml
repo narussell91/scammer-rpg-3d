@@ -1,0 +1,29 @@
+name: LES same-street coverage review
+on:
+  push:
+    branches:
+      - feature/les-asset-pipeline-upstream
+    paths:
+      - .github/workflows/les-coverage-review.yml
+permissions:
+  contents: read
+jobs:
+  coverage:
+    if: >-
+      github.repository == 'narussell91/scammer-rpg-3d' &&
+      github.event.head_commit.message == 'Check Orchard same-street coverage once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Mapillary proximity without heading filter
+        env:
+          MAPILLARY_ACCESS_TOKEN: ${{ secrets.MAPILLARY_ACCESS_TOKEN }}
+          COVERAGE_PROVIDER: mapillary
+        run: python3 tools/les_pipeline/coverage_review.py
+      - name: Check public KartaView coverage
+        env:
+          COVERAGE_PROVIDER: kartaview
+        run: python3 tools/les_pipeline/coverage_review.py
