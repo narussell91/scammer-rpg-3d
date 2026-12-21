@@ -183,6 +183,10 @@ func _check_building(b: Dictionary, at: String) -> void:
 	if anchor.length() > MAX_DISTANCE_M:
 		diagnostics.error("LES-GEO-RANGE", id, at + "/placement/anchor_en_m", "anchor is %.0f m from the origin" % anchor.length(), "subtract the frame origin from the projected easting/northing")
 		return
+	# Owner decision 2026-12-21: the world stays flat for now. A raised building
+	# would float above, or sink into, level streets.
+	if not is_zero_approx(b["placement"]["base_elevation_m"]):
+		diagnostics.error("LES-ELEVATION", id, at + "/placement/base_elevation_m", "base elevation is %.2f m, but the world is flat" % b["placement"]["base_elevation_m"], "set it to 0; keep the real value in geo.ground_elevation_navd88_ft")
 	var lonlat: Array = b["geo"]["anchor_lonlat"]
 	var geo_en := frame.lonlat_to_en(float(lonlat[0]), float(lonlat[1]))
 	if geo_en.distance_to(anchor) > LONLAT_TOLERANCE_M:

@@ -6,7 +6,7 @@ Branch `feature/les-asset-pipeline`, from `3bbf6e9`. Nothing merged. **No existi
 
 A manifest-driven building loader, a validator and an isolated five-building test scene work in Godot 4.8. The pipeline is ready to receive Blender assets that follow the [contract](asset-contract.md). No real building has been through it yet: all five buildings are synthetic.
 
-The main open issue is not in this code. The newest world work (M06–M08) uses an invented street grid that surveyed buildings cannot be placed on. See the [audit](codebase-audit.md).
+The owner has since chosen the surveyed world, flat ground and the provisional triangle budgets ([decisions](asset-contract.md#owner-decisions)). The next step is to settle one [difference](asset-contract.md#difference-to-settle-with-the-upstream-pilot) with the upstream pilot, so its real buildings can load.
 
 ## Run it (macOS, project owner)
 
@@ -63,8 +63,8 @@ A good first delivery is `bin:1005449` or another ordinary building already in `
 
 | Check | Result |
 | --- | --- |
-| Contract, Python | 4 of 4 tests, covering 30 invalid manifests |
-| Engine suite | 104 of 104 checks |
+| Contract, Python | 4 of 4 tests, covering 31 invalid manifests |
+| Engine suite | 105 of 105 checks |
 | Block validator | 5 buildings, 0 errors, 0 warnings |
 | Real player walks into a building in the unmodified game | Pass; stops 0.33 m from the wall |
 | Screenshot comparison | 6 of 6 unchanged; a deliberately swapped image is caught |

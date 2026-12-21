@@ -1,6 +1,6 @@
 # LES building asset contract
 
-**Version 0.1.0. Proposed, not final.** Open questions for ChatGPT and the owner are at the end. The loader accepts any `0.1.x`.
+**Version 0.1.0. Proposed, not final.** Open questions for ChatGPT are near the end, followed by the owner decisions. The loader accepts any `0.1.x`.
 
 Machine-readable form: [`building_manifest.schema.json`](../../systems/les_pipeline/building_manifest.schema.json) and [`authored_overrides.schema.json`](../../systems/les_pipeline/authored_overrides.schema.json). Godot and Python validate against those same files. Working example: [`synthetic_block_01.json`](../../tests/les_pipeline/fixtures/synthetic_block_01.json), written by [`build_fixtures.py`](../../tools/les_pipeline/build_fixtures.py), which is also a reference Blender exporter.
 
@@ -89,8 +89,22 @@ If an authored override cannot load, that is an error, and the same building's g
 6. **Texture variants.** Do night windows or seasonal signs belong in this contract?
 7. **Blender version.** Fixtures used 5.3.1. M06 documents 4.3.2. Pick one.
 
-## Unresolved, for the owner
+## Difference to settle with the upstream pilot
 
-1. Which world the game keeps: surveyed, or the M08 grid. See the [audit](codebase-audit.md).
-2. Ground elevation. The survey world is flattened. `base_elevation_m` exists, but streets would need to slope too.
-3. Triangle budgets, once real assets have been seen.
+`feature/les-asset-pipeline-upstream` (`1f5cef8`) was written before this contract was available. Both sides already agree on the surveyed frame, flat ground, `bin:` ids and never guessing fire escapes. They differ here:
+
+| | Upstream pilot | This contract |
+| --- | --- | --- |
+| Model origin | Average of the footprint's vertices | Midpoint of the frontage |
+| Model rotation | Aligned to north, placed with no rotation | Front along +Z, rotated by the manifest |
+| Building record | `building_specs.json` plus `asset_index.json` | One manifest |
+
+The pilot's GLBs will not load as they are. Either the generator exports to this contract, or an adapter converts them. This contract's origin matches the existing storefronts.
+
+## Owner decisions
+
+Recorded 2026-12-21:
+
+1. **World:** the surveyed world is the foundation. The M06–M08 grid is not a target for this pipeline.
+2. **Terrain:** flat for now, elevation later. `base_elevation_m` must be 0 (`LES-ELEVATION`). Record the real height in `geo.ground_elevation_navd88_ft` so it is ready when streets can slope.
+3. **Triangle budgets:** the provisional tier budgets stand until real assets have been tested.

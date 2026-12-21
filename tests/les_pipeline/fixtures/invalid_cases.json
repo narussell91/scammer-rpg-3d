@@ -22,6 +22,7 @@
     {"name": "origin not subtracted", "at": "/buildings/0/placement/anchor_en_m", "set": [300825.0, 61237.9], "schema": false, "code": "LES-GEO-RANGE"},
     {"name": "swapped lon and lat", "at": "/buildings/0/geo/anchor_lonlat", "set": [40.7181, -73.9902], "schema": false, "code": "LES-GEO-MISMATCH"},
     {"name": "facing the wrong way", "at": "/buildings/0/placement/front_bearing_deg", "set": 291.3, "schema": false, "code": "LES-BEARING"},
+    {"name": "raised above the flat world", "at": "/buildings/0/placement/base_elevation_m", "set": 0.7, "schema": false, "code": "LES-ELEVATION"},
     {"name": "wrong width", "at": "/buildings/0/dimensions/width_m", "set": 12.0, "schema": false, "code": "LES-DIMENSIONS"},
     {"name": "frontage on a party wall", "at": "/buildings/1/edges/0/condition", "set": "party", "schema": false, "code": "LES-FRONTAGE-CONDITION"},
     {"name": "projection into neighbour", "at": "/buildings/1/edges/1/max_projection_m", "set": 1.0, "schema": false, "code": "LES-PARTY-PROJECTION"},

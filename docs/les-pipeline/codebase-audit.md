@@ -2,7 +2,7 @@
 
 Audited 2026-12-21. Base `3bbf6e9` (`main`, M03), which is also where `feature/les-asset-pipeline` started. M04–M08 branches were read, not modified.
 
-## The decision this audit forces
+## Two worlds
 
 **The repository now has two worlds with incompatible coordinates.**
 
@@ -15,7 +15,7 @@ Audited 2026-12-21. Base `3bbf6e9` (`main`, M03), which is also where `feature/l
 | Extent | About 257 × 232 m | Delancey to Canal, Allen to Essex |
 | Where | `main`, integration branches | `feature/m06-*`, `m07-*`, `m08-*` only |
 
-This pipeline's brief requires real footprints and forbids random architecture, so it targets the surveyed frame. Its output cannot be dropped into the M08 grid: a real lot will not fit an invented one. Manifests naming the grid are refused with that explanation. The owner needs to choose which world the game keeps.
+This pipeline's brief requires real footprints and forbids random architecture, so it targets the surveyed frame. Its output cannot be dropped into the M08 grid: a real lot will not fit an invented one. Manifests naming the grid are refused with that explanation. **Decided 2026-12-21: the surveyed world is the foundation.**
 
 ## Branch status
 
