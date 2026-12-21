@@ -8,7 +8,8 @@ import math
 import re
 from pathlib import Path
 from urllib.parse import urlencode, urlsplit
-from urllib.request import Request, build_opener
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.error import HTTPError, URLError
 from mapillary_probe import NoRedirect, direction, angle_delta
 
 API = "https://api.kartaview.org/2.0/"
@@ -16,8 +17,8 @@ LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
 TERMS = "https://kartaview.org/terms"
 MAX_JSON = 8*1024*1024
 MAX_IMAGE = 10*1024*1024
-MAX_REQUESTS = 42
-MAX_PHOTOS = 10
+MAX_REQUESTS = 54
+MAX_PHOTOS = 5
 SAMPLES = [(40.71812820,-73.99024200),(40.71784,-73.9904),(40.71765,-73.99047)]
 OPENER = build_opener(NoRedirect)
 
@@ -73,15 +74,25 @@ def cdn_allowed(url):
         return False
     except (ValueError,IndexError): return False
 
+class CDNRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not cdn_allowed(newurl):
+            raise AdapterError("CDN redirect target not approved")
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+
+CDN_OPENER=build_opener(CDNRedirect)
+
 class Client:
     def __init__(self): self.calls=0
-    def request(self,url,cap):
+    def request(self,url,cap,image=False):
         if self.calls>=MAX_REQUESTS: raise AdapterError("Request budget exhausted")
         self.calls+=1
         try:
-            with OPENER.open(Request(url,headers={"User-Agent":"LES-architecture-pilot/1.0"}),timeout=20) as r:
+            with (CDN_OPENER if image else OPENER).open(Request(url,headers={"User-Agent":"LES-architecture-pilot/1.0","Accept":"image/jpeg,image/*" if image else "application/json"}),timeout=12) as r:
                 data=r.read(cap+1)
-        except Exception: raise AdapterError("Network or HTTP request failed") from None
+        except HTTPError as e: raise AdapterError(f"HTTP {e.code}") from None
+        except AdapterError: raise
+        except (URLError,TimeoutError,OSError): raise AdapterError("Network request failed") from None
         if len(data)>cap: raise AdapterError("Response exceeds byte budget")
         return data
     def api(self,path,params=None):
@@ -103,19 +114,34 @@ def select(rows,targets):
             if r["id"] not in used:
                 chosen.append(r);used.add(r["id"])
     # A nearest frame per target, then geographically spread extras.
+    for r in sorted(usable,key=lambda r:(nearest(r,targets),r["id"])):
+        if r["id"] not in used:
+            chosen.append(r);used.add(r["id"])
     return chosen[:MAX_PHOTOS]
 
 def acquire(client,record,row,out):
     if record.get("processed") not in ("BLURRED",None):
         raise AdapterError("Provider processing result not approved for download")
     # Prefer explicitly processed rendition; never knowingly download raw/unblurred photos.
-    url=row.get("fileurlProc") or row.get("fileUrlProc") or row.get("fileurlTh") or row.get("fileUrlTh")
-    if not cdn_allowed(url):
-        raise AdapterError("No approved processed/thumbnail CDN URL")
+    urls=list(dict.fromkeys(row.get(k) for k in ("fileurlProc","fileUrlProc","fileurlTh","fileUrlTh","fileurlLTh") if isinstance(row.get(k),str)))
+    if not urls: raise AdapterError("No image URL in response")
     who=record.get("creator") or ("KartaView contributor ID "+record["creator_id"] if record.get("creator_id") else None)
     if not who: raise AdapterError("Missing creator attribution")
-    data=client.request(url,MAX_IMAGE)
-    if not data.startswith(b"\xff\xd8\xff"): raise AdapterError("Expected JPEG image")
+    issues=[]
+    data=None
+    for url in dict.fromkeys(urls):
+        host=urlsplit(url).hostname or "unknown"
+        if not cdn_allowed(url):
+            issues.append(f"{host}: unapproved host or scheme")
+            continue
+        try:
+            candidate=client.request(url,MAX_IMAGE,image=True)
+            if not candidate.startswith(b"\xff\xd8\xff"):
+                raise AdapterError("Expected JPEG")
+            data=candidate
+            break
+        except AdapterError as e: issues.append(f"{host}: {e}")
+    if data is None: raise AdapterError("; ".join(issues))
     filename="kartaview_"+record["id"]+".jpg"
     (out/filename).write_bytes(data)
     return {**record,"provider":"kartaview","filename":filename,"sha256":hashlib.sha256(data).hexdigest(),

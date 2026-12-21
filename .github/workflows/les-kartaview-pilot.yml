@@ -11,7 +11,7 @@ jobs:
   references:
     if: >-
       github.repository == 'narussell91/scammer-rpg-3d' &&
-      github.event.head_commit.message == 'Run bounded LES KartaView reference pilot once'
+      github.event.head_commit.message == 'Retry LES KartaView thumbnail retrieval once'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
