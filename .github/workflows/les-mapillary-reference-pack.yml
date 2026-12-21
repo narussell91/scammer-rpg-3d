@@ -1,0 +1,34 @@
+name: LES Mapillary reference pack
+on:
+  push:
+    branches:
+      - feature/les-asset-pipeline-upstream
+    paths:
+      - .github/workflows/les-mapillary-reference-pack.yml
+permissions:
+  contents: read
+jobs:
+  references:
+    if: >-
+      github.repository == 'narussell91/scammer-rpg-3d' &&
+      github.event.head_commit.message == 'Run bounded LES reference pack once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Test bounded requests and CDN restrictions
+        working-directory: tools/les_pipeline
+        run: python3 -m unittest -v test_mapillary_reference_pack.py test_mapillary_probe.py
+      - name: Retrieve attributed pilot photos (no Gemini)
+        env:
+          MAPILLARY_ACCESS_TOKEN: ${{ secrets.MAPILLARY_ACCESS_TOKEN }}
+        run: python3 tools/les_pipeline/mapillary_reference_pack.py --out "${RUNNER_TEMP}/les-photos"
+      - name: Upload review pack
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: les-mapillary-reference-pack
+          path: ${{ runner.temp }}/les-photos/
+          retention-days: 7
+          if-no-files-found: error
