@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LES upstream building spec (proposal; not Claude's final Godot contract)",
+  "type": "object",
+  "required": ["schema_version","building_id","asset_id","geometry","geography","provenance","facade_candidates","references","architecture","release_status"],
+  "properties": {
+    "schema_version":{"const":"0.1-draft"},
+    "building_id":{"type":"string","pattern":"^bin:[0-9]+$"},
+    "asset_id":{"type":"string","pattern":"^nyc_bin_[0-9]+$"},
+    "geometry":{
+      "type":"object",
+      "required":["crs","world_origin","godot_position_m","local_footprint_east_north_m","height_m","height_method","base_method","footprint_area_m2"],
+      "properties":{
+        "crs":{"const":"EPSG:32118"},
+        "world_origin":{"type":"object","required":["easting_m","northing_m","longitude","latitude"]},
+        "godot_position_m":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"number"}},
+        "local_footprint_east_north_m":{"type":"array","minItems":3,"items":{"$ref":"#/$defs/pair"}},
+        "height_m":{"type":"number","exclusiveMinimum":0},
+        "height_method":{"type":"string"},
+        "base_method":{"type":"string"},
+        "footprint_area_m2":{"type":"number","exclusiveMinimum":0}
+      }
+    },
+    "geography":{"type":"object","required":["bin","doitt_id","search_point_wgs84"],"properties":{"search_point_wgs84":{"$ref":"#/$defs/pair"}}},
+    "provenance":{"type":"object","required":["source_url","retrieved_at","license","attribution","repository_path"]},
+    "facade_candidates":{"type":"array","items":{"type":"object","required":["edge_index","street","width_m","status"],"properties":{"edge_index":{"type":"integer","minimum":0},"width_m":{"type":"number","exclusiveMinimum":0},"status":{"const":"candidate_only"}}}},
+    "references":{"type":"array","items":{"type":"object"}},
+    "architecture":{
+      "type":"object",
+      "required":["status","archetype","facades"],
+      "properties":{
+        "status":{"enum":["unobserved","human_reviewed"]},
+        "archetype":{"type":["string","null"]},
+        "facades":{"type":"array","items":{"$ref":"#/$defs/facade"}}
+      },
+      "allOf":[{"if":{"properties":{"status":{"const":"human_reviewed"}}},"then":{"required":["reviewed_by","palette_srgb"],"properties":{"facades":{"minItems":1},"palette_srgb":{"type":"object","required":["brick","accent","stone"],"additionalProperties":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"number","minimum":0,"maximum":1}}}}}}]
+    },
+    "release_status":{"type":"string"}
+  },
+  "$defs":{
+    "pair":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number"}},
+    "facade":{"type":"object","required":["edge_index","reference_id","ground_type","ground_height_m","ground_bays","upper_story_count","window_bays_per_story","fire_escape"],"properties":{"edge_index":{"type":"integer","minimum":0},"reference_id":{"type":"string"},"ground_type":{"const":"commercial"},"ground_height_m":{"type":"number","exclusiveMinimum":0},"ground_bays":{"type":"integer","minimum":1,"maximum":20},"upper_story_count":{"type":"integer","minimum":0,"maximum":30},"window_bays_per_story":{"type":"array","items":{"type":"integer","minimum":0,"maximum":20}},"fire_escape":{"enum":["present","absent","unknown"]}}}
+  }
+}

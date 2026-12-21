@@ -1,0 +1,20 @@
+extends SceneTree
+func _initialize():
+    var count := 0
+    var files := DirAccess.get_files_at("res://assets")
+    for file in files:
+        if not file.ends_with(".glb"):
+            continue
+        var packed = ResourceLoader.load("res://assets/" + file) as PackedScene
+        if packed == null:
+            push_error("Failed to import " + file)
+            quit(1)
+            return
+        var instance = packed.instantiate()
+        if instance == null:
+            quit(1)
+            return
+        instance.free()
+        count += 1
+    print("Imported and instantiated ", count, " GLBs")
+    quit(0 if count == 10 else 1)

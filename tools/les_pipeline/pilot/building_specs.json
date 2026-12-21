@@ -1,0 +1,425 @@
+[
+  {
+    "schema_version": "0.1-draft",
+    "building_id": "bin:1005273",
+    "asset_id": "nyc_bin_1005273",
+    "geometry": {
+      "crs": "EPSG:32118",
+      "world_origin": {
+        "name": "Intersection of Broome Street and Orchard Street centerlines",
+        "method": "Intersection of CSCL centerline geometries whose street name is Broome or Orchard, nearest the NYC GeoSearch point for 261 Broome Street.",
+        "easting_m": 300825.0933676973,
+        "northing_m": 61237.991249071536,
+        "longitude": -73.990234700678,
+        "latitude": 40.718132325263014
+      },
+      "godot_position_m": [
+        8.605356728085704,
+        0.0,
+        21.258498871558306
+      ],
+      "local_footprint_east_north_m": [
+        [
+          -2.0708171542598084,
+          3.1593839097816563
+        ],
+        [
+          -6.329918072626848,
+          4.813884052525584
+        ],
+        [
+          -8.714518329778608,
+          -1.3246171724046398
+        ],
+        [
+          5.190084563733157,
+          -6.726117811903048
+        ],
+        [
+          7.574684820884917,
+          -0.5875165355270546
+        ],
+        [
+          4.350484172047194,
+          0.6649835575274956
+        ]
+      ],
+      "height_m": 10.994,
+      "height_method": "nyc_height_roof_feet",
+      "base_method": "flattened_to_reference_ground",
+      "footprint_area_m2": 98.23
+    },
+    "geography": {
+      "bin": "1005273",
+      "doitt_id": "42366",
+      "bbl": "1004080009",
+      "construction_year": 1910,
+      "search_point_wgs84": [
+        -73.99013288130917,
+        40.7179408816585
+      ]
+    },
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "attribution": "City of New York, Office of Technology and Innovation",
+      "repository_path": "world/geography/normalized/buildings.geojson"
+    },
+    "facade_candidates": [
+      {
+        "edge_index": 1,
+        "street": "ORCHARD ST",
+        "road_distance_m": 8.048,
+        "width_m": 6.585,
+        "status": "candidate_only"
+      }
+    ],
+    "references": [],
+    "architecture": {
+      "status": "unobserved",
+      "archetype": null,
+      "facades": []
+    },
+    "release_status": "massing_only_unapproved"
+  },
+  {
+    "schema_version": "0.1-draft",
+    "building_id": "bin:1005272",
+    "asset_id": "nyc_bin_1005272",
+    "geometry": {
+      "crs": "EPSG:32118",
+      "world_origin": {
+        "name": "Intersection of Broome Street and Orchard Street centerlines",
+        "method": "Intersection of CSCL centerline geometries whose street name is Broome or Orchard, nearest the NYC GeoSearch point for 261 Broome Street.",
+        "easting_m": 300825.0933676973,
+        "northing_m": 61237.991249071536,
+        "longitude": -73.990234700678,
+        "latitude": 40.718132325263014
+      },
+      "godot_position_m": [
+        5.618664681853261,
+        0.0,
+        28.435917008326214
+      ],
+      "local_footprint_east_north_m": [
+        [
+          8.1767766099656,
+          0.45130032486486016
+        ],
+        [
+          -5.727826283546165,
+          5.852800964363269
+        ],
+        [
+          -8.176726590085309,
+          -0.4513003156025661
+        ],
+        [
+          5.727776263665874,
+          -5.852800973625563
+        ]
+      ],
+      "height_m": 12.479,
+      "height_method": "nyc_height_roof_feet",
+      "base_method": "flattened_to_reference_ground",
+      "footprint_area_m2": 100.88
+    },
+    "geography": {
+      "bin": "1005272",
+      "doitt_id": "500815",
+      "bbl": "1004080008",
+      "construction_year": 1920,
+      "search_point_wgs84": [
+        -73.99016823940525,
+        40.71787625130925
+      ]
+    },
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "attribution": "City of New York, Office of Technology and Innovation",
+      "repository_path": "world/geography/normalized/buildings.geojson"
+    },
+    "facade_candidates": [
+      {
+        "edge_index": 1,
+        "street": "ORCHARD ST",
+        "road_distance_m": 8.038,
+        "width_m": 6.763,
+        "status": "candidate_only"
+      }
+    ],
+    "references": [],
+    "architecture": {
+      "status": "unobserved",
+      "archetype": null,
+      "facades": []
+    },
+    "release_status": "massing_only_unapproved"
+  },
+  {
+    "schema_version": "0.1-draft",
+    "building_id": "bin:1005271",
+    "asset_id": "nyc_bin_1005271",
+    "geometry": {
+      "crs": "EPSG:32118",
+      "world_origin": {
+        "name": "Intersection of Broome Street and Orchard Street centerlines",
+        "method": "Intersection of CSCL centerline geometries whose street name is Broome or Orchard, nearest the NYC GeoSearch point for 261 Broome Street.",
+        "easting_m": 300825.0933676973,
+        "northing_m": 61237.991249071536,
+        "longitude": -73.990234700678,
+        "latitude": 40.718132325263014
+      },
+      "godot_position_m": [
+        5.868459911260288,
+        0.0,
+        35.138278335003996
+      ],
+      "local_footprint_east_north_m": [
+        [
+          5.477981034258846,
+          0.8495603530522189
+        ],
+        [
+          -8.426521819492336,
+          6.251061011075215
+        ],
+        [
+          -10.939122117240913,
+          -0.2169403763196911
+        ],
+        [
+          5.68758132122457,
+          -6.675841148027395
+        ],
+        [
+          8.200081581249833,
+          -0.20783983978035536
+        ]
+      ],
+      "height_m": 12.192,
+      "height_method": "nyc_height_roof_feet",
+      "base_method": "flattened_to_reference_ground",
+      "footprint_area_m2": 123.77
+    },
+    "geography": {
+      "bin": "1005271",
+      "doitt_id": "524999",
+      "bbl": "1004080007",
+      "construction_year": 1920,
+      "search_point_wgs84": [
+        -73.9901652919028,
+        40.7178158956158
+      ]
+    },
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "attribution": "City of New York, Office of Technology and Innovation",
+      "repository_path": "world/geography/normalized/buildings.geojson"
+    },
+    "facade_candidates": [
+      {
+        "edge_index": 1,
+        "street": "ORCHARD ST",
+        "road_distance_m": 8.028,
+        "width_m": 6.939,
+        "status": "candidate_only"
+      }
+    ],
+    "references": [],
+    "architecture": {
+      "status": "unobserved",
+      "archetype": null,
+      "facades": []
+    },
+    "release_status": "massing_only_unapproved"
+  },
+  {
+    "schema_version": "0.1-draft",
+    "building_id": "bin:1005270",
+    "asset_id": "nyc_bin_1005270",
+    "geometry": {
+      "crs": "EPSG:32118",
+      "world_origin": {
+        "name": "Intersection of Broome Street and Orchard Street centerlines",
+        "method": "Intersection of CSCL centerline geometries whose street name is Broome or Orchard, nearest the NYC GeoSearch point for 261 Broome Street.",
+        "easting_m": 300825.0933676973,
+        "northing_m": 61237.991249071536,
+        "longitude": -73.990234700678,
+        "latitude": 40.718132325263014
+      },
+      "godot_position_m": [
+        6.9863404020507005,
+        0.0,
+        44.01182006894578
+      ],
+      "local_footprint_east_north_m": [
+        [
+          4.569700830434158,
+          2.19770058591439
+        ],
+        [
+          -12.057002608031326,
+          8.656601357622094
+        ],
+        [
+          -14.533902900999237,
+          2.2804000242240363
+        ],
+        [
+          -14.80730297993432,
+          1.5767998420406002
+        ],
+        [
+          5.337601202067162,
+          -6.248801042217565
+        ],
+        [
+          10.03350217721163,
+          -8.073001345031116
+        ],
+        [
+          12.783802571117121,
+          -0.9931997835674338
+        ],
+        [
+          8.673601708134811,
+          0.6035003610149943
+        ]
+      ],
+      "height_m": 16.779,
+      "height_method": "nyc_height_roof_feet",
+      "base_method": "flattened_to_reference_ground",
+      "footprint_area_m2": 202.41
+    },
+    "geography": {
+      "bin": "1005270",
+      "doitt_id": "763225",
+      "bbl": "1004080006",
+      "construction_year": 1920,
+      "search_point_wgs84": [
+        -73.9901520732515,
+        40.71773598732125
+      ]
+    },
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "attribution": "City of New York, Office of Technology and Innovation",
+      "repository_path": "world/geography/normalized/buildings.geojson"
+    },
+    "facade_candidates": [
+      {
+        "edge_index": 1,
+        "street": "ORCHARD ST",
+        "road_distance_m": 8.017,
+        "width_m": 6.84,
+        "status": "candidate_only"
+      }
+    ],
+    "references": [],
+    "architecture": {
+      "status": "unobserved",
+      "archetype": null,
+      "facades": []
+    },
+    "release_status": "massing_only_unapproved"
+  },
+  {
+    "schema_version": "0.1-draft",
+    "building_id": "bin:1005269",
+    "asset_id": "nyc_bin_1005269",
+    "geometry": {
+      "crs": "EPSG:32118",
+      "world_origin": {
+        "name": "Intersection of Broome Street and Orchard Street centerlines",
+        "method": "Intersection of CSCL centerline geometries whose street name is Broome or Orchard, nearest the NYC GeoSearch point for 261 Broome Street.",
+        "easting_m": 300825.0933676973,
+        "northing_m": 61237.991249071536,
+        "longitude": -73.990234700678,
+        "latitude": 40.718132325263014
+      },
+      "godot_position_m": [
+        -0.6780109585961327,
+        0.0,
+        49.64920474394239
+      ],
+      "local_footprint_east_north_m": [
+        [
+          13.001952562713996,
+          -0.6114163672209543
+        ],
+        [
+          -7.142951619287487,
+          7.214184517037211
+        ],
+        [
+          -8.000451714615338,
+          5.006784100387449
+        ],
+        [
+          -9.853951944212895,
+          0.235383067982184
+        ],
+        [
+          1.7045504447887652,
+          -4.254717505482404
+        ],
+        [
+          10.290852270612959,
+          -7.590217812703486
+        ]
+      ],
+      "height_m": 16.785,
+      "height_method": "nyc_height_roof_feet",
+      "base_method": "flattened_to_reference_ground",
+      "footprint_area_m2": 161.8
+    },
+    "geography": {
+      "bin": "1005269",
+      "doitt_id": "564688",
+      "bbl": "1004080005",
+      "construction_year": 1920,
+      "search_point_wgs84": [
+        -73.990242790703,
+        40.717685229856166
+      ]
+    },
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "attribution": "City of New York, Office of Technology and Innovation",
+      "repository_path": "world/geography/normalized/buildings.geojson"
+    },
+    "facade_candidates": [
+      {
+        "edge_index": 2,
+        "street": "ORCHARD ST",
+        "road_distance_m": 8.003,
+        "width_m": 5.119,
+        "status": "candidate_only"
+      },
+      {
+        "edge_index": 1,
+        "street": "ORCHARD ST",
+        "road_distance_m": 8.009,
+        "width_m": 2.368,
+        "status": "candidate_only"
+      }
+    ],
+    "references": [],
+    "architecture": {
+      "status": "unobserved",
+      "archetype": null,
+      "facades": []
+    },
+    "release_status": "massing_only_unapproved"
+  }
+]

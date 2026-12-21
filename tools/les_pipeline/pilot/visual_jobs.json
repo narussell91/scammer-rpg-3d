@@ -1,0 +1,50 @@
+[
+  {
+    "building_id": "bin:1005273",
+    "edge_index": 1,
+    "status": "blocked_until_reference_visually_verified",
+    "classification_prompt": "Analyze ONLY the target facade in the approved image(s). Return JSON observations: archetype, visible story count including ground floor, ground floor arrangement, window bays per story, masonry and trim colors, cornice, roof silhouette, fire escape presence and windows/landings served. Distinguish unknown/occluded from absent. Do not infer rear or party walls. Do not invent floor plans or egress. Preserve source image IDs and confidence per claim. Dimensions are external survey values.",
+    "render_prompt": "Produce a straight-on orthographic architectural elevation of ONLY the approved target facade. Survey edge width 6.585 m and building roof height 10.994 m. Match the observed story and bay rhythms, masonry, window geometry, ground-level openings, cornice and documented fire escapes. Restrained early-2000s low-poly game art, original texture interpretation, neutral diffuse light. No perspective, transient people or cars, neighboring structures, fake signage, or invented details behind occlusions. No shadows spanning separate surfaces. This is a concept reference, not a survey, mesh, or automatically approved texture.",
+    "texture_prompt": "Make a flat tileable diffuse material sample ONLY from the approved masonry/trim design; orthographic, no windows, signs, fire escapes, lighting gradients or perspective. Preserve characteristic color and material pattern. Target 128 or 256 px after review. Do not insert generated image directly as surveyed facade or approved asset."
+  },
+  {
+    "building_id": "bin:1005272",
+    "edge_index": 1,
+    "status": "blocked_until_reference_visually_verified",
+    "classification_prompt": "Analyze ONLY the target facade in the approved image(s). Return JSON observations: archetype, visible story count including ground floor, ground floor arrangement, window bays per story, masonry and trim colors, cornice, roof silhouette, fire escape presence and windows/landings served. Distinguish unknown/occluded from absent. Do not infer rear or party walls. Do not invent floor plans or egress. Preserve source image IDs and confidence per claim. Dimensions are external survey values.",
+    "render_prompt": "Produce a straight-on orthographic architectural elevation of ONLY the approved target facade. Survey edge width 6.763 m and building roof height 12.479 m. Match the observed story and bay rhythms, masonry, window geometry, ground-level openings, cornice and documented fire escapes. Restrained early-2000s low-poly game art, original texture interpretation, neutral diffuse light. No perspective, transient people or cars, neighboring structures, fake signage, or invented details behind occlusions. No shadows spanning separate surfaces. This is a concept reference, not a survey, mesh, or automatically approved texture.",
+    "texture_prompt": "Make a flat tileable diffuse material sample ONLY from the approved masonry/trim design; orthographic, no windows, signs, fire escapes, lighting gradients or perspective. Preserve characteristic color and material pattern. Target 128 or 256 px after review. Do not insert generated image directly as surveyed facade or approved asset."
+  },
+  {
+    "building_id": "bin:1005271",
+    "edge_index": 1,
+    "status": "blocked_until_reference_visually_verified",
+    "classification_prompt": "Analyze ONLY the target facade in the approved image(s). Return JSON observations: archetype, visible story count including ground floor, ground floor arrangement, window bays per story, masonry and trim colors, cornice, roof silhouette, fire escape presence and windows/landings served. Distinguish unknown/occluded from absent. Do not infer rear or party walls. Do not invent floor plans or egress. Preserve source image IDs and confidence per claim. Dimensions are external survey values.",
+    "render_prompt": "Produce a straight-on orthographic architectural elevation of ONLY the approved target facade. Survey edge width 6.939 m and building roof height 12.192 m. Match the observed story and bay rhythms, masonry, window geometry, ground-level openings, cornice and documented fire escapes. Restrained early-2000s low-poly game art, original texture interpretation, neutral diffuse light. No perspective, transient people or cars, neighboring structures, fake signage, or invented details behind occlusions. No shadows spanning separate surfaces. This is a concept reference, not a survey, mesh, or automatically approved texture.",
+    "texture_prompt": "Make a flat tileable diffuse material sample ONLY from the approved masonry/trim design; orthographic, no windows, signs, fire escapes, lighting gradients or perspective. Preserve characteristic color and material pattern. Target 128 or 256 px after review. Do not insert generated image directly as surveyed facade or approved asset."
+  },
+  {
+    "building_id": "bin:1005270",
+    "edge_index": 1,
+    "status": "blocked_until_reference_visually_verified",
+    "classification_prompt": "Analyze ONLY the target facade in the approved image(s). Return JSON observations: archetype, visible story count including ground floor, ground floor arrangement, window bays per story, masonry and trim colors, cornice, roof silhouette, fire escape presence and windows/landings served. Distinguish unknown/occluded from absent. Do not infer rear or party walls. Do not invent floor plans or egress. Preserve source image IDs and confidence per claim. Dimensions are external survey values.",
+    "render_prompt": "Produce a straight-on orthographic architectural elevation of ONLY the approved target facade. Survey edge width 6.84 m and building roof height 16.779 m. Match the observed story and bay rhythms, masonry, window geometry, ground-level openings, cornice and documented fire escapes. Restrained early-2000s low-poly game art, original texture interpretation, neutral diffuse light. No perspective, transient people or cars, neighboring structures, fake signage, or invented details behind occlusions. No shadows spanning separate surfaces. This is a concept reference, not a survey, mesh, or automatically approved texture.",
+    "texture_prompt": "Make a flat tileable diffuse material sample ONLY from the approved masonry/trim design; orthographic, no windows, signs, fire escapes, lighting gradients or perspective. Preserve characteristic color and material pattern. Target 128 or 256 px after review. Do not insert generated image directly as surveyed facade or approved asset."
+  },
+  {
+    "building_id": "bin:1005269",
+    "edge_index": 2,
+    "status": "blocked_until_reference_visually_verified",
+    "classification_prompt": "Analyze ONLY the target facade in the approved image(s). Return JSON observations: archetype, visible story count including ground floor, ground floor arrangement, window bays per story, masonry and trim colors, cornice, roof silhouette, fire escape presence and windows/landings served. Distinguish unknown/occluded from absent. Do not infer rear or party walls. Do not invent floor plans or egress. Preserve source image IDs and confidence per claim. Dimensions are external survey values.",
+    "render_prompt": "Produce a straight-on orthographic architectural elevation of ONLY the approved target facade. Survey edge width 5.119 m and building roof height 16.785 m. Match the observed story and bay rhythms, masonry, window geometry, ground-level openings, cornice and documented fire escapes. Restrained early-2000s low-poly game art, original texture interpretation, neutral diffuse light. No perspective, transient people or cars, neighboring structures, fake signage, or invented details behind occlusions. No shadows spanning separate surfaces. This is a concept reference, not a survey, mesh, or automatically approved texture.",
+    "texture_prompt": "Make a flat tileable diffuse material sample ONLY from the approved masonry/trim design; orthographic, no windows, signs, fire escapes, lighting gradients or perspective. Preserve characteristic color and material pattern. Target 128 or 256 px after review. Do not insert generated image directly as surveyed facade or approved asset."
+  },
+  {
+    "building_id": "bin:1005269",
+    "edge_index": 1,
+    "status": "blocked_until_reference_visually_verified",
+    "classification_prompt": "Analyze ONLY the target facade in the approved image(s). Return JSON observations: archetype, visible story count including ground floor, ground floor arrangement, window bays per story, masonry and trim colors, cornice, roof silhouette, fire escape presence and windows/landings served. Distinguish unknown/occluded from absent. Do not infer rear or party walls. Do not invent floor plans or egress. Preserve source image IDs and confidence per claim. Dimensions are external survey values.",
+    "render_prompt": "Produce a straight-on orthographic architectural elevation of ONLY the approved target facade. Survey edge width 2.368 m and building roof height 16.785 m. Match the observed story and bay rhythms, masonry, window geometry, ground-level openings, cornice and documented fire escapes. Restrained early-2000s low-poly game art, original texture interpretation, neutral diffuse light. No perspective, transient people or cars, neighboring structures, fake signage, or invented details behind occlusions. No shadows spanning separate surfaces. This is a concept reference, not a survey, mesh, or automatically approved texture.",
+    "texture_prompt": "Make a flat tileable diffuse material sample ONLY from the approved masonry/trim design; orthographic, no windows, signs, fire escapes, lighting gradients or perspective. Preserve characteristic color and material pattern. Target 128 or 256 px after review. Do not insert generated image directly as surveyed facade or approved asset."
+  }
+]

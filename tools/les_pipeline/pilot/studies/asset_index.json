@@ -1,0 +1,122 @@
+{
+  "schema_version": "0.1-draft",
+  "assets": [
+    {
+      "asset_id": "nyc_bin_1005273",
+      "building_id": "bin:1005273",
+      "path": "nyc_bin_1005273_study.glb",
+      "source_model": "nyc_bin_1005273_study.blend",
+      "position_godot_m": [
+        8.605356728085704,
+        0.0,
+        21.258498871558306
+      ],
+      "height_m": 10.994,
+      "triangles": 512,
+      "sha256": "41e04f9ad37204d8012633ae11a45eaeb44fb0c96c6d340307e2f36d2c0960cb",
+      "status": "hypothetical_facade_study_not_approved",
+      "source": {
+        "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+        "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+        "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+        "attribution": "City of New York, Office of Technology and Innovation",
+        "repository_path": "world/geography/normalized/buildings.geojson"
+      },
+      "texture_source": "original procedural tile"
+    },
+    {
+      "asset_id": "nyc_bin_1005272",
+      "building_id": "bin:1005272",
+      "path": "nyc_bin_1005272_study.glb",
+      "source_model": "nyc_bin_1005272_study.blend",
+      "position_godot_m": [
+        5.618664681853261,
+        0.0,
+        28.435917008326214
+      ],
+      "height_m": 12.479,
+      "triangles": 684,
+      "sha256": "fb31e46aa5c92381f65676008ed26b50e14609b4dbc03a4f5bbf67c9841dfccb",
+      "status": "hypothetical_facade_study_not_approved",
+      "source": {
+        "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+        "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+        "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+        "attribution": "City of New York, Office of Technology and Innovation",
+        "repository_path": "world/geography/normalized/buildings.geojson"
+      },
+      "texture_source": "original procedural tile"
+    },
+    {
+      "asset_id": "nyc_bin_1005271",
+      "building_id": "bin:1005271",
+      "path": "nyc_bin_1005271_study.glb",
+      "source_model": "nyc_bin_1005271_study.blend",
+      "position_godot_m": [
+        5.868459911260288,
+        0.0,
+        35.138278335003996
+      ],
+      "height_m": 12.192,
+      "triangles": 688,
+      "sha256": "c031e54715593b40dd9ad1d795e27e488505fe8343440bf488017e81f0196f60",
+      "status": "hypothetical_facade_study_not_approved",
+      "source": {
+        "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+        "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+        "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+        "attribution": "City of New York, Office of Technology and Innovation",
+        "repository_path": "world/geography/normalized/buildings.geojson"
+      },
+      "texture_source": "original procedural tile"
+    },
+    {
+      "asset_id": "nyc_bin_1005270",
+      "building_id": "bin:1005270",
+      "path": "nyc_bin_1005270_study.glb",
+      "source_model": "nyc_bin_1005270_study.blend",
+      "position_godot_m": [
+        6.9863404020507005,
+        0.0,
+        44.01182006894578
+      ],
+      "height_m": 16.779,
+      "triangles": 880,
+      "sha256": "db55e21d4b42423c3c1c4c08f94cf3fff06c28b5d9e0684953994788f260ceee",
+      "status": "hypothetical_facade_study_not_approved",
+      "source": {
+        "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+        "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+        "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+        "attribution": "City of New York, Office of Technology and Innovation",
+        "repository_path": "world/geography/normalized/buildings.geojson"
+      },
+      "texture_source": "original procedural tile"
+    },
+    {
+      "asset_id": "nyc_bin_1005269",
+      "building_id": "bin:1005269",
+      "path": "nyc_bin_1005269_study.glb",
+      "source_model": "nyc_bin_1005269_study.blend",
+      "position_godot_m": [
+        -0.6780109585961327,
+        0.0,
+        49.64920474394239
+      ],
+      "height_m": 16.785,
+      "triangles": 1136,
+      "sha256": "6b291e160b69637aefa6679cd239532a5df540e1671e71c6fc0057fd7c6229ea",
+      "status": "hypothetical_facade_study_not_approved",
+      "source": {
+        "source_url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+        "retrieved_at": "2026-12-13T19:34:22.785274+00:00",
+        "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+        "attribution": "City of New York, Office of Technology and Innovation",
+        "repository_path": "world/geography/normalized/buildings.geojson"
+      },
+      "texture_source": "original procedural tile"
+    }
+  ],
+  "coordinate_convention": "GLB local +X east +Y up -Z north; world placement applied exactly once",
+  "production_approved": false
+}

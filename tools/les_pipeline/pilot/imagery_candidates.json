@@ -1,0 +1,301 @@
+{
+  "provider": "kartaview",
+  "retrieved_at": "2026-12-21T17:38:36.259380+00:00",
+  "radius_m": 100,
+  "coverage_verified": false,
+  "buildings": [
+    {
+      "building_id": "bin:1005273",
+      "api_results": 9,
+      "truncated": false,
+      "candidates": [
+        {
+          "provider": "kartaview",
+          "photo_id": "2481485305",
+          "sequence_id": "10078425",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481485305",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzg0MjVfZTgyNTZfNjcxNzdiYWE2MDA4ZC5qcGc",
+          "captured_at": "2024-10-09 18:58:56.000",
+          "camera_wgs84": [
+            -73.990792,
+            40.718113
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 21.63,
+          "distance_m": 58.75,
+          "bearing_to_building_deg": 109.01,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        },
+        {
+          "provider": "kartaview",
+          "photo_id": "2481341465",
+          "sequence_id": "10078217",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481341465",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzgyMTdfOGE1ODlfNjcxNzY5YTdkN2M1Yi5qcGc",
+          "captured_at": "2024-10-13 15:36:20.000",
+          "camera_wgs84": [
+            -73.990948,
+            40.718223
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 200.46,
+          "distance_m": 75.52,
+          "bearing_to_building_deg": 114.54,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        }
+      ],
+      "status": "needs_visual_review"
+    },
+    {
+      "building_id": "bin:1005272",
+      "api_results": 9,
+      "truncated": false,
+      "candidates": [
+        {
+          "provider": "kartaview",
+          "photo_id": "2481483913",
+          "sequence_id": "10078425",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481483913",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzg0MjVfMmFhZjVfNjcxNzdiYTlhZGYzYS5qcGc",
+          "captured_at": "2024-10-09 18:58:55.000",
+          "camera_wgs84": [
+            -73.99082,
+            40.718058
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 21.1,
+          "distance_m": 58.53,
+          "bearing_to_building_deg": 110.2,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        },
+        {
+          "provider": "kartaview",
+          "photo_id": "2481341465",
+          "sequence_id": "10078217",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481341465",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzgyMTdfOGE1ODlfNjcxNzY5YTdkN2M1Yi5qcGc",
+          "captured_at": "2024-10-13 15:36:20.000",
+          "camera_wgs84": [
+            -73.990948,
+            40.718223
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 200.46,
+          "distance_m": 76.19,
+          "bearing_to_building_deg": 120.4,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        }
+      ],
+      "status": "needs_visual_review"
+    },
+    {
+      "building_id": "bin:1005271",
+      "api_results": 9,
+      "truncated": false,
+      "candidates": [
+        {
+          "provider": "kartaview",
+          "photo_id": "2481483833",
+          "sequence_id": "10078425",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481483833",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzg0MjVfYTRlMThfNjcxNzdiYTk1MTMyZS5qcGc",
+          "captured_at": "2024-10-09 18:58:53.000",
+          "camera_wgs84": [
+            -73.990852,
+            40.717997
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 21.68,
+          "distance_m": 61.28,
+          "bearing_to_building_deg": 109.19,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        },
+        {
+          "provider": "kartaview",
+          "photo_id": "2481341465",
+          "sequence_id": "10078217",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481341465",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzgyMTdfOGE1ODlfNjcxNzY5YTdkN2M1Yi5qcGc",
+          "captured_at": "2024-10-13 15:36:20.000",
+          "camera_wgs84": [
+            -73.990948,
+            40.718223
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 200.46,
+          "distance_m": 80.0,
+          "bearing_to_building_deg": 124.46,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        }
+      ],
+      "status": "needs_visual_review"
+    },
+    {
+      "building_id": "bin:1005270",
+      "api_results": 9,
+      "truncated": false,
+      "candidates": [
+        {
+          "provider": "kartaview",
+          "photo_id": "2481485257",
+          "sequence_id": "10078425",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481485257",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzg0MjVfYTIyYzRfNjcxNzdiYTkyZTQzMS5qcGc",
+          "captured_at": "2024-10-09 18:58:51.000",
+          "camera_wgs84": [
+            -73.990882,
+            40.717933
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 19.56,
+          "distance_m": 65.3,
+          "bearing_to_building_deg": 109.6,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        },
+        {
+          "provider": "kartaview",
+          "photo_id": "2481341465",
+          "sequence_id": "10078217",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481341465",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzgyMTdfOGE1ODlfNjcxNzY5YTdkN2M1Yi5qcGc",
+          "captured_at": "2024-10-13 15:36:20.000",
+          "camera_wgs84": [
+            -73.990948,
+            40.718223
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 200.46,
+          "distance_m": 86.21,
+          "bearing_to_building_deg": 128.91,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        }
+      ],
+      "status": "needs_visual_review"
+    },
+    {
+      "building_id": "bin:1005269",
+      "api_results": 9,
+      "truncated": false,
+      "candidates": [
+        {
+          "provider": "kartaview",
+          "photo_id": "2481483417",
+          "sequence_id": "10078425",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481483417",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzg0MjVfMmZlNWZfNjcxNzdiYTE3MTVhZi5qcGc",
+          "captured_at": "2024-10-09 18:58:49.000",
+          "camera_wgs84": [
+            -73.99091,
+            40.71787
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 18.62,
+          "distance_m": 59.87,
+          "bearing_to_building_deg": 110.07,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        },
+        {
+          "provider": "kartaview",
+          "photo_id": "2481341449",
+          "sequence_id": "10078217",
+          "source_url": "https://api.kartaview.org/2.0/photo/2481341449",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNC8xMC8yMi93cmFwcGVkX3Byb2MvMTAwNzgyMTdfMWE2N2ZfNjcxNzY5YTg4ZjMyNi5qcGc",
+          "captured_at": "2024-10-13 15:36:24.000",
+          "camera_wgs84": [
+            -73.991038,
+            40.718038
+          ],
+          "projection": "SPHERE",
+          "heading_deg": 200.75,
+          "distance_m": 77.65,
+          "bearing_to_building_deg": 120.34,
+          "heading_error_deg": null,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        },
+        {
+          "provider": "kartaview",
+          "photo_id": "362404457",
+          "sequence_id": "1342685",
+          "source_url": "https://api.kartaview.org/2.0/photo/362404457",
+          "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTEub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8yLzIwL3Byb2MvMTM0MjY4NV80ZDExMV8xMjIwLmpwZw",
+          "captured_at": "2019-02-19 21:13:01.000",
+          "camera_wgs84": [
+            -73.991133,
+            40.718002
+          ],
+          "projection": "PLANE",
+          "heading_deg": 179.0,
+          "distance_m": 82.88,
+          "bearing_to_building_deg": 115.15,
+          "heading_error_deg": 63.85,
+          "license": "CC-BY-SA-4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "terms_url": "https://kartaview.org/terms",
+          "attribution": "Grab and KartaView contributors; individual contributor pending",
+          "review_status": "candidate_not_visually_verified",
+          "release_status": "blocked_pending_attribution_and_review"
+        }
+      ],
+      "status": "needs_visual_review"
+    }
+  ]
+}
