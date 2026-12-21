@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="wall"]
+albedo_color = Color(0.72, 0.24, 0.2, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.93, 0.72, 0.25, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="dark"]
+albedo_color = Color(0.12, 0.13, 0.16, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="body"]
+material = SubResource("wall")
+size = Vector3(8, 13.3, 14)
+
+[sub_resource type="BoxMesh" id="shop"]
+material = SubResource("dark")
+size = Vector3(7, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="awning"]
+material = SubResource("gold")
+size = Vector3(7.2, 0.5, 1.1)
+
+[sub_resource type="BoxMesh" id="bay"]
+material = SubResource("gold")
+size = Vector3(5.6, 8, 0.3)
+
+[sub_resource type="BoxMesh" id="pane"]
+material = SubResource("dark")
+size = Vector3(5, 7.4, 0.3)
+
+[node name="HeroSlot04" type="Node3D"]
+editor_description = "SYNTHETIC hand-authored hero. Origin: frontage midpoint at ground, front +Z."
+
+[node name="Body" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.65, -7)
+mesh = SubResource("body")
+
+[node name="Shop" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+mesh = SubResource("shop")
+
+[node name="Awning" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.25, 0.55)
+mesh = SubResource("awning")
+
+[node name="Bay" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.2, 0.05)
+mesh = SubResource("bay")
+
+[node name="Pane" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.2, 0.1)
+mesh = SubResource("pane")
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.25, 1.12)
+text = "AUTHORED HERO"
+font_size = 64
+outline_size = 0
+pixel_size = 0.006

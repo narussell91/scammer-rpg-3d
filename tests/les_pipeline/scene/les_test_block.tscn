@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/les_pipeline/scene/les_test_block.gd" id="1"]
+[ext_resource type="Script" path="res://systems/les_pipeline/les_block_loader.gd" id="2"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.58, 0.65, 0.7, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.78, 0.8, 0.82, 1)
+ambient_light_energy = 0.62
+
+[sub_resource type="StandardMaterial3D" id="asphalt"]
+albedo_color = Color(0.33, 0.34, 0.35, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="ground"]
+material = SubResource("asphalt")
+size = Vector3(120, 0.2, 120)
+
+[sub_resource type="BoxShape3D" id="ground_shape"]
+size = Vector3(120, 0.2, 120)
+
+[node name="LesTestBlock" type="Node3D"]
+script = ExtResource("1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, 80, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 120.0
+
+[node name="Ground" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.1, 0)
+collision_mask = 0
+
+[node name="Mesh" type="MeshInstance3D" parent="Ground"]
+mesh = SubResource("ground")
+
+[node name="Shape" type="CollisionShape3D" parent="Ground"]
+shape = SubResource("ground_shape")
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+position = Vector3(12, 0.1, 10)
+
+[node name="Buildings" type="Node3D" parent="."]
+script = ExtResource("2")
+manifest_path = "res://tests/les_pipeline/fixtures/synthetic_block_01.json"
+overrides_path = "res://tests/les_pipeline/fixtures/authored_overrides.json"
+load_on_ready = false
+
+[node name="InspectionCamera" type="Camera3D" parent="."]
+
+[node name="Panel" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="Panel"]
+offset_left = 16.0
+offset_top = 12.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6

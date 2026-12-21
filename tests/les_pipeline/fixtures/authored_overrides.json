@@ -1,0 +1,8 @@
+{
+  "schema": "les-authored-overrides",
+  "schema_version": "0.1.0",
+  "overrides": [
+    { "building_id": "syn:slot_04", "scope": "building", "scene": "authored/hero_slot_04.tscn", "enabled": true, "note": "Hand-authored stand-in for a hero building." },
+    { "building_id": "syn:slot_05", "scope": "storefront", "slot_id": "dudleys", "scene": "res://assets/models/businesses/dudleys.glb", "enabled": true, "note": "Existing project storefront, used read-only on a synthetic wall." }
+  ]
+}

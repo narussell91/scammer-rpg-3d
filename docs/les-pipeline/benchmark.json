@@ -1,0 +1,46 @@
+{
+  "buildings": 40,
+  "godot": "4.8-stable (official)",
+  "gpu": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "independent": {
+    "buffer_mb": 6.22,
+    "draw_calls_max": 620,
+    "draw_calls_median": 341,
+    "primitives_max": 14082,
+    "primitives_median": 7200,
+    "texture_mb": 8.54
+  },
+  "independent_culled_at_90m": {
+    "buffer_mb": 6.22,
+    "draw_calls_max": 405,
+    "draw_calls_median": 331,
+    "primitives_max": 8188,
+    "primitives_median": 7200,
+    "texture_mb": 8.54
+  },
+  "load_ms": {
+    "unvalidated": 9.025,
+    "validated": 14.5102
+  },
+  "merged_per_block_by_material": {
+    "buffer_mb": 7.07,
+    "draw_calls_max": 241,
+    "draw_calls_median": 163,
+    "primitives_max": 14400,
+    "primitives_median": 9078,
+    "texture_mb": 8.54
+  },
+  "merged_per_block_single_material": {
+    "buffer_mb": 7.07,
+    "draw_calls_max": 31,
+    "draw_calls_median": 24,
+    "primitives_max": 14400,
+    "primitives_median": 10800,
+    "texture_mb": 8.54
+  },
+  "note": "Synthetic buildings are simpler than real ones will be. Compare rows, do not read them as a budget.",
+  "streaming": {
+    "released_kb": 1037,
+    "reload_one_block_ms": 12.499
+  }
+}

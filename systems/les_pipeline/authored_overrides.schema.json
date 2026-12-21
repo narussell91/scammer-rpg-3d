@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "les-authored-overrides-0.1.0",
+  "title": "LES authored overrides",
+  "description": "Hand-made assets that take precedence over generated ones. Owned by artists. Generators must never write this file.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "schema_version", "overrides"],
+  "properties": {
+    "schema": { "const": "les-authored-overrides" },
+    "schema_version": { "type": "string", "pattern": "^0\\.1\\.[0-9]+$" },
+    "overrides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["building_id", "scope", "scene", "enabled"],
+        "properties": {
+          "building_id": { "type": "string", "pattern": "^(bin:[1-5][0-9]{6}|syn:[a-z0-9_]{1,40})$" },
+          "scope": { "enum": ["building", "storefront"] },
+          "slot_id": { "type": "string", "pattern": "^[a-z0-9_]{1,40}$" },
+          "scene": { "type": "string", "pattern": "^[^\\\\]+\\.(glb|tscn|scn)$" },
+          "enabled": { "type": "boolean" },
+          "note": { "type": "string" }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "scope": { "const": "storefront" } } },
+            "then": { "required": ["slot_id"] }
+          }
+        ]
+      }
+    }
+  }
+}

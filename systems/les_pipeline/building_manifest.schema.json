@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "les-building-manifest-0.1.0",
+  "title": "LES building manifest",
+  "description": "One block or batch of buildings. PROPOSED, not final: see docs/les-pipeline/asset-contract.md. Only keywords implemented by systems/les_pipeline/les_schema.gd may be used here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "schema_version", "manifest_id", "synthetic", "generator", "frame", "references", "buildings"],
+  "properties": {
+    "schema": { "const": "les-building-manifest" },
+    "schema_version": { "type": "string", "pattern": "^0\\.1\\.[0-9]+$" },
+    "manifest_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+    "synthetic": { "type": "boolean", "description": "True only for test fixtures. Synthetic manifests may not use bin: ids; real manifests may not use syn: ids." },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "seed": { "type": "integer" },
+        "source_commit": { "type": "string" }
+      }
+    },
+    "frame": {
+      "type": "object",
+      "description": "Must equal world/geography/WORLD_ORIGIN.json.",
+      "additionalProperties": false,
+      "required": ["frame_id", "crs_epsg", "origin_easting_m", "origin_northing_m"],
+      "properties": {
+        "frame_id": { "type": "string", "minLength": 1 },
+        "crs_epsg": { "type": "string", "pattern": "^EPSG:[0-9]+$" },
+        "origin_easting_m": { "type": "number" },
+        "origin_northing_m": { "type": "number" }
+      }
+    },
+    "references": { "type": "array", "items": { "$ref": "#/$defs/reference" } },
+    "buildings": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/building" } },
+    "x_upstream": { "type": "object", "description": "Free-form upstream data. Ignored downstream." }
+  },
+  "$defs": {
+    "confidence": { "enum": ["verified", "high", "medium", "low", "unknown"] },
+    "point2": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref_id", "kind", "source", "license", "retrieved_at", "used_for"],
+      "properties": {
+        "ref_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$" },
+        "kind": { "enum": ["open_data", "owner_photo", "licensed_photo", "field_note", "generated_concept", "synthetic"] },
+        "source": { "type": "string", "minLength": 1, "description": "URL, repository path or a plain description of the source." },
+        "license": { "type": "string", "minLength": 1 },
+        "retrieved_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "used_for": { "type": "array", "minItems": 1, "items": { "enum": ["footprint", "height", "facade", "storefront", "texture", "fire_escape", "identity"] } },
+        "note": { "type": "string" }
+      }
+    },
+    "building": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["building_id", "tier", "archetype", "geo", "placement", "footprint_en_m", "frontage_edges", "edges", "dimensions", "fire_escape_status", "fire_escapes", "storefront_slots", "asset", "collision", "confidence", "reference_ids", "verification_status"],
+      "properties": {
+        "building_id": { "type": "string", "pattern": "^(bin:[1-5][0-9]{6}|syn:[a-z0-9_]{1,40})$" },
+        "bbl": { "type": "string", "pattern": "^[1-5][0-9]{9}$" },
+        "name": { "type": "string" },
+        "address": { "type": "string" },
+        "tier": { "type": "integer", "enum": [1, 2, 3] },
+        "archetype": { "enum": ["corner_mixed_use", "midblock_mixed_use", "narrow_tenement", "residential_tenement", "commercial_loft", "exception"] },
+        "geo": {
+          "type": "object",
+          "description": "Cross-check only. The scene is placed from `placement`.",
+          "additionalProperties": false,
+          "required": ["anchor_lonlat"],
+          "properties": {
+            "anchor_lonlat": { "$ref": "#/$defs/point2" },
+            "ground_elevation_navd88_ft": { "type": "number" }
+          }
+        },
+        "placement": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["anchor_en_m", "base_elevation_m", "front_bearing_deg"],
+          "properties": {
+            "anchor_en_m": { "$ref": "#/$defs/point2", "description": "Frontage midpoint at ground: metres east, north of the frame origin." },
+            "base_elevation_m": { "type": "number", "minimum": -20, "maximum": 20 },
+            "front_bearing_deg": { "type": "number", "minimum": 0, "exclusiveMaximum": 360, "description": "Compass bearing the front faces. 0 north, 90 east." }
+          }
+        },
+        "footprint_en_m": { "type": "array", "minItems": 3, "maxItems": 256, "items": { "$ref": "#/$defs/point2" }, "description": "Outer ring, counter-clockwise with north up, not closed. Edge i runs from vertex i to i+1." },
+        "frontage_edges": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 0 }, "description": "Consecutive edge indices that make up the primary frontage." },
+        "edges": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["index", "condition", "max_projection_m"],
+            "properties": {
+              "index": { "type": "integer", "minimum": 0 },
+              "condition": { "enum": ["street", "party", "exposed", "courtyard"] },
+              "street_name": { "type": "string" },
+              "neighbor_id": { "type": "string" },
+              "max_projection_m": { "type": "number", "minimum": 0, "maximum": 3, "description": "Furthest any geometry may extend beyond this edge: cornice, awning, fire escape." }
+            }
+          }
+        },
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["width_m", "depth_m", "roof_height_m", "rooftop_allowance_m"],
+          "properties": {
+            "width_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 200 },
+            "depth_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 200 },
+            "roof_height_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 400 },
+            "rooftop_allowance_m": { "type": "number", "minimum": 0, "maximum": 15, "description": "Parapet, bulkhead or tank height permitted above the roof." },
+            "floors": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "fire_escape_status": { "enum": ["referenced", "none_observed", "unknown"] },
+        "fire_escapes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["node", "edge_index", "reference_ids", "confidence"],
+            "properties": {
+              "node": { "type": "string", "pattern": "^fire_escape_[a-z0-9_]+$" },
+              "edge_index": { "type": "integer", "minimum": 0 },
+              "reference_ids": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+              "confidence": { "$ref": "#/$defs/confidence" }
+            }
+          }
+        },
+        "storefront_slots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slot_id", "edge_index", "anchor_en_m", "width_m", "height_m"],
+            "properties": {
+              "slot_id": { "type": "string", "pattern": "^[a-z0-9_]{1,40}$", "description": "business_id when one exists. The GLB node is storefront_<slot_id>." },
+              "edge_index": { "type": "integer", "minimum": 0 },
+              "anchor_en_m": { "$ref": "#/$defs/point2" },
+              "width_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 60 },
+              "height_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 10 }
+            }
+          }
+        },
+        "asset": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["model", "origin", "front", "triangle_count", "materials"],
+          "properties": {
+            "model": { "type": "string", "pattern": "^[^\\\\]+\\.glb$", "description": "Relative to the manifest file, or res://." },
+            "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+            "origin": { "const": "frontage_midpoint_ground" },
+            "front": { "const": "+Z" },
+            "triangle_count": { "type": "integer", "minimum": 1 },
+            "triangle_budget": { "type": "integer", "minimum": 1 },
+            "source_blend": { "type": "string" },
+            "materials": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["name", "textured"],
+                "properties": {
+                  "name": { "type": "string", "minLength": 1 },
+                  "textured": { "type": "boolean" },
+                  "shared_key": { "type": "string", "description": "Same key means the same material across buildings." }
+                }
+              }
+            }
+          }
+        },
+        "collision": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode"],
+          "properties": {
+            "mode": { "enum": ["footprint_extrusion", "asset_mesh"], "description": "asset_mesh requires a GLB node whose name ends in -colonly." }
+          }
+        },
+        "confidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["footprint", "height", "facade", "storefront"],
+          "properties": {
+            "footprint": { "$ref": "#/$defs/confidence" },
+            "height": { "$ref": "#/$defs/confidence" },
+            "facade": { "$ref": "#/$defs/confidence" },
+            "storefront": { "$ref": "#/$defs/confidence" }
+          }
+        },
+        "reference_ids": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+        "verification_status": { "enum": ["generated", "runtime_validated", "owner_approved"] },
+        "x_upstream": { "type": "object" }
+      }
+    }
+  }
+}

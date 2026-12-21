@@ -1,0 +1,168 @@
+{
+ "schema": "les-building-manifest",
+ "schema_version": "0.1.0",
+ "manifest_id": "synthetic_slot_02_replacement",
+ "synthetic": true,
+ "generator": {
+  "name": "tools/les_pipeline/build_fixtures.py",
+  "version": "1",
+  "seed": 0
+ },
+ "frame": {
+  "frame_id": "les-epsg32118-broome-orchard",
+  "crs_epsg": "EPSG:32118",
+  "origin_easting_m": 300825.0933676973,
+  "origin_northing_m": 61237.991249071536
+ },
+ "references": [
+  {
+   "ref_id": "syn_facade",
+   "kind": "synthetic",
+   "source": "Invented for testing. Not a real building.",
+   "license": "Project-owned",
+   "retrieved_at": "2026-12-21",
+   "used_for": [
+    "footprint",
+    "height",
+    "facade",
+    "storefront",
+    "fire_escape"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "building_id": "syn:slot_02",
+   "name": "SYNTHETIC slot_02",
+   "tier": 1,
+   "archetype": "midblock_mixed_use",
+   "geo": {
+    "anchor_lonlat": [
+     -73.990250667,
+     40.718239718
+    ]
+   },
+   "placement": {
+    "anchor_en_m": [
+     -1.3504,
+     11.9256
+    ],
+    "base_elevation_m": 0.0,
+    "front_bearing_deg": 111.3
+   },
+   "footprint_en_m": [
+    [
+     -2.7307,
+     8.3852
+    ],
+    [
+     0.03,
+     15.4661
+    ],
+    [
+     -16.7405,
+     22.0046
+    ],
+    [
+     -19.5012,
+     14.9237
+    ]
+   ],
+   "frontage_edges": [
+    0
+   ],
+   "edges": [
+    {
+     "index": 0,
+     "condition": "street",
+     "max_projection_m": 0.4,
+     "street_name": "SYNTHETIC ST"
+    },
+    {
+     "index": 1,
+     "condition": "party",
+     "max_projection_m": 0.0,
+     "neighbor_id": "syn:slot_03"
+    },
+    {
+     "index": 2,
+     "condition": "exposed",
+     "max_projection_m": 0.1
+    },
+    {
+     "index": 3,
+     "condition": "party",
+     "max_projection_m": 0.0,
+     "neighbor_id": "syn:slot_01"
+    }
+   ],
+   "dimensions": {
+    "width_m": 7.6,
+    "depth_m": 18.0,
+    "roof_height_m": 19.5,
+    "rooftop_allowance_m": 0.3,
+    "floors": 6
+   },
+   "fire_escape_status": "none_observed",
+   "fire_escapes": [],
+   "storefront_slots": [
+    {
+     "slot_id": "slot_02",
+     "edge_index": 0,
+     "anchor_en_m": [
+      -1.3504,
+      11.9256
+     ],
+     "width_m": 6.6,
+     "height_m": 3.7
+    }
+   ],
+   "asset": {
+    "model": "models/syn_slot_02_alt.glb",
+    "sha256": "341d9d95eb08c9781f3e976c52c3ab704ec613849d892dc06c58da4d66a1439d",
+    "origin": "frontage_midpoint_ground",
+    "front": "+Z",
+    "triangle_count": 158,
+    "materials": [
+     {
+      "name": "les_brick_slot_02",
+      "textured": true
+     },
+     {
+      "name": "les_glass",
+      "textured": false,
+      "shared_key": "les_glass"
+     },
+     {
+      "name": "les_roof",
+      "textured": false,
+      "shared_key": "les_roof"
+     },
+     {
+      "name": "les_shop_generic",
+      "textured": false,
+      "shared_key": "les_shop_generic"
+     },
+     {
+      "name": "les_trim",
+      "textured": false,
+      "shared_key": "les_trim"
+     }
+    ]
+   },
+   "collision": {
+    "mode": "footprint_extrusion"
+   },
+   "confidence": {
+    "footprint": "unknown",
+    "height": "unknown",
+    "facade": "unknown",
+    "storefront": "unknown"
+   },
+   "reference_ids": [
+    "syn_facade"
+   ],
+   "verification_status": "generated"
+  }
+ ]
+}
