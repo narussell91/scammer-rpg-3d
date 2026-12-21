@@ -1,0 +1,45 @@
+name: LES Mapillary metadata pilot
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/les-asset-pipeline-upstream
+    paths:
+      - .github/workflows/les-mapillary-pilot.yml
+permissions:
+  contents: read
+concurrency:
+  group: les-mapillary-metadata-pilot
+  cancel-in-progress: false
+jobs:
+  coverage:
+    # The branch-only push is a one-time opt-in, approved by the owner.
+    # Default branch is intentionally untouched; workflow_dispatch becomes
+    # available only if the owner eventually merges this workflow.
+    if: >-
+      github.repository == 'narussell91/scammer-rpg-3d' &&
+      github.ref == 'refs/heads/feature/les-asset-pipeline-upstream' &&
+      (github.event_name == 'workflow_dispatch' ||
+       github.event.head_commit.message == 'Run approved LES Mapillary metadata pilot once')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact run revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Unit tests without secrets
+        working-directory: tools/les_pipeline
+        run: python3 -m unittest -v test_mapillary_probe.py
+      - name: Query Mapillary metadata (no image download or Gemini)
+        env:
+          MAPILLARY_ACCESS_TOKEN: ${{ secrets.MAPILLARY_ACCESS_TOKEN }}
+        run: |
+          python3 tools/les_pipeline/mapillary_probe.py --manifest tools/les_pipeline/contract_pilot/manifest.json --out "${RUNNER_TEMP}/les-coverage"
+      - name: Upload sanitized candidate report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: les-mapillary-metadata-report
+          path: ${{ runner.temp }}/les-coverage/
+          retention-days: 7
+          if-no-files-found: error
