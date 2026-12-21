@@ -1,0 +1,32 @@
+name: LES KartaView reference pilot
+on:
+  push:
+    branches:
+      - feature/les-asset-pipeline-upstream
+    paths:
+      - .github/workflows/les-kartaview-pilot.yml
+permissions:
+  contents: read
+jobs:
+  references:
+    if: >-
+      github.repository == 'narussell91/scammer-rpg-3d' &&
+      github.event.head_commit.message == 'Run bounded LES KartaView reference pilot once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Test adapter
+        working-directory: tools/les_pipeline
+        run: python3 -m unittest -v test_kartaview_adapter.py
+      - name: Retrieve public candidate imagery without secrets
+        run: python3 tools/les_pipeline/kartaview_adapter.py --out "${RUNNER_TEMP}/les-kartaview" --manifest tools/les_pipeline/contract_pilot/manifest.json
+      - name: Upload attributed references and diagnostics
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: les-kartaview-review
+          path: ${{ runner.temp }}/les-kartaview/
+          retention-days: 7
+          if-no-files-found: error
