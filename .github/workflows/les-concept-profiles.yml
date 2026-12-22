@@ -1,0 +1,26 @@
+name: LES concept profile extraction pilot
+on:
+  push:
+    branches: [feature/les-asset-pipeline-upstream]
+    paths: [.github/workflows/les-concept-profiles.yml]
+permissions:
+  contents: read
+jobs:
+  extract:
+    if: github.repository == 'narussell91/scammer-rpg-3d' && github.event.head_commit.message == 'Extract original LES concept profiles once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Extract concept profiles
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/les_pipeline/concept_profiles.py --out "${RUNNER_TEMP}/les-concept-profiles"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: les-concept-profiles
+          path: ${{ runner.temp }}/les-concept-profiles/
+          retention-days: 7
+          if-no-files-found: error
