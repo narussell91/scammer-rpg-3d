@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "units": "normalized height and outward projection",
+  "profiles": {
+    "square": [
+      [
+        0,
+        0
+      ],
+      [
+        0.12,
+        1
+      ],
+      [
+        0.88,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "stepped": [
+      [
+        0,
+        0
+      ],
+      [
+        0.18,
+        0.35
+      ],
+      [
+        0.18,
+        0.65
+      ],
+      [
+        0.55,
+        0.65
+      ],
+      [
+        0.55,
+        1
+      ],
+      [
+        0.85,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "crown": [
+      [
+        0,
+        0
+      ],
+      [
+        0.12,
+        0.35
+      ],
+      [
+        0.25,
+        0.35
+      ],
+      [
+        0.42,
+        0.65
+      ],
+      [
+        0.6,
+        0.82
+      ],
+      [
+        0.74,
+        1
+      ],
+      [
+        0.88,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "ogee": [
+      [
+        0,
+        0
+      ],
+      [
+        0.12,
+        0.24
+      ],
+      [
+        0.32,
+        0.28
+      ],
+      [
+        0.52,
+        0.65
+      ],
+      [
+        0.72,
+        0.94
+      ],
+      [
+        0.86,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "beveled": [
+      [
+        0,
+        0
+      ],
+      [
+        0.22,
+        1
+      ],
+      [
+        0.78,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "lip": [
+      [
+        0,
+        0
+      ],
+      [
+        0.18,
+        0.4
+      ],
+      [
+        0.35,
+        1
+      ],
+      [
+        0.8,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "double_band": [
+      [
+        0,
+        0
+      ],
+      [
+        0.12,
+        0.9
+      ],
+      [
+        0.35,
+        0.9
+      ],
+      [
+        0.45,
+        0.25
+      ],
+      [
+        0.55,
+        0.25
+      ],
+      [
+        0.65,
+        1
+      ],
+      [
+        0.87,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "cornices": {
+    "restrained": {
+      "profile": "stepped",
+      "height": 0.3,
+      "depth": 0.15,
+      "frieze_height": 0.15,
+      "brackets": 0,
+      "dentils": false,
+      "material": "stone",
+      "overhang": 0.06
+    },
+    "italianate": {
+      "profile": "crown",
+      "height": 0.25,
+      "depth": 0.245,
+      "frieze_height": 0.34,
+      "brackets": 4,
+      "dentils": true,
+      "material": "wood",
+      "overhang": 0.18
+    },
+    "neo_grec": {
+      "profile": "double_band",
+      "height": 0.25,
+      "depth": 0.245,
+      "frieze_height": 0.32,
+      "brackets": 5,
+      "dentils": true,
+      "material": "gray",
+      "overhang": 0.2
+    },
+    "commercial": {
+      "profile": "square",
+      "height": 0.23,
+      "depth": 0.18,
+      "frieze_height": 0.22,
+      "brackets": 3,
+      "dentils": false,
+      "material": "black",
+      "overhang": 0.12
+    },
+    "masonry_parapet": {
+      "profile": "beveled",
+      "height": 0.15,
+      "depth": 0.12,
+      "frieze_height": 0.13,
+      "brackets": 0,
+      "dentils": false,
+      "material": "stone",
+      "overhang": 0.03
+    }
+  },
+  "window_heads": {
+    "plain": {
+      "profile": "beveled",
+      "height": 0.12,
+      "depth": 0.12,
+      "extension": 0.1,
+      "shape": "flat"
+    },
+    "layered": {
+      "profile": "stepped",
+      "height": 0.19,
+      "depth": 0.21,
+      "extension": 0.14,
+      "shape": "flat"
+    },
+    "segmental": {
+      "profile": "lip",
+      "height": 0.115,
+      "depth": 0.18,
+      "extension": 0.12,
+      "shape": "segmental"
+    },
+    "pediment": {
+      "profile": "lip",
+      "height": 0.12,
+      "depth": 0.19,
+      "extension": 0.15,
+      "shape": "pediment"
+    }
+  },
+  "sills": {
+    "slab": {
+      "profile": "beveled",
+      "height": 0.11,
+      "depth": 0.15,
+      "extension": 0.1,
+      "corbels": false
+    },
+    "ornate": {
+      "profile": "lip",
+      "height": 0.13,
+      "depth": 0.21,
+      "extension": 0.14,
+      "corbels": true
+    },
+    "heavy": {
+      "profile": "stepped",
+      "height": 0.16,
+      "depth": 0.2,
+      "extension": 0.12,
+      "corbels": false
+    }
+  },
+  "surrounds": {
+    "minimal": {
+      "width": 0.055,
+      "depth": 0.06
+    },
+    "stone": {
+      "width": 0.095,
+      "depth": 0.14
+    },
+    "layered": {
+      "width": 0.105,
+      "depth": 0.18
+    }
+  },
+  "archetypes": {
+    "restrained_masonry": {
+      "cornice": [
+        "restrained",
+        "commercial"
+      ],
+      "window_head": [
+        "plain",
+        "layered"
+      ],
+      "sill": [
+        "slab",
+        "heavy"
+      ],
+      "surround": [
+        "minimal",
+        "stone"
+      ],
+      "stringcourse": "none"
+    },
+    "ornate_light_masonry": {
+      "cornice": [
+        "italianate",
+        "neo_grec"
+      ],
+      "window_head": [
+        "layered",
+        "segmental"
+      ],
+      "sill": [
+        "ornate",
+        "heavy"
+      ],
+      "surround": [
+        "layered",
+        "stone"
+      ],
+      "stringcourse": "base"
+    },
+    "brick_ornate": {
+      "cornice": [
+        "neo_grec",
+        "italianate",
+        "commercial"
+      ],
+      "window_head": [
+        "segmental",
+        "pediment",
+        "layered"
+      ],
+      "sill": [
+        "slab",
+        "ornate",
+        "heavy"
+      ],
+      "surround": [
+        "stone",
+        "layered"
+      ],
+      "stringcourse": "base"
+    },
+    "brick_parapet": {
+      "cornice": [
+        "masonry_parapet"
+      ],
+      "window_head": [
+        "plain",
+        "layered"
+      ],
+      "sill": [
+        "slab",
+        "heavy"
+      ],
+      "surround": [
+        "minimal",
+        "stone"
+      ],
+      "stringcourse": "none"
+    }
+  },
+  "pilot": {
+    "bin:1005273": {
+      "archetype": "restrained_masonry",
+      "cornice": "restrained",
+      "window_head": "plain",
+      "sill": "slab",
+      "surround": "minimal"
+    },
+    "bin:1005272": {
+      "archetype": "ornate_light_masonry",
+      "cornice": "italianate",
+      "window_head": "layered",
+      "sill": "ornate",
+      "surround": "layered"
+    },
+    "bin:1005271": {
+      "archetype": "brick_parapet",
+      "cornice": "masonry_parapet",
+      "window_head": "plain",
+      "sill": "heavy",
+      "surround": "minimal"
+    },
+    "bin:1005270": {
+      "archetype": "brick_ornate",
+      "cornice": "neo_grec",
+      "window_head": "segmental",
+      "sill": "ornate",
+      "surround": "stone"
+    },
+    "bin:1005269": {
+      "archetype": "brick_ornate",
+      "cornice": "commercial",
+      "window_head": "layered",
+      "sill": "heavy",
+      "surround": "stone"
+    }
+  }
+}
