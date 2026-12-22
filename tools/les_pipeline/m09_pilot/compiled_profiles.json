@@ -1,0 +1,91 @@
+{
+  "bin:1005273": {
+    "concept_index": 3,
+    "stories": 2,
+    "base": 3.3,
+    "bays": 3,
+    "entry_side": "right",
+    "wall": "tan",
+    "trim": "stone",
+    "shop": "blue",
+    "cornice": "simple",
+    "lintel": "flat",
+    "shop_style": "traditional",
+    "wear": "light",
+    "concept_escape_observation": "visible_front",
+    "placement_evidence": "interpretive assignment, not a parcel observation",
+    "review_overrides": {}
+  },
+  "bin:1005272": {
+    "concept_index": 1,
+    "stories": 3,
+    "base": 3.15,
+    "bays": 3,
+    "entry_side": "left",
+    "wall": "cream",
+    "trim": "stone",
+    "shop": "green",
+    "cornice": "ornate",
+    "lintel": "flat",
+    "shop_style": "traditional",
+    "wear": "light",
+    "concept_escape_observation": "not_visible",
+    "placement_evidence": "interpretive assignment, not a parcel observation",
+    "review_overrides": {}
+  },
+  "bin:1005271": {
+    "concept_index": 4,
+    "stories": 3,
+    "base": 3.0,
+    "bays": 2,
+    "entry_side": "right",
+    "wall": "brown",
+    "trim": "brown",
+    "shop": "wood",
+    "cornice": "parapet",
+    "lintel": "flat",
+    "shop_style": "traditional",
+    "wear": "heavy",
+    "concept_escape_observation": "visible_front",
+    "placement_evidence": "interpretive assignment, not a parcel observation",
+    "review_overrides": {}
+  },
+  "bin:1005270": {
+    "concept_index": 2,
+    "stories": 4,
+    "base": 3.65,
+    "bays": 3,
+    "entry_side": "left",
+    "wall": "red",
+    "trim": "stone",
+    "shop": "gray",
+    "cornice": "ornate",
+    "lintel": "pediment",
+    "shop_style": "divided",
+    "wear": "medium",
+    "concept_escape_observation": "visible_front",
+    "placement_evidence": "interpretive assignment, not a parcel observation",
+    "review_overrides": {
+      "lintel": "pediment"
+    }
+  },
+  "bin:1005269": {
+    "concept_index": 5,
+    "stories": 4,
+    "base": 3.55,
+    "bays": 3,
+    "entry_side": "right",
+    "wall": "red",
+    "trim": "stone",
+    "shop": "black",
+    "cornice": "ornate",
+    "lintel": "flat",
+    "shop_style": "divided",
+    "wear": "light",
+    "concept_escape_observation": "not_visible",
+    "placement_evidence": "interpretive assignment, not a parcel observation",
+    "review_overrides": {
+      "shop": "black"
+    }
+  }
+}

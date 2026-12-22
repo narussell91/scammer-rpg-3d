@@ -1,0 +1,15 @@
+{
+  "triangles": 444,
+  "alpha_mode": "MASK",
+  "alpha_cutoff": 0.5,
+  "texture_size": [
+    128,
+    128
+  ],
+  "production_approved": false,
+  "status": "standalone generic study only",
+  "sha256": "854cd4ed0abca56fefaf9a9d0bcc96d4cf7b9f592053d21765364e09dc037ec2",
+  "width_m": 4.0,
+  "rise_m": 3.0,
+  "levels": 3
+}

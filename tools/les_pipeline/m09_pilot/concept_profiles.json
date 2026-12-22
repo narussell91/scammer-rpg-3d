@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "style_id": "retro_low_poly_game_asset",
+  "style_version": "1.0.0",
+  "model": "gemini-3.1-flash-lite",
+  "source_sha256": "02203a841f6a9230aa0227aa7f9928ac945f8a920a4e65b82eceaa852c6ee133",
+  "source": "original generated concept, not real survey or photo",
+  "production_approved": false,
+  "profiles": [
+    {
+      "index": 1,
+      "stories": 3,
+      "bays": 3,
+      "note": "Classic beige masonry with ornate cornice detail",
+      "wall": "cream",
+      "trim": "stone",
+      "shop": "green",
+      "cornice": "ornate",
+      "lintel": "flat",
+      "base": "traditional",
+      "wear": "light",
+      "escape": "not_visible"
+    },
+    {
+      "index": 2,
+      "stories": 4,
+      "bays": 3,
+      "note": "Standard red brick design with active vertical metalwork",
+      "wall": "red",
+      "trim": "stone",
+      "shop": "gray",
+      "cornice": "ornate",
+      "lintel": "flat",
+      "base": "divided",
+      "wear": "medium",
+      "escape": "visible_front"
+    },
+    {
+      "index": 3,
+      "stories": 3,
+      "bays": 3,
+      "note": "Balanced tan facade with balcony features",
+      "wall": "tan",
+      "trim": "stone",
+      "shop": "blue",
+      "cornice": "simple",
+      "lintel": "flat",
+      "base": "traditional",
+      "wear": "light",
+      "escape": "visible_front"
+    },
+    {
+      "index": 4,
+      "stories": 3,
+      "bays": 3,
+      "note": "Weathered brick appearance with industrial elements",
+      "wall": "brown",
+      "trim": "brown",
+      "shop": "wood",
+      "cornice": "parapet",
+      "lintel": "flat",
+      "base": "traditional",
+      "wear": "heavy",
+      "escape": "visible_front"
+    },
+    {
+      "index": 5,
+      "stories": 3,
+      "bays": 3,
+      "note": "Symmetrical red brick building with simple clean lines",
+      "wall": "red",
+      "trim": "stone",
+      "shop": "gray",
+      "cornice": "ornate",
+      "lintel": "flat",
+      "base": "divided",
+      "wear": "light",
+      "escape": "not_visible"
+    }
+  ],
+  "usage": {
+    "total_tokens": 1821,
+    "total_input_tokens": 1237,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 137
+      },
+      {
+        "modality": "image",
+        "tokens": 1100
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 584,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 1237
+  },
+  "requests": 1,
+  "provider_photos_uploaded": 0
+}

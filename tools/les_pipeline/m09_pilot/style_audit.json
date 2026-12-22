@@ -1,0 +1,61 @@
+{
+  "style_id": "retro_low_poly_game_asset",
+  "version": "1.0.0",
+  "buildings": [
+    {
+      "file": "bin_1005273.glb",
+      "triangles": 840,
+      "textures": [
+        [
+          256,
+          256
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "file": "bin_1005272.glb",
+      "triangles": 1208,
+      "textures": [
+        [
+          256,
+          256
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "file": "bin_1005271.glb",
+      "triangles": 896,
+      "textures": [
+        [
+          256,
+          256
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "file": "bin_1005270.glb",
+      "triangles": 1844,
+      "textures": [
+        [
+          256,
+          256
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "file": "bin_1005269.glb",
+      "triangles": 1684,
+      "textures": [
+        [
+          256,
+          256
+        ]
+      ],
+      "errors": []
+    }
+  ]
+}

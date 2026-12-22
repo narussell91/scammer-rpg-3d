@@ -1,0 +1,54 @@
+{
+  "buildings": {
+    "bin:1005269": {
+      "mesh_instances": 1,
+      "path": "models/bin_1005269.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 349525,
+      "triangles": 1684
+    },
+    "bin:1005270": {
+      "mesh_instances": 1,
+      "path": "models/bin_1005270.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 349525,
+      "triangles": 1844
+    },
+    "bin:1005271": {
+      "mesh_instances": 1,
+      "path": "models/bin_1005271.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 349525,
+      "triangles": 896
+    },
+    "bin:1005272": {
+      "mesh_instances": 1,
+      "path": "models/bin_1005272.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 349525,
+      "triangles": 1208
+    },
+    "bin:1005273": {
+      "mesh_instances": 1,
+      "path": "models/bin_1005273.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 349525,
+      "triangles": 840
+    }
+  },
+  "diagnostics": [],
+  "errors": 0,
+  "manifest": "manifest.json",
+  "needs_visual_review": true,
+  "warnings": 0
+}
