@@ -1,0 +1,26 @@
+name: LES independent image concept pilot
+on:
+  push:
+    branches: [feature/les-asset-pipeline-upstream]
+    paths: [.github/workflows/les-gemini-concept.yml]
+permissions:
+  contents: read
+jobs:
+  concept:
+    if: github.repository == 'narussell91/scammer-rpg-3d' && github.event.head_commit.message == 'Test one text-only LES Gemini concept once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Generate one original concept
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/les_pipeline/gemini_concept.py --out "${RUNNER_TEMP}/les-gemini"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: les-gemini-concept
+          path: ${{ runner.temp }}/les-gemini/
+          retention-days: 7
+          if-no-files-found: error
