@@ -1,0 +1,816 @@
+{
+  "schema": "les-building-manifest",
+  "schema_version": "0.1.0",
+  "manifest_id": "orchard_south_interpretive_study",
+  "synthetic": false,
+  "generator": {
+    "name": "tools/les_pipeline/archetype_study.py",
+    "version": "1.0.0",
+    "source_commit": "3bbf6e970f7403e022870fd5610f5a92730e0211"
+  },
+  "frame": {
+    "frame_id": "les-epsg32118-broome-orchard",
+    "crs_epsg": "EPSG:32118",
+    "origin_easting_m": 300825.0933676973,
+    "origin_northing_m": 61237.991249071536
+  },
+  "references": [
+    {
+      "ref_id": "nyc_footprints_20261213",
+      "kind": "open_data",
+      "source": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "license": "NYC Open Data. The Socrata license field on this dataset is empty. Use is governed by the NYC Terms of Use (https://www.nyc.gov/home/terms-of-use.page). Attribute the City of New York, Office of Technology and Innovation.",
+      "retrieved_at": "2026-12-13",
+      "used_for": [
+        "footprint",
+        "height",
+        "identity"
+      ],
+      "note": "City of New York, Office of Technology and Innovation; normalized survey from repository. Road-facing edges inferred from existing city centerlines; no photo observations."
+    }
+  ],
+  "buildings": [
+    {
+      "building_id": "bin:1005273",
+      "bbl": "1004080009",
+      "tier": 1,
+      "archetype": "midblock_mixed_use",
+      "geo": {
+        "anchor_lonlat": [
+          -73.99022190709485,
+          40.71795659987489
+        ],
+        "ground_elevation_navd88_ft": 38.0
+      },
+      "placement": {
+        "anchor_en_m": [
+          1.0831385268829763,
+          -19.513865431497834
+        ],
+        "base_elevation_m": 0,
+        "front_bearing_deg": 291.2294658078778
+      },
+      "footprint_en_m": [
+        [
+          6.534539573825896,
+          -18.09911496177665
+        ],
+        [
+          2.2754386554588564,
+          -16.444614819032722
+        ],
+        [
+          -0.10916160169290379,
+          -22.583116043962946
+        ],
+        [
+          13.795441291818861,
+          -27.984616683461354
+        ],
+        [
+          16.18004154897062,
+          -21.84601540708536
+        ],
+        [
+          12.955840900132898,
+          -20.59351531403081
+        ]
+      ],
+      "frontage_edges": [
+        1
+      ],
+      "edges": [
+        {
+          "index": 0,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005274"
+        },
+        {
+          "index": 1,
+          "condition": "street",
+          "max_projection_m": 0,
+          "street_name": "ORCHARD ST"
+        },
+        {
+          "index": 2,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005272"
+        },
+        {
+          "index": 3,
+          "condition": "exposed",
+          "max_projection_m": 0
+        },
+        {
+          "index": 4,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005274"
+        },
+        {
+          "index": 5,
+          "condition": "exposed",
+          "max_projection_m": 0
+        }
+      ],
+      "dimensions": {
+        "width_m": 6.585501600859859,
+        "depth_m": 14.916909558747328,
+        "roof_height_m": 10.994,
+        "rooftop_allowance_m": 0
+      },
+      "fire_escape_status": "unknown",
+      "fire_escapes": [],
+      "storefront_slots": [],
+      "asset": {
+        "model": "models/bin_1005273.glb",
+        "origin": "frontage_midpoint_ground",
+        "front": "+Z",
+        "triangle_count": 858,
+        "materials": [
+          {
+            "name": "les_archetype_atlas_v1",
+            "textured": true,
+            "shared_key": "les_atlas_2e93d89b0dd473a7"
+          }
+        ],
+        "sha256": "fa3a328acebd15aa1f134d95b67ab5683ece9ff09d52310345572eda25300488",
+        "source_blend": "sources/bin_1005273.blend"
+      },
+      "collision": {
+        "mode": "footprint_extrusion"
+      },
+      "confidence": {
+        "footprint": "high",
+        "height": "high",
+        "facade": "unknown",
+        "storefront": "unknown"
+      },
+      "reference_ids": [
+        "nyc_footprints_20261213"
+      ],
+      "verification_status": "generated",
+      "x_upstream": {
+        "release_status": "interpretive_archetype_study_unapproved",
+        "doitt_id": "42366",
+        "height_method": "nyc_height_roof_feet",
+        "construction_year": 1910,
+        "archetype_status": "authored interpretation, not parcel observation",
+        "edge_status": "geometry/road inferred; zero projection on every edge until visually reviewed",
+        "facade_candidates": [
+          {
+            "edge_index": 1,
+            "street": "ORCHARD ST",
+            "road_distance_m": 8.048,
+            "width_m": 6.585,
+            "status": "candidate_only"
+          }
+        ],
+        "source_recipe": "tools/les_pipeline/archetype_study.py",
+        "source_blend_generated_locally": "sources/bin_1005273.blend",
+        "design_profile": {
+          "family": "painted_commercial",
+          "wall": "paint",
+          "trim": "stone",
+          "shop": "green",
+          "stories": 2,
+          "bays": 3,
+          "base": 3.3,
+          "cornice": "simple",
+          "shop_bays": 1,
+          "entry_side": "right",
+          "shop_style": "wide"
+        },
+        "atlas_sha256": "2e93d89b0dd473a7ca71c1e059004e51468a43e1c333f3a1c7794fc3e004e488"
+      }
+    },
+    {
+      "building_id": "bin:1005272",
+      "bbl": "1004080008",
+      "tier": 1,
+      "archetype": "narrow_tenement",
+      "geo": {
+        "anchor_lonlat": [
+          -73.99025051838917,
+          40.717900578862945
+        ],
+        "ground_elevation_navd88_ft": 36.0
+      },
+      "placement": {
+        "anchor_en_m": [
+          -1.333611754962476,
+          -25.735166683945863
+        ],
+        "base_elevation_m": 0,
+        "front_bearing_deg": 291.2292290958938
+      },
+      "footprint_en_m": [
+        [
+          13.795441291818861,
+          -27.984616683461354
+        ],
+        [
+          -0.10916160169290379,
+          -22.583116043962946
+        ],
+        [
+          -2.558061908232048,
+          -28.88721732392878
+        ],
+        [
+          11.346440945519134,
+          -34.28871798195178
+        ]
+      ],
+      "frontage_edges": [
+        1
+      ],
+      "edges": [
+        {
+          "index": 0,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005273"
+        },
+        {
+          "index": 1,
+          "condition": "street",
+          "max_projection_m": 0,
+          "street_name": "ORCHARD ST"
+        },
+        {
+          "index": 2,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005271"
+        },
+        {
+          "index": 3,
+          "condition": "exposed",
+          "max_projection_m": 0
+        }
+      ],
+      "dimensions": {
+        "width_m": 6.7631751047961455,
+        "depth_m": 14.916909558495398,
+        "roof_height_m": 12.479,
+        "rooftop_allowance_m": 0
+      },
+      "fire_escape_status": "unknown",
+      "fire_escapes": [],
+      "storefront_slots": [],
+      "asset": {
+        "model": "models/bin_1005272.glb",
+        "origin": "frontage_midpoint_ground",
+        "front": "+Z",
+        "triangle_count": 1538,
+        "materials": [
+          {
+            "name": "les_archetype_atlas_v1",
+            "textured": true,
+            "shared_key": "les_atlas_2e93d89b0dd473a7"
+          }
+        ],
+        "sha256": "498bc5e275af0bf93921d498ef1fa83ed1db29e56a6a423d2d17d76f10e96530",
+        "source_blend": "sources/bin_1005272.blend"
+      },
+      "collision": {
+        "mode": "footprint_extrusion"
+      },
+      "confidence": {
+        "footprint": "high",
+        "height": "high",
+        "facade": "unknown",
+        "storefront": "unknown"
+      },
+      "reference_ids": [
+        "nyc_footprints_20261213"
+      ],
+      "verification_status": "generated",
+      "x_upstream": {
+        "release_status": "interpretive_archetype_study_unapproved",
+        "doitt_id": "500815",
+        "height_method": "nyc_height_roof_feet",
+        "construction_year": 1920,
+        "archetype_status": "authored interpretation, not parcel observation",
+        "edge_status": "geometry/road inferred; zero projection on every edge until visually reviewed",
+        "facade_candidates": [
+          {
+            "edge_index": 1,
+            "street": "ORCHARD ST",
+            "road_distance_m": 8.038,
+            "width_m": 6.763,
+            "status": "candidate_only"
+          }
+        ],
+        "source_recipe": "tools/les_pipeline/archetype_study.py",
+        "source_blend_generated_locally": "sources/bin_1005272.blend",
+        "design_profile": {
+          "family": "ornate_light_masonry",
+          "wall": "tan",
+          "trim": "cream",
+          "shop": "black",
+          "stories": 3,
+          "bays": 3,
+          "base": 3.15,
+          "cornice": "ornate",
+          "shop_bays": 2,
+          "entry_side": "left",
+          "shop_style": "divided"
+        },
+        "atlas_sha256": "2e93d89b0dd473a7ca71c1e059004e51468a43e1c333f3a1c7794fc3e004e488"
+      }
+    },
+    {
+      "building_id": "bin:1005271",
+      "bbl": "1004080007",
+      "tier": 1,
+      "archetype": "narrow_tenement",
+      "geo": {
+        "anchor_lonlat": [
+          -73.99027988731349,
+          40.71784307431648
+        ],
+        "ground_elevation_navd88_ft": 37.0
+      },
+      "placement": {
+        "anchor_en_m": [
+          -3.8143620571063366,
+          -32.121218017626234
+        ],
+        "base_elevation_m": 0,
+        "front_bearing_deg": 291.229468608821
+      },
+      "footprint_en_m": [
+        [
+          11.346440945519134,
+          -34.28871798195178
+        ],
+        [
+          -2.558061908232048,
+          -28.88721732392878
+        ],
+        [
+          -5.070662205980625,
+          -35.35521871132369
+        ],
+        [
+          11.556041232484858,
+          -41.81411948303139
+        ],
+        [
+          14.068541492510121,
+          -35.34611817478435
+        ]
+      ],
+      "frontage_edges": [
+        1
+      ],
+      "edges": [
+        {
+          "index": 0,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005272"
+        },
+        {
+          "index": 1,
+          "condition": "street",
+          "max_projection_m": 0,
+          "street_name": "ORCHARD ST"
+        },
+        {
+          "index": 2,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005270"
+        },
+        {
+          "index": 3,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005275"
+        },
+        {
+          "index": 4,
+          "condition": "exposed",
+          "max_projection_m": 0
+        }
+      ],
+      "dimensions": {
+        "width_m": 6.938890559995069,
+        "depth_m": 17.83717091943985,
+        "roof_height_m": 12.192,
+        "rooftop_allowance_m": 0
+      },
+      "fire_escape_status": "unknown",
+      "fire_escapes": [],
+      "storefront_slots": [],
+      "asset": {
+        "model": "models/bin_1005271.glb",
+        "origin": "frontage_midpoint_ground",
+        "front": "+Z",
+        "triangle_count": 1016,
+        "materials": [
+          {
+            "name": "les_archetype_atlas_v1",
+            "textured": true,
+            "shared_key": "les_atlas_2e93d89b0dd473a7"
+          }
+        ],
+        "sha256": "3ecc897dee5c37d51cc2a963d02bcabc5fd75f9a41d8d1255b4ba9473e0ba1f5",
+        "source_blend": "sources/bin_1005271.blend"
+      },
+      "collision": {
+        "mode": "footprint_extrusion"
+      },
+      "confidence": {
+        "footprint": "high",
+        "height": "high",
+        "facade": "unknown",
+        "storefront": "unknown"
+      },
+      "reference_ids": [
+        "nyc_footprints_20261213"
+      ],
+      "verification_status": "generated",
+      "x_upstream": {
+        "release_status": "interpretive_archetype_study_unapproved",
+        "doitt_id": "524999",
+        "height_method": "nyc_height_roof_feet",
+        "construction_year": 1920,
+        "archetype_status": "authored interpretation, not parcel observation",
+        "edge_status": "geometry/road inferred; zero projection on every edge until visually reviewed",
+        "facade_candidates": [
+          {
+            "edge_index": 1,
+            "street": "ORCHARD ST",
+            "road_distance_m": 8.028,
+            "width_m": 6.939,
+            "status": "candidate_only"
+          }
+        ],
+        "source_recipe": "tools/les_pipeline/archetype_study.py",
+        "source_blend_generated_locally": "sources/bin_1005271.blend",
+        "design_profile": {
+          "family": "red_brick_tenement",
+          "wall": "red",
+          "trim": "stone",
+          "shop": "wood",
+          "stories": 3,
+          "bays": 2,
+          "base": 3.0,
+          "cornice": "stepped",
+          "shop_bays": 2,
+          "entry_side": "right",
+          "shop_style": "traditional"
+        },
+        "atlas_sha256": "2e93d89b0dd473a7ca71c1e059004e51468a43e1c333f3a1c7794fc3e004e488"
+      }
+    },
+    {
+      "building_id": "bin:1005270",
+      "bbl": "1004080006",
+      "tier": 1,
+      "archetype": "narrow_tenement",
+      "geo": {
+        "anchor_lonlat": [
+          -73.99030942192881,
+          40.71778524514195
+        ],
+        "ground_elevation_navd88_ft": 39.0
+      },
+      "placement": {
+        "anchor_en_m": [
+          -6.309112352464581,
+          -38.543319378022716
+        ],
+        "base_elevation_m": 0,
+        "front_bearing_deg": 291.22916581716703
+      },
+      "footprint_en_m": [
+        [
+          11.556041232484858,
+          -41.81411948303139
+        ],
+        [
+          -5.070662205980625,
+          -35.35521871132369
+        ],
+        [
+          -7.547562498948537,
+          -41.731420044721744
+        ],
+        [
+          -7.82096257788362,
+          -42.43502022690518
+        ],
+        [
+          12.323941604117863,
+          -50.260621111163346
+        ],
+        [
+          17.01984257926233,
+          -52.0848214139769
+        ],
+        [
+          19.77014297316782,
+          -45.005019852513215
+        ],
+        [
+          15.659942110185511,
+          -43.40831970793079
+        ]
+      ],
+      "frontage_edges": [
+        1
+      ],
+      "edges": [
+        {
+          "index": 0,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005271"
+        },
+        {
+          "index": 1,
+          "condition": "street",
+          "max_projection_m": 0,
+          "street_name": "ORCHARD ST"
+        },
+        {
+          "index": 2,
+          "condition": "exposed",
+          "max_projection_m": 0
+        },
+        {
+          "index": 3,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005269"
+        },
+        {
+          "index": 4,
+          "condition": "exposed",
+          "max_projection_m": 0
+        },
+        {
+          "index": 5,
+          "condition": "exposed",
+          "max_projection_m": 0
+        },
+        {
+          "index": 6,
+          "condition": "exposed",
+          "max_projection_m": 0
+        },
+        {
+          "index": 7,
+          "condition": "exposed",
+          "max_projection_m": 0
+        }
+      ],
+      "dimensions": {
+        "width_m": 7.595372972513214,
+        "depth_m": 26.64935665513121,
+        "roof_height_m": 16.779,
+        "rooftop_allowance_m": 0
+      },
+      "fire_escape_status": "unknown",
+      "fire_escapes": [],
+      "storefront_slots": [],
+      "asset": {
+        "model": "models/bin_1005270.glb",
+        "origin": "frontage_midpoint_ground",
+        "front": "+Z",
+        "triangle_count": 1866,
+        "materials": [
+          {
+            "name": "les_archetype_atlas_v1",
+            "textured": true,
+            "shared_key": "les_atlas_2e93d89b0dd473a7"
+          }
+        ],
+        "sha256": "786b60d3a1a7a2f71b0167eafbdcc03f0cdd4b4d2203d09ad5bf63286f335719",
+        "source_blend": "sources/bin_1005270.blend"
+      },
+      "collision": {
+        "mode": "footprint_extrusion"
+      },
+      "confidence": {
+        "footprint": "high",
+        "height": "high",
+        "facade": "unknown",
+        "storefront": "unknown"
+      },
+      "reference_ids": [
+        "nyc_footprints_20261213"
+      ],
+      "verification_status": "generated",
+      "x_upstream": {
+        "release_status": "interpretive_archetype_study_unapproved",
+        "doitt_id": "763225",
+        "height_method": "nyc_height_roof_feet",
+        "construction_year": 1920,
+        "archetype_status": "authored interpretation, not parcel observation",
+        "edge_status": "geometry/road inferred; zero projection on every edge until visually reviewed",
+        "facade_candidates": [
+          {
+            "edge_index": 1,
+            "street": "ORCHARD ST",
+            "road_distance_m": 8.017,
+            "width_m": 6.84,
+            "status": "candidate_only"
+          }
+        ],
+        "source_recipe": "tools/les_pipeline/archetype_study.py",
+        "source_blend_generated_locally": "sources/bin_1005270.blend",
+        "design_profile": {
+          "family": "brown_brick_tenement",
+          "wall": "brown",
+          "trim": "stone",
+          "shop": "black",
+          "stories": 4,
+          "bays": 3,
+          "base": 3.65,
+          "cornice": "stepped",
+          "shop_bays": 3,
+          "entry_side": "left",
+          "shop_style": "divided"
+        },
+        "atlas_sha256": "2e93d89b0dd473a7ca71c1e059004e51468a43e1c333f3a1c7794fc3e004e488"
+      }
+    },
+    {
+      "building_id": "bin:1005269",
+      "bbl": "1004080005",
+      "tier": 1,
+      "archetype": "narrow_tenement",
+      "geo": {
+        "anchor_lonlat": [
+          -73.99034336758356,
+          40.717718780436655
+        ],
+        "ground_elevation_navd88_ft": 39.0
+      },
+      "placement": {
+        "anchor_en_m": [
+          -9.176462740346324,
+          -45.924420951432694
+        ],
+        "base_elevation_m": 0,
+        "front_bearing_deg": 291.2292648652549
+      },
+      "footprint_en_m": [
+        [
+          12.323941604117863,
+          -50.260621111163346
+        ],
+        [
+          -7.82096257788362,
+          -42.43502022690518
+        ],
+        [
+          -8.67846267321147,
+          -44.64242064355494
+        ],
+        [
+          -10.531962902809028,
+          -49.41382167596021
+        ],
+        [
+          1.0265394861926325,
+          -53.903922249424795
+        ],
+        [
+          9.612841312016826,
+          -57.23942255664588
+        ]
+      ],
+      "frontage_edges": [
+        1,
+        2
+      ],
+      "edges": [
+        {
+          "index": 0,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005270"
+        },
+        {
+          "index": 1,
+          "condition": "street",
+          "max_projection_m": 0,
+          "street_name": "ORCHARD ST"
+        },
+        {
+          "index": 2,
+          "condition": "street",
+          "max_projection_m": 0,
+          "street_name": "ORCHARD ST"
+        },
+        {
+          "index": 3,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005268"
+        },
+        {
+          "index": 4,
+          "condition": "party",
+          "max_projection_m": 0,
+          "neighbor_id": "bin:1005268"
+        },
+        {
+          "index": 5,
+          "condition": "exposed",
+          "max_projection_m": 0
+        }
+      ],
+      "dimensions": {
+        "width_m": 7.486967371690705,
+        "depth_m": 21.611514017570432,
+        "roof_height_m": 16.785,
+        "rooftop_allowance_m": 0
+      },
+      "fire_escape_status": "unknown",
+      "fire_escapes": [],
+      "storefront_slots": [],
+      "asset": {
+        "model": "models/bin_1005269.glb",
+        "origin": "frontage_midpoint_ground",
+        "front": "+Z",
+        "triangle_count": 2156,
+        "materials": [
+          {
+            "name": "les_archetype_atlas_v1",
+            "textured": true,
+            "shared_key": "les_atlas_2e93d89b0dd473a7"
+          }
+        ],
+        "sha256": "5b877b16af9cd389759303fdb3bd2fb8876cf7b7514dc55b54c6a426343afbb3",
+        "source_blend": "sources/bin_1005269.blend"
+      },
+      "collision": {
+        "mode": "footprint_extrusion"
+      },
+      "confidence": {
+        "footprint": "high",
+        "height": "high",
+        "facade": "unknown",
+        "storefront": "unknown"
+      },
+      "reference_ids": [
+        "nyc_footprints_20261213"
+      ],
+      "verification_status": "generated",
+      "x_upstream": {
+        "release_status": "interpretive_archetype_study_unapproved",
+        "doitt_id": "564688",
+        "height_method": "nyc_height_roof_feet",
+        "construction_year": 1920,
+        "archetype_status": "authored interpretation, not parcel observation",
+        "edge_status": "geometry/road inferred; zero projection on every edge until visually reviewed",
+        "facade_candidates": [
+          {
+            "edge_index": 2,
+            "street": "ORCHARD ST",
+            "road_distance_m": 8.003,
+            "width_m": 5.119,
+            "status": "candidate_only"
+          },
+          {
+            "edge_index": 1,
+            "street": "ORCHARD ST",
+            "road_distance_m": 8.009,
+            "width_m": 2.368,
+            "status": "candidate_only"
+          }
+        ],
+        "source_recipe": "tools/les_pipeline/archetype_study.py",
+        "source_blend_generated_locally": "sources/bin_1005269.blend",
+        "design_profile": {
+          "family": "ornate_light_masonry",
+          "wall": "tan",
+          "trim": "cream",
+          "shop": "green",
+          "stories": 4,
+          "bays": 3,
+          "base": 3.55,
+          "cornice": "ornate",
+          "shop_bays": 2,
+          "entry_side": "right",
+          "shop_style": "traditional"
+        },
+        "atlas_sha256": "2e93d89b0dd473a7ca71c1e059004e51468a43e1c333f3a1c7794fc3e004e488"
+      }
+    }
+  ],
+  "x_upstream": {
+    "production_approved": false,
+    "status": "interpretive architectural study; footprint and height surveyed; facade/shop/escape unknown"
+  }
+}

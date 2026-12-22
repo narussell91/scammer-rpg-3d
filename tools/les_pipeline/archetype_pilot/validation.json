@@ -1,0 +1,54 @@
+{
+  "buildings": {
+    "bin:1005269": {
+      "mesh_instances": 1,
+      "path": "/tmp/les-study-v2/models/bin_1005269.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 1398101,
+      "triangles": 2156
+    },
+    "bin:1005270": {
+      "mesh_instances": 1,
+      "path": "/tmp/les-study-v2/models/bin_1005270.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 1398101,
+      "triangles": 1866
+    },
+    "bin:1005271": {
+      "mesh_instances": 1,
+      "path": "/tmp/les-study-v2/models/bin_1005271.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 1398101,
+      "triangles": 1016
+    },
+    "bin:1005272": {
+      "mesh_instances": 1,
+      "path": "/tmp/les-study-v2/models/bin_1005272.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 1398101,
+      "triangles": 1538
+    },
+    "bin:1005273": {
+      "mesh_instances": 1,
+      "path": "/tmp/les-study-v2/models/bin_1005273.glb",
+      "status": "generated",
+      "storefronts": {},
+      "surfaces": 1,
+      "texture_bytes": 1398101,
+      "triangles": 858
+    }
+  },
+  "diagnostics": [],
+  "errors": 0,
+  "manifest": "/tmp/les-study-v2/manifest.json",
+  "needs_visual_review": true,
+  "warnings": 0
+}

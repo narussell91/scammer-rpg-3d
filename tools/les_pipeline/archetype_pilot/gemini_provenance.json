@@ -1,0 +1,31 @@
+{
+  "model": "gemini-3.1-flash-lite-image",
+  "prompt": "Create one original game-environment architectural concept sheet for a stylized, grounded Lower East Side Manhattan neighborhood. Front orthographic elevation, not perspective, five distinct narrow attached mixed-use buildings on a flat baseline, three to five stories. A worn cream masonry tenement with projecting cornice and articulated sash surrounds, a dark red brick tenement with stone lintels and varied storefront glazing, a painted altered masonry retail base, a brown brick building with restrained cornice and stepped roof heights, and another distinct narrow tenement. Each building has an independently designed ground floor with a separate residential door and retail entrance. For historic illustrative buildings only, coherent frontal iron escape balconies align with windows and span neighboring window bays with visible access; do not put fire escapes on blank party walls. Natural weathering, muted warm bricks, stone and dark green or black storefront frames; low-poly game visual language, readable shapes, no brand logos, no readable signage, no people, no vehicles, no real addresses, no map or photography, no copy of an existing property. Neutral daylight, straight-on elevation. This is an independent generic design study, not a geographic reconstruction.",
+  "source": "independently authored text only",
+  "provider_photos_uploaded": 0,
+  "requests": 1,
+  "output_images_returned": 2,
+  "sha256": "57b02aeb0646b7ea85c70ca560a2e4f84f5edfe4b9c04fc8b04fc1920c3600e7",
+  "production_approved": false,
+  "usage": {
+    "total_tokens": 3562,
+    "total_input_tokens": 226,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 226
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 3336,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 2240
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 226
+  }
+}
