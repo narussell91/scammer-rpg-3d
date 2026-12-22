@@ -13,6 +13,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from contract_export import local
 from blender_generate import mesh_obj
 from pipeline import read,write
+from retro_style import STYLE_ID,STYLE_VERSION,audit_glb
 
 # A deliberately authored block composition, not a random facade seed or BIN observation.
 PROFILES={
@@ -34,17 +35,18 @@ TILES={
  "lightframe":((158,155,137),"paint"),"curtain":((111,110,96),"glass")
 }
 TILE_NAMES=list(TILES)
-def atlas(path):
+def atlas(path,retro=False):
     # Byte-exact deterministic original PNG: no external deps or reference photo pixels.
     import struct,zlib
-    size=512; tile=128; rows=[]
+    size=256 if retro else 512; tile=size//4; rows=[]
     for y in range(size):
         row=bytearray()
         for x in range(size):
             name=TILE_NAMES[(y//tile)*4+x//tile]; rgb,kind=TILES[name]
             X,Y=x%tile,y%tile
             # Tile padding, safe for linear interpolation at UV boundaries.
-            X=max(3,min(124,X));Y=max(3,min(124,Y))
+            X=max(2 if retro else 3,min(tile-3 if retro else 124,X));Y=max(2 if retro else 3,min(tile-3 if retro else 124,Y))
+            if retro:X*=2;Y*=2
             noise=((X*73+Y*131+X*Y*7)%17)-8
             if kind=="brick":
                 r=Y//8; c=(X+(8 if r%2 else 0))//16
@@ -56,21 +58,22 @@ def atlas(path):
                 if (X+Y//3)%100<3:noise+=10
             elif kind=="stone": noise*=.65
             else: noise*=.25
-            row.extend(max(0,min(255,int(v+noise))) for v in rgb)
+            row.extend(max(0,min(255,int((v+noise)/8)*8 if retro else int(v+noise))) for v in rgb)
         rows.append(b"\x00"+row)
     def chunk(t,data):return struct.pack(">I",len(data))+t+data+struct.pack(">I",zlib.crc32(t+data)&0xffffffff)
     path.write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">2I5B",size,size,8,2,0,0,0))+chunk(b"IDAT",zlib.compress(b"".join(rows),9))+chunk(b"IEND",b""))
 
-def uv(tile,s,t):
+def uv(tile,s,t,retro=False):
     i=TILE_NAMES.index(tile)
-    return ((i%4*128+3+s*121)/512,1-(i//4*128+3+(1-t)*121)/512)
+    size=256 if retro else 512; cell=size//4; pad=2 if retro else 3; span=cell-2*pad-1
+    return ((i%4*cell+pad+s*span)/size,1-(i//4*cell+pad+(1-t)*span)/size)
 
 class Mesh:
-    def __init__(self): self.v=[];self.f=[];self.uv=[]
+    def __init__(self,retro=False): self.v=[];self.f=[];self.uv=[];self.retro=retro
     def face(self,pts,tile,coords=None):
         k=len(self.v); self.v.extend(pts);self.f.append(tuple(range(k,k+len(pts))))
         if coords is None:coords=[(0,0),(1,0),(1,1),(0,1)][:len(pts)]
-        self.uv.append([uv(tile,s,t) for s,t in coords])
+        self.uv.append([uv(tile,s,t,self.retro) for s,t in coords])
     def wall(self,a,b,u0,u1,z0,z1,inset,tile,repeat=False):
         if u1-u0<.001 or z1-z0<.001:return
         L=math.dist(a,b);t=((b[0]-a[0])/L,(b[1]-a[1])/L);n=(-t[1],t[0])
@@ -167,15 +170,21 @@ def facade(m,a,b,h,p):
             u=.25+i*.47
             if u+.09<w:raised(u-.075,u+.075,h-.26,h-.16,trim)
 
-def build(b,p,atlas_path):
+def build(b,p,atlas_path,retro=False):
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    mat=bpy.data.materials.new("les_archetype_atlas_v1");mat.use_nodes=True
+    mat=bpy.data.materials.new("les_retro_diffuse_v1" if retro else "les_archetype_atlas_v1");mat.use_nodes=True
     image=bpy.data.images.load(str(atlas_path));image.pack()
     bs=mat.node_tree.nodes.get("Principled BSDF");bs.inputs["Roughness"].default_value=.84
-    tx=mat.node_tree.nodes.new("ShaderNodeTexImage");tx.image=image;tx.interpolation="Linear"
-    mat.node_tree.links.new(tx.outputs["Color"],bs.inputs["Base Color"])
+    tx=mat.node_tree.nodes.new("ShaderNodeTexImage");tx.image=image;tx.interpolation="Closest" if retro else "Linear"
+    if retro:
+        nodes=mat.node_tree.nodes;links=mat.node_tree.links
+        vc=nodes.new("ShaderNodeVertexColor");vc.layer_name="BakedLight"
+        mult=nodes.new("ShaderNodeMixRGB");mult.blend_type="MULTIPLY";mult.inputs[0].default_value=1
+        links.new(tx.outputs["Color"],mult.inputs[1]);links.new(vc.outputs["Color"],mult.inputs[2])
+        links.new(mult.outputs[0],nodes.get("Material Output").inputs["Surface"])
+    else:mat.node_tree.links.new(tx.outputs["Color"],bs.inputs["Base Color"])
     place=b["placement"];ring=[local(v,place["anchor_en_m"],place["front_bearing_deg"]) for v in b["footprint_en_m"]]
-    h=b["dimensions"]["roof_height_m"];front=b["frontage_edges"];m=Mesh()
+    h=b["dimensions"]["roof_height_m"];front=b["frontage_edges"];m=Mesh(retro)
     for i,a in enumerate(ring):
         j=(i+1)%len(ring);c=ring[j]
         if i in front:continue
@@ -190,31 +199,47 @@ def build(b,p,atlas_path):
         m.face([(v.x,v.y,h) for v in points],"roof")
         m.face([(v.x,v.y,0) for v in reversed(points)],"roof")
     obj=m.object(b["building_id"].replace(":","_")+"_interpretive",mat)
+    if retro:
+        # Deterministic low-frequency face lighting. Color is multiplied with diffuse
+        # texture in an unlit material, no screen-space or PBR shading required.
+        cc=obj.data.color_attributes.new(name="BakedLight",type="FLOAT_COLOR",domain="CORNER")
+        obj.data.color_attributes.active_color=cc
+        light=Vector((-.35,-.75,.58)).normalized()
+        for face in obj.data.polygons:
+            shade=round((.63+.37*max(0,face.normal.dot(light)))*15)/15
+            face.use_smooth=False
+            for idx in face.loop_indices:cc.data[idx].color=(shade,shade,shade,1)
     obj.data.calc_loop_triangles()
     return len(obj.data.loop_triangles)
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument("--manifest",type=Path,required=True);parser.add_argument("--out",type=Path,required=True)
+    parser=argparse.ArgumentParser();parser.add_argument("--manifest",type=Path,required=True);parser.add_argument("--out",type=Path,required=True);parser.add_argument("--retro",action="store_true")
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else None)
     out=args.out.resolve();out.mkdir(parents=True,exist_ok=False)
     (out/"models").mkdir();(out/"sources").mkdir()
     doc=read(args.manifest)
     if set(PROFILES)!={b["building_id"] for b in doc["buildings"]}:raise ValueError("Expected five unprotected pilot buildings only")
-    atlas_path=out/"original_atlas.png";atlas(atlas_path)
+    atlas_path=out/"original_atlas.png";atlas(atlas_path,args.retro)
     atlas_hash=hashlib.sha256(atlas_path.read_bytes()).hexdigest()
     for b in doc["buildings"]:
         if b["fire_escapes"] or b["storefront_slots"]:raise ValueError("Refuse to replace authored features")
-        p=PROFILES[b["building_id"]];tri=build(b,p,atlas_path)
+        p=PROFILES[b["building_id"]];tri=build(b,p,atlas_path,args.retro)
         model=out/b["asset"]["model"]
-        bpy.ops.export_scene.gltf(filepath=str(model),export_format="GLB",export_yup=True,export_apply=True,export_animations=False)
+        bpy.ops.export_scene.gltf(filepath=str(model),export_format="GLB",export_yup=True,export_apply=True,export_animations=False,export_vertex_color="ACTIVE" if args.retro else "MATERIAL")
+        if args.retro:
+            result=audit_glb(model)
+            if result["errors"]:raise ValueError(result)
         blend=out/"sources"/(model.stem+".blend")
         bpy.ops.wm.save_as_mainfile(filepath=str(blend))
-        b["asset"].update(triangle_count=tri,materials=[{"name":"les_archetype_atlas_v1","textured":True,"shared_key":"les_atlas_"+atlas_hash[:16]}],sha256=hashlib.sha256(model.read_bytes()).hexdigest(),source_blend="sources/"+blend.name)
+        b["asset"].update(triangle_count=tri,materials=[{"name":"les_retro_diffuse_v1" if args.retro else "les_archetype_atlas_v1","textured":True,"shared_key":"les_atlas_"+atlas_hash[:16]}],sha256=hashlib.sha256(model.read_bytes()).hexdigest(),source_blend="sources/"+blend.name)
         b["archetype"]="narrow_tenement" if p["family"]!="painted_commercial" else "midblock_mixed_use"
         b["x_upstream"].update(release_status="interpretive_archetype_study_unapproved",archetype_status="authored interpretation, not parcel observation",design_profile=p,atlas_sha256=atlas_hash,source_recipe="tools/les_pipeline/archetype_study.py")
-    doc["manifest_id"]="orchard_south_interpretive_study"
+    doc["manifest_id"]="orchard_south_retro_study" if args.retro else "orchard_south_interpretive_study"
     doc["generator"].update(name="tools/les_pipeline/archetype_study.py",version="1.0.0")
     doc["x_upstream"]={"production_approved":False,"status":"interpretive architectural study; footprint and height surveyed; facade/shop/escape unknown"}
+    if args.retro:
+        doc["x_upstream"].update(style_id=STYLE_ID,style_version=STYLE_VERSION,style_status="technical subset; cutout ironwork, weathering and viewport presentation remain separate")
+        write(out/"style_audit.json",{"style_id":STYLE_ID,"version":STYLE_VERSION,"buildings":[audit_glb(out/b["asset"]["model"]) for b in doc["buildings"]]})
     write(out/"manifest.json",doc)
 
 if __name__=="__main__":main()
