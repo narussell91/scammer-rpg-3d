@@ -1,5 +1,6 @@
 import unittest
-from kartaview_adapter import normalize, photo_rows, cdn_allowed, select, AdapterError
+import base64
+from kartaview_adapter import normalize, photo_rows, cdn_allowed, delivery_url, select, acquire, AdapterError
 
 class TestAdapter(unittest.TestCase):
     def row(self):
@@ -23,6 +24,13 @@ class TestAdapter(unittest.TestCase):
         self.assertFalse(cdn_allowed("https://kartaview.org.evil.net/a"))
         self.assertFalse(cdn_allowed("https://storage.googleapis.com/unrelated/a"))
         self.assertFalse(cdn_allowed("http://kartaview.org/a"))
+    def test_delivery_url(self):
+        legacy="https://storage9.openstreetcam.org/files/photo/2018/12/8/th/1312265_8d271_1594.jpg"
+        expected="https://cdn.kartaview.org/insecure/aHR0cHM6Ly9zdG9yYWdlOS5vcGVuc3RyZWV0Y2FtLm9yZy9maWxlcy9waG90by8yMDE4LzEyLzgvdGgvMTMxMjI2NV84ZDI3MV8xNTk0LmpwZw=="
+        self.assertEqual(delivery_url(legacy),expected)
+        self.assertEqual(base64.urlsafe_b64decode(expected.rsplit("/",1)[1]).decode(),legacy)
+        for url in ("https://evil.example/files/photo/a.jpg","https://storage9.openstreetcam.org/other.jpg",legacy+"?secret=value","https://storage9.openstreetcam.org/files/photo/../a.jpg"):
+            with self.assertRaises(AdapterError): delivery_url(url)
     def test_select(self):
         r=normalize(self.row())
         target={"geo":{"anchor_lonlat":r["position"]}}

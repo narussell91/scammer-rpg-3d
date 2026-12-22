@@ -2,6 +2,7 @@
 Photos are candidates for archetype research, NOT exact facade evidence or model-upload approval.
 """
 import argparse
+import base64
 import hashlib
 import json
 import math
@@ -74,6 +75,21 @@ def cdn_allowed(url):
         return False
     except (ValueError,IndexError): return False
 
+def delivery_url(url):
+    """Use the provider's public CDN route for public legacy photo renditions.
+
+    Never forward arbitrary hosts, paths, credentials, or signed URLs to the
+    image proxy. This transformation is restricted to API-returned photos.
+    """
+    if not cdn_allowed(url):
+        raise AdapterError("Unapproved image URL")
+    p=urlsplit(url)
+    if re.fullmatch(r"storage\d*\.openstreetcam\.org",p.hostname or ""):
+        if p.query or p.fragment or p.netloc!=p.hostname or not re.fullmatch(r"/files/photo/[A-Za-z0-9_./-]+\.jpe?g",p.path,re.I) or ".." in p.path.split("/"):
+            raise AdapterError("Unexpected legacy photo path")
+        return "https://cdn.kartaview.org/insecure/"+base64.urlsafe_b64encode(url.encode("ascii")).decode("ascii")
+    return url
+
 class CDNRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         if not cdn_allowed(newurl):
@@ -135,12 +151,13 @@ def acquire(client,record,row,out):
             issues.append(f"{host}: unapproved host or scheme")
             continue
         try:
-            candidate=client.request(url,MAX_IMAGE,image=True)
+            delivery=delivery_url(url)
+            candidate=client.request(delivery,MAX_IMAGE,image=True)
             if not candidate.startswith(b"\xff\xd8\xff"):
                 raise AdapterError("Expected JPEG")
             data=candidate
             break
-        except AdapterError as e: issues.append(f"{host}: {e}")
+        except AdapterError as e: issues.append(f"{host} via KartaView delivery: {e}")
     if data is None: raise AdapterError("; ".join(issues))
     filename="kartaview_"+record["id"]+".jpg"
     (out/filename).write_bytes(data)
@@ -148,7 +165,7 @@ def acquire(client,record,row,out):
             "license":"CC BY-SA 4.0","license_url":LICENSE,"terms_url":TERMS,
             "attribution":f"{who}, Grab / KartaView contributors; CC BY-SA 4.0",
             "review_status":"needs_visual_review","model_upload_approved":False,
-            "intended_use":"archetype_research_only","modifications":"None; provider rendition"}
+            "intended_use":"archetype_research_only","modifications":"None; provider rendition","delivery_host":urlsplit(delivery).hostname}
 
 def run(out,manifest):
     out.mkdir(parents=True,exist_ok=False)
@@ -205,6 +222,7 @@ def run(out,manifest):
         f"- [{r['filename']}]({r['source_url']}) — {r['attribution']}; {LICENSE}" for r in refs)+"\n")
     print(json.dumps({k:doc[k] for k in ("requests","nearby_seed_count","sequence_pages","candidate_count","within_35m","errors","model_calls")},indent=2))
     print(f"Downloaded {len(refs)} attributed candidate photographs; none approved.")
+    if not refs: print("::warning::No candidate image files retrieved; generation remains blocked")
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
