@@ -1,0 +1,1148 @@
+{
+  "schema": "les-review-dressing-v1",
+  "production_approved": false,
+  "coordinate_frame": "survey local east/north/up; GLB +X east +Y up -Z north",
+  "base_manifest_sha256": "faad88c7af96ad637b52fd5ed6df70586c5c969930e32b772d2c95815aa8b0e7",
+  "model": "dressing.glb",
+  "sha256": "b2461c39069f2280c437e38fc51ddfd158e53d7f21d4aa3d81b2e4bb44a8c3d5",
+  "audit": {
+    "file": "dressing.glb",
+    "triangles": 1254,
+    "textures": [
+      [
+        256,
+        256
+      ]
+    ],
+    "errors": []
+  },
+  "records": [
+    {
+      "id": "bin:1005273:sign:0",
+      "building_id": "bin:1005273",
+      "kind": "sign",
+      "position_en_z": [
+        1.2703929548695791,
+        -19.01802192876798,
+        2.8
+      ],
+      "front_u_m": 2.76270085472694,
+      "outward_m": 0.005,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "label": "DELI",
+        "width": 4.765401709453881,
+        "height": 0.34
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:awning:0",
+      "building_id": "bin:1005273",
+      "kind": "awning",
+      "position_en_z": [
+        1.2657322663529484,
+        -19.016211408800967,
+        2.5199999999999996
+      ],
+      "front_u_m": 2.76270085472694,
+      "outward_m": 0.01,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "width": 4.725401709453881,
+        "projection": 0.95
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:ac:0",
+      "building_id": "bin:1005273",
+      "kind": "ac",
+      "position_en_z": [
+        1.716574099303961,
+        -17.99372428500137,
+        4.219609999999999
+      ],
+      "front_u_m": 1.6463504273634701,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 0,
+        "bay": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:ac:1",
+      "building_id": "bin:1005273",
+      "kind": "ac",
+      "position_en_z": [
+        0.5242739707280807,
+        -21.062974897466482,
+        7.676609999999999
+      ],
+      "front_u_m": 4.939051282090411,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 1,
+        "bay": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:sticker:0",
+      "building_id": "bin:1005273",
+      "kind": "sticker",
+      "position_en_z": [
+        2.202031963635424,
+        -16.625295359201107,
+        1.08
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:sticker:1",
+      "building_id": "bin:1005273",
+      "kind": "sticker",
+      "position_en_z": [
+        2.202031963635424,
+        -16.625295359201107,
+        1.33
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:sticker:2",
+      "building_id": "bin:1005273",
+      "kind": "sticker",
+      "position_en_z": [
+        2.202031963635424,
+        -16.625295359201107,
+        1.58
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "index": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:bag:0",
+      "building_id": "bin:1005273",
+      "kind": "bag",
+      "position_en_z": [
+        -2.0539211229716927,
+        -21.237601122308227,
+        0.15
+      ],
+      "front_u_m": 6.035401709453881,
+      "outward_m": 2.3,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:bag:1",
+      "building_id": "bin:1005273",
+      "kind": "bag",
+      "position_en_z": [
+        -1.894595365874669,
+        -20.827460532844736,
+        0.15
+      ],
+      "front_u_m": 5.59540170945388,
+      "outward_m": 2.3,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:box:0",
+      "building_id": "bin:1005273",
+      "kind": "box",
+      "position_en_z": [
+        -1.7073054776778618,
+        -20.428183063183315,
+        0.15
+      ],
+      "front_u_m": 5.155401709453881,
+      "outward_m": 2.27,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005273:hydrant:0",
+      "building_id": "bin:1005273",
+      "kind": "hydrant",
+      "position_en_z": [
+        -0.0023856193296638573,
+        -16.149798650574898,
+        0.15
+      ],
+      "front_u_m": 0.55,
+      "outward_m": 2.23,
+      "tangent": [
+        -0.3621039934023269,
+        -0.9321377033261168
+      ],
+      "outward": [
+        -0.9321377033261168,
+        0.3621039934023269
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:sign:0",
+      "building_id": "bin:1005272",
+      "kind": "sign",
+      "position_en_z": [
+        -1.5301855264110569,
+        -26.22738995887146,
+        2.65
+      ],
+      "front_u_m": 3.911523534571155,
+      "outward_m": 0.005,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {
+        "label": "TAILOR",
+        "width": 4.9430470691423105,
+        "height": 0.34
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:ac:0",
+      "building_id": "bin:1005272",
+      "kind": "ac",
+      "position_en_z": [
+        -1.9085512636246271,
+        -27.325676009631813,
+        3.8846498
+      ],
+      "front_u_m": 5.072285301856732,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 0,
+        "bay": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:ac:1",
+      "building_id": "bin:1005272",
+      "kind": "ac",
+      "position_en_z": [
+        -1.9085512636246271,
+        -27.325676009631813,
+        9.583983133333334
+      ],
+      "front_u_m": 5.072285301856732,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 2,
+        "bay": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:sticker:0",
+      "building_id": "bin:1005272",
+      "kind": "sticker",
+      "position_en_z": [
+        -2.4902487980693535,
+        -28.7043638796351,
+        1.08
+      ],
+      "front_u_m": 6.56804706914231,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:sticker:1",
+      "building_id": "bin:1005272",
+      "kind": "sticker",
+      "position_en_z": [
+        -2.4902487980693535,
+        -28.7043638796351,
+        1.33
+      ],
+      "front_u_m": 6.56804706914231,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:sticker:2",
+      "building_id": "bin:1005272",
+      "kind": "sticker",
+      "position_en_z": [
+        -2.4902487980693535,
+        -28.7043638796351,
+        1.58
+      ],
+      "front_u_m": 6.56804706914231,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {
+        "index": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005272:planter:0",
+      "building_id": "bin:1005272",
+      "kind": "planter",
+      "position_en_z": [
+        -2.7391299642866898,
+        -28.607683141624374,
+        0.15
+      ],
+      "front_u_m": 6.56804706914231,
+      "outward_m": 0.27,
+      "tangent": [
+        -0.3621001423622672,
+        -0.9321391993158671
+      ],
+      "outward": [
+        -0.9321391993158671,
+        0.3621001423622672
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005271:sign:0",
+      "building_id": "bin:1005271",
+      "kind": "sign",
+      "position_en_z": [
+        -3.6271076048800865,
+        -31.625374524050443,
+        2.5
+      ],
+      "front_u_m": 2.9394452799975337,
+      "outward_m": 0.005,
+      "tangent": [
+        -0.3621040389705127,
+        -0.9321376856244155
+      ],
+      "outward": [
+        -0.9321376856244155,
+        0.3621040389705127
+      ],
+      "parameters": {
+        "label": "CAFE",
+        "width": 5.1188905599950685,
+        "height": 0.34
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005271:awning:0",
+      "building_id": "bin:1005271",
+      "kind": "awning",
+      "position_en_z": [
+        -3.631768293308209,
+        -31.623564003855588,
+        2.2199999999999998
+      ],
+      "front_u_m": 2.9394452799975337,
+      "outward_m": 0.01,
+      "tangent": [
+        -0.3621040389705127,
+        -0.9321376856244155
+      ],
+      "outward": [
+        -0.9321376856244155,
+        0.3621040389705127
+      ],
+      "parameters": {
+        "width": 5.078890559995068,
+        "projection": 0.95
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005271:ac:0",
+      "building_id": "bin:1005271",
+      "kind": "ac",
+      "position_en_z": [
+        -4.19584326597279,
+        -33.21370241041754,
+        3.7264024000000004
+      ],
+      "front_u_m": 4.625927039996712,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3621040389705127,
+        -0.9321376856244155
+      ],
+      "outward": [
+        -0.9321376856244155,
+        0.3621040389705127
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 0,
+        "bay": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005271:ac:1",
+      "building_id": "bin:1005271",
+      "kind": "ac",
+      "position_en_z": [
+        -3.3583098333899306,
+        -31.05770194795257,
+        6.5304024
+      ],
+      "front_u_m": 2.312963519998356,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3621040389705127,
+        -0.9321376856244155
+      ],
+      "outward": [
+        -0.9321376856244155,
+        0.3621040389705127
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 1,
+        "bay": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005271:planter:0",
+      "building_id": "bin:1005271",
+      "kind": "planter",
+      "position_en_z": [
+        -2.88034937094989,
+        -28.971216082103503,
+        0.15
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.27,
+      "tangent": [
+        -0.3621040389705127,
+        -0.9321376856244155
+      ],
+      "outward": [
+        -0.9321376856244155,
+        0.3621040389705127
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:sign:0",
+      "building_id": "bin:1005270",
+      "kind": "sign",
+      "position_en_z": [
+        -6.5056855802907645,
+        -39.03554287004844,
+        3.15
+      ],
+      "front_u_m": 3.950196577147712,
+      "outward_m": 0.005,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "label": "RECORDS",
+        "width": 5.020393154295424,
+        "height": 0.34
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:ac:0",
+      "building_id": "bin:1005270",
+      "kind": "ac",
+      "position_en_z": [
+        -5.6526016952535345,
+        -36.96375300918868,
+        4.42755735
+      ],
+      "front_u_m": 1.7100982885738558,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 0,
+        "bay": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:ac:1",
+      "building_id": "bin:1005270",
+      "kind": "ac",
+      "position_en_z": [
+        -5.6526016952535345,
+        -36.96375300918868,
+        7.514807349999999
+      ],
+      "front_u_m": 1.7100982885738558,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 1,
+        "bay": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:ac:2",
+      "building_id": "bin:1005270",
+      "kind": "ac",
+      "position_en_z": [
+        -5.6526016952535345,
+        -36.96375300918868,
+        13.68930735
+      ],
+      "front_u_m": 1.7100982885738558,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 3,
+        "bay": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:sticker:0",
+      "building_id": "bin:1005270",
+      "kind": "sticker",
+      "position_en_z": [
+        -7.479749590733274,
+        -41.54856652553388,
+        1.08
+      ],
+      "front_u_m": 6.645393154295423,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:sticker:1",
+      "building_id": "bin:1005270",
+      "kind": "sticker",
+      "position_en_z": [
+        -7.479749590733274,
+        -41.54856652553388,
+        1.33
+      ],
+      "front_u_m": 6.645393154295423,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:sticker:2",
+      "building_id": "bin:1005270",
+      "kind": "sticker",
+      "position_en_z": [
+        -7.479749590733274,
+        -41.54856652553388,
+        1.58
+      ],
+      "front_u_m": 6.645393154295423,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "index": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:tag:0",
+      "building_id": "bin:1005270",
+      "kind": "tag",
+      "position_en_z": [
+        -6.392896688784333,
+        -39.079356862707755,
+        0.36
+      ],
+      "front_u_m": 3.950196577147712,
+      "outward_m": -0.116,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "width": 1.0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:bag:0",
+      "building_id": "bin:1005270",
+      "kind": "bag",
+      "position_en_z": [
+        -9.492329065082178,
+        -40.38591530550721,
+        0.15
+      ],
+      "front_u_m": 6.2903931542954235,
+      "outward_m": 2.3,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:bag:1",
+      "building_id": "bin:1005270",
+      "kind": "bag",
+      "position_en_z": [
+        -9.333005455411948,
+        -39.97577388184746,
+        0.15
+      ],
+      "front_u_m": 5.850393154295423,
+      "outward_m": 2.3,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:box:0",
+      "building_id": "bin:1005270",
+      "kind": "box",
+      "position_en_z": [
+        -9.145717657764916,
+        -39.576495431574315,
+        0.15
+      ],
+      "front_u_m": 5.410393154295424,
+      "outward_m": 2.27,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005270:street_pole:0",
+      "building_id": "bin:1005270",
+      "kind": "street_pole",
+      "position_en_z": [
+        -7.453640630333631,
+        -34.94447082141058,
+        0.15
+      ],
+      "front_u_m": 0.48,
+      "outward_m": 2.37,
+      "tangent": [
+        -0.3620991128868876,
+        -0.9321395992267087
+      ],
+      "outward": [
+        -0.9321395992267087,
+        0.3620991128868876
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:sign:0",
+      "building_id": "bin:1005269",
+      "kind": "sign",
+      "position_en_z": [
+        -8.989210051338766,
+        -45.42857679198394,
+        3.05
+      ],
+      "front_u_m": 3.2134339992538337,
+      "outward_m": 0.005,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "label": "GROCERY",
+        "width": 5.666867998507668,
+        "height": 0.34
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:ac:0",
+      "building_id": "bin:1005269",
+      "kind": "ac",
+      "position_en_z": [
+        -9.816927262647313,
+        -47.68360534266806,
+        4.332343249999999
+      ],
+      "front_u_m": 5.61515099888075,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 0,
+        "bay": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:ac:1",
+      "building_id": "bin:1005269",
+      "kind": "ac",
+      "position_en_z": [
+        -8.46142710018461,
+        -44.194204618140546,
+        10.55984325
+      ],
+      "front_u_m": 1.871716999626917,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 2,
+        "bay": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:ac:2",
+      "building_id": "bin:1005269",
+      "kind": "ac",
+      "position_en_z": [
+        -9.816927262647313,
+        -47.68360534266806,
+        13.67359325
+      ],
+      "front_u_m": 5.61515099888075,
+      "outward_m": -0.04,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "width": 0.62,
+        "floor": 3,
+        "bay": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:sticker:0",
+      "building_id": "bin:1005269",
+      "kind": "sticker",
+      "position_en_z": [
+        -7.894368636040003,
+        -42.615701024517826,
+        1.08
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:sticker:1",
+      "building_id": "bin:1005269",
+      "kind": "sticker",
+      "position_en_z": [
+        -7.894368636040003,
+        -42.615701024517826,
+        1.33
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:sticker:2",
+      "building_id": "bin:1005269",
+      "kind": "sticker",
+      "position_en_z": [
+        -7.894368636040003,
+        -42.615701024517826,
+        1.58
+      ],
+      "front_u_m": 0.195,
+      "outward_m": 0.003,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "index": 2
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:tag:0",
+      "building_id": "bin:1005269",
+      "kind": "tag",
+      "position_en_z": [
+        -8.87642123557442,
+        -45.472390979623064,
+        0.36
+      ],
+      "front_u_m": 3.2134339992538337,
+      "outward_m": -0.116,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "width": 1.0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:bag:0",
+      "building_id": "bin:1005269",
+      "kind": "bag",
+      "position_en_z": [
+        -12.476727142945201,
+        -48.06831357480006,
+        0.15
+      ],
+      "front_u_m": 6.936867998507668,
+      "outward_m": 2.3,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "index": 0
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:bag:1",
+      "building_id": "bin:1005269",
+      "kind": "bag",
+      "position_en_z": [
+        -12.317402824257472,
+        -47.658172426566075,
+        0.15
+      ],
+      "front_u_m": 6.496867998507668,
+      "outward_m": 2.3,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {
+        "index": 1
+      },
+      "status": "interpretive_review_only"
+    },
+    {
+      "id": "bin:1005269:box:0",
+      "building_id": "bin:1005269",
+      "kind": "box",
+      "position_en_z": [
+        -12.130114336371975,
+        -47.2588943000608,
+        0.15
+      ],
+      "front_u_m": 6.056867998507668,
+      "outward_m": 2.27,
+      "tangent": [
+        -0.36210072429028833,
+        -0.9321389732590567
+      ],
+      "outward": [
+        -0.9321389732590567,
+        0.36210072429028833
+      ],
+      "parameters": {},
+      "status": "interpretive_review_only"
+    }
+  ],
+  "notes": "All labels fictitious/generic. Not registered as game collision, verified storefront or fire escape. Sidewalk layout assumed for preview."
+}

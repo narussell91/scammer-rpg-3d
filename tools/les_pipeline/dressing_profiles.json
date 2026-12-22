@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "status": "fictional interpretive dressing; not parcel observations",
+  "buildings": {
+    "bin:1005273": {
+      "sign": "DELI",
+      "ac": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "awning": true,
+      "posters": true,
+      "trash": true,
+      "planter": false,
+      "tag": false
+    },
+    "bin:1005272": {
+      "sign": "TAILOR",
+      "ac": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "awning": false,
+      "posters": true,
+      "trash": false,
+      "planter": true,
+      "tag": false
+    },
+    "bin:1005271": {
+      "sign": "CAFE",
+      "ac": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "awning": true,
+      "posters": false,
+      "trash": false,
+      "planter": true,
+      "tag": false
+    },
+    "bin:1005270": {
+      "sign": "RECORDS",
+      "ac": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "awning": false,
+      "posters": true,
+      "trash": true,
+      "planter": false,
+      "tag": true
+    },
+    "bin:1005269": {
+      "sign": "GROCERY",
+      "ac": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "awning": false,
+      "posters": true,
+      "trash": true,
+      "planter": false,
+      "tag": true
+    }
+  }
+}
